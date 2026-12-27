@@ -1,0 +1,7151 @@
+### DraftKings — 2023 — Hecd2b63e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 3665393 |
+| Cost of Revenue | Cost of revenue | 2292175 |
+| Operating Expenses | Sales and marketing | 1178559 |
+| Operating Expenses | Amortization of goodwill | 22159 |
+| Operating Expenses | Product and technology | 355156 |
+| Operating Expenses | General and administrative | 606569 |
+| Operating Income | Loss from operations | -789225 |
+| Non-Operating Income (Expense) | Miscellaneous income | 58418 |
+| Non-Operating Income (Expense) | Interest expense | -2679 |
+| Non-Operating Income (Expense) | (Loss) gain on remeasurement of warrant liabilities | -57543 |
+| Non-Operating Income (Expense) | Other (loss) gain, net | -224 |
+| Income Before Tax | Loss before income tax provision (benefit) and loss (income) from equity method investment | -791253 |
+| Income Tax Expense | Income tax (benefit) provision | 10170 |
+| Other | Loss (income) from equity method investment | 719 |
+| Net Income | Net loss attributable to common stockholders | -802142 |
+| Earnings Per Share | Loss per share attributable to common stockholders — Basic and diluted | -1.73 |
+
+### Boeing — 2022 — H860672fc
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales of products | 55893 |
+| Revenue | Sales of services | 10715 |
+| Revenue | Total revenues | 66608 |
+| Cost of Revenue | Cost of products | -53969 |
+| Cost of Revenue | Cost of services | -9109 |
+| Cost of Revenue | Total costs and expenses | -63078 |
+| Gross Profit | Gross margin (unlabeled subtotal in filing) | 3530 |
+| Operating Expenses | Income/(loss) from operating investments, net | -16 |
+| Operating Expenses | General and administrative expense | -4187 |
+| Operating Expenses | Research and development expense, net | -2852 |
+| Operating Expenses | Gain on dispositions, net | 6 |
+| Operating Income | Loss from operations | -3519 |
+| Non-Operating Income (Expense) | Other income, net | 1058 |
+| Non-Operating Income (Expense) | Interest and debt expense | -2561 |
+| Income Before Tax | Loss before income taxes | -5022 |
+| Income Tax Expense | Income tax (expense)/benefit | -31 |
+| Net Income | Net loss | -5053 |
+| Net Income Attributable | Less: net loss attributable to noncontrolling interest | -118 |
+| Net Income Attributable | Net loss attributable to Boeing Shareholders | -4935 |
+| Earnings Per Share | Basic loss per share | -8.30 |
+
+### JPMorgan Chase — 2021 — H464ee336
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Investment banking fees | 13216 |
+| Revenue | Principal transactions | 16304 |
+| Revenue | Lending- and deposit-related fees | 7032 |
+| Revenue | Asset management fees | 14405 |
+| Revenue | Commissions and other fees | 6624 |
+| Revenue | Investment securities losses | -345 |
+| Revenue | Mortgage fees and related income | 2170 |
+| Revenue | Card income | 5102 |
+| Revenue | Other income | 4830 |
+| Revenue | Noninterest revenue | 69338 |
+| Other | Interest income | 57864 |
+| Other | Interest expense | 5553 |
+| Revenue | Net interest income | 52311 |
+| Revenue | Total net revenue | 121649 |
+| Other | Provision for credit losses | -9256 |
+| Operating Expenses | Compensation expense | 38567 |
+| Operating Expenses | Occupancy expense | 4516 |
+| Operating Expenses | Technology, communications and equipment expense | 9941 |
+| Operating Expenses | Professional and outside services | 9814 |
+| Operating Expenses | Marketing | 3036 |
+| Operating Expenses | Other expense | 5469 |
+| Operating Expenses | Total noninterest expense | 71343 |
+| Income Before Tax | Income before income tax expense | 59562 |
+| Income Tax Expense | Income tax expense | 11228 |
+| Net Income | Net income | 48334 |
+| Net Income Attributable | Net income applicable to common stockholders | 46503 |
+| Earnings Per Share | Basic earnings per share | 15.39 |
+| Earnings Per Share | Diluted earnings per share | 15.36 |
+| Earnings Per Share | Weighted-average basic shares | 3021.5 |
+| Earnings Per Share | Weighted-average diluted shares | 3026.6 |
+
+### Peloton — Fiscal Year Ended June 30, 2023 — He6f4fef4
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue — Connected Fitness Products | 1130.2 |
+| Revenue | Revenue — Subscription | 1670.1 |
+| Revenue | Total revenue | 2800.2 |
+| Cost of Revenue | Cost of revenue — Connected Fitness Products | 1328.8 |
+| Cost of Revenue | Cost of revenue — Subscription | 547.9 |
+| Cost of Revenue | Total cost of revenue | 1876.7 |
+| Gross Profit | Gross profit | 923.5 |
+| Operating Expenses | Sales and marketing | 648.2 |
+| Operating Expenses | General and administrative | 798.1 |
+| Operating Expenses | Research and development | 318.4 |
+| Operating Expenses | Goodwill impairment | — |
+| Operating Expenses | Impairment expense | 144.5 |
+| Operating Expenses | Supplier settlements | 22.0 |
+| Operating Expenses | Total operating expenses | 1931.2 |
+| Operating Income | Loss from operations | -1007.7 |
+| Non-Operating Income (Expense) | Interest expense | -97.1 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 29.3 |
+| Non-Operating Income (Expense) | Foreign exchange (loss) gain | 7.0 |
+| Non-Operating Income (Expense) | Net gain on debt refinancing | — |
+| Non-Operating Income (Expense) | Total other expense, net | -60.9 |
+| Income Before Tax | Loss before income taxes | -1068.6 |
+| Income Tax Expense | Income tax (benefit) expense | 43.5 |
+| Other | Restructuring expense, net of tax | -149.6 |
+| Net Income | Net loss | -1261.7 |
+| Net Income Attributable | Net loss attributable to Class A and Class B common stockholders | -1261.7 |
+| Earnings Per Share | Net loss per share attributable to common stockholders, basic and diluted | -3.64 |
+| Earnings Per Share | Weighted-average Class A and Class B common shares outstanding, basic and diluted | 346670699 |
+
+### Procter and Gamble — 2021 — H4e611891
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | NET SALES | 76118 |
+| Cost of Revenue | Cost of products sold | 37108 |
+| Operating Expenses | Selling, general and administrative expense | 20032 |
+| Operating Expenses | Amortization of goodwill | 992 |
+| Operating Income | OPERATING INCOME | 17986 |
+| Non-Operating Income (Expense) | Interest expense | -502 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 131 |
+| Income Before Tax | EARNINGS BEFORE INCOME TAXES | 17615 |
+| Income Tax Expense | Income taxes | 3263 |
+| Net Income | NET EARNINGS | 14352 |
+| Net Income Attributable | Less: Net earnings attributable to noncontrolling interests | 46 |
+| Net Income Attributable | NET EARNINGS ATTRIBUTABLE TO PROCTER & GAMBLE | 14306 |
+| Earnings Per Share | NET EARNINGS PER COMMON SHARE (1) — Basic | 5.69 |
+| Earnings Per Share | NET EARNINGS PER COMMON SHARE (1) — Diluted | 5.50 |
+
+### Lyft — Year Ended December 31, 2023 — Heb48226f
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 4403589 |
+| Operating Expenses | Cost of revenue | 2537509 |
+| Operating Expenses | Amortization of goodwill | 6445 |
+| Operating Expenses | Operations and support | 427239 |
+| Operating Expenses | Research and development | 555916 |
+| Operating Expenses | Sales and marketing | 481004 |
+| Operating Expenses | General and administrative | 871080 |
+| Operating Expenses | Other income (expense), net | -170123 |
+| Operating Expenses | Total costs and expenses | 4709070 |
+| Operating Income | Loss from operations | -305481 |
+| Non-Operating Income (Expense) | Interest expense | -26223 |
+| Income Before Tax | Loss before income taxes | -331704 |
+| Income Tax Expense | Provision for (benefit from) income taxes | 8616 |
+| Net Income | Net loss | -340320 |
+| Earnings Per Share | Net loss per share, basic | -0.88 |
+| Earnings Per Share | Weighted-average number of shares outstanding used to compute net loss per share, basic | 385335 |
+
+### Salesforce — Fiscal Year Ended January 31, 2021 — H0b465433
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues — Subscription and support | 19976 |
+| Revenue | Revenues — Professional services and other | 1276 |
+| Revenue | Total revenues | 21252 |
+| Cost of Revenue | Cost of revenues (1)(2) — Subscription and support | 4154 |
+| Cost of Revenue | Cost of revenues (1)(2) — Professional services and other | 1284 |
+| Cost of Revenue | Total cost of revenues | 5438 |
+| Gross Profit | Gross profit | 15814 |
+| Operating Expenses | Research and development | 3598 |
+| Operating Expenses | Marketing and sales | 9674 |
+| Operating Expenses | General and administrative | 2087 |
+| Operating Expenses | Restructuring (Note 10) | 0 |
+| Operating Expenses | Gains (losses) on strategic investments, net | -2170 |
+| Operating Expenses | Total operating expenses | 13189 |
+| Operating Income | Income from operations | 2625 |
+| Non-Operating Income (Expense) | Other expense | -64 |
+| Income Before Tax | Income before benefit from (provision for) income taxes | 2561 |
+| Income Tax Expense | Benefit from (provision for) income taxes (3) | 1511 |
+| Net Income | Net income | 4072 |
+| Earnings Per Share | Basic net income per share | 4.48 |
+| Earnings Per Share | Diluted net income per share | 4.38 |
+| Earnings Per Share | Shares used in computing basic net income per share | 908 |
+| Earnings Per Share | Shares used in computing diluted net income per share | 930 |
+
+### Morgan Stanley — 2023 — H7f082237
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Investment banking | 4948 |
+| Revenue | Trading | 15263 |
+| Revenue | Investments | 573 |
+| Revenue | Commissions and fees | 4537 |
+| Revenue | Asset management | 19617 |
+| Revenue | Other | 975 |
+| Revenue | Total non-interest revenues | 45913 |
+| Other | Interest income | 50281 |
+| Other | Interest expense | 42051 |
+| Revenue | Net interest | 8230 |
+| Revenue | Net revenues | 54143 |
+| Other | Provision for credit losses | 532 |
+| Operating Expenses | Compensation and benefits | 24140 |
+| Operating Expenses | Amortization of goodwill | 418 |
+| Operating Expenses | Brokerage, clearing and exchange fees | 3476 |
+| Operating Expenses | Information processing and communications | 3775 |
+| Operating Expenses | Professional services | 3058 |
+| Operating Expenses | Occupancy and equipment | 1895 |
+| Operating Expenses | Marketing and business development | 898 |
+| Operating Expenses | Other | 4138 |
+| Operating Expenses | Total non-interest expenses | 41798 |
+| Income Before Tax | Income before provision for income taxes | 11813 |
+| Income Tax Expense | Provision for income taxes | 2583 |
+| Net Income | Net income | 9230 |
+| Net Income Attributable | Net income applicable to noncontrolling interests | 143 |
+| Net Income Attributable | Net income applicable to Morgan Stanley | 9087 |
+| Net Income Attributable | Preferred stock dividends | 557 |
+| Net Income Attributable | Earnings applicable to Morgan Stanley common shareholders | 8530 |
+| Earnings Per Share | Earnings per common share — Basic | 5.24 |
+| Earnings Per Share | Average common shares outstanding — Basic | 1628 |
+
+### Whirlpool — 2023 — H825ab01f
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 19455 |
+| Cost of Revenue | Cost of products sold | 16285 |
+| Gross Profit | Gross margin | 3170 |
+| Operating Expenses | Selling, general and administrative | 1993 |
+| Operating Expenses | Intangible amortization | 40 |
+| Operating Expenses | Restructuring costs | 16 |
+| Operating Expenses | Impairment of goodwill and other intangibles | — |
+| Operating Income | Operating profit (loss) | 1121 |
+| Non-Operating Income (Expense) | Interest and sundry (income) expense | 71 |
+| Non-Operating Income (Expense) | Interest expense | 351 |
+| Income Before Tax | Earnings (loss) before income taxes | 699 |
+| Income Tax Expense | Income tax expense (benefit) | 91 |
+| Other | Loss (gain) on sale and disposal of businesses, net of tax | -92 |
+| Other | Equity method investment income (loss), net of tax | -28 |
+| Net Income | Net earnings (loss) | 488 |
+| Net Income Attributable | Less: Net earnings (loss) available to noncontrolling interests | -7 |
+| Net Income Attributable | Net earnings (loss) available to Whirlpool | 481 |
+| Earnings Per Share | Basic net earnings (loss) available to Whirlpool per share of common stock | 8.76 |
+| Earnings Per Share | Weighted-average shares outstanding (in millions) — Basic | 55.0 |
+
+### Adobe — December 1, 2023 — H87f8b71a
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Subscription | 18284 |
+| Revenue | Product | 460 |
+| Revenue | Services and other | 665 |
+| Revenue | Total revenue | 19409 |
+| Cost of Revenue | Subscription | 1822 |
+| Cost of Revenue | Product | 29 |
+| Cost of Revenue | Services and other | 503 |
+| Cost of Revenue | Total cost of revenue | 2354 |
+| Gross Profit | Gross profit | 17055 |
+| Operating Expenses | Research and development | 3473 |
+| Operating Expenses | Sales and marketing | 5351 |
+| Operating Expenses | General and administrative | 1413 |
+| Operating Expenses | Amortization of intangibles | 168 |
+| Operating Expenses | Investment gains (losses), net | -16 |
+| Operating Expenses | Total operating expenses | 10389 |
+| Operating Income | Operating income | 6666 |
+| Non-Operating Income (Expense) | Interest expense | -113 |
+| Non-Operating Income (Expense) | Other income (expense), net | 246 |
+| Non-Operating Income (Expense) | Total non-operating income (expense), net | 133 |
+| Income Before Tax | Income before income taxes | 6799 |
+| Income Tax Expense | Provision for income taxes | 1371 |
+| Net Income | Net income | 5428 |
+| Earnings Per Share | Basic net income per share | 11.87 |
+| Earnings Per Share | Shares used to compute basic net income per share | 457 |
+| Earnings Per Share | Diluted net income per share | 11.82 |
+| Earnings Per Share | Shares used to compute diluted net income per share | 459 |
+
+### Alphabet (Google) — 2022 — H11e24886
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues | 282836 |
+| Operating Expenses | Cost of revenues | 126203 |
+| Operating Expenses | Research and development | 39500 |
+| Operating Expenses | Sales and marketing | 26567 |
+| Operating Expenses | General and administrative | 15724 |
+| Operating Expenses | Total costs and expenses | 207994 |
+| Operating Income | Income from operations | 74842 |
+| Non-Operating Income (Expense) | Other income (expense), net | -3514 |
+| Income Before Tax | Income before income taxes | 71328 |
+| Income Tax Expense | Provision for income taxes | 11356 |
+| Net Income | Net income | 59972 |
+| Earnings Per Share | Basic net income per share of Class A, Class B, and Class C stock | 4.59 |
+
+### ExxonMobil — 2021 — Hc4ccb226
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales and other operating revenue | 276692 |
+| Revenue | Income from equity affiliates | 6657 |
+| Revenue | Other income | 2291 |
+| Revenue | Total revenues and other income | 285640 |
+| Operating Expenses | Crude oil and product purchases | 155164 |
+| Operating Expenses | Production and manufacturing expenses | 36035 |
+| Operating Expenses | Selling, general and administrative expenses | 9574 |
+| Operating Expenses | Depreciation and depletion (includes impairments) | 20607 |
+| Operating Expenses | Exploration expenses, including dry holes | 1054 |
+| Operating Expenses | Non-service pension and postretirement benefit expense | 786 |
+| Operating Expenses | Interest expense | 947 |
+| Operating Expenses | Other taxes and duties | 30239 |
+| Operating Expenses | Total costs and other deductions | 254406 |
+| Income Before Tax | Income (loss) before income taxes | 31234 |
+| Income Tax Expense | Income tax expense (benefit) | 7636 |
+| Net Income | Net income (loss) including noncontrolling interests | 23598 |
+| Net Income Attributable | Net income (loss) attributable to noncontrolling interests | 558 |
+| Net Income Attributable | Net income (loss) attributable to ExxonMobil | 23040 |
+| Earnings Per Share | Earnings (loss) per common share (dollars) | 5.39 |
+| Earnings Per Share | Earnings (loss) per common share - assuming dilution (dollars) | 5.39 |
+
+### Texas Instruments — For Years Ended December 31, 2023 — H86a53495
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 17519 |
+| Cost of Revenue | Cost of revenue (COR) | 6500 |
+| Gross Profit | Gross profit | 11019 |
+| Operating Expenses | Research and development (R&D) | 1863 |
+| Operating Expenses | Selling, general and administrative (SG&A) | 1825 |
+| Operating Expenses | Acquisition charges | — |
+| Operating Expenses | Restructuring charges/other | — |
+| Operating Expenses | Other income (expense), net (OI&E) | -440 |
+| Operating Income | Operating profit | 7771 |
+| Non-Operating Income (Expense) | Interest and debt expense | 353 |
+| Income Before Tax | Income before income taxes | 7418 |
+| Income Tax Expense | Provision for income taxes | 908 |
+| Net Income | Net income | 6510 |
+| Earnings Per Share | Earnings per common share (EPS) — Basic | 7.13 |
+| Earnings Per Share | Earnings per common share (EPS) — Diluted | 7.07 |
+| Earnings Per Share | Average shares outstanding — Basic | 908 |
+| Earnings Per Share | Average shares outstanding — Diluted | 916 |
+
+### McDonald_s — Years ended December 31, 2022 — Ha0a30d9a
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales by Company-operated restaurants | 8748.4 |
+| Revenue | Revenues from franchised restaurants | 14105.8 |
+| Revenue | Other revenues | 328.4 |
+| Revenue | Total revenues | 23182.6 |
+| Operating Expenses | Company-operated restaurant expenses — Food & paper | 2664.8 |
+| Operating Expenses | Amortization of goodwill | 72.5 |
+| Operating Expenses | Company-operated restaurant expenses — Payroll & employee benefits | 2617.4 |
+| Operating Expenses | Company-operated restaurant expenses — Occupancy & other operating expenses | 2026.2 |
+| Operating Expenses | Franchised restaurants-occupancy expenses | 2349.7 |
+| Operating Expenses | Other restaurant expenses | 244.8 |
+| Operating Expenses | Selling, general & administrative expenses — Other | 2492.2 |
+| Operating Expenses | Other operating (income) expense, net | 973.6 |
+| Operating Expenses | Total operating costs and expenses | 13441.2 |
+| Operating Income | Operating income | 9741.4 |
+| Non-Operating Income (Expense) | Selling, general & administrative expenses — Depreciation and amortization | 370.4 |
+| Non-Operating Income (Expense) | Interest expense-net of capitalized interest of $9.5, $6.8 and $6.0 | 1207.0 |
+| Non-Operating Income (Expense) | Nonoperating (income) expense, net | 338.6 |
+| Income Before Tax | Income before provision for income taxes | 7825.4 |
+| Income Tax Expense | Provision for income taxes | 1648.0 |
+| Net Income | Net income | 6177.4 |
+| Earnings Per Share | Earnings per common share–basic | 8.39 |
+| Earnings Per Share | Earnings per common share–diluted | 8.33 |
+| Earnings Per Share | Dividends declared per common share | 5.66 |
+| Earnings Per Share | Weighted-average shares outstanding–basic | 736.5 |
+| Earnings Per Share | Weighted-average shares outstanding–diluted | 741.3 |
+
+### Boeing — 2023 — H12b9b8b3
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales of products | 65581 |
+| Revenue | Sales of services | 12213 |
+| Revenue | Total revenues | 77794 |
+| Cost of Revenue | Cost of products | -59864 |
+| Cost of Revenue | Cost of services | -10206 |
+| Cost of Revenue | Total costs and expenses | -70070 |
+| Gross Profit | Gross margin (unlabeled subtotal in filing) | 7724 |
+| Operating Expenses | Income/(loss) from operating investments, net | 46 |
+| Operating Expenses | General and administrative expense | -5168 |
+| Operating Expenses | Research and development expense, net | -3377 |
+| Operating Expenses | Gain on dispositions, net | 2 |
+| Operating Expenses | Other income, net | 1227 |
+| Operating Income | Loss from operations | 454 |
+| Non-Operating Income (Expense) | Interest and debt expense | -2459 |
+| Income Before Tax | Loss before income taxes | -2005 |
+| Income Tax Expense | Income tax (expense)/benefit | -237 |
+| Net Income | Net loss | -2242 |
+| Net Income Attributable | Less: net loss attributable to noncontrolling interest | -20 |
+| Net Income Attributable | Net loss attributable to Boeing Shareholders | -2222 |
+| Earnings Per Share | Basic loss per share | -3.67 |
+| Earnings Per Share | Diluted loss per share | -3.67 |
+
+### Cisco Systems — July 29, 2023 — H84417dd7
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Product | 43142 |
+| Revenue | Service | 13856 |
+| Revenue | Total revenue | 56998 |
+| Cost of Revenue | Cost of sales — Product | 16590 |
+| Cost of Revenue | Cost of sales — Service | 4655 |
+| Cost of Revenue | Total cost of sales | 21245 |
+| Gross Profit | GROSS MARGIN | 35753 |
+| Operating Expenses | Research and development | 7551 |
+| Operating Expenses | Sales and marketing | 9880 |
+| Operating Expenses | General and administrative | 2478 |
+| Operating Expenses | Amortization of purchased intangible assets | 282 |
+| Operating Expenses | Other income (loss), net | 248 |
+| Operating Expenses | Total operating expenses | 20439 |
+| Operating Income | OPERATING INCOME | 15314 |
+| Non-Operating Income (Expense) | Interest income | 962 |
+| Non-Operating Income (Expense) | Interest expense | -427 |
+| Non-Operating Income (Expense) | Interest and other income (loss), net | 535 |
+| Income Before Tax | INCOME BEFORE PROVISION FOR INCOME TAXES | 15849 |
+| Income Tax Expense | Provision for income taxes | 2799 |
+| Other | Restructuring and other charges, net of tax | -437 |
+| Net Income | NET INCOME | 12613 |
+| Earnings Per Share | Net income per share — Basic | 3.08 |
+| Earnings Per Share | Net income per share — Diluted | 3.07 |
+| Earnings Per Share | Shares used in per-share calculation — Basic | 4093 |
+| Earnings Per Share | Shares used in per-share calculation — Diluted | 4105 |
+
+### American Express — Year Ended December 31, 2021 — Hfaf431b8
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Discount revenue | 24563 |
+| Revenue | Net card fees | 5195 |
+| Revenue | Service fees and other revenue | 3316 |
+| Revenue | Processed revenue | 1556 |
+| Revenue | Total non-interest revenues | 34630 |
+| Other | Interest on loans | 8850 |
+| Other | Interest and dividends on investment securities | 83 |
+| Other | Deposits with banks and other | 100 |
+| Other | Total interest income | 9033 |
+| Non-Operating Income (Expense) | Deposits | 458 |
+| Non-Operating Income (Expense) | Long-term debt and other | 825 |
+| Non-Operating Income (Expense) | Total interest expense | 1283 |
+| Revenue | Net interest income | 7750 |
+| Revenue | Total revenues net of interest expense | 42380 |
+| Operating Expenses | Card Member receivables | -73 |
+| Operating Expenses | Card Member loans | -1155 |
+| Operating Expenses | Other | -191 |
+| Operating Expenses | Total provisions for credit losses | -1419 |
+| Operating Income | Total revenues net of interest expense after provisions for credit losses | 43799 |
+| Operating Expenses | Card Member rewards | 11007 |
+| Operating Expenses | Business development | 3762 |
+| Operating Expenses | Card Member services | 1993 |
+| Operating Expenses | Marketing | 5291 |
+| Operating Expenses | Salaries and employee benefits | 6240 |
+| Operating Expenses | Other, net | 4817 |
+| Operating Expenses | Total expenses | 33110 |
+| Income Before Tax | Pretax income | 10689 |
+| Income Tax Expense | Income tax provision | 2629 |
+| Net Income | Net income | 8060 |
+| Earnings Per Share | Net income per common share — Basic | 10.04 |
+| Earnings Per Share | Net income per common share — Diluted | 10.02 |
+| Earnings Per Share | Average common shares outstanding — Basic | 789 |
+| Earnings Per Share | Average common shares outstanding — Diluted | 790 |
+
+### DuPont — 2023 — H01304db0
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 12068 |
+| Cost of Revenue | Cost of sales | 7835 |
+| Operating Expenses | Research and development expenses | 508 |
+| Operating Expenses | Selling, general and administrative expenses | 1408 |
+| Operating Expenses | Amortization of intangibles | 600 |
+| Operating Expenses | Restructuring and asset related charges - net | 146 |
+| Other | Acquisition, integration and separation costs | 20 |
+| Other | Equity in earnings of nonconsolidated affiliates | 51 |
+| Other | Sundry income (expense) - net | 102 |
+| Non-Operating Income (Expense) | Interest expense | 396 |
+| Income Before Tax | Income from continuing operations before income taxes | 1308 |
+| Income Tax Expense | (Benefit from) provision for income taxes on continuing operations | 140 |
+| Other | Goodwill impairment charge, net of tax | -635 |
+| Net Income | Income from continuing operations, net of tax | 533 |
+| Net Income | (Loss) income from discontinued operations, net of tax | -71 |
+| Net Income | Net income | 462 |
+| Net Income Attributable | Net income attributable to noncontrolling interests | 39 |
+| Net Income Attributable | Net income available for DuPont common stockholders | 423 |
+| Earnings Per Share | Earnings per common share from continuing operations - basic | 1.10 |
+| Earnings Per Share | (Loss) earnings per common share from discontinued operations - basic | -0.16 |
+| Earnings Per Share | Earnings per common share - basic | 0.94 |
+| Earnings Per Share | Earnings per common share from continuing operations - diluted | 1.09 |
+| Earnings Per Share | (Loss) earnings per common share from discontinued operations - diluted | -0.16 |
+| Earnings Per Share | Earnings per common share - diluted | 0.94 |
+| Earnings Per Share | Weighted-average common shares outstanding - basic | 449.9 |
+| Earnings Per Share | Weighted-average common shares outstanding - diluted | 451.2 |
+
+### Texas Instruments — For Years Ended December 31, 2022 — H6f0f6a35
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 20028 |
+| Cost of Revenue | Cost of revenue (COR) | 6257 |
+| Gross Profit | Gross profit | 13771 |
+| Operating Expenses | Research and development (R&D) | 1670 |
+| Operating Expenses | Selling, general and administrative (SG&A) | 1704 |
+| Operating Expenses | Acquisition charges | — |
+| Operating Expenses | Other income (expense), net (OI&E) | -106 |
+| Operating Income | Operating profit | 10503 |
+| Non-Operating Income (Expense) | Interest and debt expense | 214 |
+| Income Before Tax | Income before income taxes | 10289 |
+| Income Tax Expense | Provision for income taxes | 1316 |
+| Other | Restructuring charges/other, net of tax | -224 |
+| Net Income | Net income | 8749 |
+| Earnings Per Share | Earnings per common share (EPS) — Basic | 9.51 |
+| Earnings Per Share | Average shares outstanding — Basic | 916 |
+
+### 3M — 2021 — Hd636e5c6
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 35355 |
+| Operating Expenses | Cost of sales | 18795 |
+| Operating Expenses | Selling, general and administrative expenses | 7197 |
+| Operating Expenses | Research, development and related expenses | 1994 |
+| Operating Expenses | Gain on business divestitures | — |
+| Operating Expenses | Goodwill impairment expense | — |
+| Operating Expenses | Total operating expenses | 27986 |
+| Operating Income | Operating income (loss) | 7369 |
+| Non-Operating Income (Expense) | Other expense (income), net | 165 |
+| Income Before Tax | Income (loss) before income taxes | 7204 |
+| Income Tax Expense | Provision (benefit) for income taxes | 1285 |
+| Net Income | Income (loss) of consolidated group | 5919 |
+| Other | Income (loss) from unconsolidated subsidiaries, net of taxes | 10 |
+| Net Income | Net income (loss) including noncontrolling interest | 5929 |
+| Net Income Attributable | Less: Net income (loss) attributable to noncontrolling interest | 8 |
+| Net Income Attributable | Net income (loss) attributable to 3M | 5921 |
+| Earnings Per Share | Weighted average 3M common shares outstanding — basic | 579.0 |
+| Earnings Per Share | Earnings (loss) per share attributable to 3M common shareholders — basic | 10.23 |
+| Earnings Per Share | Weighted average 3M common shares outstanding — diluted | 585.3 |
+| Earnings Per Share | Earnings (loss) per share attributable to 3M common shareholders — diluted | 10.12 |
+
+### Netflix — 2022 — Hb449316b
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues | 31615550 |
+| Cost of Revenue | Cost of revenues | 19168285 |
+| Operating Expenses | Marketing | 2530502 |
+| Operating Expenses | Technology and development | 2711041 |
+| Operating Expenses | General and administrative | 1572891 |
+| Operating Income | Operating income | 5632831 |
+| Non-Operating Income (Expense) | Interest expense | -706212 |
+| Non-Operating Income (Expense) | Interest and other income (expense) | 337310 |
+| Income Before Tax | Income before income taxes | 5263929 |
+| Income Tax Expense | Provision for income taxes | -772005 |
+| Net Income | Net income | 4491924 |
+| Earnings Per Share | Earnings per share — Basic | 10.10 |
+| Earnings Per Share | Earnings per share — Diluted | 9.95 |
+| Earnings Per Share | Weighted-average shares of common stock outstanding — Basic | 444698 |
+| Earnings Per Share | Weighted-average shares of common stock outstanding — Diluted | 451290 |
+
+### Take-Two Interactive — Fiscal Year Ended March 31, 2023 — H41fb73e6
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue — Game | 4735.6 |
+| Revenue | Net revenue — Advertising | 614.3 |
+| Revenue | Total net revenue | 5349.9 |
+| Cost of Revenue | Cost of revenue | 3064.6 |
+| Gross Profit | Gross profit | 2285.3 |
+| Operating Expenses | Selling and marketing | 1592.6 |
+| Operating Expenses | Research and development | 892.5 |
+| Operating Expenses | General and administrative | 843.1 |
+| Operating Expenses | Interest and other, net | 141.9 |
+| Operating Expenses | Total operating expenses | 3470.1 |
+| Operating Income | (Loss) income from operations | -1184.8 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -122.3 |
+| Non-Operating Income (Expense) | (Loss) gain on fair value adjustments, net | -31.0 |
+| Income Before Tax | (Loss) income before income taxes | -1338.1 |
+| Income Tax Expense | (Benefit from) provision for income taxes | -213.4 |
+| Net Income | Net (loss) income | -1124.7 |
+| Earnings Per Share | Basic (loss) earnings per share | -7.03 |
+| Earnings Per Share | Diluted (loss) earnings per share | -7.03 |
+
+### MasterCard — 2022 — Ha10a3b38
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net Revenue | 22237 |
+| Operating Expenses | General and administrative | 8078 |
+| Operating Expenses | Advertising and marketing | 789 |
+| Operating Expenses | Total operating expenses | 8867 |
+| Operating Income | Operating income | 13370 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -750 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 84 |
+| Non-Operating Income (Expense) | Gains (losses) on equity investments, net | -145 |
+| Non-Operating Income (Expense) | Interest expense | -471 |
+| Non-Operating Income (Expense) | Total other income (expense) | -1282 |
+| Income Before Tax | Income before income taxes | 12088 |
+| Income Tax Expense | Income tax expense | 1857 |
+| Other | Provision for litigation, net of tax | -301 |
+| Net Income | Net Income | 9930 |
+| Earnings Per Share | Basic Earnings per Share | 10.26 |
+| Earnings Per Share | Basic weighted-average shares outstanding | 968 |
+| Earnings Per Share | Diluted Earnings per Share | 10.22 |
+| Earnings Per Share | Diluted weighted-average shares outstanding | 971 |
+
+### Allstate — 2022 — H6014d187
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Property and casualty insurance premiums | 45904 |
+| Revenue | Accident and health insurance premiums and contract charges | 1832 |
+| Revenue | Other revenue | 2344 |
+| Revenue | Net investment income | 2403 |
+| Revenue | Net gains (losses) on investments and derivatives | -1072 |
+| Revenue | Total revenues | 51411 |
+| Operating Expenses | Property and casualty insurance claims and claims expense | 37264 |
+| Operating Expenses | Shelter-in-Place Payback expense | — |
+| Operating Expenses | Accident, health and other policy benefits (including remeasurement (gains) losses of $0, $(4), and $(11)) | 1042 |
+| Operating Expenses | Amortization of deferred policy acquisition costs | 6634 |
+| Operating Expenses | Operating costs and expenses | 7446 |
+| Operating Expenses | Pension and other postretirement remeasurement (gains) losses | 116 |
+| Operating Expenses | Amortization of goodwill and purchased intangibles | 353 |
+| Operating Expenses | Interest expense | 335 |
+| Operating Expenses | Total costs and expenses | 53190 |
+| Income Before Tax | (Loss) income from operations before income tax expense | -1779 |
+| Income Tax Expense | Income tax (benefit) expense | -477 |
+| Other | Restructuring and related charges, net of tax | -40 |
+| Net Income | Net (loss) income from continuing operations | -1342 |
+| Net Income | Loss from discontinued operations, net of tax | — |
+| Net Income | Net (loss) income | -1342 |
+| Net Income Attributable | Less: Net loss attributable to noncontrolling interest | -53 |
+| Net Income Attributable | Net (loss) income attributable to Allstate | -1289 |
+| Net Income Attributable | Less: Preferred stock dividends | 105 |
+| Net Income Attributable | Net (loss) income applicable to common shareholders | -1394 |
+| Earnings Per Share | Basic earnings per common share — Continuing operations | -5.14 |
+| Earnings Per Share | Basic earnings per common share — Discontinued operations | — |
+| Earnings Per Share | Basic earnings per common share — Total | -5.14 |
+| Earnings Per Share | Weighted average common shares - Basic | 271.2 |
+
+### Ford Motor — 2022 — H0eb77978
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues — Company Excluding Ford Credit | 149079 |
+| Revenue | Revenues — Ford Credit | 8978 |
+| Revenue | Total revenues (Note 4) | 158057 |
+| Operating Expenses | Cost of sales | 134397 |
+| Operating Expenses | Selling, administrative, and other expenses | 10888 |
+| Operating Expenses | Ford Credit interest, operating, and other expenses | 6496 |
+| Operating Expenses | Total costs and expenses | 151781 |
+| Operating Income | Operating income/(loss) | 6276 |
+| Non-Operating Income (Expense) | Interest expense on Company debt excluding Ford Credit | 1259 |
+| Non-Operating Income (Expense) | Other income/(loss), net (Note 5) | -5150 |
+| Other | Equity in net income/(loss) of affiliated companies (Note 14) | -2883 |
+| Income Before Tax | Income/(Loss) before income taxes | -3016 |
+| Income Tax Expense | Provision for/(Benefit from) income taxes (Note 7) | -864 |
+| Net Income | Net income/(loss) | -2152 |
+| Net Income Attributable | Less: Income/(Loss) attributable to noncontrolling interests | -171 |
+| Net Income Attributable | Net income/(loss) attributable to Ford Motor Company | -1981 |
+| Earnings Per Share | Earnings/(loss) per share attributable to Ford Motor Company common and Class B stock — Basic income/(loss) | -0.49 |
+| Earnings Per Share | Earnings/(loss) per share attributable to Ford Motor Company common and Class B stock — Diluted income/(loss) | -0.49 |
+| Earnings Per Share | Weighted-average shares used in computation of earnings/(loss) per share — Basic shares | 4014 |
+| Earnings Per Share | Weighted-average shares used in computation of earnings/(loss) per share — Diluted shares | 4014 |
+
+### Disney — 2022 — H06977ac1
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Services | 74200 |
+| Revenue | Products | 8522 |
+| Revenue | Total revenues | 82722 |
+| Operating Expenses | Cost of services (exclusive of depreciation and amortization) | -47015 |
+| Operating Expenses | Amortization of goodwill | -1947 |
+| Operating Expenses | Cost of products (exclusive of depreciation and amortization) | -5439 |
+| Operating Expenses | Selling, general, administrative and other | -16388 |
+| Operating Expenses | Depreciation and amortization | -5163 |
+| Operating Expenses | Total costs and expenses | -75952 |
+| Other | Restructuring and impairment charges | -237 |
+| Non-Operating Income (Expense) | Other income (expense), net | -667 |
+| Non-Operating Income (Expense) | Interest expense, net | -1397 |
+| Other | Equity in the income of investees | 816 |
+| Income Before Tax | Income from continuing operations before income taxes | 5285 |
+| Income Tax Expense | Income taxes on continuing operations | -1732 |
+| Net Income | Net income from continuing operations | 3553 |
+| Net Income | Loss from discontinued operations, net of income tax benefit of $0, $14 and $9, respectively | -48 |
+| Net Income | Net income | 3505 |
+| Net Income Attributable | Net income from continuing operations attributable to noncontrolling and redeemable noncontrolling interests | -360 |
+| Net Income Attributable | Net income attributable to The Walt Disney Company (Disney) | 3145 |
+| Earnings Per Share | Earnings per share attributable to Disney — Diluted — Continuing operations | 1.75 |
+| Earnings Per Share | Earnings per share attributable to Disney — Diluted — Discontinued operations | -0.03 |
+| Earnings Per Share | Earnings per share attributable to Disney — Diluted | 1.72 |
+| Earnings Per Share | Earnings per share attributable to Disney — Basic — Continuing operations | 1.75 |
+| Earnings Per Share | Earnings per share attributable to Disney — Basic — Discontinued operations | -0.03 |
+| Earnings Per Share | Earnings per share attributable to Disney — Basic | 1.73 |
+| Earnings Per Share | Weighted average number of common and common equivalent shares outstanding — Diluted | 1827 |
+| Earnings Per Share | Weighted average number of common and common equivalent shares outstanding — Basic | 1822 |
+
+### Zoom Video Communications — Year Ended January 31, 2023 — Ha6377da8
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 4392960 |
+| Cost of Revenue | Cost of revenue | 1100451 |
+| Gross Profit | Gross profit | 3292509 |
+| Operating Expenses | Research and development | 774059 |
+| Operating Expenses | Sales and marketing | 1696590 |
+| Operating Expenses | General and administrative | 576431 |
+| Operating Expenses | Total operating expenses | 3047080 |
+| Operating Income | Income from operations | 245429 |
+| Non-Operating Income (Expense) | (Losses) gains on strategic investments, net | -37571 |
+| Non-Operating Income (Expense) | Other income (expense), net | 41418 |
+| Income Before Tax | Income before provision for (benefit from) income taxes | 249276 |
+| Income Tax Expense | Provision for (benefit from) income taxes | 145565 |
+| Net Income | Net income | 103711 |
+| Net Income Attributable | Undistributed earnings attributable to participating securities | -7 |
+| Net Income Attributable | Net income attributable to common stockholders | 103704 |
+| Earnings Per Share | Net income per share attributable to common stockholders — Basic | 0.35 |
+| Earnings Per Share | Net income per share attributable to common stockholders — Diluted | 0.34 |
+| Earnings Per Share | Weighted-average shares used in computing net income per share attributable to common stockholders — Basic | 296560501 |
+| Earnings Per Share | Weighted-average shares used in computing net income per share attributable to common stockholders — Diluted | 304231350 |
+
+### Procter and Gamble — 2022 — Hcd51cdce
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | NET SALES | 80187 |
+| Cost of Revenue | Cost of products sold | 42157 |
+| Operating Expenses | Selling, general and administrative expense | 19225 |
+| Operating Expenses | Amortization of goodwill | 992 |
+| Operating Expenses | Other non-operating income, net | -570 |
+| Operating Income | OPERATING INCOME | 18383 |
+| Non-Operating Income (Expense) | Interest expense | -439 |
+| Non-Operating Income (Expense) | Miscellaneous income | 51 |
+| Income Before Tax | EARNINGS BEFORE INCOME TAXES | 17995 |
+| Income Tax Expense | Income taxes | 3202 |
+| Net Income | NET EARNINGS | 14793 |
+| Net Income Attributable | Less: Net earnings attributable to noncontrolling interests | 51 |
+| Net Income Attributable | NET EARNINGS ATTRIBUTABLE TO PROCTER & GAMBLE | 14742 |
+| Earnings Per Share | NET EARNINGS PER COMMON SHARE (1) — Basic | 6.00 |
+| Earnings Per Share | NET EARNINGS PER COMMON SHARE (1) — Diluted | 5.81 |
+
+### Amazon — 2022 — H8ce6bcbd
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net product sales | 242901 |
+| Revenue | Net service sales | 271082 |
+| Revenue | Total net sales | 513983 |
+| Operating Expenses | Cost of sales | 288324 |
+| Operating Expenses | Amortization of goodwill | 507 |
+| Operating Expenses | Fulfillment | 84299 |
+| Operating Expenses | Technology and infrastructure | 73213 |
+| Operating Expenses | Sales and marketing | 42238 |
+| Operating Expenses | General and administrative | 11891 |
+| Operating Expenses | Other operating expense (income), net | 1263 |
+| Operating Expenses | Total operating expenses | 501735 |
+| Operating Income | Operating income | 12248 |
+| Non-Operating Income (Expense) | Miscellaneous income (expense), net | -15817 |
+| Non-Operating Income (Expense) | Interest expense | -2367 |
+| Non-Operating Income (Expense) | Total non-operating income (expense) | -18184 |
+| Income Before Tax | Income (loss) before income taxes | -5936 |
+| Income Tax Expense | Benefit (provision) for income taxes | 3217 |
+| Other | Equity-method investment activity, net of tax | -3 |
+| Net Income | Net income (loss) | -2722 |
+| Earnings Per Share | Basic earnings per share | -0.27 |
+| Earnings Per Share | Diluted earnings per share | -0.27 |
+| Earnings Per Share | Weighted-average shares used in computation of earnings per share — Basic | 10189 |
+| Earnings Per Share | Weighted-average shares used in computation of earnings per share — Diluted | 10189 |
+
+### DraftKings — 2021 — H964835e3
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 1296025 |
+| Cost of Revenue | Cost of revenue | 794162 |
+| Operating Expenses | Sales and marketing | 981500 |
+| Operating Expenses | Product and technology | 253655 |
+| Operating Expenses | General and administrative | 828325 |
+| Operating Income | Loss from operations | -1561617 |
+| Non-Operating Income (Expense) | Miscellaneous income | 4066 |
+| Non-Operating Income (Expense) | Interest expense | -2109 |
+| Non-Operating Income (Expense) | (Loss) gain on remeasurement of warrant liabilities | 30065 |
+| Non-Operating Income (Expense) | Other (loss) gain, net | 11951 |
+| Income Before Tax | Loss before income tax provision (benefit) and loss (income) from equity method investment | -1517644 |
+| Income Tax Expense | Income tax (benefit) provision | 8269 |
+| Other | Loss (income) from equity method investment | -2718 |
+| Net Income | Net loss attributable to common stockholders | -1523195 |
+| Earnings Per Share | Loss per share attributable to common stockholders — Basic and diluted | -3.78 |
+
+### Honda — Years ended March 31, 2021 — H996079e5
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Retail | 1664 |
+| Revenue | Dealer | 107 |
+| Revenue | Operating leases | 7765 |
+| Revenue | Total revenues | 9536 |
+| Cost of Revenue | Leased vehicle expenses | 5580 |
+| Cost of Revenue | Interest expense | 893 |
+| Revenue | Net revenues | 3063 |
+| Revenue | Other income, net | 64 |
+| Revenue | Total net revenues | 3127 |
+| Operating Expenses | General and administrative expenses | 471 |
+| Operating Expenses | Provision for credit losses | -69 |
+| Operating Expenses | Early termination loss on operating leases | -156 |
+| Operating Expenses | (Gain)/Loss on derivative instruments | -229 |
+| Operating Expenses | (Gain)/Loss on foreign currency revaluation of debt | 430 |
+| Operating Expenses | Total expenses | 447 |
+| Income Before Tax | Income before income taxes | 2680 |
+| Income Tax Expense | Income tax expense | 647 |
+| Net Income | Net income | 2033 |
+| Net Income Attributable | Less: Net income attributable to noncontrolling interest | 121 |
+| Net Income Attributable | Net income attributable to American Honda Finance Corporation | 1912 |
+
+### Home Depot — Fiscal 2021 — H27c292b7
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 151157 |
+| Cost of Revenue | Cost of sales | 100325 |
+| Gross Profit | Gross profit | 50832 |
+| Operating Expenses | Selling, general and administrative | 25406 |
+| Operating Expenses | Interest income and other, net | -44 |
+| Operating Expenses | Total operating expenses | 25362 |
+| Operating Income | Operating income | 25470 |
+| Non-Operating Income (Expense) | Depreciation and amortization | 2386 |
+| Non-Operating Income (Expense) | Interest expense | 1347 |
+| Non-Operating Income (Expense) | Interest and other, net | 3733 |
+| Income Before Tax | Earnings before provision for income taxes | 21737 |
+| Income Tax Expense | Provision for income taxes | 5304 |
+| Net Income | Net earnings | 16433 |
+| Earnings Per Share | Basic weighted average common shares | 1054 |
+| Earnings Per Share | Basic earnings per share | 15.59 |
+
+### Nike — 2023 — H24165aaf
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues | 51217 |
+| Cost of Revenue | Cost of sales | 28925 |
+| Gross Profit | Gross profit | 22292 |
+| Operating Expenses | Demand creation expense | 4060 |
+| Operating Expenses | Operating overhead expense | 12317 |
+| Operating Expenses | Total selling and administrative expense | 16377 |
+| Non-Operating Income (Expense) | Interest expense (income), net | -6 |
+| Non-Operating Income (Expense) | Other (income) expense, net | -280 |
+| Income Before Tax | Income before income taxes | 6201 |
+| Income Tax Expense | Income tax expense | 1131 |
+| Net Income | NET INCOME | 5070 |
+| Earnings Per Share | Earnings per common share — Basic | 3.27 |
+| Earnings Per Share | Earnings per common share — Diluted | 3.23 |
+| Earnings Per Share | Weighted average common shares outstanding — Basic | 1551.6 |
+| Earnings Per Share | Weighted average common shares outstanding — Diluted | 1569.8 |
+
+### Bank of America — 2021 — H678ff2af
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Interest income | 47672 |
+| Revenue | Interest expense | 4738 |
+| Revenue | Net interest income | 42934 |
+| Revenue | Fees and commissions | 39299 |
+| Revenue | Market making and similar activities | 8691 |
+| Revenue | Other income | -1811 |
+| Revenue | Total noninterest income | 46179 |
+| Revenue | Total revenue, net of interest expense | 89113 |
+| Other | Provision for credit losses | -4594 |
+| Operating Expenses | Compensation and benefits | 36140 |
+| Operating Expenses | Occupancy and equipment | 7138 |
+| Operating Expenses | Information processing and communications | 5769 |
+| Operating Expenses | Product delivery and transaction related | 3881 |
+| Operating Expenses | Professional fees | 1775 |
+| Operating Expenses | Marketing | 1939 |
+| Operating Expenses | Other general operating | 3089 |
+| Operating Expenses | Total noninterest expense | 59731 |
+| Income Before Tax | Income before income taxes | 33976 |
+| Income Tax Expense | Income tax expense | 1998 |
+| Net Income | Net income | 31978 |
+| Net Income Attributable | Preferred stock dividends and other | 1421 |
+| Net Income Attributable | Net income applicable to common shareholders | 30557 |
+| Earnings Per Share | Earnings per common share | 3.60 |
+| Earnings Per Share | Diluted earnings per common share | 3.57 |
+| Earnings Per Share | Average common shares issued and outstanding | 8493.3 |
+| Earnings Per Share | Average diluted common shares issued and outstanding | 8558.4 |
+
+### AbbVie — 2022 — H2f1776d8
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenues | 58054 |
+| Operating Expenses | Cost of products sold | 17414 |
+| Operating Expenses | Selling, general and administrative | 15260 |
+| Operating Expenses | Research and development | 6510 |
+| Operating Expenses | Acquired IPR&D and milestones | 697 |
+| Operating Expenses | Other operating expense (income), net | 56 |
+| Operating Expenses | Total operating costs and expenses | 39937 |
+| Operating Income | Operating earnings | 18117 |
+| Non-Operating Income (Expense) | Interest expense, net | 2044 |
+| Non-Operating Income (Expense) | Net foreign exchange loss | 148 |
+| Non-Operating Income (Expense) | Other expense, net | 2448 |
+| Income Before Tax | Earnings before income tax expense | 13477 |
+| Income Tax Expense | Income tax expense | 1632 |
+| Net Income | Net earnings | 11845 |
+| Net Income Attributable | Net earnings attributable to noncontrolling interest | 9 |
+| Net Income Attributable | Net earnings attributable to AbbVie Inc. | 11836 |
+| Earnings Per Share | Basic earnings per share attributable to AbbVie Inc. | 6.65 |
+| Earnings Per Share | Weighted-average basic shares outstanding | 1771 |
+
+### Oracle — 2023 — Hba6e4413
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Cloud services and license support | 35307 |
+| Revenue | Cloud license and on-premise license | 5779 |
+| Revenue | Hardware | 3274 |
+| Revenue | Services | 5594 |
+| Revenue | Total revenues | 49954 |
+| Operating Expenses | Cloud services and license support(1) | 7763 |
+| Operating Expenses | Hardware(1) | 1040 |
+| Operating Expenses | Services(1) | 4761 |
+| Operating Expenses | Sales and marketing(1) | 8833 |
+| Operating Expenses | Research and development | 8623 |
+| Operating Expenses | General and administrative | 1579 |
+| Operating Expenses | Amortization of intangible assets | 3582 |
+| Operating Expenses | Acquisition related and other | 190 |
+| Operating Expenses | Non-operating (expenses) income, net | 462 |
+| Operating Expenses | Total operating expenses | 36833 |
+| Operating Income | Operating income | 13121 |
+| Non-Operating Income (Expense) | Interest expense | -3505 |
+| Income Before Tax | Income before income taxes | 9616 |
+| Income Tax Expense | (Provision for) benefit from income taxes | -656 |
+| Other | Restructuring, net of tax | -457 |
+| Net Income | Net income | 8503 |
+| Earnings Per Share | Earnings per share — Basic | 3.15 |
+| Earnings Per Share | Earnings per share — Diluted | 3.07 |
+| Earnings Per Share | Weighted average common shares outstanding — Basic | 2696 |
+| Earnings Per Share | Weighted average common shares outstanding — Diluted | 2766 |
+
+### Nike — 2021 — H29d5baaa
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues | 44538 |
+| Cost of Revenue | Cost of sales | 24576 |
+| Gross Profit | Gross profit | 19962 |
+| Operating Expenses | Demand creation expense | 3114 |
+| Operating Expenses | Operating overhead expense | 9911 |
+| Operating Expenses | Total selling and administrative expense | 13025 |
+| Non-Operating Income (Expense) | Interest expense (income), net | 262 |
+| Non-Operating Income (Expense) | Other (income) expense, net | 14 |
+| Income Before Tax | Income before income taxes | 6661 |
+| Income Tax Expense | Income tax expense | 934 |
+| Net Income | NET INCOME | 5727 |
+| Earnings Per Share | Earnings per common share — Basic | 3.64 |
+| Earnings Per Share | Earnings per common share — Diluted | 3.56 |
+| Earnings Per Share | Weighted average common shares outstanding — Basic | 1573.0 |
+| Earnings Per Share | Weighted average common shares outstanding — Diluted | 1609.4 |
+
+### Philip Morris — 2022 — Hfe8c8d5e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenues 1 & 2 (Notes 6 & 13) | 31762 |
+| Cost of Revenue | Cost of sales 3 (Notes 4 & 5) | 11402 |
+| Gross Profit | Gross profit | 20360 |
+| Operating Expenses | Marketing, administration and research costs 4 (Notes 3, 4, 5, 13, 18 & 20) | 8114 |
+| Operating Expenses | Impairment of goodwill (Note 5) | — |
+| Operating Income | Operating income | 12246 |
+| Non-Operating Income (Expense) | Interest expense, net (Note 15) | 588 |
+| Non-Operating Income (Expense) | Pension and other employee benefit costs (Note 14) | 24 |
+| Income Before Tax | Earnings before income taxes | 11634 |
+| Income Tax Expense | Provision for income taxes (Note 12) | 2244 |
+| Other | Equity investments and securities (income)/loss, net | -137 |
+| Net Income | Net earnings | 9527 |
+| Net Income Attributable | Net earnings attributable to noncontrolling interests | 479 |
+| Net Income Attributable | Net earnings attributable to PMI | 9048 |
+| Earnings Per Share | Basic earnings per share | 5.82 |
+| Earnings Per Share | Diluted earnings per share | 5.81 |
+
+### Dell Technologies — January 29, 2021 — H12115824
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue — Products | 67744 |
+| Revenue | Net revenue — Services | 18926 |
+| Revenue | Total net revenue | 86670 |
+| Cost of Revenue | Cost of net revenue — Products | 56431 |
+| Cost of Revenue | Cost of net revenue — Services | 10099 |
+| Cost of Revenue | Total cost of net revenue | 66530 |
+| Gross Profit | Gross margin | 20140 |
+| Operating Expenses | Selling, general, and administrative | 14000 |
+| Operating Expenses | Research and development | 2455 |
+| Operating Expenses | Interest and other, net | 1339 |
+| Operating Expenses | Total operating expenses | 17794 |
+| Operating Income | Operating income | 2346 |
+| Income Before Tax | Income before income taxes | 2346 |
+| Income Tax Expense | Income tax expense | 101 |
+| Net Income | Net income from continuing operations | 2245 |
+| Net Income | Income from discontinued operations, net of income taxes (Note 3) | 1260 |
+| Net Income | Net income | 3505 |
+| Net Income Attributable | Less: Net loss attributable to non-controlling interests | -4 |
+| Net Income Attributable | Less: Net income attributable to non-controlling interests of discontinued operations | 259 |
+| Net Income Attributable | Net income attributable to Dell Technologies Inc. | 3250 |
+| Earnings Per Share | Earnings per share attributable to Dell Technologies Inc. — basic — Continuing operations | 3.02 |
+| Earnings Per Share | Earnings per share attributable to Dell Technologies Inc. — basic — Discontinued operations | 1.35 |
+
+### Block — 2022 — Haa060e6b
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Transaction-based revenue | 5701540 |
+| Revenue | Subscription and services-based revenue | 4552773 |
+| Revenue | Hardware revenue | 164418 |
+| Revenue | Bitcoin revenue | 7112856 |
+| Revenue | Total net revenue | 17531587 |
+| Cost of Revenue | Transaction-based costs | 3364028 |
+| Cost of Revenue | Subscription and services-based costs | 861745 |
+| Cost of Revenue | Hardware costs | 286995 |
+| Cost of Revenue | Bitcoin costs | 6956733 |
+| Cost of Revenue | Amortization of acquired technology assets | 70194 |
+| Cost of Revenue | Total cost of revenue | 11539695 |
+| Gross Profit | Gross profit | 5991892 |
+| Operating Expenses | Product development | 2135612 |
+| Operating Expenses | Sales and marketing | 2057951 |
+| Operating Expenses | General and administrative | 1686849 |
+| Operating Expenses | Transaction, loan, and consumer receivable losses | 550683 |
+| Operating Expenses | Amortization of customer and other acquired intangible assets | 138758 |
+| Operating Expenses | Other income, net | -95443 |
+| Operating Expenses | Total operating expenses | 6474410 |
+| Operating Income | Operating income (loss) | -482518 |
+| Non-Operating Income (Expense) | Interest expense (income), net | 36228 |
+| Income Before Tax | Income (loss) before income tax | -518746 |
+| Income Tax Expense | Benefit for income taxes | -2532 |
+| Other | Bitcoin impairment losses, net of tax | -36791 |
+| Net Income | Net income (loss) | -553005 |
+| Net Income Attributable | Less: Net loss attributable to noncontrolling interests | -12258 |
+| Net Income Attributable | Net income (loss) attributable to common stockholders | -540747 |
+| Earnings Per Share | Net income (loss) per share attributable to common stockholders — Basic | -0.93 |
+| Earnings Per Share | Net income (loss) per share attributable to common stockholders — Diluted | -0.93 |
+| Earnings Per Share | Weighted-average shares used to compute net income (loss) per share — Basic | 578949 |
+| Earnings Per Share | Weighted-average shares used to compute net income (loss) per share — Diluted | 578949 |
+
+### Palantir — 2021 — Hba21c300
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 1541889 |
+| Cost of Revenue | Cost of revenue | 339404 |
+| Gross Profit | Gross profit | 1202485 |
+| Operating Expenses | Sales and marketing | 614512 |
+| Operating Expenses | Research and development | 387487 |
+| Operating Expenses | General and administrative | 611532 |
+| Operating Expenses | Total operating expenses | 1613531 |
+| Operating Income | Income (loss) from operations | -411046 |
+| Non-Operating Income (Expense) | Miscellaneous income (expense), net | -73808 |
+| Non-Operating Income (Expense) | Interest expense | -3640 |
+| Income Before Tax | Income (loss) before provision for income taxes | -488494 |
+| Income Tax Expense | Provision for income taxes | 31885 |
+| Net Income | Net income (loss) | -520379 |
+| Net Income Attributable | Less: Net income attributable to noncontrolling interests | — |
+| Net Income Attributable | Net income (loss) attributable to common stockholders | -520379 |
+| Earnings Per Share | Net earnings (loss) per share attributable to common stockholders, basic | -0.27 |
+| Earnings Per Share | Weighted-average shares of common stock outstanding used in computing net earnings (loss) per share attributable to common stockholders, basic | 1923617 |
+
+### Cisco Systems — July 31, 2021 — Hcc369cad
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Product | 36014 |
+| Revenue | Service | 13804 |
+| Revenue | Total revenue | 49818 |
+| Cost of Revenue | Cost of sales — Product | 13300 |
+| Cost of Revenue | Cost of sales — Service | 4624 |
+| Cost of Revenue | Total cost of sales | 17924 |
+| Gross Profit | GROSS MARGIN | 31894 |
+| Operating Expenses | Research and development | 6549 |
+| Operating Expenses | Sales and marketing | 9259 |
+| Operating Expenses | General and administrative | 2152 |
+| Operating Expenses | Amortization of goodwill and purchased intangible assets | 215 |
+| Operating Expenses | Interest income | -618 |
+| Operating Expenses | Total operating expenses | 17557 |
+| Operating Income | OPERATING INCOME | 14337 |
+| Non-Operating Income (Expense) | Interest expense | -434 |
+| Non-Operating Income (Expense) | Other income (loss), net | 245 |
+| Non-Operating Income (Expense) | Interest and other income (loss), net | -189 |
+| Income Before Tax | INCOME BEFORE PROVISION FOR INCOME TAXES | 14148 |
+| Income Tax Expense | Provision for income taxes | 2849 |
+| Other | Restructuring and other charges, net of tax | -708 |
+| Net Income | NET INCOME | 10591 |
+| Earnings Per Share | Net income per share — Basic | 2.51 |
+| Earnings Per Share | Net income per share — Diluted | 2.50 |
+| Earnings Per Share | Shares used in per-share calculation — Basic | 4222 |
+| Earnings Per Share | Shares used in per-share calculation — Diluted | 4224 |
+
+### PepsiCo — 2023 — He7ceae6b
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net Revenue | 91471 |
+| Cost of Revenue | Cost of sales | 41881 |
+| Gross Profit | Gross profit | 49590 |
+| Operating Expenses | Selling, general and administrative expenses | 36677 |
+| Operating Expenses | Gain associated with the Juice Transaction (see Note 13) | — |
+| Operating Income | Operating Profit | 12913 |
+| Non-Operating Income (Expense) | Miscellaneous income | 250 |
+| Non-Operating Income (Expense) | Net interest expense and other | -819 |
+| Income Before Tax | Income before income taxes | 12344 |
+| Income Tax Expense | Provision for income taxes | 2446 |
+| Other | Impairment of intangible assets (see Notes 1 and 4), net of tax | -743 |
+| Net Income | Net income | 9155 |
+| Net Income Attributable | Less: Net income attributable to noncontrolling interests | 81 |
+| Net Income Attributable | Net Income Attributable to PepsiCo | 9074 |
+| Earnings Per Share | Net Income Attributable to PepsiCo per Common Share — Basic | 6.59 |
+| Earnings Per Share | Weighted-average common shares outstanding — Basic | 1376 |
+
+### Baxter International — 2021 — H3cc2d4f2
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 12146 |
+| Cost of Revenue | Cost of sales | 7426 |
+| Gross Profit | Gross margin | 4720 |
+| Operating Expenses | Selling, general and administrative expenses | 2845 |
+| Operating Expenses | Research and development expenses | 531 |
+| Operating Expenses | Goodwill impairments | — |
+| Operating Expenses | Other operating expense (income), net | -6 |
+| Operating Expenses | Other (income) expense, net | 41 |
+| Operating Income | Operating income (loss) | 1309 |
+| Non-Operating Income (Expense) | Interest expense, net | 193 |
+| Income Before Tax | Income (loss) from continuing operations before income taxes | 1116 |
+| Income Tax Expense | Income tax (benefit) expense | 83 |
+| Net Income | Income (loss) from continuing operations | 1033 |
+| Net Income | Income from discontinued operations, net of tax | 262 |
+| Net Income | Net income (loss) | 1295 |
+| Net Income Attributable | Net income attributable to noncontrolling interests | 11 |
+| Net Income Attributable | Net income (loss) attributable to Baxter stockholders | 1284 |
+| Earnings Per Share | Income (loss) from continuing operations per common share — Basic | 2.04 |
+| Earnings Per Share | Income from discontinued operations per common share — Basic | 0.52 |
+| Earnings Per Share | Net Income (loss) per common share — Basic | 2.56 |
+| Earnings Per Share | Weighted-average number of shares outstanding — Basic | 502 |
+
+### General Motors — 2022 — H724704ac
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales and revenue — Automotive | 143975 |
+| Revenue | Net sales and revenue — GM Financial | 12760 |
+| Revenue | Total net sales and revenue (Note 3) | 156735 |
+| Operating Expenses | Automotive and other cost of sales | 126768 |
+| Operating Expenses | Amortization of goodwill | 124 |
+| Operating Expenses | GM Financial interest, operating and other expenses | 8862 |
+| Operating Expenses | Automotive and other selling, general and administrative expense | 10667 |
+| Operating Expenses | Total costs and expenses | 146421 |
+| Operating Income | Operating income (loss) | 10315 |
+| Non-Operating Income (Expense) | Automotive interest expense | 987 |
+| Non-Operating Income (Expense) | Miscellaneous income | 1432 |
+| Other | Equity income (loss) (Note 8) | 837 |
+| Income Before Tax | Income (loss) before income taxes | 11597 |
+| Income Tax Expense | Income tax expense (benefit) (Note 17) | 1888 |
+| Net Income | Net income (loss) | 9708 |
+| Net Income Attributable | Net loss (income) attributable to noncontrolling interests | 226 |
+| Net Income Attributable | Net income (loss) attributable to stockholders | 9934 |
+| Net Income Attributable | Net income (loss) attributable to common stockholders | 8915 |
+| Earnings Per Share | Basic earnings per common share | 6.17 |
+| Earnings Per Share | Weighted-average common shares outstanding – basic | 1445 |
+| Earnings Per Share | Diluted earnings per common share | 6.13 |
+| Earnings Per Share | Weighted-average common shares outstanding – diluted | 1454 |
+
+### Procter and Gamble — 2023 — H9296413d
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | NET SALES | 82006 |
+| Cost of Revenue | Cost of products sold | 42760 |
+| Operating Expenses | Selling, general and administrative expense | 21112 |
+| Operating Income | OPERATING INCOME | 18134 |
+| Non-Operating Income (Expense) | Interest expense | -756 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 975 |
+| Income Before Tax | EARNINGS BEFORE INCOME TAXES | 18353 |
+| Income Tax Expense | Income taxes | 3615 |
+| Net Income | NET EARNINGS | 14738 |
+| Net Income Attributable | Less: Net earnings attributable to noncontrolling interests | 85 |
+| Net Income Attributable | NET EARNINGS ATTRIBUTABLE TO PROCTER & GAMBLE | 14653 |
+| Earnings Per Share | NET EARNINGS PER COMMON SHARE (1) — Basic | 6.07 |
+| Earnings Per Share | NET EARNINGS PER COMMON SHARE (1) — Diluted | 5.90 |
+
+### Logitech — 2022 — H6b06c687
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 5481101 |
+| Cost of Revenue | Cost of goods sold | 3204072 |
+| Cost of Revenue | Amortization of intangible assets | 14023 |
+| Gross Profit | Gross profit | 2263006 |
+| Operating Expenses | Marketing and selling | 1025899 |
+| Operating Expenses | Research and development | 291844 |
+| Operating Expenses | General and administrative | 148648 |
+| Operating Expenses | Amortization of intangible assets and acquisition-related costs | 16947 |
+| Operating Expenses | Impairment of intangible assets | 7000 |
+| Operating Expenses | Change in fair value of contingent consideration for business acquisition | -3509 |
+| Operating Expenses | Restructuring charges (credits), net | 2165 |
+| Operating Expenses | Total operating expenses | 1488994 |
+| Operating Income | Operating income | 774012 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 1806 |
+| Income Before Tax | Income before income taxes | 775818 |
+| Income Tax Expense | Provision for income taxes | 131305 |
+| Net Income | Net income | 644513 |
+| Earnings Per Share | Net income per share — Basic | 3.85 |
+| Earnings Per Share | Net income per share — Diluted | 3.78 |
+| Earnings Per Share | Weighted average shares used to compute net income per share — Basic | 167447 |
+| Earnings Per Share | Weighted average shares used to compute net income per share — Diluted | 170414 |
+
+### Salesforce — Fiscal Year Ended January 31, 2022 — H462a56ad
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues — Subscription and support | 24657 |
+| Revenue | Revenues — Professional services and other | 1835 |
+| Revenue | Total revenues | 26492 |
+| Cost of Revenue | Cost of revenues (1)(2) — Subscription and support | 5059 |
+| Cost of Revenue | Cost of revenues (1)(2) — Professional services and other | 1967 |
+| Cost of Revenue | Total cost of revenues | 7026 |
+| Gross Profit | Gross profit | 19466 |
+| Operating Expenses | Research and development | 4465 |
+| Operating Expenses | Marketing and sales | 11855 |
+| Operating Expenses | General and administrative | 2598 |
+| Operating Expenses | Restructuring (Note 10) | 0 |
+| Operating Expenses | Gains (losses) on strategic investments, net | -1211 |
+| Operating Expenses | Total operating expenses | 17707 |
+| Operating Income | Income from operations | 1759 |
+| Non-Operating Income (Expense) | Other expense | -227 |
+| Income Before Tax | Income before benefit from (provision for) income taxes | 1532 |
+| Income Tax Expense | Benefit from (provision for) income taxes (3) | -88 |
+| Net Income | Net income | 1444 |
+| Earnings Per Share | Basic net income per share | 1.51 |
+| Earnings Per Share | Shares used in computing basic net income per share | 955 |
+
+### UnitedHealth Group — 2023 — Ha07b8501
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Premiums | 290827 |
+| Revenue | Products | 42583 |
+| Revenue | Services | 34123 |
+| Revenue | Investment and other income | 4089 |
+| Revenue | Total revenues | 371622 |
+| Operating Expenses | Medical costs | 241894 |
+| Operating Expenses | Operating costs | 54628 |
+| Operating Expenses | Cost of products sold | 38770 |
+| Operating Expenses | Total operating costs | 335292 |
+| Operating Income | Earnings from operations | 36330 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -3972 |
+| Non-Operating Income (Expense) | Interest expense | -3246 |
+| Income Before Tax | Earnings before income taxes | 29112 |
+| Income Tax Expense | Provision for income taxes | -5968 |
+| Net Income | Net earnings | 23144 |
+| Net Income Attributable | Earnings attributable to noncontrolling interests | -763 |
+| Net Income Attributable | Net earnings attributable to UnitedHealth Group common shareholders | 22381 |
+| Earnings Per Share | Earnings per share attributable to UnitedHealth Group common shareholders — Basic | 24.12 |
+| Earnings Per Share | Earnings per share attributable to UnitedHealth Group common shareholders — Diluted | 23.86 |
+| Earnings Per Share | Basic weighted-average number of common shares outstanding | 928 |
+| Earnings Per Share | Dilutive effect of common share equivalents | 10 |
+| Earnings Per Share | Diluted weighted-average number of common shares outstanding | 938 |
+| Earnings Per Share | Anti-dilutive shares excluded from the calculation of dilutive effect of common share equivalents | 6 |
+
+### NVIDIA — January 30, 2022 — Hd09aeac0
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 26914 |
+| Cost of Revenue | Cost of revenue | 9439 |
+| Gross Profit | Gross profit | 17475 |
+| Operating Expenses | Research and development | 5268 |
+| Operating Expenses | Sales, general and administrative | 2166 |
+| Operating Expenses | Acquisition termination cost | — |
+| Operating Expenses | Total operating expenses | 7434 |
+| Operating Income | Income from operations | 10041 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 136 |
+| Non-Operating Income (Expense) | Interest expense | -236 |
+| Non-Operating Income (Expense) | Other income (expense), net | -100 |
+| Income Before Tax | Income before income tax | 9941 |
+| Income Tax Expense | Income tax expense (benefit) | 189 |
+| Net Income | Net income | 9752 |
+| Earnings Per Share | Net income per share — Basic | 3.91 |
+| Earnings Per Share | Net income per share — Diluted | 3.85 |
+| Earnings Per Share | Weighted average shares used in per share computation — Basic | 2496 |
+| Earnings Per Share | Weighted average shares used in per share computation — Diluted | 2535 |
+
+### PepsiCo — 2022 — H0f76d624
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net Revenue | 86392 |
+| Cost of Revenue | Cost of sales | 40576 |
+| Gross Profit | Gross profit | 45816 |
+| Operating Expenses | Selling, general and administrative expenses | 34459 |
+| Operating Expenses | Gain associated with the Juice Transaction (see Note 13) | -3321 |
+| Operating Income | Operating Profit | 14678 |
+| Non-Operating Income (Expense) | Miscellaneous income | 132 |
+| Non-Operating Income (Expense) | Net interest expense and other | -939 |
+| Income Before Tax | Income before income taxes | 13871 |
+| Income Tax Expense | Provision for income taxes | 2238 |
+| Other | Impairment of intangible assets (see Notes 1 and 4), net of tax | -2655 |
+| Net Income | Net income | 8978 |
+| Net Income Attributable | Less: Net income attributable to noncontrolling interests | 68 |
+| Net Income Attributable | Net Income Attributable to PepsiCo | 8910 |
+| Earnings Per Share | Net Income Attributable to PepsiCo per Common Share — Basic | 6.45 |
+| Earnings Per Share | Net Income Attributable to PepsiCo per Common Share — Diluted | 6.42 |
+| Earnings Per Share | Weighted-average common shares outstanding — Basic | 1380 |
+| Earnings Per Share | Weighted-average common shares outstanding — Diluted | 1387 |
+
+### Visa — 2022 — Hace6d474
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenues | 29310 |
+| Operating Expenses | Personnel | 4545 |
+| Operating Expenses | Amortization of goodwill | 445 |
+| Operating Expenses | Marketing | 1336 |
+| Operating Expenses | Network and processing | 743 |
+| Operating Expenses | Professional fees | 505 |
+| Operating Expenses | General and administrative | 1194 |
+| Operating Expenses | Total operating expenses | 8768 |
+| Operating Income | Operating income | 20542 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -861 |
+| Non-Operating Income (Expense) | Interest expense | -538 |
+| Non-Operating Income (Expense) | Investment income (expense) and other | -139 |
+| Non-Operating Income (Expense) | Total non-operating income (expense) | -1538 |
+| Income Before Tax | Income before income taxes | 19004 |
+| Income Tax Expense | Income tax provision | 3331 |
+| Other | Litigation provision, net of tax | -716 |
+| Net Income | Net income | 14957 |
+| Earnings Per Share | Basic Earnings Per Share — Class A common stock | 7.01 |
+| Earnings Per Share | Basic Earnings Per Share — Class B common stock | 11.33 |
+| Earnings Per Share | Basic Earnings Per Share — Class C common stock | 28.03 |
+| Earnings Per Share | Basic Weighted-average Shares Outstanding — Class A common stock | 1651 |
+| Earnings Per Share | Basic Weighted-average Shares Outstanding — Class B common stock | 245 |
+| Earnings Per Share | Basic Weighted-average Shares Outstanding — Class C common stock | 10 |
+| Earnings Per Share | Diluted Earnings Per Share — Class A common stock | 7.00 |
+| Earnings Per Share | Diluted Earnings Per Share — Class B common stock | 11.31 |
+| Earnings Per Share | Diluted Earnings Per Share — Class C common stock | 28.00 |
+| Earnings Per Share | Diluted Weighted-average Shares Outstanding — Class A common stock | 2136 |
+| Earnings Per Share | Diluted Weighted-average Shares Outstanding — Class B common stock | 245 |
+| Earnings Per Share | Diluted Weighted-average Shares Outstanding — Class C common stock | 10 |
+
+### IBM — 2023 — H4c04383d
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue — Services | 30378 |
+| Revenue | Revenue — Sales | 30745 |
+| Revenue | Revenue — Financing | 737 |
+| Revenue | Total revenue | 61860 |
+| Cost of Revenue | Cost — Services | 21051 |
+| Cost of Revenue | Cost — Sales | 6127 |
+| Cost of Revenue | Cost — Financing | 382 |
+| Cost of Revenue | Total cost | 27560 |
+| Gross Profit | Gross profit | 34300 |
+| Operating Expenses | Selling, general and administrative | 17499 |
+| Operating Expenses | Amortization of goodwill | 1504 |
+| Operating Expenses | Research, development and engineering | 6775 |
+| Operating Expenses | Intellectual property and custom development income | -860 |
+| Non-Operating Income (Expense) | Other (income) and expense | -914 |
+| Non-Operating Income (Expense) | Interest expense | 1607 |
+| Other | Total expense and other (income) | 25610 |
+| Income Before Tax | Income from continuing operations before income taxes | 8690 |
+| Income Tax Expense | Provision for/(benefit from) income taxes | 1176 |
+| Net Income | Income from continuing operations | 7514 |
+| Net Income | Income/(loss) from discontinued operations, net of tax | -12 |
+| Net Income | Net income | 7502 |
+| Earnings Per Share | Earnings/(loss) per share of common stock — Basic — Continuing operations | 8.25 |
+| Earnings Per Share | Earnings/(loss) per share of common stock — Basic — Discontinued operations | -0.01 |
+| Earnings Per Share | Earnings/(loss) per share of common stock — Basic — Total | 8.23 |
+| Earnings Per Share | Weighted-average number of common shares outstanding — Basic | 911210319 |
+
+### Coca-Cola — Year Ended December 31, 2021 — H064f5d20
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net Operating Revenues | 38655 |
+| Cost of Revenue | Cost of goods sold | 15357 |
+| Gross Profit | Gross Profit | 23298 |
+| Operating Expenses | Selling, general and administrative expenses | 11660 |
+| Operating Expenses | Amortization of goodwill | 484 |
+| Operating Expenses | Other operating charges | 846 |
+| Operating Income | Operating Income | 10308 |
+| Non-Operating Income (Expense) | Interest income | 276 |
+| Non-Operating Income (Expense) | Interest expense | 1597 |
+| Non-Operating Income (Expense) | Equity income (loss) — net | 1438 |
+| Non-Operating Income (Expense) | Other income (loss) — net | 2000 |
+| Income Before Tax | Income Before Income Taxes | 12425 |
+| Income Tax Expense | Income taxes | 2621 |
+| Net Income | Consolidated Net Income | 9804 |
+| Net Income Attributable | Less: Net income (loss) attributable to noncontrolling interests | -33 |
+| Net Income Attributable | Net Income Attributable to Shareowners of The Coca-Cola Company | 9771 |
+| Earnings Per Share | Basic Net Income Per Share | 2.26 |
+| Earnings Per Share | Diluted Net Income Per Share | 2.25 |
+| Earnings Per Share | Average Shares Outstanding — Basic | 4315 |
+| Earnings Per Share | Effect of dilutive securities | 25 |
+| Earnings Per Share | Average Shares Outstanding — Diluted | 4340 |
+
+### Oracle — 2021 — H173236e7
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Cloud services and license support | 28700 |
+| Revenue | Cloud license and on-premise license | 5399 |
+| Revenue | Hardware | 3359 |
+| Revenue | Services | 3021 |
+| Revenue | Total revenues | 40479 |
+| Operating Expenses | Cloud services and license support(1) | 4353 |
+| Operating Expenses | Hardware(1) | 972 |
+| Operating Expenses | Services(1) | 2530 |
+| Operating Expenses | Sales and marketing(1) | 7682 |
+| Operating Expenses | Research and development | 6527 |
+| Operating Expenses | General and administrative | 1254 |
+| Operating Expenses | Amortization of intangible assets | 1379 |
+| Operating Expenses | Acquisition related and other | 138 |
+| Operating Expenses | Total operating expenses | 24835 |
+| Operating Income | Operating income | 15644 |
+| Non-Operating Income (Expense) | Interest expense | -2496 |
+| Non-Operating Income (Expense) | Non-operating (expenses) income, net | 282 |
+| Income Before Tax | Income before income taxes | 13430 |
+| Income Tax Expense | (Provision for) benefit from income taxes | 656 |
+| Other | Restructuring, net of tax | -340 |
+| Net Income | Net income | 13746 |
+| Earnings Per Share | Earnings per share — Basic | 4.67 |
+| Earnings Per Share | Earnings per share — Diluted | 4.55 |
+| Earnings Per Share | Weighted average common shares outstanding — Basic | 2945 |
+| Earnings Per Share | Weighted average common shares outstanding — Diluted | 3022 |
+
+### Microsoft — Year Ended June 30, 2022 — Hd16cd16e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue — Product | 72732 |
+| Revenue | Revenue — Service and other | 125538 |
+| Revenue | Total revenue | 198270 |
+| Cost of Revenue | Cost of revenue — Product | 19064 |
+| Cost of Revenue | Cost of revenue — Service and other | 43586 |
+| Cost of Revenue | Total cost of revenue | 62650 |
+| Gross Profit | Gross margin | 135620 |
+| Operating Expenses | Research and development | 22815 |
+| Operating Expenses | Amortization of goodwill | 1697 |
+| Operating Expenses | Sales and marketing | 21825 |
+| Operating Expenses | General and administrative | 5900 |
+| Operating Expenses | Other income, net | -333 |
+| Operating Income | Operating income | 83716 |
+| Income Before Tax | Income before income taxes | 83716 |
+| Income Tax Expense | Provision for income taxes | 10978 |
+| Net Income | Net income | 72738 |
+| Earnings Per Share | Earnings per share — Basic | 9.70 |
+| Earnings Per Share | Earnings per share — Diluted | 9.65 |
+| Earnings Per Share | Weighted average shares outstanding — Basic | 7496 |
+| Earnings Per Share | Weighted average shares outstanding — Diluted | 7540 |
+
+### Target — 2021 — Hdc2f226f
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales | 104611 |
+| Revenue | Other revenue | 1394 |
+| Revenue | Total revenue | 106005 |
+| Cost of Revenue | Cost of sales | 74963 |
+| Operating Expenses | Selling, general and administrative expenses | 19752 |
+| Operating Expenses | Net other income | -382 |
+| Operating Income | Operating income | 11672 |
+| Non-Operating Income (Expense) | Depreciation and amortization (exclusive of depreciation included in cost of sales) | 2344 |
+| Non-Operating Income (Expense) | Net interest expense | 421 |
+| Income Before Tax | Earnings before income taxes | 8907 |
+| Income Tax Expense | Provision for income taxes | 1961 |
+| Net Income | Net earnings | 6946 |
+| Earnings Per Share | Basic earnings per share | 14.23 |
+| Earnings Per Share | Diluted earnings per share | 14.10 |
+| Earnings Per Share | Weighted average common shares outstanding — Basic | 488.1 |
+| Earnings Per Share | Weighted average common shares outstanding — Diluted | 492.7 |
+| Earnings Per Share | Antidilutive shares | — |
+
+### NVIDIA — January 31, 2021 — Hbee5d46e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 16675 |
+| Cost of Revenue | Cost of revenue | 6279 |
+| Gross Profit | Gross profit | 10396 |
+| Operating Expenses | Research and development | 3924 |
+| Operating Expenses | Sales, general and administrative | 1940 |
+| Operating Expenses | Acquisition termination cost | — |
+| Operating Expenses | Total operating expenses | 5864 |
+| Operating Income | Income from operations | 4532 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 61 |
+| Non-Operating Income (Expense) | Interest expense | -184 |
+| Non-Operating Income (Expense) | Other income (expense), net | -123 |
+| Income Before Tax | Income before income tax | 4409 |
+| Income Tax Expense | Income tax expense (benefit) | 77 |
+| Net Income | Net income | 4332 |
+| Earnings Per Share | Net income per share — Basic | 1.76 |
+| Earnings Per Share | Weighted average shares used in per share computation — Basic | 2467 |
+
+### Baxter International — 2022 — H37983c43
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 14506 |
+| Cost of Revenue | Cost of sales | 9440 |
+| Gross Profit | Gross margin | 5066 |
+| Operating Expenses | Selling, general and administrative expenses | 3859 |
+| Operating Expenses | Research and development expenses | 602 |
+| Operating Expenses | Other operating expense (income), net | 36 |
+| Operating Expenses | Other (income) expense, net | 12 |
+| Operating Income | Operating income (loss) | 557 |
+| Non-Operating Income (Expense) | Interest expense, net | 395 |
+| Income Before Tax | Income (loss) from continuing operations before income taxes | 162 |
+| Income Tax Expense | Income tax (benefit) expense | 595 |
+| Other | Goodwill impairments, net of tax | -2221 |
+| Net Income | Income (loss) from continuing operations | -2654 |
+| Net Income | Income from discontinued operations, net of tax | 233 |
+| Net Income | Net income (loss) | -2421 |
+| Net Income Attributable | Net income attributable to noncontrolling interests | 12 |
+| Net Income Attributable | Net income (loss) attributable to Baxter stockholders | -2433 |
+| Earnings Per Share | Income (loss) from continuing operations per common share — Basic | -5.29 |
+| Earnings Per Share | Income from discontinued operations per common share — Basic | 0.46 |
+| Earnings Per Share | Net Income (loss) per common share — Basic | -4.83 |
+| Earnings Per Share | Weighted-average number of shares outstanding — Basic | 504 |
+
+### Walmart — Fiscal Year Ended January 31, 2022 — H69b6916a
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 567762 |
+| Revenue | Membership and other income | 4992 |
+| Revenue | Total revenues | 572754 |
+| Cost of Revenue | Cost of sales | 429000 |
+| Operating Expenses | Operating, selling, general and administrative expenses | 117812 |
+| Operating Income | Operating income | 25942 |
+| Non-Operating Income (Expense) | Debt | 1674 |
+| Non-Operating Income (Expense) | Finance lease | 320 |
+| Non-Operating Income (Expense) | Interest income | -158 |
+| Non-Operating Income (Expense) | Interest, net | 1836 |
+| Non-Operating Income (Expense) | Other (gains) and losses | 3000 |
+| Income Before Tax | Income before income taxes | 21106 |
+| Income Tax Expense | Provision for income taxes | 5369 |
+| Other | Loss on extinguishment of debt, net of tax | -1797 |
+| Net Income | Consolidated net income | 13940 |
+| Net Income Attributable | Consolidated net (income) loss attributable to noncontrolling interest | -267 |
+| Net Income Attributable | Consolidated net income attributable to Walmart | 13673 |
+| Earnings Per Share | Basic net income per common share attributable to Walmart | 4.90 |
+| Earnings Per Share | Diluted net income per common share attributable to Walmart | 4.87 |
+| Earnings Per Share | Basic | 2792 |
+| Earnings Per Share | Diluted | 2805 |
+| Earnings Per Share | Dividends declared per common share | 2.20 |
+
+### Chevron — Year ended December 31, 2023 — H26c6f249
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales and other operating revenues | 196913 |
+| Revenue | Income (loss) from equity affiliates | 5131 |
+| Revenue | Other income (loss) | -1095 |
+| Revenue | Total Revenues and Other Income | 200949 |
+| Operating Expenses | Purchased crude oil and products | 119196 |
+| Operating Expenses | Operating expenses | 24887 |
+| Operating Expenses | Selling, general and administrative expenses | 4141 |
+| Operating Expenses | Exploration expenses | 914 |
+| Operating Expenses | Depreciation, depletion and amortization | 17326 |
+| Operating Expenses | Taxes other than on income | 4220 |
+| Operating Expenses | Interest and debt expense | 469 |
+| Operating Expenses | Other components of net periodic benefit costs | 212 |
+| Operating Expenses | Total Costs and Other Deductions | 171365 |
+| Income Before Tax | Income (Loss) Before Income Tax Expense | 29584 |
+| Income Tax Expense | Income Tax Expense (Benefit) | 8173 |
+| Net Income | Net Income (Loss) | 21411 |
+| Net Income Attributable | Less: Net income (loss) attributable to noncontrolling interests | 42 |
+| Net Income Attributable | Net Income (Loss) Attributable to Chevron Corporation | 21369 |
+| Earnings Per Share | Net Income (Loss) Attributable to Chevron Corporation per share — Basic | 11.41 |
+| Earnings Per Share | Net Income (Loss) Attributable to Chevron Corporation per share — Diluted | 11.36 |
+
+### Lyft — Year Ended December 31, 2021 — Hc00f63eb
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 3208323 |
+| Operating Expenses | Cost of revenue | 1695777 |
+| Operating Expenses | Amortization of goodwill | 6540 |
+| Operating Expenses | Operations and support | 402233 |
+| Operating Expenses | Research and development | 911946 |
+| Operating Expenses | Sales and marketing | 411406 |
+| Operating Expenses | General and administrative | 915638 |
+| Operating Expenses | Other income (expense), net | -135933 |
+| Operating Expenses | Total costs and expenses | 4207607 |
+| Operating Income | Loss from operations | -999284 |
+| Non-Operating Income (Expense) | Interest expense | -51635 |
+| Income Before Tax | Loss before income taxes | -1050919 |
+| Income Tax Expense | Provision for (benefit from) income taxes | 11225 |
+| Net Income | Net loss | -1062144 |
+| Earnings Per Share | Net loss per share, basic | -3.17 |
+| Earnings Per Share | Weighted-average number of shares outstanding used to compute net loss per share, basic | 334724 |
+
+### Netflix — 2021 — H2663c72c
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues | 29697844 |
+| Cost of Revenue | Cost of revenues | 17332683 |
+| Operating Expenses | Marketing | 2545146 |
+| Operating Expenses | Technology and development | 2273885 |
+| Operating Expenses | General and administrative | 1351621 |
+| Operating Expenses | Interest and other income (expense) | -411214 |
+| Operating Income | Operating income | 6605723 |
+| Non-Operating Income (Expense) | Interest expense | -765620 |
+| Income Before Tax | Income before income taxes | 5840103 |
+| Income Tax Expense | Provision for income taxes | -723875 |
+| Net Income | Net income | 5116228 |
+| Earnings Per Share | Earnings per share — Basic | 11.55 |
+| Earnings Per Share | Earnings per share — Diluted | 11.24 |
+| Earnings Per Share | Weighted-average shares of common stock outstanding — Basic | 443155 |
+| Earnings Per Share | Weighted-average shares of common stock outstanding — Diluted | 455372 |
+
+### Box — 2022 — Hd187fa65
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 874332 |
+| Cost of Revenue | Cost of revenue | 249484 |
+| Gross Profit | Gross profit | 624848 |
+| Operating Expenses | Research and development | 218523 |
+| Operating Expenses | Sales and marketing | 296773 |
+| Operating Expenses | Amortization of goodwill | 1862 |
+| Operating Expenses | General and administrative | 135316 |
+| Operating Expenses | Total operating expenses | 652474 |
+| Operating Income | Income (loss) from operations | -27626 |
+| Non-Operating Income (Expense) | Interest and other expense, net | -9838 |
+| Income Before Tax | Income (loss) before provision for income taxes | -37464 |
+| Income Tax Expense | Provision for income taxes | 3995 |
+| Net Income | Net income (loss) | -41459 |
+| Net Income Attributable | Accretion and dividend on series A convertible preferred stock | -12419 |
+| Net Income Attributable | Net income (loss) attributable to common stockholders | -53878 |
+| Earnings Per Share | Net income (loss) per share attributable to common stockholders, basic | -0.35 |
+| Earnings Per Share | Basic | 155598 |
+
+### Eli Lilly — 2023 — H9fd7a2a8
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue (Note 2) | 34124.1 |
+| Operating Expenses | Cost of sales | 7082.2 |
+| Operating Expenses | Research and development | 9189.9 |
+| Operating Expenses | Amortization of goodwill | 123.5 |
+| Operating Expenses | Marketing, selling, and administrative | 7403.1 |
+| Operating Expenses | Acquired in-process research and development (Note 3) | 3799.8 |
+| Operating Expenses | Other—net, (income) expense (Note 18) | -96.7 |
+| Operating Expenses | Total costs, expenses, and other | 27501.8 |
+| Income Before Tax | Income before income taxes | 6622.3 |
+| Income Tax Expense | Income taxes (Note 14) | 1327.8 |
+| Other | Asset impairment, restructuring, and other special charges (Note 5), net of tax | -54.1 |
+| Net Income | Net income | 5240.4 |
+| Earnings Per Share | Earnings per share — Basic | 5.82 |
+| Earnings Per Share | Earnings per share — Diluted | 5.80 |
+| Earnings Per Share | Shares used in calculation of earnings per share — Basic | 900181 |
+| Earnings Per Share | Shares used in calculation of earnings per share — Diluted | 903284 |
+
+### Seagate Technology — Fiscal Year Ended June 30, 2023 — Hbc17f36e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 7384 |
+| Operating Expenses | Cost of revenue | 6033 |
+| Operating Expenses | Product development | 797 |
+| Operating Expenses | Marketing and administrative | 491 |
+| Operating Expenses | Amortization of intangibles | 3 |
+| Operating Expenses | BIS settlement penalty | 300 |
+| Operating Expenses | Restructuring and other, net | 102 |
+| Operating Expenses | Interest income | -10 |
+| Operating Expenses | Total operating expenses | 7716 |
+| Operating Income | (Loss) income from operations | -332 |
+| Non-Operating Income (Expense) | Interest expense | -313 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 149 |
+| Non-Operating Income (Expense) | Other expense, net | -164 |
+| Income Before Tax | (Loss) income before income taxes | -496 |
+| Income Tax Expense | Provision for income taxes | 33 |
+| Net Income | Net (loss) income | -529 |
+| Earnings Per Share | Net (loss) income per share — Basic | -2.56 |
+| Earnings Per Share | Net (loss) income per share — Diluted | -2.56 |
+| Earnings Per Share | Number of shares used in per share calculations — Basic | 207 |
+| Earnings Per Share | Number of shares used in per share calculations — Diluted | 207 |
+
+### Broadcom — October 30, 2022 — H8acf926b
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Products | 26277 |
+| Revenue | Subscriptions and services | 6926 |
+| Revenue | Total net revenue | 33203 |
+| Cost of Revenue | Cost of products sold | 7629 |
+| Cost of Revenue | Cost of subscriptions and services | 627 |
+| Cost of Revenue | Amortization of acquisition-related intangible assets | 2847 |
+| Cost of Revenue | Restructuring charges | 5 |
+| Cost of Revenue | Total cost of revenue | 11108 |
+| Gross Profit | Gross margin | 22095 |
+| Operating Expenses | Research and development | 4919 |
+| Operating Expenses | Selling, general and administrative | 1382 |
+| Operating Expenses | Amortization of acquisition-related intangible assets | 1512 |
+| Operating Expenses | Restructuring and other charges | 57 |
+| Operating Expenses | Total operating expenses | 7870 |
+| Operating Income | Operating income | 14225 |
+| Non-Operating Income (Expense) | Interest expense | -1737 |
+| Non-Operating Income (Expense) | Other income (expense), net | -54 |
+| Income Before Tax | Income before income taxes | 12434 |
+| Income Tax Expense | Provision for income taxes | 939 |
+| Net Income | Net income | 11495 |
+| Net Income Attributable | Dividends on preferred stock | -272 |
+| Net Income Attributable | Net income attributable to common stock | 11223 |
+| Earnings Per Share | Basic | 27.44 |
+| Earnings Per Share | Diluted | 26.53 |
+| Earnings Per Share | Basic | 409 |
+| Earnings Per Share | Diluted | 423 |
+
+### Zoom Video Communications — Year Ended January 31, 2022 — Hca183071
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 4099864 |
+| Cost of Revenue | Cost of revenue | 1054554 |
+| Gross Profit | Gross profit | 3045310 |
+| Operating Expenses | Research and development | 362990 |
+| Operating Expenses | Sales and marketing | 1135269 |
+| Operating Expenses | Amortization of goodwill | 690 |
+| Operating Expenses | General and administrative | 482770 |
+| Operating Expenses | (Losses) gains on strategic investments, net | -43761 |
+| Operating Expenses | Total operating expenses | 1937958 |
+| Operating Income | Income from operations | 1107352 |
+| Non-Operating Income (Expense) | Other income (expense), net | -5720 |
+| Income Before Tax | Income before provision for (benefit from) income taxes | 1101632 |
+| Income Tax Expense | Provision for (benefit from) income taxes | -274007 |
+| Net Income | Net income | 1375639 |
+| Net Income Attributable | Undistributed earnings attributable to participating securities | -582 |
+| Net Income Attributable | Net income attributable to common stockholders | 1375057 |
+| Earnings Per Share | Net income per share attributable to common stockholders — Basic | 4.64 |
+| Earnings Per Share | Net income per share attributable to common stockholders — Diluted | 4.50 |
+| Earnings Per Share | Weighted-average shares used in computing net income per share attributable to common stockholders — Basic | 296334894 |
+| Earnings Per Share | Weighted-average shares used in computing net income per share attributable to common stockholders — Diluted | 305826505 |
+
+### ExxonMobil — 2022 — Hc685b5f7
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales and other operating revenue | 398675 |
+| Revenue | Income from equity affiliates | 11463 |
+| Revenue | Other income | 3542 |
+| Revenue | Total revenues and other income | 413680 |
+| Operating Expenses | Crude oil and product purchases | 228959 |
+| Operating Expenses | Production and manufacturing expenses | 42609 |
+| Operating Expenses | Selling, general and administrative expenses | 10095 |
+| Operating Expenses | Depreciation and depletion (includes impairments) | 24040 |
+| Operating Expenses | Exploration expenses, including dry holes | 1025 |
+| Operating Expenses | Non-service pension and postretirement benefit expense | 482 |
+| Operating Expenses | Interest expense | 798 |
+| Operating Expenses | Other taxes and duties | 27919 |
+| Operating Expenses | Total costs and other deductions | 335927 |
+| Income Before Tax | Income (loss) before income taxes | 77753 |
+| Income Tax Expense | Income tax expense (benefit) | 20176 |
+| Net Income | Net income (loss) including noncontrolling interests | 57577 |
+| Net Income Attributable | Net income (loss) attributable to noncontrolling interests | 1837 |
+| Net Income Attributable | Net income (loss) attributable to ExxonMobil | 55740 |
+| Earnings Per Share | Earnings (loss) per common share (dollars) | 13.26 |
+| Earnings Per Share | Earnings (loss) per common share - assuming dilution (dollars) | 13.26 |
+
+### Seagate Technology — Fiscal Year Ended July 1, 2022 — H0cbfc71f
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 11661 |
+| Operating Expenses | Cost of revenue | 8192 |
+| Operating Expenses | Product development | 941 |
+| Operating Expenses | Marketing and administrative | 559 |
+| Operating Expenses | Amortization of goodwill and intangibles | 11 |
+| Operating Expenses | BIS settlement penalty | — |
+| Operating Expenses | Restructuring and other, net | 3 |
+| Operating Expenses | Total operating expenses | 9706 |
+| Operating Income | (Loss) income from operations | 1955 |
+| Non-Operating Income (Expense) | Miscellaneous income (expense), net | -27 |
+| Non-Operating Income (Expense) | Interest expense | -249 |
+| Non-Operating Income (Expense) | Net gain recognized from early redemption of debt | — |
+| Non-Operating Income (Expense) | Other expense, net | -276 |
+| Income Before Tax | (Loss) income before income taxes | 1679 |
+| Income Tax Expense | Provision for income taxes | 30 |
+| Net Income | Net (loss) income | 1649 |
+| Earnings Per Share | Net (loss) income per share — Basic | 7.50 |
+| Earnings Per Share | Number of shares used in per share calculations — Basic | 220 |
+
+### Bank of America — 2022 — Hda06c61b
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Interest income | 72565 |
+| Revenue | Interest expense | 20103 |
+| Revenue | Net interest income | 52462 |
+| Revenue | Fees and commissions | 33212 |
+| Revenue | Market making and similar activities | 12075 |
+| Revenue | Other income | -2799 |
+| Revenue | Total noninterest income | 42488 |
+| Revenue | Total revenue, net of interest expense | 94950 |
+| Other | Provision for credit losses | 2543 |
+| Operating Expenses | Compensation and benefits | 36447 |
+| Operating Expenses | Occupancy and equipment | 7071 |
+| Operating Expenses | Information processing and communications | 6279 |
+| Operating Expenses | Product delivery and transaction related | 3653 |
+| Operating Expenses | Professional fees | 2142 |
+| Operating Expenses | Marketing | 1825 |
+| Operating Expenses | Other general operating | 4021 |
+| Operating Expenses | Total noninterest expense | 61438 |
+| Income Before Tax | Income before income taxes | 30969 |
+| Income Tax Expense | Income tax expense | 3441 |
+| Net Income | Net income | 27528 |
+| Net Income Attributable | Preferred stock dividends and other | 1513 |
+| Net Income Attributable | Net income applicable to common shareholders | 26015 |
+| Earnings Per Share | Earnings per common share | 3.21 |
+| Earnings Per Share | Diluted earnings per common share | 3.19 |
+| Earnings Per Share | Average common shares issued and outstanding | 8113.7 |
+| Earnings Per Share | Average diluted common shares issued and outstanding | 8167.5 |
+
+### ON Semiconductor — 2022 — H1045c67a
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 8326.2 |
+| Cost of Revenue | Cost of revenue | 4249.0 |
+| Gross Profit | Gross profit | 4077.2 |
+| Operating Expenses | Research and development | 600.2 |
+| Operating Expenses | Selling and marketing | 287.9 |
+| Operating Expenses | General and administrative | 343.2 |
+| Operating Expenses | Amortization of acquisition-related intangible assets | 81.2 |
+| Operating Expenses | Restructuring, asset impairments and other charges, net | 17.9 |
+| Operating Expenses | Total operating expenses | 1330.4 |
+| Operating Income | Operating income | 2746.8 |
+| Non-Operating Income (Expense) | Interest expense | -94.9 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 37.2 |
+| Non-Operating Income (Expense) | Loss on debt refinancing and prepayment | -7.1 |
+| Non-Operating Income (Expense) | Gain (loss) on divestiture of businesses | 67.0 |
+| Non-Operating Income (Expense) | Total other income (expense), net | 2.2 |
+| Income Before Tax | Income before income taxes | 2749.0 |
+| Income Tax Expense | Income tax provision | -533.5 |
+| Other | Goodwill and intangible asset impairment, net of tax | -311.7 |
+| Net Income | Net income | 1903.8 |
+| Net Income Attributable | Less: Net income attributable to non-controlling interest | -1.6 |
+| Net Income Attributable | Net income attributable to ON Semiconductor Corporation | 1902.2 |
+| Earnings Per Share | Net income for diluted earnings per share of common stock (Note 10) | 1904.2 |
+| Earnings Per Share | Net income per share of common stock attributable to ON Semiconductor Corporation — Basic | 4.39 |
+| Earnings Per Share | Net income per share of common stock attributable to ON Semiconductor Corporation — Diluted | 4.25 |
+| Earnings Per Share | Weighted-average shares of common stock outstanding — Basic | 433.2 |
+| Earnings Per Share | Weighted-average shares of common stock outstanding — Diluted | 448.2 |
+
+### Berkshire Hathaway — 2021 — Hfa8923a6
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Insurance and Other: Insurance premiums earned | 69460 |
+| Revenue | Insurance and Other: Sales and service revenues | 145043 |
+| Revenue | Insurance and Other: Leasing revenues | 5988 |
+| Revenue | Insurance and Other: Interest, dividend and other investment income | 7465 |
+| Revenue | Total Insurance and Other revenues | 227956 |
+| Revenue | Railroad, Utilities and Energy: Freight rail transportation revenues | 23177 |
+| Revenue | Railroad, Utilities and Energy: Utility and energy operating revenues | 18891 |
+| Revenue | Railroad, Utilities and Energy: Service revenues and other income | 6161 |
+| Revenue | Total Railroad, Utilities and Energy revenues | 48229 |
+| Revenue | Total revenues | 276185 |
+| Other | Investment and derivative contract gains (losses) | 78542 |
+| Operating Expenses | Insurance and Other: Insurance losses and loss adjustment expenses | 49964 |
+| Operating Expenses | Insurance and Other: Life, annuity and health benefits | 5824 |
+| Operating Expenses | Insurance and Other: Insurance underwriting expenses | 12559 |
+| Operating Expenses | Insurance and Other: Cost of sales and services | 114138 |
+| Operating Expenses | Insurance and Other: Cost of leasing | 4201 |
+| Operating Expenses | Insurance and Other: Selling, general and administrative expenses | 18843 |
+| Operating Expenses | Insurance and Other: Interest expense | 1086 |
+| Operating Expenses | Total Insurance and Other costs and expenses | 206615 |
+| Operating Expenses | Railroad, Utilities and Energy: Freight rail transportation expenses | 14477 |
+| Operating Expenses | Railroad, Utilities and Energy: Utilities and energy cost of sales and other expenses | 13959 |
+| Operating Expenses | Railroad, Utilities and Energy: Other expenses | 5615 |
+| Operating Expenses | Railroad, Utilities and Energy: Interest expense | 3086 |
+| Operating Expenses | Total Railroad, Utilities and Energy costs and expenses | 37137 |
+| Operating Expenses | Total costs and expenses | 243752 |
+| Income Before Tax | Earnings (loss) before income taxes and equity method earnings | 110975 |
+| Other | Equity method earnings | 886 |
+| Income Before Tax | Earnings (loss) before income taxes | 111861 |
+| Income Tax Expense | Income tax expense (benefit) | 20912 |
+| Net Income | Net earnings (loss) | 90949 |
+| Net Income Attributable | Earnings attributable to noncontrolling interests | 1012 |
+| Net Income Attributable | Net earnings (loss) attributable to Berkshire Hathaway shareholders | 89937 |
+| Earnings Per Share | Net earnings (loss) per average equivalent Class A share | 59554 |
+| Earnings Per Share | Net earnings (loss) per average equivalent Class B share | 39.70 |
+| Earnings Per Share | Average equivalent Class A shares outstanding | 1510180 |
+| Earnings Per Share | Average equivalent Class B shares outstanding | 2265269867 |
+
+### Morgan Stanley — 2021 — Hc570600f
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Investment banking | 10994 |
+| Revenue | Trading | 12810 |
+| Revenue | Investments | 1376 |
+| Revenue | Commissions and fees | 5521 |
+| Revenue | Asset management | 19967 |
+| Revenue | Other | 1042 |
+| Revenue | Total non-interest revenues | 51710 |
+| Other | Interest income | 9411 |
+| Other | Interest expense | 1366 |
+| Revenue | Net interest | 8045 |
+| Revenue | Net revenues | 59755 |
+| Other | Provision for credit losses | 4 |
+| Operating Expenses | Compensation and benefits | 24628 |
+| Operating Expenses | Brokerage, clearing and exchange fees | 3341 |
+| Operating Expenses | Information processing and communications | 3119 |
+| Operating Expenses | Professional services | 2933 |
+| Operating Expenses | Occupancy and equipment | 1725 |
+| Operating Expenses | Marketing and business development | 643 |
+| Operating Expenses | Other | 3694 |
+| Operating Expenses | Total non-interest expenses | 40083 |
+| Income Before Tax | Income before provision for income taxes | 19668 |
+| Income Tax Expense | Provision for income taxes | 4548 |
+| Net Income | Net income | 15120 |
+| Net Income Attributable | Net income applicable to noncontrolling interests | 86 |
+| Net Income Attributable | Net income applicable to Morgan Stanley | 15034 |
+| Net Income Attributable | Preferred stock dividends | 468 |
+| Net Income Attributable | Earnings applicable to Morgan Stanley common shareholders | 14566 |
+| Earnings Per Share | Earnings per common share — Basic | 8.16 |
+| Earnings Per Share | Earnings per common share — Diluted | 8.03 |
+| Earnings Per Share | Average common shares outstanding — Basic | 1785 |
+| Earnings Per Share | Average common shares outstanding — Diluted | 1814 |
+
+### Seagate Technology — Fiscal Year Ended July 2, 2021 — H8f962d0b
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 10681 |
+| Operating Expenses | Cost of revenue | 7764 |
+| Operating Expenses | Product development | 903 |
+| Operating Expenses | Marketing and administrative | 502 |
+| Operating Expenses | Amortization of intangibles | 12 |
+| Operating Expenses | BIS settlement penalty | — |
+| Operating Expenses | Restructuring and other, net | 8 |
+| Operating Expenses | Total operating expenses | 9189 |
+| Operating Income | (Loss) income from operations | 1492 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 76 |
+| Non-Operating Income (Expense) | Interest expense | -220 |
+| Non-Operating Income (Expense) | Net gain recognized from early redemption of debt | — |
+| Non-Operating Income (Expense) | Other expense, net | -144 |
+| Income Before Tax | (Loss) income before income taxes | 1348 |
+| Income Tax Expense | Provision for income taxes | 34 |
+| Net Income | Net (loss) income | 1314 |
+| Earnings Per Share | Net (loss) income per share — Basic | 5.43 |
+| Earnings Per Share | Net (loss) income per share — Diluted | 5.36 |
+| Earnings Per Share | Number of shares used in per share calculations — Basic | 242 |
+| Earnings Per Share | Number of shares used in per share calculations — Diluted | 245 |
+
+### Lucid Motors — 2022 — H5f70ec46
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 608181 |
+| Operating Expenses | Cost of revenue | 1646086 |
+| Operating Expenses | Research and development | 821512 |
+| Operating Expenses | Selling, general and administrative | 734574 |
+| Operating Expenses | Restructuring charges | — |
+| Operating Expenses | Total cost and expenses | 3202172 |
+| Operating Income | Loss from operations | -2593991 |
+| Non-Operating Income (Expense) | Change in fair value of forward contracts | — |
+| Non-Operating Income (Expense) | Change in fair value of convertible preferred stock warrant liability | — |
+| Non-Operating Income (Expense) | Change in fair value of common stock warrant liability | 1254218 |
+| Non-Operating Income (Expense) | Change in fair value of equity securities | — |
+| Non-Operating Income (Expense) | Transaction costs expensed | — |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 66288 |
+| Non-Operating Income (Expense) | Interest expense | -30596 |
+| Non-Operating Income (Expense) | Total other income (expense), net | 1289910 |
+| Income Before Tax | Loss before provision for income taxes | -1304081 |
+| Income Tax Expense | Provision for income taxes | 379 |
+| Net Income | Net loss | -1304460 |
+| Net Income Attributable | Deemed dividend related to the issuance of Series E convertible preferred stock | — |
+| Net Income Attributable | Net loss attributable to common stockholders, basic | -1304460 |
+| Earnings Per Share | Weighted average shares outstanding attributable to common stockholders — Basic | 1678346079 |
+| Earnings Per Share | Net loss per share attributable to common stockholders — Basic | -0.78 |
+
+### Electronic Arts — Year Ended March 31, 2022 — H4ef6f8b7
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue | 6991 |
+| Cost of Revenue | Cost of revenue | 1859 |
+| Gross Profit | Gross profit | 5132 |
+| Operating Expenses | Research and development | 2051 |
+| Operating Expenses | Amortization of goodwill | 135 |
+| Operating Expenses | Marketing and sales | 961 |
+| Operating Expenses | General and administrative | 673 |
+| Operating Expenses | Amortization and impairment of intangibles | 183 |
+| Operating Expenses | Restructuring | — |
+| Operating Expenses | Total operating expenses | 4003 |
+| Operating Income | Operating income | 1129 |
+| Non-Operating Income (Expense) | Interest and other income (expense), net | -48 |
+| Income Before Tax | Income before provision for income taxes | 1081 |
+| Income Tax Expense | Provision for income taxes | 292 |
+| Net Income | Net income | 789 |
+| Earnings Per Share | Earnings per share — Basic | 2.78 |
+| Earnings Per Share | Number of shares used in computation — Basic | 284 |
+
+### Caterpillar — 2021 — H0f22bd3e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales of Machinery, Energy & Transportation | 48188 |
+| Revenue | Revenues of Financial Products | 2783 |
+| Revenue | Total sales and revenues | 50971 |
+| Operating Expenses | Cost of goods sold | 35381 |
+| Operating Expenses | Amortization of goodwill | 132 |
+| Operating Expenses | Selling, general and administrative expenses | 5365 |
+| Operating Expenses | Research and development expenses | 1686 |
+| Operating Expenses | Interest expense of Financial Products | 455 |
+| Operating Expenses | Goodwill impairment charge | — |
+| Operating Expenses | Other operating (income) expenses | 1074 |
+| Operating Expenses | Other income (expense) | -1814 |
+| Operating Expenses | Total operating costs | 42279 |
+| Operating Income | Operating profit | 8692 |
+| Non-Operating Income (Expense) | Interest expense excluding Financial Products | 488 |
+| Income Before Tax | Consolidated profit before taxes | 8204 |
+| Income Tax Expense | Provision (benefit) for income taxes | 1742 |
+| Net Income | Profit of consolidated companies | 6462 |
+| Other | Equity in profit (loss) of unconsolidated affiliated companies | 31 |
+| Net Income | Profit of consolidated and affiliated companies | 6493 |
+| Net Income Attributable | Less: Profit (loss) attributable to noncontrolling interests | 4 |
+| Net Income Attributable | Profit | 6489 |
+| Earnings Per Share | Profit per common share | 11.93 |
+| Earnings Per Share | Weighted-average common shares outstanding (millions) — Basic | 544.0 |
+
+### Berkshire Hathaway — 2022 — H456da44d
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Insurance and Other: Insurance premiums earned | 74576 |
+| Revenue | Insurance and Other: Sales and service revenues | 157518 |
+| Revenue | Insurance and Other: Leasing revenues | 7514 |
+| Revenue | Insurance and Other: Interest, dividend and other investment income | 10263 |
+| Revenue | Total Insurance and Other revenues | 249871 |
+| Revenue | Railroad, Utilities and Energy: Freight rail transportation revenues | 25802 |
+| Revenue | Railroad, Utilities and Energy: Utility and energy operating revenues | 21023 |
+| Revenue | Railroad, Utilities and Energy: Service revenues and other income | 5324 |
+| Revenue | Total Railroad, Utilities and Energy revenues | 52149 |
+| Revenue | Total revenues | 302020 |
+| Other | Investment and derivative contract gains (losses) | -67899 |
+| Operating Expenses | Insurance and Other: Insurance losses and loss adjustment expenses | 57646 |
+| Operating Expenses | Insurance and Other: Life, annuity and health benefits | 5243 |
+| Operating Expenses | Insurance and Other: Insurance underwriting expenses | 11706 |
+| Operating Expenses | Insurance and Other: Cost of sales and services | 124319 |
+| Operating Expenses | Insurance and Other: Cost of leasing | 5550 |
+| Operating Expenses | Insurance and Other: Selling, general and administrative expenses | 19506 |
+| Operating Expenses | Insurance and Other: Interest expense | 1187 |
+| Operating Expenses | Total Insurance and Other costs and expenses | 225157 |
+| Operating Expenses | Railroad, Utilities and Energy: Freight rail transportation expenses | 17282 |
+| Operating Expenses | Railroad, Utilities and Energy: Utilities and energy cost of sales and other expenses | 15896 |
+| Operating Expenses | Railroad, Utilities and Energy: Other expenses | 4984 |
+| Operating Expenses | Railroad, Utilities and Energy: Interest expense | 3165 |
+| Operating Expenses | Total Railroad, Utilities and Energy costs and expenses | 41327 |
+| Operating Expenses | Total costs and expenses | 266484 |
+| Income Before Tax | Earnings (loss) before income taxes and equity method earnings | -32363 |
+| Other | Equity method earnings | 1863 |
+| Income Before Tax | Earnings (loss) before income taxes | -30500 |
+| Income Tax Expense | Income tax expense (benefit) | -8502 |
+| Net Income | Net earnings (loss) | -21998 |
+| Net Income Attributable | Earnings attributable to noncontrolling interests | 761 |
+| Net Income Attributable | Net earnings (loss) attributable to Berkshire Hathaway shareholders | -22759 |
+| Earnings Per Share | Net earnings (loss) per average equivalent Class A share | -15494 |
+| Earnings Per Share | Net earnings (loss) per average equivalent Class B share | -10.33 |
+| Earnings Per Share | Average equivalent Class A shares outstanding | 1468876 |
+| Earnings Per Share | Average equivalent Class B shares outstanding | 2203313642 |
+
+### Lockheed Martin — 2023 — H308dc292
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales — Products | 56265 |
+| Revenue | Net sales — Services | 11306 |
+| Revenue | Total net sales | 67571 |
+| Cost of Revenue | Cost of sales — Products | -50206 |
+| Cost of Revenue | Cost of sales — Services | -10027 |
+| Cost of Revenue | Severance and other charges | -92 |
+| Cost of Revenue | Other unallocated, net | 1233 |
+| Cost of Revenue | Total cost of sales | -59092 |
+| Gross Profit | Gross profit | 8479 |
+| Other | Other income, net | 28 |
+| Operating Income | Operating profit | 8507 |
+| Non-Operating Income (Expense) | Interest expense | -916 |
+| Non-Operating Income (Expense) | Non-service FAS pension income (expense) | 443 |
+| Non-Operating Income (Expense) | Other non-operating income (expense), net | 64 |
+| Income Before Tax | Earnings before income taxes | 8098 |
+| Income Tax Expense | Income tax expense | -1178 |
+| Net Income | Net earnings | 6920 |
+| Earnings Per Share | Earnings per common share — Basic | 27.65 |
+
+### Merck — 2022 — Hc9c7e1b1
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales | 59283 |
+| Cost of Revenue | Cost of sales | 17411 |
+| Operating Expenses | Selling, general and administrative | 10042 |
+| Operating Expenses | Research and development | 13548 |
+| Non-Operating Income (Expense) | Other (income) expense, net | 1501 |
+| Other | Total costs, expenses and other | 42839 |
+| Income Before Tax | Income from Continuing Operations Before Taxes | 16781 |
+| Income Tax Expense | Taxes on Income from Continuing Operations | 1957 |
+| Other | Restructuring costs, net of tax | -298 |
+| Net Income | Net Income from Continuing Operations | 14526 |
+| Net Income Attributable | Less: Net Income Attributable to Noncontrolling Interests | 7 |
+| Net Income Attributable | Net Income from Continuing Operations Attributable to Merck & Co., Inc. | 14519 |
+| Net Income | Income from Discontinued Operations, Net of Taxes and Amounts Attributable to Noncontrolling Interests | — |
+| Net Income Attributable | Net Income Attributable to Merck & Co., Inc. | 14519 |
+| Earnings Per Share | Basic Earnings per Common Share Attributable to Merck & Co., Inc. Common Shareholders — Income from Continuing Operations | 5.73 |
+| Earnings Per Share | Basic Earnings per Common Share — Income from Discontinued Operations | — |
+| Earnings Per Share | Basic Earnings per Common Share — Net Income | 5.73 |
+| Earnings Per Share | Earnings per Common Share Assuming Dilution Attributable to Merck & Co., Inc. Common Shareholders — Income from Continuing Operations | 5.71 |
+| Earnings Per Share | Earnings per Common Share Assuming Dilution — Income from Discontinued Operations | — |
+| Earnings Per Share | Earnings per Common Share Assuming Dilution — Net Income | 5.71 |
+
+### Starbucks — Oct 3, 2021 — H4e976573
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Company-operated stores | 24607.0 |
+| Revenue | Licensed stores | 2683.6 |
+| Revenue | Other | 1770.0 |
+| Revenue | Total net revenues | 29060.6 |
+| Operating Expenses | Product and distribution costs | 8738.7 |
+| Operating Expenses | Store operating expenses | 11930.9 |
+| Operating Expenses | Other operating expenses | 359.5 |
+| Operating Expenses | General and administrative expenses | 1932.6 |
+| Operating Expenses | Total operating expenses | 22961.7 |
+| Other | Income from equity investees | 385.3 |
+| Other | Gain from sale of assets | — |
+| Operating Income | Operating income | 6484.2 |
+| Non-Operating Income (Expense) | Depreciation and amortization expenses | -1441.7 |
+| Non-Operating Income (Expense) | Miscellaneous income | 864.5 |
+| Non-Operating Income (Expense) | Interest income and other, net | 90.1 |
+| Non-Operating Income (Expense) | Interest expense | -469.8 |
+| Income Before Tax | Earnings before income taxes | 5527.3 |
+| Income Tax Expense | Income tax expense | 1193.4 |
+| Other | Restructuring and impairments, net of tax | -133.6 |
+| Net Income | Net earnings including noncontrolling interests | 4200.3 |
+| Net Income Attributable | Net earnings attributable to noncontrolling interests | 1.0 |
+| Net Income Attributable | Net earnings attributable to Starbucks | 4199.3 |
+| Earnings Per Share | Earnings per share — basic | 3.57 |
+| Earnings Per Share | Earnings per share — diluted | 3.54 |
+| Earnings Per Share | Weighted average shares outstanding — Basic | 1177.6 |
+| Earnings Per Share | Weighted average shares outstanding — Diluted | 1185.5 |
+
+### Visa — 2021 — H3e7045ce
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenues | 24105 |
+| Operating Expenses | Personnel | 4240 |
+| Operating Expenses | Marketing | 1136 |
+| Operating Expenses | Network and processing | 730 |
+| Operating Expenses | Professional fees | 403 |
+| Operating Expenses | General and administrative | 985 |
+| Operating Expenses | Litigation provision | 3 |
+| Operating Expenses | Total operating expenses | 7497 |
+| Operating Income | Operating income | 16608 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -804 |
+| Non-Operating Income (Expense) | Interest expense | -513 |
+| Non-Operating Income (Expense) | Investment income (expense) and other | 772 |
+| Non-Operating Income (Expense) | Total non-operating income (expense) | -545 |
+| Income Before Tax | Income before income taxes | 16063 |
+| Income Tax Expense | Income tax provision | 3752 |
+| Net Income | Net income | 12311 |
+| Earnings Per Share | Basic Earnings Per Share — Class A common stock | 5.63 |
+| Earnings Per Share | Basic Earnings Per Share — Class B common stock | 9.14 |
+| Earnings Per Share | Basic Earnings Per Share — Class C common stock | 22.53 |
+| Earnings Per Share | Basic Weighted-average Shares Outstanding — Class A common stock | 1691 |
+| Earnings Per Share | Basic Weighted-average Shares Outstanding — Class B common stock | 245 |
+| Earnings Per Share | Basic Weighted-average Shares Outstanding — Class C common stock | 10 |
+
+### McDonald_s — 2021 — Hb7455566
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales by Company-operated restaurants | 9787.4 |
+| Revenue | Revenues from franchised restaurants | 13085.4 |
+| Revenue | Other revenues | 350.1 |
+| Revenue | Total revenues | 23222.9 |
+| Operating Expenses | Company-operated restaurant expenses — Food & paper | 3027.2 |
+| Operating Expenses | Amortization of goodwill | 69.6 |
+| Operating Expenses | Company-operated restaurant expenses — Payroll & employee benefits | 2677.2 |
+| Operating Expenses | Company-operated restaurant expenses — Occupancy & other operating expenses | 2273.3 |
+| Operating Expenses | Franchised restaurants-occupancy expenses | 2335.0 |
+| Operating Expenses | Other restaurant expenses | 260.4 |
+| Operating Expenses | Selling, general & administrative expenses — Other | 2377.8 |
+| Operating Expenses | Other operating (income) expense, net | -483.3 |
+| Operating Expenses | Total operating costs and expenses | 12537.2 |
+| Operating Income | Operating income | 10685.7 |
+| Non-Operating Income (Expense) | Selling, general & administrative expenses — Depreciation and amortization | 329.7 |
+| Non-Operating Income (Expense) | Interest expense-net of capitalized interest of $9.5, $6.8 and $6.0 | 1185.8 |
+| Non-Operating Income (Expense) | Nonoperating (income) expense, net | 42.3 |
+| Income Before Tax | Income before provision for income taxes | 9127.9 |
+| Income Tax Expense | Provision for income taxes | 1582.7 |
+| Net Income | Net income | 7545.2 |
+| Earnings Per Share | Earnings per common share–basic | 10.11 |
+| Earnings Per Share | Dividends declared per common share | 5.25 |
+| Earnings Per Share | Weighted-average shares outstanding–basic | 746.3 |
+
+### DuPont — 2021 — H501c443d
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 12566 |
+| Cost of Revenue | Cost of sales | 7971 |
+| Operating Expenses | Research and development expenses | 557 |
+| Operating Expenses | Selling, general and administrative expenses | 1602 |
+| Operating Expenses | Amortization of goodwill and intangibles | 566 |
+| Operating Expenses | Goodwill impairment charge | — |
+| Other | Acquisition, integration and separation costs | 81 |
+| Other | Equity in earnings of nonconsolidated affiliates | 85 |
+| Other | Sundry income (expense) - net | 145 |
+| Non-Operating Income (Expense) | Interest expense | 525 |
+| Income Before Tax | Income from continuing operations before income taxes | 1494 |
+| Income Tax Expense | (Benefit from) provision for income taxes on continuing operations | 245 |
+| Other | Restructuring and asset related charges - net, net of tax | -42 |
+| Net Income | Income from continuing operations, net of tax | 1207 |
+| Net Income | (Loss) income from discontinued operations, net of tax | 5308 |
+| Net Income | Net income | 6515 |
+| Net Income Attributable | Net income attributable to noncontrolling interests | 48 |
+| Net Income Attributable | Net income available for DuPont common stockholders | 6467 |
+| Earnings Per Share | Earnings per common share from continuing operations - basic | 2.17 |
+| Earnings Per Share | (Loss) earnings per common share from discontinued operations - basic | 9.75 |
+| Earnings Per Share | Earnings per common share - basic | 11.92 |
+| Earnings Per Share | Earnings per common share from continuing operations - diluted | 2.16 |
+| Earnings Per Share | (Loss) earnings per common share from discontinued operations - diluted | 9.72 |
+| Earnings Per Share | Earnings per common share - diluted | 11.89 |
+| Earnings Per Share | Weighted-average common shares outstanding - basic | 542.7 |
+| Earnings Per Share | Weighted-average common shares outstanding - diluted | 544.2 |
+
+### AbbVie — 2023 — Hd63a46a7
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenues | 54318 |
+| Operating Expenses | Cost of products sold | 20415 |
+| Operating Expenses | Selling, general and administrative | 12872 |
+| Operating Expenses | Research and development | 7675 |
+| Operating Expenses | Acquired IPR&D and milestones | 778 |
+| Operating Expenses | Other operating expense (income), net | -179 |
+| Operating Expenses | Net foreign exchange loss | 146 |
+| Operating Expenses | Total operating costs and expenses | 41707 |
+| Operating Income | Operating earnings | 12611 |
+| Non-Operating Income (Expense) | Interest expense, net | 1684 |
+| Non-Operating Income (Expense) | Other expense, net | 4677 |
+| Income Before Tax | Earnings before income tax expense | 6250 |
+| Income Tax Expense | Income tax expense | 1377 |
+| Net Income | Net earnings | 4873 |
+| Net Income Attributable | Net earnings attributable to noncontrolling interest | 10 |
+| Net Income Attributable | Net earnings attributable to AbbVie Inc. | 4863 |
+| Earnings Per Share | Basic earnings per share attributable to AbbVie Inc. | 2.73 |
+| Earnings Per Share | Diluted earnings per share attributable to AbbVie Inc. | 2.72 |
+| Earnings Per Share | Weighted-average basic shares outstanding | 1768 |
+| Earnings Per Share | Weighted-average diluted shares outstanding | 1773 |
+
+### Caterpillar — 2022 — H11be1dc2
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales of Machinery, Energy & Transportation | 56574 |
+| Revenue | Revenues of Financial Products | 2853 |
+| Revenue | Total sales and revenues | 59427 |
+| Operating Expenses | Cost of goods sold | 41218 |
+| Operating Expenses | Amortization of goodwill | 132 |
+| Operating Expenses | Selling, general and administrative expenses | 5651 |
+| Operating Expenses | Research and development expenses | 1814 |
+| Operating Expenses | Interest expense of Financial Products | 565 |
+| Operating Expenses | Other operating (income) expenses | 1218 |
+| Operating Expenses | Other income (expense) | -1291 |
+| Operating Expenses | Total operating costs | 49307 |
+| Operating Income | Operating profit | 10120 |
+| Non-Operating Income (Expense) | Interest expense excluding Financial Products | 443 |
+| Income Before Tax | Consolidated profit before taxes | 9677 |
+| Income Tax Expense | Provision (benefit) for income taxes | 2285 |
+| Other | Goodwill impairment charge, net of tax | -707 |
+| Net Income | Profit of consolidated companies | 6685 |
+| Other | Equity in profit (loss) of unconsolidated affiliated companies | 19 |
+| Net Income | Profit of consolidated and affiliated companies | 6704 |
+| Net Income Attributable | Less: Profit (loss) attributable to noncontrolling interests | -1 |
+| Net Income Attributable | Profit | 6705 |
+| Earnings Per Share | Profit per common share | 12.72 |
+| Earnings Per Share | Profit per common share — diluted | 12.64 |
+| Earnings Per Share | Weighted-average common shares outstanding (millions) — Basic | 526.9 |
+| Earnings Per Share | Weighted-average common shares outstanding (millions) — Diluted | 530.4 |
+
+### Whirlpool — 2022 — H1e8a6094
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 19724 |
+| Cost of Revenue | Cost of products sold | 16651 |
+| Gross Profit | Gross margin | 3073 |
+| Operating Expenses | Selling, general and administrative | 1737 |
+| Operating Expenses | Amortization of goodwill | 83 |
+| Operating Expenses | Intangible amortization | 35 |
+| Operating Expenses | Restructuring costs | 21 |
+| Operating Expenses | Impairment of goodwill and other intangibles | 384 |
+| Operating Income | Operating profit (loss) | 813 |
+| Non-Operating Income (Expense) | Interest and sundry (income) expense | -19 |
+| Non-Operating Income (Expense) | Interest expense | 190 |
+| Income Before Tax | Earnings (loss) before income taxes | 642 |
+| Income Tax Expense | Income tax expense (benefit) | 657 |
+| Other | Loss (gain) on sale and disposal of businesses, net of tax | -1477 |
+| Other | Equity method investment income (loss), net of tax | -19 |
+| Net Income | Net earnings (loss) | -1511 |
+| Net Income Attributable | Less: Net earnings (loss) available to noncontrolling interests | -8 |
+| Net Income Attributable | Net earnings (loss) available to Whirlpool | -1519 |
+| Earnings Per Share | Basic net earnings (loss) available to Whirlpool per share of common stock | -27.18 |
+| Earnings Per Share | Diluted net earnings available to Whirlpool per share of common stock | -27.18 |
+| Earnings Per Share | Weighted-average shares outstanding (in millions) — Basic | 55.9 |
+| Earnings Per Share | Weighted-average shares outstanding (in millions) — Diluted | 55.9 |
+
+### American Express — Year Ended December 31, 2023 — H55826f81
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Discount revenue | 33416 |
+| Revenue | Net card fees | 7255 |
+| Revenue | Service fees and other revenue | 5005 |
+| Revenue | Processed revenue | 1705 |
+| Revenue | Total non-interest revenues | 47381 |
+| Other | Interest on loans | 17697 |
+| Other | Interest and dividends on investment securities | 128 |
+| Other | Deposits with banks and other | 2158 |
+| Other | Total interest income | 19983 |
+| Non-Operating Income (Expense) | Deposits | 4865 |
+| Non-Operating Income (Expense) | Long-term debt and other | 1984 |
+| Non-Operating Income (Expense) | Total interest expense | 6849 |
+| Revenue | Net interest income | 13134 |
+| Revenue | Total revenues net of interest expense | 60515 |
+| Operating Expenses | Card Member receivables | 880 |
+| Operating Expenses | Card Member loans | 3839 |
+| Operating Expenses | Other | 204 |
+| Operating Expenses | Total provisions for credit losses | 4923 |
+| Operating Income | Total revenues net of interest expense after provisions for credit losses | 55592 |
+| Operating Expenses | Card Member rewards | 15367 |
+| Operating Expenses | Business development | 5657 |
+| Operating Expenses | Card Member services | 3968 |
+| Operating Expenses | Marketing | 5213 |
+| Operating Expenses | Salaries and employee benefits | 8067 |
+| Operating Expenses | Other, net | 6807 |
+| Operating Expenses | Total expenses | 45079 |
+| Income Before Tax | Pretax income | 10513 |
+| Income Tax Expense | Income tax provision | 2139 |
+| Net Income | Net income | 8374 |
+| Earnings Per Share | Net income per common share — Basic | 11.23 |
+| Earnings Per Share | Net income per common share — Diluted | 11.21 |
+| Earnings Per Share | Average common shares outstanding — Basic | 735 |
+| Earnings Per Share | Average common shares outstanding — Diluted | 736 |
+
+### Visa — 2023 — H9694fc2c
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenues | 32653 |
+| Operating Expenses | Personnel | 5831 |
+| Operating Expenses | Marketing | 1341 |
+| Operating Expenses | Network and processing | 736 |
+| Operating Expenses | Professional fees | 545 |
+| Operating Expenses | General and administrative | 1330 |
+| Operating Expenses | Total operating expenses | 9783 |
+| Operating Income | Operating income | 22870 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -943 |
+| Non-Operating Income (Expense) | Interest expense | -644 |
+| Non-Operating Income (Expense) | Investment income (expense) and other | 681 |
+| Non-Operating Income (Expense) | Total non-operating income (expense) | -906 |
+| Income Before Tax | Income before income taxes | 21964 |
+| Income Tax Expense | Income tax provision | 3930 |
+| Other | Litigation provision, net of tax | -761 |
+| Net Income | Net income | 17273 |
+| Earnings Per Share | Basic Earnings Per Share — Class A common stock | 8.29 |
+| Earnings Per Share | Basic Earnings Per Share — Class B common stock | 13.26 |
+| Earnings Per Share | Basic Earnings Per Share — Class C common stock | 33.17 |
+| Earnings Per Share | Basic Weighted-average Shares Outstanding — Class A common stock | 1618 |
+| Earnings Per Share | Basic Weighted-average Shares Outstanding — Class B common stock | 245 |
+| Earnings Per Share | Basic Weighted-average Shares Outstanding — Class C common stock | 10 |
+
+### McDonald_s — 2020 — H90f24cba
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales by Company-operated restaurants | 8139.2 |
+| Revenue | Revenues from franchised restaurants | 10726.1 |
+| Revenue | Other revenues | 342.5 |
+| Revenue | Total revenues | 19207.8 |
+| Operating Expenses | Company-operated restaurant expenses — Food & paper | 2564.2 |
+| Operating Expenses | Company-operated restaurant expenses — Payroll & employee benefits | 2416.4 |
+| Operating Expenses | Company-operated restaurant expenses — Occupancy & other operating expenses | 2000.6 |
+| Operating Expenses | Franchised restaurants-occupancy expenses | 2207.5 |
+| Operating Expenses | Other restaurant expenses | 267.0 |
+| Operating Expenses | Selling, general & administrative expenses — Other | 2245.0 |
+| Operating Expenses | Other operating (income) expense, net | -117.5 |
+| Operating Expenses | Total operating costs and expenses | 11583.2 |
+| Operating Income | Operating income | 7624.6 |
+| Non-Operating Income (Expense) | Selling, general & administrative expenses — Depreciation and amortization | 300.6 |
+| Non-Operating Income (Expense) | Interest expense-net of capitalized interest of $9.5, $6.8 and $6.0 | 1218.1 |
+| Non-Operating Income (Expense) | Nonoperating (income) expense, net | -34.8 |
+| Income Before Tax | Income before provision for income taxes | 6140.7 |
+| Income Tax Expense | Provision for income taxes | 1410.2 |
+| Net Income | Net income | 4730.5 |
+| Earnings Per Share | Earnings per common share–basic | 6.35 |
+| Earnings Per Share | Earnings per common share–diluted | 6.31 |
+| Earnings Per Share | Dividends declared per common share | 5.04 |
+| Earnings Per Share | Weighted-average shares outstanding–basic | 744.6 |
+| Earnings Per Share | Weighted-average shares outstanding–diluted | 750.1 |
+
+### Electronic Arts — Year Ended March 31, 2023 — H61258241
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue | 7426 |
+| Cost of Revenue | Cost of revenue | 1792 |
+| Gross Profit | Gross profit | 5634 |
+| Operating Expenses | Research and development | 2328 |
+| Operating Expenses | Marketing and sales | 978 |
+| Operating Expenses | General and administrative | 727 |
+| Operating Expenses | Amortization and impairment of intangibles | 158 |
+| Operating Expenses | Total operating expenses | 4191 |
+| Operating Income | Operating income | 1443 |
+| Non-Operating Income (Expense) | Interest and other income (expense), net | -6 |
+| Income Before Tax | Income before provision for income taxes | 1437 |
+| Income Tax Expense | Provision for income taxes | 568 |
+| Other | Restructuring, net of tax | -67 |
+| Net Income | Net income | 802 |
+| Earnings Per Share | Earnings per share — Basic | 2.90 |
+| Earnings Per Share | Earnings per share — Diluted | 2.88 |
+| Earnings Per Share | Number of shares used in computation — Basic | 277 |
+| Earnings Per Share | Number of shares used in computation — Diluted | 278 |
+
+### Honeywell International — Years Ended December 31, 2021 — H37938bfa
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Product sales | 25643 |
+| Revenue | Service sales | 8749 |
+| Revenue | Net sales | 34392 |
+| Cost of Revenue | Cost of products sold | 17082 |
+| Cost of Revenue | Cost of services sold | 4979 |
+| Cost of Revenue | Total Cost of products and services sold | 22061 |
+| Operating Expenses | Research and development expenses | 1333 |
+| Operating Expenses | Selling, general and administrative expenses | 4361 |
+| Operating Expenses | Amortization of goodwill | 437 |
+| Non-Operating Income (Expense) | Other (income) expense | -1378 |
+| Non-Operating Income (Expense) | Interest and other financial charges | 343 |
+| Other | Total costs, expenses and other | 27157 |
+| Income Before Tax | Income before taxes | 7235 |
+| Income Tax Expense | Tax expense | 1625 |
+| Net Income | Net income | 5610 |
+| Net Income Attributable | Less: Net income attributable to noncontrolling interest | 68 |
+| Net Income Attributable | Net income attributable to Honeywell | 5542 |
+| Earnings Per Share | Earnings per share of common stock—basic | 8.01 |
+| Earnings Per Share | Earnings per share of common stock—assuming dilution | 7.91 |
+
+### Logitech — 2021 — H3747e778
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 5252279 |
+| Cost of Revenue | Cost of goods sold | 2903215 |
+| Cost of Revenue | Amortization of goodwill and intangible assets | 13329 |
+| Gross Profit | Gross profit | 2335735 |
+| Operating Expenses | Marketing and selling | 770284 |
+| Operating Expenses | Research and development | 226023 |
+| Operating Expenses | General and administrative | 166577 |
+| Operating Expenses | Amortization of intangible assets and acquisition-related costs | 19064 |
+| Operating Expenses | Impairment of intangible assets | — |
+| Operating Expenses | Change in fair value of contingent consideration for business acquisition | 5716 |
+| Operating Expenses | Restructuring charges (credits), net | -54 |
+| Operating Expenses | Total operating expenses | 1187610 |
+| Operating Income | Operating income | 1148125 |
+| Non-Operating Income (Expense) | Interest income | 1784 |
+| Non-Operating Income (Expense) | Other income (expense), net | -1789 |
+| Income Before Tax | Income before income taxes | 1148120 |
+| Income Tax Expense | Provision for income taxes | 200863 |
+| Net Income | Net income | 947257 |
+| Earnings Per Share | Net income per share — Basic | 5.62 |
+| Earnings Per Share | Weighted average shares used to compute net income per share — Basic | 168523 |
+
+### Walgreens Boots Alliance — 2021 — H1e5594f2
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales | 132509 |
+| Cost of Revenue | Cost of sales | 104442 |
+| Gross Profit | Gross profit | 28067 |
+| Operating Expenses | Selling, general and administrative expenses | 24029 |
+| Operating Expenses | Amortization of goodwill | 557 |
+| Other | Equity earnings (loss) in Cencora | -1139 |
+| Operating Income | Operating (loss) income | 2342 |
+| Non-Operating Income (Expense) | Other income, net | 558 |
+| Other | (Loss) earnings before interest and income tax (benefit) provision | 2900 |
+| Non-Operating Income (Expense) | Interest expense, net | 905 |
+| Income Before Tax | (Loss) earnings before income tax (benefit) provision | 1995 |
+| Income Tax Expense | Income tax (benefit) provision | 667 |
+| Other | Post-tax earnings from other equity method investments | 627 |
+| Net Income | Net (loss) earnings from continuing operations | 1955 |
+| Net Income | Net earnings from discontinued operations | 557 |
+| Net Income | Net (loss) earnings | 2512 |
+| Net Income Attributable | Net loss attributable to non-controlling interests - continuing operations | -39 |
+| Net Income Attributable | Net earnings attributable to non-controlling interests - discontinued operations | 9 |
+| Net Income Attributable | Net (loss) earnings attributable to Walgreens Boots Alliance, Inc. | 2542 |
+| Net Income Attributable | Net (loss) earnings attributable to Walgreens Boots Alliance, Inc. — Continuing operations | 1994 |
+| Net Income Attributable | Net (loss) earnings attributable to Walgreens Boots Alliance, Inc. — Discontinued operations | 548 |
+| Net Income Attributable | Net (loss) earnings attributable to Walgreens Boots Alliance, Inc. — Total | 2542 |
+| Earnings Per Share | Basic net (loss) earnings per common share — Continuing operations | 2.31 |
+| Earnings Per Share | Basic net (loss) earnings per common share — Discontinued operations | 0.63 |
+| Earnings Per Share | Basic net (loss) earnings per common share — Total | 2.94 |
+| Earnings Per Share | Weighted average common shares outstanding — Basic | 864.8 |
+
+### NXP Semiconductors — For the year ended December 31, 2021 — H4307552c
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 11063 |
+| Cost of Revenue | Cost of revenue | -4996 |
+| Gross Profit | Gross profit | 6067 |
+| Operating Expenses | Research and development | -1936 |
+| Operating Expenses | Selling, general and administrative | -956 |
+| Operating Expenses | Amortization of acquisition-related intangible assets | -592 |
+| Operating Expenses | Total operating expenses | -3484 |
+| Other | Other income (expense) | — |
+| Operating Income | Operating income (loss) | 2583 |
+| Non-Operating Income (Expense) | Financial income (expense) — Extinguishment of debt | -22 |
+| Non-Operating Income (Expense) | Financial income (expense) — Other financial income (expense) | -381 |
+| Income Before Tax | Income (loss) before income taxes | 2180 |
+| Income Tax Expense | Benefit (provision) for income taxes | -272 |
+| Other | Results relating to equity-accounted investees | -2 |
+| Net Income | Net income (loss) | 1906 |
+| Net Income Attributable | Less: Net income (loss) attributable to non-controlling interests | 35 |
+| Net Income Attributable | Net income (loss) attributable to stockholders | 1871 |
+| Earnings Per Share | Net income (loss) per common share attributable to stockholders in $ — Basic | 6.91 |
+| Earnings Per Share | Net income (loss) per common share attributable to stockholders in $ — Diluted | 6.79 |
+| Earnings Per Share | Weighted average number of shares of common stock outstanding during the year (in thousands) — Basic | 270687 |
+| Earnings Per Share | Weighted average number of shares of common stock outstanding during the year (in thousands) — Diluted | 275646 |
+
+### Roku — 2023 — He41e8aea
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net Revenue — Platform | 2994105 |
+| Revenue | Net Revenue — Devices | 490514 |
+| Revenue | Total net revenue | 3484619 |
+| Cost of Revenue | Cost of Revenue — Platform | 1427546 |
+| Cost of Revenue | Cost of Revenue — Devices | 534458 |
+| Cost of Revenue | Total cost of revenue | 1962004 |
+| Gross Profit | Gross Profit (Loss) — Platform | 1566559 |
+| Gross Profit | Gross Profit (Loss) — Devices | -43944 |
+| Gross Profit | Total gross profit | 1522615 |
+| Operating Expenses | Research and development | 878474 |
+| Operating Expenses | Sales and marketing | 1029321 |
+| Operating Expenses | Amortization of goodwill | 4038 |
+| Operating Expenses | General and administrative | 403159 |
+| Operating Expenses | Total operating expenses | 2314992 |
+| Operating Income | Income (Loss) from Operations | -792377 |
+| Non-Operating Income (Expense) | Interest expense | -730 |
+| Non-Operating Income (Expense) | Other income, net | 93677 |
+| Non-Operating Income (Expense) | Total other income, net | 92947 |
+| Income Before Tax | Income (Loss) Before Income Taxes | -699430 |
+| Income Tax Expense | Income tax expense (benefit) | 10131 |
+| Net Income | Net Income (Loss) | -709561 |
+| Earnings Per Share | Net income (loss) per share — basic | -5.01 |
+| Earnings Per Share | Weighted-average common shares outstanding — basic | 141572 |
+
+### Etsy — Year Ended December 31, 2022 — H5aee13f4
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 2566111 |
+| Cost of Revenue | Cost of revenue | 744592 |
+| Gross Profit | Gross profit | 1821519 |
+| Operating Expenses | Marketing | 710399 |
+| Operating Expenses | Product development | 412398 |
+| Operating Expenses | General and administrative | 312260 |
+| Operating Expenses | Total operating expenses | 1435057 |
+| Operating Income | Income (loss) from operations | 386462 |
+| Non-Operating Income (Expense) | Interest expense | -14168 |
+| Non-Operating Income (Expense) | Miscellaneous income | 10956 |
+| Non-Operating Income (Expense) | Foreign exchange (loss) gain | -206 |
+| Non-Operating Income (Expense) | Total other income (expense) | -3418 |
+| Income Before Tax | Income (loss) before income taxes | 383044 |
+| Income Tax Expense | Benefit (provision) for income taxes | -251765 |
+| Other | Asset impairment charges, net of tax | -825567 |
+| Net Income | Net income (loss) | -694288 |
+| Earnings Per Share | Basic | -5.48 |
+| Earnings Per Share | Basic | 126778626 |
+
+### ExxonMobil — 2023 — H46bff325
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales and other operating revenue | 334697 |
+| Revenue | Income from equity affiliates | 6385 |
+| Revenue | Other income | 3500 |
+| Revenue | Total revenues and other income | 344582 |
+| Operating Expenses | Crude oil and product purchases | 193029 |
+| Operating Expenses | Production and manufacturing expenses | 36885 |
+| Operating Expenses | Selling, general and administrative expenses | 9919 |
+| Operating Expenses | Depreciation and depletion (includes impairments) | 20641 |
+| Operating Expenses | Exploration expenses, including dry holes | 751 |
+| Operating Expenses | Non-service pension and postretirement benefit expense | 714 |
+| Operating Expenses | Interest expense | 849 |
+| Operating Expenses | Other taxes and duties | 29011 |
+| Operating Expenses | Total costs and other deductions | 291799 |
+| Income Before Tax | Income (loss) before income taxes | 52783 |
+| Income Tax Expense | Income tax expense (benefit) | 15429 |
+| Net Income | Net income (loss) including noncontrolling interests | 37354 |
+| Net Income Attributable | Net income (loss) attributable to noncontrolling interests | 1344 |
+| Net Income Attributable | Net income (loss) attributable to ExxonMobil | 36010 |
+| Earnings Per Share | Earnings (loss) per common share (dollars) | 8.89 |
+| Earnings Per Share | Earnings (loss) per common share - assuming dilution (dollars) | 8.89 |
+
+### Apple — Years ended September 25, 2021 — H8aa885e2
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Products | 297392 |
+| Revenue | Services | 68425 |
+| Revenue | Total net sales | 365817 |
+| Cost of Revenue | Cost of sales — Products | 192266 |
+| Cost of Revenue | Cost of sales — Services | 20715 |
+| Cost of Revenue | Total cost of sales | 212981 |
+| Gross Profit | Gross margin | 152836 |
+| Operating Expenses | Research and development | 21914 |
+| Operating Expenses | Selling, general and administrative | 21973 |
+| Operating Expenses | Other income/(expense), net | -258 |
+| Operating Expenses | Total operating expenses | 43629 |
+| Operating Income | Operating income | 109207 |
+| Income Before Tax | Income before provision for income taxes | 109207 |
+| Income Tax Expense | Provision for income taxes | 14527 |
+| Net Income | Net income | 94680 |
+| Earnings Per Share | Earnings per share — Basic | 5.67 |
+| Earnings Per Share | Shares used in computing earnings per share — Basic | 16701272 |
+
+### Etsy — Year Ended December 31, 2023 — Hfe39d51f
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 2748377 |
+| Cost of Revenue | Cost of revenue | 828675 |
+| Gross Profit | Gross profit | 1919702 |
+| Operating Expenses | Marketing | 759196 |
+| Operating Expenses | Product development | 469332 |
+| Operating Expenses | General and administrative | 343242 |
+| Operating Expenses | Foreign exchange (loss) gain | 6348 |
+| Operating Expenses | Total operating expenses | 1578118 |
+| Operating Income | Income (loss) from operations | 341584 |
+| Non-Operating Income (Expense) | Interest expense | -14042 |
+| Non-Operating Income (Expense) | Miscellaneous income | 35999 |
+| Non-Operating Income (Expense) | Loss on sale of business | -2630 |
+| Non-Operating Income (Expense) | Total other income (expense) | 19327 |
+| Income Before Tax | Income (loss) before income taxes | 360911 |
+| Income Tax Expense | Benefit (provision) for income taxes | 449 |
+| Other | Asset impairment charges, net of tax | -53792 |
+| Net Income | Net income (loss) | 307568 |
+| Earnings Per Share | Basic | 2.51 |
+| Earnings Per Share | Diluted | 2.24 |
+| Earnings Per Share | Basic | 122503366 |
+| Earnings Per Share | Diluted | 140145406 |
+
+### Walmart — Fiscal Year Ended January 31, 2021 — Hbe8de56b
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 555233 |
+| Revenue | Membership and other income | 3918 |
+| Revenue | Total revenues | 559151 |
+| Cost of Revenue | Cost of sales | 420315 |
+| Operating Expenses | Operating, selling, general and administrative expenses | 116288 |
+| Operating Income | Operating income | 22548 |
+| Non-Operating Income (Expense) | Debt | 1976 |
+| Non-Operating Income (Expense) | Finance lease | 339 |
+| Non-Operating Income (Expense) | Interest income | -121 |
+| Non-Operating Income (Expense) | Interest, net | 2194 |
+| Non-Operating Income (Expense) | Other (gains) and losses | -210 |
+| Income Before Tax | Income before income taxes | 20564 |
+| Income Tax Expense | Provision for income taxes | 6858 |
+| Net Income | Consolidated net income | 13706 |
+| Net Income Attributable | Consolidated net (income) loss attributable to noncontrolling interest | -196 |
+| Net Income Attributable | Consolidated net income attributable to Walmart | 13510 |
+| Earnings Per Share | Basic net income per common share attributable to Walmart | 4.77 |
+| Earnings Per Share | Diluted net income per common share attributable to Walmart | 4.75 |
+| Earnings Per Share | Basic | 2831 |
+| Earnings Per Share | Diluted | 2847 |
+| Earnings Per Share | Dividends declared per common share | 2.16 |
+
+### Microsoft — Year Ended June 30, 2023 — He1330e7d
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue — Product | 64699 |
+| Revenue | Revenue — Service and other | 147216 |
+| Revenue | Total revenue | 211915 |
+| Cost of Revenue | Cost of revenue — Product | 17804 |
+| Cost of Revenue | Cost of revenue — Service and other | 48059 |
+| Cost of Revenue | Total cost of revenue | 65863 |
+| Gross Profit | Gross margin | 146052 |
+| Operating Expenses | Research and development | 27195 |
+| Operating Expenses | Sales and marketing | 22759 |
+| Operating Expenses | General and administrative | 7575 |
+| Operating Income | Operating income | 88523 |
+| Non-Operating Income (Expense) | Other income, net | 788 |
+| Income Before Tax | Income before income taxes | 89311 |
+| Income Tax Expense | Provision for income taxes | 16950 |
+| Net Income | Net income | 72361 |
+| Earnings Per Share | Earnings per share — Basic | 9.72 |
+| Earnings Per Share | Earnings per share — Diluted | 9.68 |
+| Earnings Per Share | Weighted average shares outstanding — Basic | 7446 |
+| Earnings Per Share | Weighted average shares outstanding — Diluted | 7472 |
+
+### NXP Semiconductors — For the year ended December 31, 2022 — Heab4fd79
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 13205 |
+| Cost of Revenue | Cost of revenue | -5688 |
+| Gross Profit | Gross profit | 7517 |
+| Operating Expenses | Research and development | -2148 |
+| Operating Expenses | Selling, general and administrative | -1066 |
+| Operating Expenses | Amortization of goodwill and acquisition-related intangible assets | -509 |
+| Operating Expenses | Total operating expenses | -3723 |
+| Other | Other income (expense) | 3 |
+| Operating Income | Operating income (loss) | 3797 |
+| Non-Operating Income (Expense) | Financial income (expense) — Extinguishment of debt | -18 |
+| Non-Operating Income (Expense) | Financial income (expense) — Other financial income (expense) | -416 |
+| Income Before Tax | Income (loss) before income taxes | 3363 |
+| Income Tax Expense | Benefit (provision) for income taxes | -529 |
+| Other | Results relating to equity-accounted investees | -1 |
+| Net Income | Net income (loss) | 2833 |
+| Net Income Attributable | Less: Net income (loss) attributable to non-controlling interests | 46 |
+| Net Income Attributable | Net income (loss) attributable to stockholders | 2787 |
+| Earnings Per Share | Net income (loss) per common share attributable to stockholders in $ — Basic | 10.64 |
+| Earnings Per Share | Weighted average number of shares of common stock outstanding during the year (in thousands) — Basic | 261879 |
+
+### Snap — 2021 — H586b608e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 4117048 |
+| Operating Expenses | Cost of revenue | 1709093 |
+| Operating Expenses | Amortization of goodwill | 41153 |
+| Operating Expenses | Research and development | 1565467 |
+| Operating Expenses | Sales and marketing | 792764 |
+| Operating Expenses | General and administrative | 710640 |
+| Operating Expenses | Other income (expense), net | -240175 |
+| Operating Expenses | Total costs and expenses | 4578942 |
+| Operating Income | Operating loss | -461894 |
+| Non-Operating Income (Expense) | Miscellaneous income | 5199 |
+| Non-Operating Income (Expense) | Interest expense | -17676 |
+| Income Before Tax | Loss before income taxes | -474371 |
+| Income Tax Expense | Income tax benefit (expense) | -13584 |
+| Net Income | Net loss | -487955 |
+| Earnings Per Share | Net loss per share attributable to Class A, Class B, and Class C common stockholders — Basic | -0.31 |
+| Earnings Per Share | Net loss per share attributable to Class A, Class B, and Class C common stockholders — Diluted | -0.31 |
+| Earnings Per Share | Weighted average shares used in computation of net loss per share — Basic | 1558997 |
+| Earnings Per Share | Weighted average shares used in computation of net loss per share — Diluted | 1558997 |
+
+### Peloton — Fiscal Year Ended June 30, 2024 — H94762fc2
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue — Connected Fitness Products | 991.7 |
+| Revenue | Revenue — Subscription | 1708.7 |
+| Revenue | Total revenue | 2700.5 |
+| Cost of Revenue | Cost of revenue — Connected Fitness Products | 943.0 |
+| Cost of Revenue | Cost of revenue — Subscription | 551.0 |
+| Cost of Revenue | Total cost of revenue | 1494.0 |
+| Gross Profit | Gross profit | 1206.5 |
+| Operating Expenses | Sales and marketing | 657.9 |
+| Operating Expenses | Amortization of goodwill | 1.0 |
+| Operating Expenses | General and administrative | 651.0 |
+| Operating Expenses | Research and development | 304.8 |
+| Operating Expenses | Goodwill impairment | — |
+| Operating Expenses | Impairment expense | 57.3 |
+| Operating Expenses | Restructuring expense | 66.1 |
+| Operating Expenses | Supplier settlements | -2.6 |
+| Operating Expenses | Total operating expenses | 1735.5 |
+| Operating Income | Loss from operations | -529.0 |
+| Non-Operating Income (Expense) | Interest expense | -112.5 |
+| Non-Operating Income (Expense) | Interest income | 35.1 |
+| Non-Operating Income (Expense) | Foreign exchange (loss) gain | — |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 54.3 |
+| Non-Operating Income (Expense) | Total other expense, net | -23.2 |
+| Income Before Tax | Loss before income taxes | -552.1 |
+| Income Tax Expense | Income tax (benefit) expense | -0.2 |
+| Net Income | Net loss | -551.9 |
+| Net Income Attributable | Net loss attributable to Class A and Class B common stockholders | -551.9 |
+| Earnings Per Share | Net loss per share attributable to common stockholders, basic and diluted | -1.51 |
+| Earnings Per Share | Weighted-average Class A and Class B common shares outstanding, basic and diluted | 365546334 |
+
+### DraftKings — 2022 — H93c69197
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 2240461 |
+| Cost of Revenue | Cost of revenue | 1484273 |
+| Operating Expenses | Sales and marketing | 1185977 |
+| Operating Expenses | Product and technology | 318247 |
+| Operating Expenses | General and administrative | 763720 |
+| Operating Income | Loss from operations | -1511756 |
+| Non-Operating Income (Expense) | Miscellaneous income | 21353 |
+| Non-Operating Income (Expense) | Interest expense | -2651 |
+| Non-Operating Income (Expense) | (Loss) gain on remeasurement of warrant liabilities | 29396 |
+| Non-Operating Income (Expense) | Other (loss) gain, net | 20700 |
+| Income Before Tax | Loss before income tax provision (benefit) and loss (income) from equity method investment | -1442958 |
+| Income Tax Expense | Income tax (benefit) provision | -67866 |
+| Other | Loss (income) from equity method investment | 2895 |
+| Net Income | Net loss attributable to common stockholders | -1377987 |
+| Earnings Per Share | Loss per share attributable to common stockholders — Basic and diluted | -3.16 |
+
+### Amazon — 2023 — H018ca48d
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net product sales | 255887 |
+| Revenue | Net service sales | 318898 |
+| Revenue | Total net sales | 574785 |
+| Operating Expenses | Cost of sales | 304739 |
+| Operating Expenses | Fulfillment | 90619 |
+| Operating Expenses | Technology and infrastructure | 85622 |
+| Operating Expenses | Sales and marketing | 44370 |
+| Operating Expenses | General and administrative | 11816 |
+| Operating Expenses | Other operating expense (income), net | 767 |
+| Operating Expenses | Total operating expenses | 537933 |
+| Operating Income | Operating income | 36852 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 3887 |
+| Non-Operating Income (Expense) | Interest expense | -3182 |
+| Non-Operating Income (Expense) | Total non-operating income (expense) | 705 |
+| Income Before Tax | Income (loss) before income taxes | 37557 |
+| Income Tax Expense | Benefit (provision) for income taxes | -7120 |
+| Other | Equity-method investment activity, net of tax | -12 |
+| Net Income | Net income (loss) | 30425 |
+| Earnings Per Share | Basic earnings per share | 2.95 |
+| Earnings Per Share | Diluted earnings per share | 2.90 |
+| Earnings Per Share | Weighted-average shares used in computation of earnings per share — Basic | 10304 |
+| Earnings Per Share | Weighted-average shares used in computation of earnings per share — Diluted | 10492 |
+
+### NXP Semiconductors — For the year ended December 31, 2023 — Hb26ff988
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 13276 |
+| Cost of Revenue | Cost of revenue | -5723 |
+| Gross Profit | Gross profit | 7553 |
+| Operating Expenses | Research and development | -2418 |
+| Operating Expenses | Selling, general and administrative | -1159 |
+| Operating Expenses | Amortization of acquisition-related intangible assets | -300 |
+| Operating Expenses | Total operating expenses | -3877 |
+| Other | Other income (expense) | -15 |
+| Operating Income | Operating income (loss) | 3661 |
+| Non-Operating Income (Expense) | Financial income (expense) — Extinguishment of debt | — |
+| Non-Operating Income (Expense) | Financial income (expense) — Other financial income (expense) | -309 |
+| Income Before Tax | Income (loss) before income taxes | 3352 |
+| Income Tax Expense | Benefit (provision) for income taxes | -523 |
+| Other | Results relating to equity-accounted investees | -7 |
+| Net Income | Net income (loss) | 2822 |
+| Net Income Attributable | Less: Net income (loss) attributable to non-controlling interests | 25 |
+| Net Income Attributable | Net income (loss) attributable to stockholders | 2797 |
+| Earnings Per Share | Net income (loss) per common share attributable to stockholders in $ — Basic | 10.83 |
+| Earnings Per Share | Net income (loss) per common share attributable to stockholders in $ — Diluted | 10.70 |
+| Earnings Per Share | Weighted average number of shares of common stock outstanding during the year (in thousands) — Basic | 258381 |
+| Earnings Per Share | Weighted average number of shares of common stock outstanding during the year (in thousands) — Diluted | 261370 |
+
+### Meta Platforms — 2022 — H13152c85
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 116609 |
+| Operating Expenses | Cost of revenue | 25249 |
+| Operating Expenses | Research and development | 35338 |
+| Operating Expenses | Marketing and sales | 15262 |
+| Operating Expenses | General and administrative | 11816 |
+| Operating Expenses | Interest and other income (expense), net | 125 |
+| Operating Expenses | Total costs and expenses | 87790 |
+| Operating Income | Income from operations | 28819 |
+| Income Before Tax | Income before provision for income taxes | 28819 |
+| Income Tax Expense | Provision for income taxes | 5619 |
+| Net Income | Net income | 23200 |
+| Earnings Per Share | Earnings per share attributable to Class A and Class B common stockholders — Basic | 8.63 |
+| Earnings Per Share | Weighted-average shares used to compute earnings per share — Basic | 2687 |
+
+### Block — 2021 — Heb13d55f
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Transaction-based revenue | 4793146 |
+| Revenue | Subscription and services-based revenue | 2709731 |
+| Revenue | Hardware revenue | 145679 |
+| Revenue | Bitcoin revenue | 10012647 |
+| Revenue | Total net revenue | 17661203 |
+| Cost of Revenue | Transaction-based costs | 2719502 |
+| Cost of Revenue | Subscription and services-based costs | 483056 |
+| Cost of Revenue | Hardware costs | 221185 |
+| Cost of Revenue | Bitcoin costs | 9794992 |
+| Cost of Revenue | Amortization of acquired technology assets | 22645 |
+| Cost of Revenue | Total cost of revenue | 13241380 |
+| Gross Profit | Gross profit | 4419823 |
+| Operating Expenses | Product development | 1383841 |
+| Operating Expenses | Sales and marketing | 1318020 |
+| Operating Expenses | Amortization of goodwill | 299169 |
+| Operating Expenses | General and administrative | 982817 |
+| Operating Expenses | Transaction, loan, and consumer receivable losses | 187991 |
+| Operating Expenses | Amortization of customer and other acquired intangible assets | 15747 |
+| Operating Expenses | Other income, net | -29474 |
+| Operating Expenses | Total operating expenses | 4158111 |
+| Operating Income | Operating income (loss) | 261712 |
+| Non-Operating Income (Expense) | Interest expense (income), net | 33124 |
+| Income Before Tax | Income (loss) before income tax | 228588 |
+| Income Tax Expense | Benefit for income taxes | 13572 |
+| Other | Bitcoin impairment losses, net of tax | -56190 |
+| Net Income | Net income (loss) | 158826 |
+| Net Income Attributable | Less: Net loss attributable to noncontrolling interests | -7458 |
+| Net Income Attributable | Net income (loss) attributable to common stockholders | 166284 |
+| Earnings Per Share | Net income (loss) per share attributable to common stockholders — Basic | 0.36 |
+| Earnings Per Share | Net income (loss) per share attributable to common stockholders — Diluted | 0.33 |
+| Earnings Per Share | Weighted-average shares used to compute net income (loss) per share — Basic | 458432 |
+| Earnings Per Share | Weighted-average shares used to compute net income (loss) per share — Diluted | 501779 |
+
+### Kellogg_s — 2023 — H52acd4b3
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 2763 |
+| Cost of Revenue | Cost of goods sold | 2009 |
+| Operating Expenses | Selling, general and administrative expense | 661 |
+| Operating Expenses | Amortization of goodwill | 1 |
+| Operating Expenses | Other income (expense), net | -63 |
+| Operating Income | Operating profit | 155 |
+| Non-Operating Income (Expense) | Interest expense | 10 |
+| Income Before Tax | Income (loss) before income taxes | 145 |
+| Income Tax Expense | Income taxes | 35 |
+| Net Income | Net income (loss) | 110 |
+| Earnings Per Share | Per share amounts — Basic and diluted earnings | 1.28 |
+
+### JPMorgan Chase — 2022 — He9102c84
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Investment banking fees | 6686 |
+| Revenue | Principal transactions | 19912 |
+| Revenue | Lending- and deposit-related fees | 7098 |
+| Revenue | Asset management fees | 14096 |
+| Revenue | Commissions and other fees | 6581 |
+| Revenue | Investment securities losses | -2380 |
+| Revenue | Mortgage fees and related income | 1250 |
+| Revenue | Card income | 4420 |
+| Revenue | Other income | 4322 |
+| Revenue | Noninterest revenue | 61985 |
+| Other | Interest income | 92807 |
+| Other | Interest expense | 26097 |
+| Revenue | Net interest income | 66710 |
+| Revenue | Total net revenue | 128695 |
+| Other | Provision for credit losses | 6389 |
+| Operating Expenses | Compensation expense | 40115 |
+| Operating Expenses | Amortization of goodwill | 1521 |
+| Operating Expenses | Occupancy expense | 4696 |
+| Operating Expenses | Technology, communications and equipment expense | 9358 |
+| Operating Expenses | Professional and outside services | 10174 |
+| Operating Expenses | Marketing | 3911 |
+| Operating Expenses | Other expense | 6365 |
+| Operating Expenses | Total noninterest expense | 76140 |
+| Income Before Tax | Income before income tax expense | 46166 |
+| Income Tax Expense | Income tax expense | 8490 |
+| Net Income | Net income | 37676 |
+| Net Income Attributable | Net income applicable to common stockholders | 35892 |
+| Earnings Per Share | Basic earnings per share | 12.10 |
+| Earnings Per Share | Weighted-average basic shares | 2965.8 |
+
+### Zoom Video Communications — Year Ended January 31, 2021 — Hbad9b702
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 2651368 |
+| Cost of Revenue | Cost of revenue | 821989 |
+| Gross Profit | Gross profit | 1829379 |
+| Operating Expenses | Research and development | 164080 |
+| Operating Expenses | Sales and marketing | 684214 |
+| Operating Expenses | Amortization of goodwill | 690 |
+| Operating Expenses | General and administrative | 320547 |
+| Operating Expenses | Other income (expense), net | -15648 |
+| Operating Expenses | Total operating expenses | 1153883 |
+| Operating Income | Income from operations | 675496 |
+| Non-Operating Income (Expense) | (Losses) gains on strategic investments, net | 2538 |
+| Income Before Tax | Income before provision for (benefit from) income taxes | 678034 |
+| Income Tax Expense | Provision for (benefit from) income taxes | 5718 |
+| Net Income | Net income | 672316 |
+| Net Income Attributable | Undistributed earnings attributable to participating securities | -789 |
+| Net Income Attributable | Net income attributable to common stockholders | 671527 |
+| Earnings Per Share | Net income per share attributable to common stockholders — Basic | 2.37 |
+| Earnings Per Share | Net income per share attributable to common stockholders — Diluted | 2.25 |
+| Earnings Per Share | Weighted-average shares used in computing net income per share attributable to common stockholders — Basic | 283853654 |
+| Earnings Per Share | Weighted-average shares used in computing net income per share attributable to common stockholders — Diluted | 298127669 |
+
+### Eli Lilly — 2022 — H8d9cc2f0
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue (Note 2) | 28541.4 |
+| Operating Expenses | Cost of sales | 6629.8 |
+| Operating Expenses | Research and development | 7089.0 |
+| Operating Expenses | Amortization of goodwill | 101.8 |
+| Operating Expenses | Marketing, selling, and administrative | 6440.4 |
+| Operating Expenses | Acquired in-process research and development (Note 3) | 908.5 |
+| Operating Expenses | Other—net, (income) expense (Note 18) | 320.9 |
+| Operating Expenses | Total costs, expenses, and other | 21490.4 |
+| Income Before Tax | Income before income taxes | 7051.0 |
+| Income Tax Expense | Income taxes (Note 14) | 581.8 |
+| Other | Asset impairment, restructuring, and other special charges (Note 5), net of tax | -224.4 |
+| Net Income | Net income | 6244.8 |
+| Earnings Per Share | Earnings per share — Basic | 6.93 |
+| Earnings Per Share | Earnings per share — Diluted | 6.90 |
+| Earnings Per Share | Shares used in calculation of earnings per share — Basic | 901736 |
+| Earnings Per Share | Shares used in calculation of earnings per share — Diluted | 904619 |
+
+### Walgreens Boots Alliance — 2022 — H21eab77b
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales | 132703 |
+| Cost of Revenue | Cost of sales | 104437 |
+| Gross Profit | Gross profit | 28265 |
+| Operating Expenses | Selling, general and administrative expenses | 26738 |
+| Operating Expenses | Amortization of goodwill | 557 |
+| Other | Equity earnings (loss) in Cencora | 418 |
+| Operating Income | Operating (loss) income | 1387 |
+| Non-Operating Income (Expense) | Other income, net | 2998 |
+| Other | (Loss) earnings before interest and income tax (benefit) provision | 4385 |
+| Non-Operating Income (Expense) | Interest expense, net | 400 |
+| Income Before Tax | (Loss) earnings before income tax (benefit) provision | 3985 |
+| Income Tax Expense | Income tax (benefit) provision | -30 |
+| Other | Post-tax earnings from other equity method investments | 50 |
+| Net Income | Net (loss) earnings from continuing operations | 4065 |
+| Net Income | Net earnings from discontinued operations | — |
+| Net Income | Net (loss) earnings | 4065 |
+| Net Income Attributable | Net loss attributable to non-controlling interests - continuing operations | -271 |
+| Net Income Attributable | Net earnings attributable to non-controlling interests - discontinued operations | — |
+| Net Income Attributable | Net (loss) earnings attributable to Walgreens Boots Alliance, Inc. | 4337 |
+| Net Income Attributable | Net (loss) earnings attributable to Walgreens Boots Alliance, Inc. — Continuing operations | 4337 |
+| Net Income Attributable | Net (loss) earnings attributable to Walgreens Boots Alliance, Inc. — Discontinued operations | — |
+| Net Income Attributable | Net (loss) earnings attributable to Walgreens Boots Alliance, Inc. — Total | 4337 |
+| Earnings Per Share | Basic net (loss) earnings per common share — Continuing operations | 5.02 |
+| Earnings Per Share | Basic net (loss) earnings per common share — Discontinued operations | — |
+| Earnings Per Share | Basic net (loss) earnings per common share — Total | 5.02 |
+| Earnings Per Share | Diluted net (loss) earnings per common share — Continuing operations | 5.01 |
+| Earnings Per Share | Diluted net (loss) earnings per common share — Discontinued operations | — |
+| Earnings Per Share | Diluted net (loss) earnings per common share — Total | 5.01 |
+| Earnings Per Share | Weighted average common shares outstanding — Basic | 864.4 |
+| Earnings Per Share | Weighted average common shares outstanding — Diluted | 865.9 |
+
+### UnitedHealth Group — 2022 — Hbfdcf63d
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Premiums | 257157 |
+| Revenue | Products | 37424 |
+| Revenue | Services | 27551 |
+| Revenue | Investment and other income | 2030 |
+| Revenue | Total revenues | 324162 |
+| Operating Expenses | Medical costs | 210842 |
+| Operating Expenses | Operating costs | 47782 |
+| Operating Expenses | Cost of products sold | 33703 |
+| Operating Expenses | Total operating costs | 292327 |
+| Operating Income | Earnings from operations | 31835 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -3400 |
+| Non-Operating Income (Expense) | Interest expense | -2092 |
+| Income Before Tax | Earnings before income taxes | 26343 |
+| Income Tax Expense | Provision for income taxes | -5704 |
+| Net Income | Net earnings | 20639 |
+| Net Income Attributable | Earnings attributable to noncontrolling interests | -519 |
+| Net Income Attributable | Net earnings attributable to UnitedHealth Group common shareholders | 20120 |
+| Earnings Per Share | Earnings per share attributable to UnitedHealth Group common shareholders — Basic | 21.47 |
+| Earnings Per Share | Earnings per share attributable to UnitedHealth Group common shareholders — Diluted | 21.18 |
+| Earnings Per Share | Basic weighted-average number of common shares outstanding | 937 |
+| Earnings Per Share | Dilutive effect of common share equivalents | 13 |
+| Earnings Per Share | Diluted weighted-average number of common shares outstanding | 950 |
+| Earnings Per Share | Anti-dilutive shares excluded from the calculation of dilutive effect of common share equivalents | 3 |
+
+### Tesla — 2023 — H2106da78
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues — Automotive sales | 78509 |
+| Revenue | Revenues — Automotive regulatory credits | 1790 |
+| Revenue | Revenues — Automotive leasing | 2120 |
+| Revenue | Total automotive revenues | 82419 |
+| Revenue | Revenues — Energy generation and storage | 6035 |
+| Revenue | Revenues — Services and other | 8319 |
+| Revenue | Total revenues | 96773 |
+| Cost of Revenue | Cost of revenues — Automotive sales | 65121 |
+| Cost of Revenue | Cost of revenues — Automotive leasing | 1268 |
+| Cost of Revenue | Total automotive cost of revenues | 66389 |
+| Cost of Revenue | Cost of revenues — Energy generation and storage | 4894 |
+| Cost of Revenue | Cost of revenues — Services and other | 7830 |
+| Cost of Revenue | Total cost of revenues | 79113 |
+| Gross Profit | Gross profit | 17660 |
+| Operating Expenses | Research and development | 3969 |
+| Operating Expenses | Selling, general and administrative | 4800 |
+| Operating Expenses | Restructuring and other | — |
+| Operating Expenses | Total operating expenses | 8769 |
+| Operating Income | Income from operations | 8891 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 1238 |
+| Non-Operating Income (Expense) | Interest expense | -156 |
+| Income Before Tax | Income before income taxes | 9973 |
+| Income Tax Expense | (Benefit from) provision for income taxes | -5001 |
+| Net Income | Net income | 14974 |
+| Net Income Attributable | Net (loss) income attributable to noncontrolling interests and redeemable noncontrolling interests in subsidiaries | -23 |
+| Net Income Attributable | Net income attributable to common stockholders | 14997 |
+| Earnings Per Share | Net income per share of common stock attributable to common stockholders — Basic | 4.73 |
+| Earnings Per Share | Weighted average shares used in computing net income per share of common stock — Basic | 3174 |
+
+### Kellogg_s — 2022 — He9da97c6
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 2695 |
+| Cost of Revenue | Cost of goods sold | 2064 |
+| Operating Expenses | Selling, general and administrative expense | 556 |
+| Operating Expenses | Other income (expense), net | 101 |
+| Operating Income | Operating profit | -26 |
+| Non-Operating Income (Expense) | Interest expense | — |
+| Income Before Tax | Income (loss) before income taxes | -26 |
+| Income Tax Expense | Income taxes | -1 |
+| Net Income | Net income (loss) | -25 |
+| Earnings Per Share | Per share amounts — Basic earnings | -0.29 |
+
+### Coca-Cola — Year Ended December 31, 2020 — Hb9d3bf90
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net Operating Revenues | 33014 |
+| Cost of Revenue | Cost of goods sold | 13433 |
+| Gross Profit | Gross Profit | 19581 |
+| Operating Expenses | Selling, general and administrative expenses | 9247 |
+| Operating Expenses | Amortization of goodwill | 484 |
+| Operating Expenses | Other operating charges | 853 |
+| Operating Income | Operating Income | 8997 |
+| Non-Operating Income (Expense) | Interest income | 370 |
+| Non-Operating Income (Expense) | Interest expense | 1437 |
+| Non-Operating Income (Expense) | Equity income (loss) — net | 978 |
+| Non-Operating Income (Expense) | Other income (loss) — net | 841 |
+| Income Before Tax | Income Before Income Taxes | 9749 |
+| Income Tax Expense | Income taxes | 1981 |
+| Net Income | Consolidated Net Income | 7768 |
+| Net Income Attributable | Less: Net income (loss) attributable to noncontrolling interests | -21 |
+| Net Income Attributable | Net Income Attributable to Shareowners of The Coca-Cola Company | 7747 |
+| Earnings Per Share | Basic Net Income Per Share | 1.80 |
+| Earnings Per Share | Diluted Net Income Per Share | 1.79 |
+| Earnings Per Share | Average Shares Outstanding — Basic | 4295 |
+| Earnings Per Share | Effect of dilutive securities | 28 |
+| Earnings Per Share | Average Shares Outstanding — Diluted | 4323 |
+
+### Apple — Years ended September 24, 2022 — Hc4beb06e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Products | 316199 |
+| Revenue | Services | 78129 |
+| Revenue | Total net sales | 394328 |
+| Cost of Revenue | Cost of sales — Products | 201471 |
+| Cost of Revenue | Cost of sales — Services | 22075 |
+| Cost of Revenue | Total cost of sales | 223546 |
+| Gross Profit | Gross margin | 170782 |
+| Operating Expenses | Research and development | 26251 |
+| Operating Expenses | Selling, general and administrative | 25094 |
+| Operating Expenses | Other income/(expense), net | 334 |
+| Operating Expenses | Total operating expenses | 51679 |
+| Operating Income | Operating income | 119103 |
+| Income Before Tax | Income before provision for income taxes | 119103 |
+| Income Tax Expense | Provision for income taxes | 19300 |
+| Net Income | Net income | 99803 |
+| Earnings Per Share | Earnings per share — Basic | 6.15 |
+| Earnings Per Share | Earnings per share — Diluted | 6.11 |
+| Earnings Per Share | Shares used in computing earnings per share — Basic | 16215963 |
+| Earnings Per Share | Shares used in computing earnings per share — Diluted | 16325819 |
+
+### HP — 2021 — H036c2307
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue | 63460 |
+| Operating Expenses | Cost of revenue | 50053 |
+| Operating Expenses | Research and development | 1848 |
+| Operating Expenses | Selling, general and administrative | 5727 |
+| Operating Expenses | Acquisition and divestiture charges | 68 |
+| Operating Expenses | Amortization of goodwill and intangible assets | 154 |
+| Operating Expenses | Russia exit charges | — |
+| Operating Expenses | Total costs and expenses | 57850 |
+| Operating Income | Earnings from operations | 5610 |
+| Non-Operating Income (Expense) | Miscellaneous income | 2209 |
+| Income Before Tax | Earnings before taxes | 7819 |
+| Income Tax Expense | Benefit from (provision for) taxes | -1061 |
+| Other | Restructuring and other charges, net of tax | -217 |
+| Net Income | Net earnings | 6541 |
+| Earnings Per Share | Net earnings per share — Basic | 5.41 |
+| Earnings Per Share | Net earnings per share — Diluted | 5.36 |
+| Earnings Per Share | Weighted-average shares used to compute net earnings per share — Basic | 1208 |
+| Earnings Per Share | Weighted-average shares used to compute net earnings per share — Diluted | 1220 |
+
+### Intel — Dec 25, 2021 — H083e4e5e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue | 79024 |
+| Cost of Revenue | Cost of sales | 35209 |
+| Gross Profit | Gross margin | 43815 |
+| Operating Expenses | Research and development | 15190 |
+| Operating Expenses | Marketing, general and administrative | 6543 |
+| Operating Expenses | Operating expenses | 21733 |
+| Operating Expenses | Interest and other, net | 482 |
+| Operating Income | Operating income | 21600 |
+| Non-Operating Income (Expense) | Gains (losses) on equity investments, net | 2729 |
+| Income Before Tax | Income before taxes | 24329 |
+| Income Tax Expense | Provision for (benefit from) taxes | 2057 |
+| Other | Restructuring and other charges, net of tax | -2404 |
+| Net Income | Net income | 19868 |
+| Net Income Attributable | Less: Net income attributable to non-controlling interests | — |
+| Net Income Attributable | Net income attributable to Intel | 19868 |
+| Earnings Per Share | Earnings per share attributable to Intel—basic | 4.89 |
+| Earnings Per Share | Weighted average shares of common stock outstanding — Basic | 4059 |
+
+### DuPont — 2022 — H9240bb51
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 13017 |
+| Cost of Revenue | Cost of sales | 8402 |
+| Operating Expenses | Research and development expenses | 536 |
+| Operating Expenses | Selling, general and administrative expenses | 1467 |
+| Operating Expenses | Amortization of goodwill and intangibles | 590 |
+| Operating Expenses | Goodwill impairment charge | — |
+| Other | Acquisition, integration and separation costs | 193 |
+| Other | Equity in earnings of nonconsolidated affiliates | 75 |
+| Other | Sundry income (expense) - net | 191 |
+| Non-Operating Income (Expense) | Interest expense | 492 |
+| Income Before Tax | Income from continuing operations before income taxes | 1603 |
+| Income Tax Expense | (Benefit from) provision for income taxes on continuing operations | 428 |
+| Other | Restructuring and asset related charges - net, net of tax | -114 |
+| Net Income | Income from continuing operations, net of tax | 1061 |
+| Net Income | (Loss) income from discontinued operations, net of tax | 4856 |
+| Net Income | Net income | 5917 |
+| Net Income Attributable | Net income attributable to noncontrolling interests | 49 |
+| Net Income Attributable | Net income available for DuPont common stockholders | 5868 |
+| Earnings Per Share | Earnings per common share from continuing operations - basic | 2.02 |
+| Earnings Per Share | (Loss) earnings per common share from discontinued operations - basic | 9.75 |
+| Earnings Per Share | Earnings per common share - basic | 11.77 |
+| Earnings Per Share | Earnings per common share from continuing operations - diluted | 2.02 |
+| Earnings Per Share | (Loss) earnings per common share from discontinued operations - diluted | 9.73 |
+| Earnings Per Share | Earnings per common share - diluted | 11.75 |
+| Earnings Per Share | Weighted-average common shares outstanding - basic | 498.5 |
+| Earnings Per Share | Weighted-average common shares outstanding - diluted | 499.4 |
+
+### Lucid Motors — 2021 — Hb36df81e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 27111 |
+| Operating Expenses | Cost of revenue | 154897 |
+| Operating Expenses | Research and development | 750185 |
+| Operating Expenses | Selling, general and administrative | 652475 |
+| Operating Expenses | Restructuring charges | — |
+| Operating Expenses | Total cost and expenses | 1557557 |
+| Operating Income | Loss from operations | -1530446 |
+| Non-Operating Income (Expense) | Change in fair value of forward contracts | -454546 |
+| Non-Operating Income (Expense) | Change in fair value of convertible preferred stock warrant liability | -6976 |
+| Non-Operating Income (Expense) | Change in fair value of common stock warrant liability | -582760 |
+| Non-Operating Income (Expense) | Change in fair value of equity securities | — |
+| Non-Operating Income (Expense) | Transaction costs expensed | -2717 |
+| Non-Operating Income (Expense) | Interest income | — |
+| Non-Operating Income (Expense) | Interest expense | -1374 |
+| Non-Operating Income (Expense) | Other income (expense), net | -893 |
+| Non-Operating Income (Expense) | Total other income (expense), net | -1049266 |
+| Income Before Tax | Loss before provision for income taxes | -2579712 |
+| Income Tax Expense | Provision for income taxes | 49 |
+| Net Income | Net loss | -2579761 |
+| Net Income Attributable | Deemed dividend related to the issuance of Series E convertible preferred stock | -2167332 |
+| Net Income Attributable | Net loss attributable to common stockholders, basic | -4747093 |
+| Earnings Per Share | Weighted average shares outstanding attributable to common stockholders — Basic | 740393759 |
+| Earnings Per Share | Net loss per share attributable to common stockholders — Basic | -6.41 |
+
+### Best Buy — January 29, 2022 — Hee938393
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 51761 |
+| Cost of Revenue | Cost of sales | 40121 |
+| Gross Profit | Gross profit | 11640 |
+| Operating Expenses | Selling, general and administrative expenses | 8635 |
+| Operating Income | Operating income | 3005 |
+| Non-Operating Income (Expense) | Gain on sale of subsidiary, net | — |
+| Non-Operating Income (Expense) | Miscellaneous income | 10 |
+| Non-Operating Income (Expense) | Interest expense | -25 |
+| Income Before Tax | Earnings before income tax expense and equity in income of affiliates | 2990 |
+| Income Tax Expense | Income tax expense | 568 |
+| Other | Restructuring charges, net of tax | 28 |
+| Other | Equity in income of affiliates | 4 |
+| Net Income | Net earnings | 2454 |
+| Earnings Per Share | Basic earnings per share | 9.94 |
+| Earnings Per Share | Diluted earnings per share | 9.84 |
+| Earnings Per Share | Weighted-average common shares outstanding — Basic | 246.8 |
+| Earnings Per Share | Weighted-average common shares outstanding — Diluted | 249.3 |
+
+### Meta Platforms — 2023 — H2399c599
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 134902 |
+| Operating Expenses | Cost of revenue | 25959 |
+| Operating Expenses | Research and development | 38483 |
+| Operating Expenses | Marketing and sales | 12301 |
+| Operating Expenses | General and administrative | 11408 |
+| Operating Expenses | Interest and other income (expense), net | -677 |
+| Operating Expenses | Total costs and expenses | 87474 |
+| Operating Income | Income from operations | 47428 |
+| Income Before Tax | Income before provision for income taxes | 47428 |
+| Income Tax Expense | Provision for income taxes | 8330 |
+| Net Income | Net income | 39098 |
+| Earnings Per Share | Earnings per share attributable to Class A and Class B common stockholders — Basic | 15.19 |
+| Earnings Per Share | Earnings per share attributable to Class A and Class B common stockholders — Diluted | 14.87 |
+| Earnings Per Share | Weighted-average shares used to compute earnings per share — Basic | 2574 |
+| Earnings Per Share | Weighted-average shares used to compute earnings per share — Diluted | 2629 |
+
+### Robinhood — Year Ended December 31, 2021 — H7d9a603e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Transaction-based revenues | 1402 |
+| Revenue | Net interest revenues | 256 |
+| Revenue | Other revenues | 157 |
+| Revenue | Total net revenues | 1815 |
+| Operating Expenses | Brokerage and transaction | 158 |
+| Operating Expenses | Technology and development | 1234 |
+| Operating Expenses | Operations | 368 |
+| Operating Expenses | Marketing | 325 |
+| Operating Expenses | General and administrative | 1371 |
+| Operating Expenses | Total operating expenses | 3456 |
+| Non-Operating Income (Expense) | Change in fair value of convertible notes and warrant liability | 2045 |
+| Non-Operating Income (Expense) | Other (income) expense, net | -1 |
+| Income Before Tax | Loss before income taxes | -3685 |
+| Income Tax Expense | Provision for income taxes | 2 |
+| Net Income | Net loss | -3687 |
+| Net Income Attributable | Net loss attributable to common stockholders — Basic | -3687 |
+| Net Income Attributable | Net loss attributable to common stockholders — Diluted | -3687 |
+| Earnings Per Share | Net loss per share attributable to common stockholders — Basic | -7.49 |
+| Earnings Per Share | Net loss per share attributable to common stockholders — Diluted | -7.49 |
+| Earnings Per Share | Weighted-average shares used to compute net loss per share attributable to common stockholders — Basic | 492381190 |
+| Earnings Per Share | Weighted-average shares used to compute net loss per share attributable to common stockholders — Diluted | 492381190 |
+
+### Virgin Galactic — Year Ended December 31, 2021 — H5838045a
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 3292 |
+| Operating Expenses | Spaceline operations | 272 |
+| Operating Expenses | Research and development | 144223 |
+| Operating Expenses | Selling, general and administrative | 166814 |
+| Operating Expenses | Depreciation and amortization | 11518 |
+| Operating Expenses | Special charges | — |
+| Operating Expenses | Total operating expenses | 322827 |
+| Operating Income | Operating loss | -319535 |
+| Non-Operating Income (Expense) | Interest income | 1208 |
+| Non-Operating Income (Expense) | Interest expense | -25 |
+| Non-Operating Income (Expense) | Change in fair value of warrants | -34650 |
+| Non-Operating Income (Expense) | Other income, net | 182 |
+| Income Before Tax | Loss before income taxes | -352820 |
+| Income Tax Expense | Income tax expense | 79 |
+| Net Income | Net loss | -352899 |
+| Earnings Per Share | Net loss per share — Basic and diluted | -1.43 |
+| Earnings Per Share | Weighted-average shares outstanding — Basic and diluted | 247619 |
+
+### Tesla — 2022 — H6fbd167d
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues — Automotive sales | 67210 |
+| Revenue | Revenues — Automotive regulatory credits | 1776 |
+| Revenue | Revenues — Automotive leasing | 2476 |
+| Revenue | Total automotive revenues | 71462 |
+| Revenue | Revenues — Energy generation and storage | 3909 |
+| Revenue | Revenues — Services and other | 6091 |
+| Revenue | Total revenues | 81462 |
+| Cost of Revenue | Cost of revenues — Automotive sales | 49599 |
+| Cost of Revenue | Cost of revenues — Automotive leasing | 1509 |
+| Cost of Revenue | Total automotive cost of revenues | 51108 |
+| Cost of Revenue | Cost of revenues — Energy generation and storage | 3621 |
+| Cost of Revenue | Cost of revenues — Services and other | 5880 |
+| Cost of Revenue | Total cost of revenues | 60609 |
+| Gross Profit | Gross profit | 20853 |
+| Operating Expenses | Research and development | 3075 |
+| Operating Expenses | Selling, general and administrative | 3946 |
+| Operating Expenses | Other income (expense), net | 43 |
+| Operating Expenses | Total operating expenses | 7064 |
+| Operating Income | Income from operations | 13789 |
+| Non-Operating Income (Expense) | Miscellaneous income | 297 |
+| Non-Operating Income (Expense) | Interest expense | -191 |
+| Income Before Tax | Income before income taxes | 13895 |
+| Income Tax Expense | (Benefit from) provision for income taxes | 1147 |
+| Other | Restructuring and other, net of tax | -161 |
+| Net Income | Net income | 12587 |
+| Net Income Attributable | Net (loss) income attributable to noncontrolling interests and redeemable noncontrolling interests in subsidiaries | 31 |
+| Net Income Attributable | Net income attributable to common stockholders | 12556 |
+| Earnings Per Share | Net income per share of common stock attributable to common stockholders — Basic | 4.02 |
+| Earnings Per Share | Net income per share of common stock attributable to common stockholders — Diluted | 3.62 |
+| Earnings Per Share | Weighted average shares used in computing net income per share of common stock — Basic | 3130 |
+| Earnings Per Share | Weighted average shares used in computing net income per share of common stock — Diluted | 3475 |
+
+### Chevron — Year ended December 31, 2022 — H43767e54
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales and other operating revenues | 235717 |
+| Revenue | Income (loss) from equity affiliates | 8585 |
+| Revenue | Other income (loss) | 1950 |
+| Revenue | Total Revenues and Other Income | 246252 |
+| Operating Expenses | Purchased crude oil and products | 145416 |
+| Operating Expenses | Operating expenses | 24714 |
+| Operating Expenses | Selling, general and administrative expenses | 4312 |
+| Operating Expenses | Exploration expenses | 974 |
+| Operating Expenses | Depreciation, depletion and amortization | 16319 |
+| Operating Expenses | Taxes other than on income | 4032 |
+| Operating Expenses | Interest and debt expense | 516 |
+| Operating Expenses | Other components of net periodic benefit costs | 295 |
+| Operating Expenses | Total Costs and Other Deductions | 196578 |
+| Income Before Tax | Income (Loss) Before Income Tax Expense | 49674 |
+| Income Tax Expense | Income Tax Expense (Benefit) | 14066 |
+| Net Income | Net Income (Loss) | 35608 |
+| Net Income Attributable | Less: Net income (loss) attributable to noncontrolling interests | 143 |
+| Net Income Attributable | Net Income (Loss) Attributable to Chevron Corporation | 35465 |
+| Earnings Per Share | Net Income (Loss) Attributable to Chevron Corporation per share — Basic | 18.36 |
+| Earnings Per Share | Net Income (Loss) Attributable to Chevron Corporation per share — Diluted | 18.28 |
+
+### Nike — 2022 — H89fb0fa5
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues | 46710 |
+| Cost of Revenue | Cost of sales | 25231 |
+| Gross Profit | Gross profit | 21479 |
+| Operating Expenses | Demand creation expense | 3850 |
+| Operating Expenses | Operating overhead expense | 10954 |
+| Operating Expenses | Total selling and administrative expense | 14804 |
+| Non-Operating Income (Expense) | Interest expense (income), net | 205 |
+| Non-Operating Income (Expense) | Other (income) expense, net | -181 |
+| Income Before Tax | Income before income taxes | 6651 |
+| Income Tax Expense | Income tax expense | 605 |
+| Net Income | NET INCOME | 6046 |
+| Earnings Per Share | Earnings per common share — Basic | 3.83 |
+| Earnings Per Share | Weighted average common shares outstanding — Basic | 1578.8 |
+
+### Pfizer — Year Ended December 31, 2023 — H6f3d92aa
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Product revenues(a) | 50914 |
+| Revenue | Alliance revenues(a) | 7582 |
+| Revenue | Total revenues | 58496 |
+| Operating Expenses | Cost of sales(b),(c) | 24954 |
+| Operating Expenses | Selling, informational and administrative expenses(b) | 14771 |
+| Operating Expenses | Research and development expenses(b) | 10679 |
+| Operating Expenses | Acquired in-process research and development expenses | 194 |
+| Operating Expenses | Amortization of goodwill and intangible assets | 4733 |
+| Non-Operating Income (Expense) | Other (income)/deductions—net | -835 |
+| Income Before Tax | Income from continuing operations before provision/(benefit) for taxes on income | 4001 |
+| Income Tax Expense | Provision/(benefit) for taxes on income | -497 |
+| Other | Restructuring charges and certain acquisition-related costs, net of tax | -2325 |
+| Net Income | Income from continuing operations | 2172 |
+| Net Income | Discontinued operations—net of tax | -15 |
+| Net Income | Net income before allocation to noncontrolling interests | 2158 |
+| Net Income Attributable | Less: Net income attributable to noncontrolling interests | 39 |
+| Net Income Attributable | Net income attributable to Pfizer Inc. common shareholders | 2119 |
+| Earnings Per Share | Earnings per common share—basic — Income from continuing operations attributable to Pfizer Inc. common shareholders | 0.38 |
+| Earnings Per Share | Earnings per common share—basic — Discontinued operations—net of tax | — |
+| Earnings Per Share | Earnings per common share—basic — Net income attributable to Pfizer Inc. common shareholders | 0.38 |
+| Earnings Per Share | Weighted-average shares—basic | 5643 |
+
+### Best Buy — January 28, 2023 — Hf2ba90b6
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 46298 |
+| Cost of Revenue | Cost of sales | 36386 |
+| Gross Profit | Gross profit | 9912 |
+| Operating Expenses | Selling, general and administrative expenses | 7970 |
+| Operating Income | Operating income | 1942 |
+| Non-Operating Income (Expense) | Gain on sale of subsidiary, net | — |
+| Non-Operating Income (Expense) | Miscellaneous income | 28 |
+| Non-Operating Income (Expense) | Interest expense | -35 |
+| Income Before Tax | Earnings before income tax expense and equity in income of affiliates | 1935 |
+| Income Tax Expense | Income tax expense | 400 |
+| Other | Restructuring charges, net of tax | -117 |
+| Other | Equity in income of affiliates | 1 |
+| Net Income | Net earnings | 1419 |
+| Earnings Per Share | Basic earnings per share | 6.31 |
+| Earnings Per Share | Weighted-average common shares outstanding — Basic | 224.8 |
+
+### American Express — Year Ended December 31, 2022 — H10fb0df0
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Discount revenue | 30739 |
+| Revenue | Net card fees | 6070 |
+| Revenue | Service fees and other revenue | 4521 |
+| Revenue | Processed revenue | 1637 |
+| Revenue | Total non-interest revenues | 42967 |
+| Other | Interest on loans | 11967 |
+| Other | Interest and dividends on investment securities | 96 |
+| Other | Deposits with banks and other | 595 |
+| Other | Total interest income | 12658 |
+| Non-Operating Income (Expense) | Deposits | 1527 |
+| Non-Operating Income (Expense) | Long-term debt and other | 1236 |
+| Non-Operating Income (Expense) | Total interest expense | 2763 |
+| Revenue | Net interest income | 9895 |
+| Revenue | Total revenues net of interest expense | 52862 |
+| Operating Expenses | Card Member receivables | 627 |
+| Operating Expenses | Card Member loans | 1514 |
+| Operating Expenses | Other | 41 |
+| Operating Expenses | Total provisions for credit losses | 2182 |
+| Operating Income | Total revenues net of interest expense after provisions for credit losses | 50680 |
+| Operating Expenses | Card Member rewards | 14002 |
+| Operating Expenses | Business development | 4943 |
+| Operating Expenses | Card Member services | 2959 |
+| Operating Expenses | Marketing | 5458 |
+| Operating Expenses | Salaries and employee benefits | 7252 |
+| Operating Expenses | Other, net | 6481 |
+| Operating Expenses | Total expenses | 41095 |
+| Income Before Tax | Pretax income | 9585 |
+| Income Tax Expense | Income tax provision | 2071 |
+| Net Income | Net income | 7514 |
+| Earnings Per Share | Net income per common share — Basic | 9.86 |
+| Earnings Per Share | Average common shares outstanding — Basic | 751 |
+
+### PepsiCo — 2021 — Hda3b0dd2
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net Revenue | 79474 |
+| Cost of Revenue | Cost of sales | 37075 |
+| Gross Profit | Gross profit | 42399 |
+| Operating Expenses | Selling, general and administrative expenses | 30782 |
+| Operating Expenses | Amortization of goodwill | 455 |
+| Operating Expenses | Gain associated with the Juice Transaction (see Note 13) | — |
+| Operating Expenses | Impairment of intangible assets (see Notes 1 and 4) | — |
+| Operating Income | Operating Profit | 11162 |
+| Non-Operating Income (Expense) | Miscellaneous income | 522 |
+| Non-Operating Income (Expense) | Net interest expense and other | -1863 |
+| Income Before Tax | Income before income taxes | 9821 |
+| Income Tax Expense | Provision for income taxes | 2142 |
+| Net Income | Net income | 7679 |
+| Net Income Attributable | Less: Net income attributable to noncontrolling interests | 61 |
+| Net Income Attributable | Net Income Attributable to PepsiCo | 7618 |
+| Earnings Per Share | Net Income Attributable to PepsiCo per Common Share — Basic | 5.51 |
+| Earnings Per Share | Weighted-average common shares outstanding — Basic | 1382 |
+
+### Pfizer — Year Ended December 31, 2021 — H31e8017c
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Product revenues(a) | 73636 |
+| Revenue | Alliance revenues(a) | 7652 |
+| Revenue | Total revenues | 81288 |
+| Operating Expenses | Cost of sales(b),(c) | 30821 |
+| Operating Expenses | Selling, informational and administrative expenses(b) | 12703 |
+| Operating Expenses | Research and development expenses(b) | 10360 |
+| Operating Expenses | Acquired in-process research and development expenses | 3469 |
+| Operating Expenses | Amortization of goodwill and intangible assets | 3700 |
+| Non-Operating Income (Expense) | Other (income)/deductions—net | -4878 |
+| Income Before Tax | Income from continuing operations before provision/(benefit) for taxes on income | 25113 |
+| Income Tax Expense | Provision/(benefit) for taxes on income | 1913 |
+| Other | Restructuring charges and certain acquisition-related costs, net of tax | -741 |
+| Net Income | Income from continuing operations | 22459 |
+| Net Income | Discontinued operations—net of tax | -434 |
+| Net Income | Net income before allocation to noncontrolling interests | 22025 |
+| Net Income Attributable | Less: Net income attributable to noncontrolling interests | 45 |
+| Net Income Attributable | Net income attributable to Pfizer Inc. common shareholders | 21979 |
+| Earnings Per Share | Earnings per common share—basic — Income from continuing operations attributable to Pfizer Inc. common shareholders | 4.00 |
+| Earnings Per Share | Earnings per common share—basic — Discontinued operations—net of tax | -0.08 |
+| Earnings Per Share | Earnings per common share—basic — Net income attributable to Pfizer Inc. common shareholders | 3.92 |
+| Earnings Per Share | Weighted-average shares—basic | 5601 |
+
+### Applied Materials — 2023 — H1043fe16
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 26517 |
+| Cost of Revenue | Cost of products sold | 14133 |
+| Gross Profit | Gross profit | 12384 |
+| Operating Expenses | Research, development and engineering | 3009 |
+| Operating Expenses | Amortization of goodwill | 93 |
+| Operating Expenses | Marketing and selling | 776 |
+| Operating Expenses | General and administrative | 852 |
+| Operating Expenses | Interest and other income (expense), net | -300 |
+| Operating Expenses | Total operating expenses | 4430 |
+| Operating Income | Income from operations | 7954 |
+| Non-Operating Income (Expense) | Interest expense | 238 |
+| Income Before Tax | Income before income taxes | 7716 |
+| Income Tax Expense | Provision for income taxes | 860 |
+| Net Income | Net income | 6856 |
+| Earnings Per Share | Earnings per share — Basic | 8.16 |
+| Earnings Per Share | Earnings per share — Diluted | 8.11 |
+| Earnings Per Share | Weighted average number of shares — Basic | 840 |
+| Earnings Per Share | Weighted average number of shares — Diluted | 845 |
+
+### FedEx — 2023 — H83119873
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | REVENUE | 90155 |
+| Operating Expenses | Salaries and employee benefits | 31019 |
+| Operating Expenses | Purchased transportation | 21790 |
+| Operating Expenses | Rentals and landing fees | 4738 |
+| Operating Expenses | Fuel | 5909 |
+| Operating Expenses | Maintenance and repairs | 3357 |
+| Operating Expenses | Business optimization and realignment costs | 309 |
+| Operating Expenses | Other | 13828 |
+| Operating Expenses | TOTAL OPERATING EXPENSES | 80950 |
+| Operating Income | OPERATING INCOME | 9205 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -4176 |
+| Non-Operating Income (Expense) | Interest expense | -694 |
+| Non-Operating Income (Expense) | Interest income | 198 |
+| Non-Operating Income (Expense) | Other retirement plans income (expense) | 1054 |
+| Non-Operating Income (Expense) | Loss on debt extinguishment | — |
+| Non-Operating Income (Expense) | Other, net | -107 |
+| Non-Operating Income (Expense) | TOTAL OTHER INCOME (EXPENSE) | -3725 |
+| Income Before Tax | INCOME BEFORE INCOME TAXES | 5480 |
+| Income Tax Expense | PROVISION FOR INCOME TAXES | 1421 |
+| Other | Goodwill and other asset impairment charges, net of tax | -87 |
+| Net Income | NET INCOME | 3972 |
+| Earnings Per Share | BASIC EARNINGS PER COMMON SHARE | 15.60 |
+| Earnings Per Share | DILUTED EARNINGS PER COMMON SHARE | 15.48 |
+
+### Merck — 2021 — H8595a4bd
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales | 48704 |
+| Cost of Revenue | Cost of sales | 13626 |
+| Operating Expenses | Selling, general and administrative | 9634 |
+| Operating Expenses | Research and development | 12245 |
+| Non-Operating Income (Expense) | Other (income) expense, net | -1341 |
+| Other | Total costs, expenses and other | 34825 |
+| Income Before Tax | Income from Continuing Operations Before Taxes | 14540 |
+| Income Tax Expense | Taxes on Income from Continuing Operations | 1593 |
+| Other | Restructuring costs, net of tax | -589 |
+| Net Income | Net Income from Continuing Operations | 12358 |
+| Net Income Attributable | Less: Net Income Attributable to Noncontrolling Interests | 13 |
+| Net Income Attributable | Net Income from Continuing Operations Attributable to Merck & Co., Inc. | 12345 |
+| Net Income | Income from Discontinued Operations, Net of Taxes and Amounts Attributable to Noncontrolling Interests | 704 |
+| Net Income Attributable | Net Income Attributable to Merck & Co., Inc. | 13049 |
+| Earnings Per Share | Basic Earnings per Common Share Attributable to Merck & Co., Inc. Common Shareholders — Income from Continuing Operations | 4.88 |
+| Earnings Per Share | Basic Earnings per Common Share — Income from Discontinued Operations | 0.28 |
+| Earnings Per Share | Basic Earnings per Common Share — Net Income | 5.16 |
+| Earnings Per Share | Earnings per Common Share Assuming Dilution Attributable to Merck & Co., Inc. Common Shareholders — Income from Continuing Operations | 4.86 |
+| Earnings Per Share | Earnings per Common Share Assuming Dilution — Income from Discontinued Operations | 0.28 |
+| Earnings Per Share | Earnings per Common Share Assuming Dilution — Net Income | 5.14 |
+
+### Kellogg_s — 2021 — H35b31570
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 2460 |
+| Cost of Revenue | Cost of goods sold | 1884 |
+| Operating Expenses | Selling, general and administrative expense | 538 |
+| Operating Expenses | Amortization of goodwill | 1 |
+| Operating Income | Operating profit | 37 |
+| Non-Operating Income (Expense) | Interest expense | — |
+| Non-Operating Income (Expense) | Other income (expense), net | 177 |
+| Income Before Tax | Income (loss) before income taxes | 214 |
+| Income Tax Expense | Income taxes | 52 |
+| Net Income | Net income (loss) | 162 |
+| Earnings Per Share | Per share amounts — Basic and diluted earnings | 1.89 |
+
+### Goldman Sachs — Year Ended December 2023 — H2371b63f
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Investment banking | 6218 |
+| Revenue | Investment management | 9532 |
+| Revenue | Commissions and fees | 3789 |
+| Revenue | Market making | 18238 |
+| Revenue | Other principal transactions | 2126 |
+| Revenue | Total non-interest revenues | 39903 |
+| Other | Interest income | 68515 |
+| Other | Interest expense | 62164 |
+| Revenue | Net interest income | 6351 |
+| Revenue | Total net revenues | 46254 |
+| Other | Provision for credit losses | 1028 |
+| Operating Expenses | Compensation and benefits | 15499 |
+| Operating Expenses | Transaction based | 5698 |
+| Operating Expenses | Market development | 629 |
+| Operating Expenses | Communications and technology | 1919 |
+| Operating Expenses | Depreciation and amortization | 4856 |
+| Operating Expenses | Occupancy | 1053 |
+| Operating Expenses | Professional fees | 1623 |
+| Operating Expenses | Other expenses | 3210 |
+| Operating Expenses | Total operating expenses | 34487 |
+| Income Before Tax | Pre-tax earnings | 10739 |
+| Income Tax Expense | Provision for taxes | 2223 |
+| Net Income | Net earnings | 8516 |
+| Net Income Attributable | Preferred stock dividends | 609 |
+| Net Income Attributable | Net earnings applicable to common shareholders | 7907 |
+| Earnings Per Share | Earnings per common share — Basic | 23.05 |
+| Earnings Per Share | Earnings per common share — Diluted | 22.87 |
+| Earnings Per Share | Average common shares — Basic | 340.8 |
+| Earnings Per Share | Average common shares — Diluted | 345.8 |
+
+### Alphabet (Google) — 2021 — Hc119bf61
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues | 257637 |
+| Operating Expenses | Cost of revenues | 110939 |
+| Operating Expenses | Research and development | 31562 |
+| Operating Expenses | Sales and marketing | 22912 |
+| Operating Expenses | General and administrative | 13510 |
+| Operating Expenses | Other income (expense), net | -12020 |
+| Operating Expenses | Total costs and expenses | 166903 |
+| Operating Income | Income from operations | 90734 |
+| Income Before Tax | Income before income taxes | 90734 |
+| Income Tax Expense | Provision for income taxes | 14701 |
+| Net Income | Net income | 76033 |
+| Earnings Per Share | Basic net income per share of Class A, Class B, and Class C stock | 5.69 |
+
+### Netflix — 2023 — H05ee41f0
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues | 33723297 |
+| Cost of Revenue | Cost of revenues | 19715368 |
+| Operating Expenses | Marketing | 2657883 |
+| Operating Expenses | Technology and development | 2675758 |
+| Operating Expenses | General and administrative | 1720285 |
+| Operating Income | Operating income | 6954003 |
+| Non-Operating Income (Expense) | Interest expense | -699826 |
+| Non-Operating Income (Expense) | Interest and other income (expense) | -48772 |
+| Income Before Tax | Income before income taxes | 6205405 |
+| Income Tax Expense | Provision for income taxes | -797415 |
+| Net Income | Net income | 5407990 |
+| Earnings Per Share | Earnings per share — Basic | 12.25 |
+| Earnings Per Share | Weighted-average shares of common stock outstanding — Basic | 441571 |
+
+### Ford Motor — 2023 — Hf8557bd9
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues — Company Excluding Ford Credit | 165901 |
+| Revenue | Revenues — Ford Credit | 10290 |
+| Revenue | Total revenues (Note 4) | 176191 |
+| Operating Expenses | Cost of sales | 150550 |
+| Operating Expenses | Selling, administrative, and other expenses | 10702 |
+| Operating Expenses | Ford Credit interest, operating, and other expenses | 9481 |
+| Operating Expenses | Total costs and expenses | 170733 |
+| Operating Income | Operating income/(loss) | 5458 |
+| Non-Operating Income (Expense) | Interest expense on Company debt excluding Ford Credit | 1302 |
+| Non-Operating Income (Expense) | Other income/(loss), net (Note 5) | -603 |
+| Other | Equity in net income/(loss) of affiliated companies (Note 14) | 414 |
+| Income Before Tax | Income/(Loss) before income taxes | 3967 |
+| Income Tax Expense | Provision for/(Benefit from) income taxes (Note 7) | -362 |
+| Net Income | Net income/(loss) | 4329 |
+| Net Income Attributable | Less: Income/(Loss) attributable to noncontrolling interests | -18 |
+| Net Income Attributable | Net income/(loss) attributable to Ford Motor Company | 4347 |
+| Earnings Per Share | Earnings/(loss) per share attributable to Ford Motor Company common and Class B stock — Basic income/(loss) | 1.09 |
+| Earnings Per Share | Earnings/(loss) per share attributable to Ford Motor Company common and Class B stock — Diluted income/(loss) | 1.08 |
+| Earnings Per Share | Weighted-average shares used in computation of earnings/(loss) per share — Basic shares | 3998 |
+| Earnings Per Share | Weighted-average shares used in computation of earnings/(loss) per share — Diluted shares | 4041 |
+
+### Starbucks — Oct 2, 2022 — Hd5e65677
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Company-operated stores | 26576.1 |
+| Revenue | Licensed stores | 3655.5 |
+| Revenue | Other | 2018.7 |
+| Revenue | Total net revenues | 32250.3 |
+| Operating Expenses | Product and distribution costs | 10317.4 |
+| Operating Expenses | Store operating expenses | 13561.8 |
+| Operating Expenses | Other operating expenses | 461.5 |
+| Operating Expenses | General and administrative expenses | 2032.0 |
+| Operating Expenses | Total operating expenses | 26372.7 |
+| Other | Income from equity investees | 234.1 |
+| Other | Gain from sale of assets | — |
+| Operating Income | Operating income | 6111.7 |
+| Non-Operating Income (Expense) | Depreciation and amortization expenses | -1447.9 |
+| Non-Operating Income (Expense) | Net gain resulting from divestiture of certain operations | — |
+| Non-Operating Income (Expense) | Miscellaneous income | 97.0 |
+| Non-Operating Income (Expense) | Interest expense | -482.9 |
+| Income Before Tax | Earnings before income taxes | 4277.9 |
+| Income Tax Expense | Income tax expense | 958.8 |
+| Other | Restructuring and impairments, net of tax | -35.7 |
+| Net Income | Net earnings including noncontrolling interests | 3283.4 |
+| Net Income Attributable | Net earnings attributable to noncontrolling interests | 1.8 |
+| Net Income Attributable | Net earnings attributable to Starbucks | 3281.6 |
+| Earnings Per Share | Earnings per share — basic | 2.85 |
+| Earnings Per Share | Earnings per share — diluted | 2.83 |
+| Earnings Per Share | Weighted average shares outstanding — Basic | 1153.3 |
+| Earnings Per Share | Weighted average shares outstanding — Diluted | 1158.5 |
+
+### Chevron — Year ended December 31, 2021 — H31eb6bb2
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales and other operating revenues | 155606 |
+| Revenue | Income (loss) from equity affiliates | 5657 |
+| Revenue | Other income (loss) | 1202 |
+| Revenue | Total Revenues and Other Income | 162465 |
+| Operating Expenses | Purchased crude oil and products | 92249 |
+| Operating Expenses | Operating expenses | 20726 |
+| Operating Expenses | Selling, general and administrative expenses | 4014 |
+| Operating Expenses | Exploration expenses | 549 |
+| Operating Expenses | Depreciation, depletion and amortization | 17925 |
+| Operating Expenses | Taxes other than on income | 3963 |
+| Operating Expenses | Interest and debt expense | 712 |
+| Operating Expenses | Other components of net periodic benefit costs | 688 |
+| Operating Expenses | Total Costs and Other Deductions | 140826 |
+| Income Before Tax | Income (Loss) Before Income Tax Expense | 21639 |
+| Income Tax Expense | Income Tax Expense (Benefit) | 5950 |
+| Net Income | Net Income (Loss) | 15689 |
+| Net Income Attributable | Less: Net income (loss) attributable to noncontrolling interests | 64 |
+| Net Income Attributable | Net Income (Loss) Attributable to Chevron Corporation | 15625 |
+| Earnings Per Share | Net Income (Loss) Attributable to Chevron Corporation per share — Basic | 8.15 |
+| Earnings Per Share | Net Income (Loss) Attributable to Chevron Corporation per share — Diluted | 8.14 |
+
+### Asana — Year Ended January 31, 2021 — H27063600
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues | 227004 |
+| Cost of Revenue | Cost of revenues | 28741 |
+| Gross Profit | Gross profit | 198263 |
+| Operating Expenses | Research and development | 121139 |
+| Operating Expenses | Sales and marketing | 176479 |
+| Operating Expenses | General and administrative | 76212 |
+| Operating Expenses | Interest income and other income (expense), net | -1568 |
+| Operating Expenses | Total operating expenses | 372262 |
+| Operating Income | Loss from operations | -173999 |
+| Non-Operating Income (Expense) | Interest expense | -36178 |
+| Income Before Tax | Loss before provision for income taxes | -210177 |
+| Income Tax Expense | Provision for income taxes | 1533 |
+| Net Income | Net loss | -211710 |
+| Earnings Per Share | Net loss per share — basic | -1.99 |
+| Earnings Per Share | Weighted-average shares used in calculating net loss per share — basic | 106344 |
+
+### Pfizer — Year Ended December 31, 2022 — H135616ee
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Product revenues(a) | 91793 |
+| Revenue | Alliance revenues(a) | 8537 |
+| Revenue | Total revenues | 100330 |
+| Operating Expenses | Cost of sales(b),(c) | 34344 |
+| Operating Expenses | Selling, informational and administrative expenses(b) | 13677 |
+| Operating Expenses | Research and development expenses(b) | 11428 |
+| Operating Expenses | Acquired in-process research and development expenses | 953 |
+| Operating Expenses | Amortization of intangible assets | 3609 |
+| Non-Operating Income (Expense) | Other (income)/deductions—net | 217 |
+| Income Before Tax | Income from continuing operations before provision/(benefit) for taxes on income | 36104 |
+| Income Tax Expense | Provision/(benefit) for taxes on income | 3460 |
+| Other | Restructuring charges and certain acquisition-related costs, net of tax | -1243 |
+| Net Income | Income from continuing operations | 31401 |
+| Net Income | Discontinued operations—net of tax | 6 |
+| Net Income | Net income before allocation to noncontrolling interests | 31407 |
+| Net Income Attributable | Less: Net income attributable to noncontrolling interests | 35 |
+| Net Income Attributable | Net income attributable to Pfizer Inc. common shareholders | 31372 |
+| Earnings Per Share | Earnings per common share—basic — Income from continuing operations attributable to Pfizer Inc. common shareholders | 5.59 |
+| Earnings Per Share | Earnings per common share—basic — Discontinued operations—net of tax | — |
+| Earnings Per Share | Earnings per common share—basic — Net income attributable to Pfizer Inc. common shareholders | 5.59 |
+| Earnings Per Share | Weighted-average shares—basic | 5608 |
+
+### Marriott — 2022 — Hd891a10a
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Base management fees | 1044 |
+| Revenue | Franchise fees | 2505 |
+| Revenue | Incentive management fees | 529 |
+| Revenue | Gross fee revenues | 4078 |
+| Revenue | Contract investment amortization | -89 |
+| Revenue | Net fee revenues | 3989 |
+| Revenue | Owned, leased, and other revenue | 1367 |
+| Revenue | Cost reimbursement revenue (1) | 15417 |
+| Revenue | Total revenues | 20773 |
+| Operating Expenses | Owned, leased, and other - direct | 1074 |
+| Operating Expenses | General, administrative, and other | 891 |
+| Operating Expenses | Merger-related charges and other | 12 |
+| Operating Expenses | Reimbursed expenses (1) | 15141 |
+| Operating Expenses | Interest income | -26 |
+| Operating Expenses | Total operating costs and expenses | 17092 |
+| Operating Income | OPERATING INCOME | 3681 |
+| Non-Operating Income (Expense) | Depreciation, amortization, and other | -193 |
+| Non-Operating Income (Expense) | Miscellaneous income | 11 |
+| Non-Operating Income (Expense) | Loss on extinguishment of debt | — |
+| Non-Operating Income (Expense) | Interest expense | -403 |
+| Non-Operating Income (Expense) | Equity in earnings (losses) (1) | 18 |
+| Income Before Tax | INCOME BEFORE INCOME TAXES | 3114 |
+| Income Tax Expense | Provision for income taxes | -756 |
+| Net Income | NET INCOME | 2358 |
+| Earnings Per Share | Earnings per share – basic | 7.27 |
+| Earnings Per Share | Earnings per share – diluted | 7.24 |
+
+### Qualcomm — Year Ended September 25, 2022 — Hda7f5327
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Equipment and services | 37171 |
+| Revenue | Licensing | 7029 |
+| Revenue | Total revenues | 44200 |
+| Operating Expenses | Cost of revenues | 18635 |
+| Operating Expenses | Research and development | 8194 |
+| Operating Expenses | Selling, general and administrative | 2570 |
+| Operating Expenses | Other (Note 2) | -1059 |
+| Operating Expenses | Investment and other income (expense), net | 372 |
+| Operating Expenses | Total costs and expenses | 28712 |
+| Operating Income | Operating income | 15488 |
+| Non-Operating Income (Expense) | Interest expense | -490 |
+| Income Before Tax | Income from continuing operations before income taxes | 14998 |
+| Income Tax Expense | Income tax expense | -2012 |
+| Net Income | Income from continuing operations | 12986 |
+| Net Income | Discontinued operations, net of income taxes | -50 |
+| Net Income | Net income | 12936 |
+| Earnings Per Share | Basic earnings (loss) per share — Continuing operations | 11.56 |
+| Earnings Per Share | Basic earnings (loss) per share — Discontinued operations | -0.04 |
+| Earnings Per Share | Basic earnings (loss) per share — Net income | 11.52 |
+| Earnings Per Share | Shares used in per share calculations — Basic | 1123 |
+
+### Microchip Technology — Fiscal Year Ended March 31, 2022 — H5cfd9333
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 6820.9 |
+| Cost of Revenue | Cost of sales | 2371.3 |
+| Gross Profit | Gross profit | 4449.6 |
+| Operating Expenses | Research and development | 989.1 |
+| Operating Expenses | Selling, general and administrative | 718.9 |
+| Operating Expenses | Amortization of goodwill and acquired intangible assets | 862.5 |
+| Operating Expenses | Special (income) charges and other, net | 29.5 |
+| Operating Expenses | Operating expenses | 2600.0 |
+| Operating Income | Operating income | 1849.6 |
+| Non-Operating Income (Expense) | Interest income | 0.5 |
+| Non-Operating Income (Expense) | Interest expense | -257.0 |
+| Non-Operating Income (Expense) | Loss on settlement of debt | -113.4 |
+| Non-Operating Income (Expense) | Other income (loss), net | 2.8 |
+| Income Before Tax | Income before income taxes | 1482.5 |
+| Income Tax Expense | Income tax provision (benefit) | 197.0 |
+| Net Income | Net income | 1285.5 |
+| Earnings Per Share | Basic net income per common share | 2.33 |
+| Earnings Per Share | Dividends declared per common share | 0.910 |
+| Earnings Per Share | Basic common shares outstanding | 552.3 |
+
+### Take-Two Interactive — Fiscal Year Ended March 31, 2021 — Hf9dd502b
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue — Game | 3319.7 |
+| Revenue | Net revenue — Advertising | 53.1 |
+| Revenue | Total net revenue | 3372.8 |
+| Cost of Revenue | Cost of revenue | 1535.1 |
+| Gross Profit | Gross profit | 1837.7 |
+| Operating Expenses | Selling and marketing | 428.1 |
+| Operating Expenses | Amortization of goodwill | 16.9 |
+| Operating Expenses | Research and development | 317.3 |
+| Operating Expenses | General and administrative | 390.4 |
+| Operating Expenses | Total operating expenses | 1152.7 |
+| Operating Income | (Loss) income from operations | 685.0 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -55.6 |
+| Non-Operating Income (Expense) | Miscellaneous income | 8.8 |
+| Non-Operating Income (Expense) | (Loss) gain on fair value adjustments, net | 39.6 |
+| Income Before Tax | (Loss) income before income taxes | 677.8 |
+| Income Tax Expense | (Benefit from) provision for income taxes | 88.9 |
+| Net Income | Net (loss) income | 588.9 |
+| Earnings Per Share | Basic (loss) earnings per share | 5.14 |
+| Earnings Per Share | Diluted (loss) earnings per share | 5.09 |
+
+### Goldman Sachs — Year Ended December 2021 — H6fb707af
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Investment banking | 14136 |
+| Revenue | Investment management | 8171 |
+| Revenue | Commissions and fees | 3590 |
+| Revenue | Market making | 15357 |
+| Revenue | Other principal transactions | 11615 |
+| Revenue | Total non-interest revenues | 52869 |
+| Other | Interest income | 12120 |
+| Other | Interest expense | 5650 |
+| Revenue | Net interest income | 6470 |
+| Revenue | Total net revenues | 59339 |
+| Other | Provision for credit losses | 357 |
+| Operating Expenses | Compensation and benefits | 17719 |
+| Operating Expenses | Transaction based | 4710 |
+| Operating Expenses | Market development | 553 |
+| Operating Expenses | Communications and technology | 1573 |
+| Operating Expenses | Depreciation and amortization | 2015 |
+| Operating Expenses | Occupancy | 981 |
+| Operating Expenses | Professional fees | 1648 |
+| Operating Expenses | Other expenses | 2739 |
+| Operating Expenses | Total operating expenses | 31938 |
+| Income Before Tax | Pre-tax earnings | 27044 |
+| Income Tax Expense | Provision for taxes | 5409 |
+| Net Income | Net earnings | 21635 |
+| Net Income Attributable | Preferred stock dividends | 484 |
+| Net Income Attributable | Net earnings applicable to common shareholders | 21151 |
+| Earnings Per Share | Earnings per common share — Basic | 60.25 |
+| Earnings Per Share | Earnings per common share — Diluted | 59.45 |
+| Earnings Per Share | Average common shares — Basic | 350.5 |
+| Earnings Per Share | Average common shares — Diluted | 355.8 |
+
+### IBM — 2022 — H9d39d62c
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue — Services | 30206 |
+| Revenue | Revenue — Sales | 29673 |
+| Revenue | Revenue — Financing | 651 |
+| Revenue | Total revenue | 60530 |
+| Cost of Revenue | Cost — Services | 21062 |
+| Cost of Revenue | Cost — Sales | 6374 |
+| Cost of Revenue | Cost — Financing | 406 |
+| Cost of Revenue | Total cost | 27842 |
+| Gross Profit | Gross profit | 32687 |
+| Operating Expenses | Selling, general and administrative | 18609 |
+| Operating Expenses | Research, development and engineering | 6567 |
+| Operating Expenses | Intellectual property and custom development income | -663 |
+| Non-Operating Income (Expense) | Other (income) and expense | 5803 |
+| Non-Operating Income (Expense) | Interest expense | 1216 |
+| Other | Total expense and other (income) | 31531 |
+| Income Before Tax | Income from continuing operations before income taxes | 1156 |
+| Income Tax Expense | Provision for/(benefit from) income taxes | -626 |
+| Net Income | Income from continuing operations | 1783 |
+| Net Income | Income/(loss) from discontinued operations, net of tax | -143 |
+| Net Income | Net income | 1639 |
+| Earnings Per Share | Earnings/(loss) per share of common stock — Assuming dilution — Continuing operations | 1.95 |
+| Earnings Per Share | Earnings/(loss) per share of common stock — Assuming dilution — Discontinued operations | -0.16 |
+| Earnings Per Share | Earnings/(loss) per share of common stock — Assuming dilution — Total | 1.80 |
+| Earnings Per Share | Earnings/(loss) per share of common stock — Basic — Continuing operations | 1.97 |
+| Earnings Per Share | Earnings/(loss) per share of common stock — Basic — Discontinued operations | -0.16 |
+| Earnings Per Share | Earnings/(loss) per share of common stock — Basic — Total | 1.82 |
+| Earnings Per Share | Weighted-average number of common shares outstanding — Assuming dilution | 912269062 |
+| Earnings Per Share | Weighted-average number of common shares outstanding — Basic | 902664190 |
+
+### Boeing — 2021 — Hf367edb8
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales of products | 51386 |
+| Revenue | Sales of services | 10900 |
+| Revenue | Total revenues | 62286 |
+| Cost of Revenue | Cost of products | -49954 |
+| Cost of Revenue | Cost of services | -9283 |
+| Cost of Revenue | Total costs and expenses | -59237 |
+| Gross Profit | Gross margin (unlabeled subtotal in filing) | 3049 |
+| Operating Expenses | Income/(loss) from operating investments, net | 210 |
+| Operating Expenses | General and administrative expense | -4157 |
+| Operating Expenses | Research and development expense, net | -2249 |
+| Operating Expenses | Gain on dispositions, net | 277 |
+| Operating Income | Loss from operations | -2870 |
+| Non-Operating Income (Expense) | Other income, net | 551 |
+| Non-Operating Income (Expense) | Interest and debt expense | -2714 |
+| Income Before Tax | Loss before income taxes | -5033 |
+| Income Tax Expense | Income tax (expense)/benefit | 743 |
+| Net Income | Net loss | -4290 |
+| Net Income Attributable | Less: net loss attributable to noncontrolling interest | -88 |
+| Net Income Attributable | Net loss attributable to Boeing Shareholders | -4202 |
+| Earnings Per Share | Basic loss per share | -7.15 |
+| Earnings Per Share | Diluted loss per share | -7.15 |
+
+### Broadcom — October 29, 2023 — H563da3ae
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Products | 27891 |
+| Revenue | Subscriptions and services | 7928 |
+| Revenue | Total net revenue | 35819 |
+| Cost of Revenue | Cost of products sold | 8636 |
+| Cost of Revenue | Cost of subscriptions and services | 636 |
+| Cost of Revenue | Amortization of acquisition-related intangible assets | 1853 |
+| Cost of Revenue | Restructuring charges | 4 |
+| Cost of Revenue | Total cost of revenue | 11129 |
+| Gross Profit | Gross margin | 24690 |
+| Operating Expenses | Research and development | 5253 |
+| Operating Expenses | Selling, general and administrative | 1592 |
+| Operating Expenses | Amortization of acquisition-related intangible assets | 1394 |
+| Operating Expenses | Other income (expense), net | -512 |
+| Operating Expenses | Total operating expenses | 7727 |
+| Operating Income | Operating income | 16963 |
+| Non-Operating Income (Expense) | Interest expense | -1622 |
+| Income Before Tax | Income before income taxes | 15341 |
+| Income Tax Expense | Provision for income taxes | 1031 |
+| Other | Restructuring and other charges, net of tax | -228 |
+| Net Income | Net income | 14082 |
+| Net Income Attributable | Net income attributable to common stock | 14082 |
+| Earnings Per Share | Basic | 33.93 |
+| Earnings Per Share | Basic | 415 |
+
+### UnitedHealth Group — 2021 — Ha97bc58e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Premiums | 226233 |
+| Revenue | Products | 34437 |
+| Revenue | Services | 24603 |
+| Revenue | Investment and other income | 2324 |
+| Revenue | Total revenues | 287597 |
+| Operating Expenses | Medical costs | 186911 |
+| Operating Expenses | Operating costs | 42579 |
+| Operating Expenses | Cost of products sold | 31034 |
+| Operating Expenses | Total operating costs | 260524 |
+| Operating Income | Earnings from operations | 27073 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -3103 |
+| Non-Operating Income (Expense) | Interest expense | -1660 |
+| Income Before Tax | Earnings before income taxes | 22310 |
+| Income Tax Expense | Provision for income taxes | -4578 |
+| Net Income | Net earnings | 17732 |
+| Net Income Attributable | Earnings attributable to noncontrolling interests | -447 |
+| Net Income Attributable | Net earnings attributable to UnitedHealth Group common shareholders | 17285 |
+| Earnings Per Share | Earnings per share attributable to UnitedHealth Group common shareholders — Basic | 18.33 |
+| Earnings Per Share | Earnings per share attributable to UnitedHealth Group common shareholders — Diluted | 18.08 |
+| Earnings Per Share | Basic weighted-average number of common shares outstanding | 943 |
+| Earnings Per Share | Dilutive effect of common share equivalents | 13 |
+| Earnings Per Share | Diluted weighted-average number of common shares outstanding | 956 |
+| Earnings Per Share | Anti-dilutive shares excluded from the calculation of dilutive effect of common share equivalents | 1 |
+
+### Uber — Year Ended December 31, 2021 — Ha0886c0e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 17455 |
+| Operating Expenses | Operations and support | 1877 |
+| Operating Expenses | Sales and marketing | 4582 |
+| Operating Expenses | Amortization of goodwill | 207 |
+| Operating Expenses | Research and development | 2054 |
+| Operating Expenses | General and administrative | 2316 |
+| Operating Expenses | Depreciation and amortization | 902 |
+| Operating Expenses | Total costs and expenses | 11938 |
+| Operating Income | Income (loss) from operations | 5517 |
+| Non-Operating Income (Expense) | Cost of revenue, exclusive of depreciation and amortization shown separately below | -9351 |
+| Non-Operating Income (Expense) | Interest expense | -483 |
+| Non-Operating Income (Expense) | Other income (expense), net | 3292 |
+| Income Before Tax | Income (loss) before income taxes and income from equity method investments | -1025 |
+| Income Tax Expense | Provision for (benefit from) income taxes | -492 |
+| Other | Income (loss) from equity method investments | -37 |
+| Net Income | Net income (loss) including non-controlling interests | -570 |
+| Net Income Attributable | Less: net income (loss) attributable to non-controlling interests, net of tax | -74 |
+| Net Income Attributable | Net income (loss) attributable to Uber Technologies, Inc. | -496 |
+| Earnings Per Share | Net income (loss) per share attributable to Uber Technologies, Inc. common stockholders — Basic | -0.26 |
+| Earnings Per Share | Net income (loss) per share attributable to Uber Technologies, Inc. common stockholders — Diluted | -0.29 |
+| Earnings Per Share | Weighted-average shares used to compute net income (loss) per share attributable to common stockholders — Basic | 1892546 |
+| Earnings Per Share | Weighted-average shares used to compute net income (loss) per share attributable to common stockholders — Diluted | 1895519 |
+
+### Dell Technologies — January 28, 2022 — Hc81a1425
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue — Products | 79830 |
+| Revenue | Net revenue — Services | 21367 |
+| Revenue | Total net revenue | 101197 |
+| Cost of Revenue | Cost of net revenue — Products | 67224 |
+| Cost of Revenue | Cost of net revenue — Services | 12082 |
+| Cost of Revenue | Total cost of net revenue | 79306 |
+| Gross Profit | Gross margin | 21891 |
+| Operating Expenses | Selling, general, and administrative | 14161 |
+| Operating Expenses | Amortization of goodwill | 494 |
+| Operating Expenses | Research and development | 2577 |
+| Operating Expenses | Total operating expenses | 17232 |
+| Operating Income | Operating income | 4659 |
+| Non-Operating Income (Expense) | Miscellaneous income | 1264 |
+| Income Before Tax | Income before income taxes | 5923 |
+| Income Tax Expense | Income tax expense | 981 |
+| Net Income | Net income from continuing operations | 4942 |
+| Net Income | Income from discontinued operations, net of income taxes (Note 3) | 765 |
+| Net Income | Net income | 5707 |
+| Net Income Attributable | Less: Net loss attributable to non-controlling interests | -6 |
+| Net Income Attributable | Less: Net income attributable to non-controlling interests of discontinued operations | 150 |
+| Net Income Attributable | Net income attributable to Dell Technologies Inc. | 5563 |
+| Earnings Per Share | Earnings per share attributable to Dell Technologies Inc. — basic — Continuing operations | 6.49 |
+| Earnings Per Share | Earnings per share attributable to Dell Technologies Inc. — basic — Discontinued operations | 0.81 |
+| Earnings Per Share | Earnings per share attributable to Dell Technologies Inc. — diluted — Continuing operations | 6.26 |
+| Earnings Per Share | Earnings per share attributable to Dell Technologies Inc. — diluted — Discontinued operations | 0.76 |
+
+### Toyota — For the year ended March 31, 2021 — H0d6620f2
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales revenues — Sales of products | 25077398 |
+| Revenue | Sales revenues — Financial services | 2137195 |
+| Revenue | Total sales revenues | 27214594 |
+| Operating Expenses | Cost of products sold | 21199890 |
+| Operating Expenses | Cost of financial services | 1182330 |
+| Operating Expenses | Selling, general and administrative | 2634625 |
+| Operating Expenses | Total costs and expenses | 25016845 |
+| Operating Income | Operating income | 2197748 |
+| Non-Operating Income (Expense) | Share of profit (loss) of investments accounted for using the equity method | 351029 |
+| Non-Operating Income (Expense) | Other finance income | 435229 |
+| Non-Operating Income (Expense) | Other finance costs | -47537 |
+| Non-Operating Income (Expense) | Foreign exchange gain (loss), net | 15142 |
+| Non-Operating Income (Expense) | Other income (loss), net | -19257 |
+| Income Before Tax | Income before income taxes | 2932354 |
+| Income Tax Expense | Income tax expense | 649976 |
+| Net Income | Net income | 2282378 |
+| Net Income Attributable | Net income attributable to Toyota Motor Corporation | 2245261 |
+| Net Income Attributable | Net income attributable to non-controlling interests | 37118 |
+| Earnings Per Share | Earnings per share attributable to Toyota Motor Corporation (yen) — Basic | 160.65 |
+| Earnings Per Share | Earnings per share attributable to Toyota Motor Corporation (yen) — Diluted | 158.93 |
+
+### Virgin Galactic — Year Ended December 31, 2022 — Hb15c21fd
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 2312 |
+| Operating Expenses | Spaceline operations | 1906 |
+| Operating Expenses | Research and development | 314174 |
+| Operating Expenses | Selling, general and administrative | 175118 |
+| Operating Expenses | Special charges | — |
+| Operating Expenses | Total operating expenses | 491198 |
+| Operating Income | Operating loss | -488886 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -11098 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 12560 |
+| Non-Operating Income (Expense) | Interest expense | -12130 |
+| Non-Operating Income (Expense) | Change in fair value of warrants | — |
+| Income Before Tax | Loss before income taxes | -499554 |
+| Income Tax Expense | Income tax expense | 598 |
+| Net Income | Net loss | -500152 |
+| Earnings Per Share | Net loss per share — Basic | -1.89 |
+| Earnings Per Share | Weighted-average shares outstanding — Basic | 263947 |
+
+### Berkshire Hathaway — 2023 — H370c6f11
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Insurance and Other: Insurance premiums earned | 83403 |
+| Revenue | Insurance and Other: Sales and service revenues | 155687 |
+| Revenue | Insurance and Other: Leasing revenues | 8416 |
+| Revenue | Insurance and Other: Interest, dividend and other investment income | 15561 |
+| Revenue | Total Insurance and Other revenues | 263067 |
+| Revenue | Railroad, Utilities and Energy: Freight rail transportation revenues | 23791 |
+| Revenue | Railroad, Utilities and Energy: Utility and energy operating revenues | 72693 |
+| Revenue | Railroad, Utilities and Energy: Service revenues and other income | 4931 |
+| Revenue | Total Railroad, Utilities and Energy revenues | 101415 |
+| Revenue | Total revenues | 364482 |
+| Other | Investment and derivative contract gains (losses) | 74855 |
+| Operating Expenses | Insurance and Other: Insurance losses and loss adjustment expenses | 57187 |
+| Operating Expenses | Insurance and Other: Life, annuity and health benefits | 4029 |
+| Operating Expenses | Insurance and Other: Insurance underwriting expenses | 15270 |
+| Operating Expenses | Insurance and Other: Cost of sales and services | 122569 |
+| Operating Expenses | Insurance and Other: Cost of leasing | 6037 |
+| Operating Expenses | Insurance and Other: Selling, general and administrative expenses | 22605 |
+| Operating Expenses | Insurance and Other: Interest expense | 1258 |
+| Operating Expenses | Total Insurance and Other costs and expenses | 228955 |
+| Operating Expenses | Railroad, Utilities and Energy: Freight rail transportation expenses | 16464 |
+| Operating Expenses | Railroad, Utilities and Energy: Utilities and energy cost of sales and other expenses | 67964 |
+| Operating Expenses | Railroad, Utilities and Energy: Other expenses | 4016 |
+| Operating Expenses | Railroad, Utilities and Energy: Interest expense | 3745 |
+| Operating Expenses | Total Railroad, Utilities and Energy costs and expenses | 92189 |
+| Operating Expenses | Total costs and expenses | 321144 |
+| Income Before Tax | Earnings (loss) before income taxes and equity method earnings | 118193 |
+| Other | Equity method earnings | 1973 |
+| Income Before Tax | Earnings (loss) before income taxes | 120166 |
+| Income Tax Expense | Income tax expense (benefit) | 23019 |
+| Net Income | Net earnings (loss) | 97147 |
+| Net Income Attributable | Earnings attributable to noncontrolling interests | 924 |
+| Net Income Attributable | Net earnings (loss) attributable to Berkshire Hathaway shareholders | 96223 |
+| Earnings Per Share | Net earnings (loss) per average equivalent Class A share | 66412 |
+| Earnings Per Share | Net earnings (loss) per average equivalent Class B share | 44.27 |
+| Earnings Per Share | Average equivalent Class A shares outstanding | 1448880 |
+| Earnings Per Share | Average equivalent Class B shares outstanding | 2173319709 |
+
+### Meta Platforms — 2021 — Hdfb56700
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 117929 |
+| Operating Expenses | Cost of revenue | 22649 |
+| Operating Expenses | Research and development | 24147 |
+| Operating Expenses | Amortization of goodwill | 508 |
+| Operating Expenses | Marketing and sales | 14043 |
+| Operating Expenses | General and administrative | 9829 |
+| Operating Expenses | Interest and other income (expense), net | -531 |
+| Operating Expenses | Total costs and expenses | 70645 |
+| Operating Income | Income from operations | 47284 |
+| Income Before Tax | Income before provision for income taxes | 47284 |
+| Income Tax Expense | Provision for income taxes | 7914 |
+| Net Income | Net income | 39370 |
+| Earnings Per Share | Earnings per share attributable to Class A and Class B common stockholders — Basic | 13.99 |
+| Earnings Per Share | Earnings per share attributable to Class A and Class B common stockholders — Diluted | 13.77 |
+| Earnings Per Share | Weighted-average shares used to compute earnings per share — Basic | 2815 |
+| Earnings Per Share | Weighted-average shares used to compute earnings per share — Diluted | 2859 |
+
+### Dell Technologies — February 3, 2023 — H67d4f373
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue — Products | 79250 |
+| Revenue | Net revenue — Services | 23051 |
+| Revenue | Total net revenue | 102301 |
+| Cost of Revenue | Cost of net revenue — Products | 66029 |
+| Cost of Revenue | Cost of net revenue — Services | 13586 |
+| Cost of Revenue | Total cost of net revenue | 79615 |
+| Gross Profit | Gross margin | 22686 |
+| Operating Expenses | Selling, general, and administrative | 13644 |
+| Operating Expenses | Amortization of goodwill | 492 |
+| Operating Expenses | Research and development | 2779 |
+| Operating Expenses | Total operating expenses | 16915 |
+| Operating Income | Operating income | 5771 |
+| Non-Operating Income (Expense) | Interest and other, net | -2546 |
+| Income Before Tax | Income before income taxes | 3225 |
+| Income Tax Expense | Income tax expense | 803 |
+| Net Income | Net income from continuing operations | 2422 |
+| Net Income | Income from discontinued operations, net of income taxes (Note 3) | — |
+| Net Income | Net income | 2422 |
+| Net Income Attributable | Less: Net loss attributable to non-controlling interests | -20 |
+| Net Income Attributable | Less: Net income attributable to non-controlling interests of discontinued operations | — |
+| Net Income Attributable | Net income attributable to Dell Technologies Inc. | 2442 |
+| Earnings Per Share | Earnings per share attributable to Dell Technologies Inc. — basic — Continuing operations | 3.33 |
+| Earnings Per Share | Earnings per share attributable to Dell Technologies Inc. — basic — Discontinued operations | — |
+| Earnings Per Share | Earnings per share attributable to Dell Technologies Inc. — diluted — Continuing operations | 3.24 |
+| Earnings Per Share | Earnings per share attributable to Dell Technologies Inc. — diluted — Discontinued operations | — |
+
+### AMD — Year Ended December 25, 2021 — H953d80b1
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue | 16434 |
+| Cost of Revenue | Cost of sales | 8505 |
+| Cost of Revenue | Amortization of goodwill and acquisition-related intangibles | — |
+| Cost of Revenue | Total cost of sales | 8505 |
+| Gross Profit | Gross profit | 7929 |
+| Operating Expenses | Research and development | 2845 |
+| Operating Expenses | Marketing, general and administrative | 1448 |
+| Operating Expenses | Amortization of acquisition-related intangibles | — |
+| Operating Expenses | Licensing gain | -12 |
+| Operating Expenses | Other income (expense), net | -55 |
+| Operating Income | Operating income | 3703 |
+| Non-Operating Income (Expense) | Interest expense | -34 |
+| Income Before Tax | Income before income taxes and equity income | 3669 |
+| Income Tax Expense | Income tax provision (benefit) | 513 |
+| Other | Equity income in investee | 6 |
+| Net Income | Net income | 3162 |
+| Earnings Per Share | Earnings per share — Basic | 2.61 |
+| Earnings Per Share | Earnings per share — Diluted | 2.57 |
+| Earnings Per Share | Shares used in per share calculation — Basic | 1213 |
+| Earnings Per Share | Shares used in per share calculation — Diluted | 1229 |
+
+### Texas Instruments — For Years Ended December 31, 2021 — H7e7a0730
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 18344 |
+| Cost of Revenue | Cost of revenue (COR) | 5968 |
+| Gross Profit | Gross profit | 12376 |
+| Operating Expenses | Research and development (R&D) | 1554 |
+| Operating Expenses | Selling, general and administrative (SG&A) | 1557 |
+| Operating Expenses | Amortization of goodwill | 109 |
+| Operating Expenses | Acquisition charges | 142 |
+| Operating Expenses | Restructuring charges/other | 54 |
+| Operating Expenses | Other income (expense), net (OI&E) | -143 |
+| Operating Income | Operating profit | 9103 |
+| Non-Operating Income (Expense) | Interest and debt expense | 184 |
+| Income Before Tax | Income before income taxes | 8919 |
+| Income Tax Expense | Provision for income taxes | 1150 |
+| Net Income | Net income | 7769 |
+| Earnings Per Share | Earnings per common share (EPS) — Basic | 8.38 |
+| Earnings Per Share | Earnings per common share (EPS) — Diluted | 8.26 |
+| Earnings Per Share | Average shares outstanding — Basic | 923 |
+| Earnings Per Share | Average shares outstanding — Diluted | 936 |
+
+### Intel — Dec 31, 2022 — H33461b81
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue | 63054 |
+| Cost of Revenue | Cost of sales | 36188 |
+| Gross Profit | Gross margin | 26866 |
+| Operating Expenses | Research and development | 17528 |
+| Operating Expenses | Marketing, general and administrative | 7002 |
+| Operating Expenses | Restructuring and other charges | 2 |
+| Operating Expenses | Operating expenses | 24532 |
+| Operating Income | Operating income | 2334 |
+| Non-Operating Income (Expense) | Gains (losses) on equity investments, net | 4268 |
+| Non-Operating Income (Expense) | Miscellaneous income | 1166 |
+| Income Before Tax | Income before taxes | 7768 |
+| Income Tax Expense | Provision for (benefit from) taxes | -249 |
+| Net Income | Net income | 8017 |
+| Net Income Attributable | Less: Net income attributable to non-controlling interests | 3 |
+| Net Income Attributable | Net income attributable to Intel | 8014 |
+| Earnings Per Share | Earnings per share attributable to Intel—basic | 1.95 |
+| Earnings Per Share | Weighted average shares of common stock outstanding — Basic | 4108 |
+
+### Peloton — Fiscal Year Ended June 30, 2022 — H2d039e02
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue — Connected Fitness Products | 2187.5 |
+| Revenue | Revenue — Subscription | 1394.7 |
+| Revenue | Total revenue | 3582.1 |
+| Cost of Revenue | Cost of revenue — Connected Fitness Products | 2433.8 |
+| Cost of Revenue | Cost of revenue — Subscription | 450.0 |
+| Cost of Revenue | Total cost of revenue | 2883.8 |
+| Gross Profit | Gross profit | 698.4 |
+| Operating Expenses | Sales and marketing | 1017.9 |
+| Operating Expenses | Amortization of goodwill | 1.0 |
+| Operating Expenses | General and administrative | 963.4 |
+| Operating Expenses | Research and development | 359.5 |
+| Operating Expenses | Goodwill impairment | 181.9 |
+| Operating Expenses | Restructuring expense | 180.7 |
+| Operating Expenses | Supplier settlements | 337.6 |
+| Operating Expenses | Total operating expenses | 3041.9 |
+| Operating Income | Loss from operations | -2343.5 |
+| Non-Operating Income (Expense) | Interest expense | -43.0 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 0.8 |
+| Non-Operating Income (Expense) | Foreign exchange (loss) gain | -31.8 |
+| Non-Operating Income (Expense) | Net gain on debt refinancing | — |
+| Non-Operating Income (Expense) | Total other expense, net | -74.1 |
+| Income Before Tax | Loss before income taxes | -2417.6 |
+| Income Tax Expense | Income tax (benefit) expense | 101.6 |
+| Other | Impairment expense, net of tax | -308.5 |
+| Net Income | Net loss | -2827.7 |
+| Net Income Attributable | Net loss attributable to Class A and Class B common stockholders | -2827.7 |
+| Earnings Per Share | Net loss per share attributable to common stockholders, basic and diluted | -8.77 |
+| Earnings Per Share | Weighted-average Class A and Class B common shares outstanding, basic and diluted | 322368818 |
+
+### ON Semiconductor — 2021 — He1ba3bd5
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 6739.8 |
+| Cost of Revenue | Cost of revenue | 4025.5 |
+| Gross Profit | Gross profit | 2714.3 |
+| Operating Expenses | Research and development | 655.0 |
+| Operating Expenses | Selling and marketing | 293.6 |
+| Operating Expenses | General and administrative | 304.8 |
+| Operating Expenses | Amortization of goodwill and acquisition-related intangible assets | 99.0 |
+| Operating Expenses | Goodwill and intangible asset impairment | 2.9 |
+| Operating Expenses | Total operating expenses | 1355.3 |
+| Operating Income | Operating income | 1359.0 |
+| Non-Operating Income (Expense) | Interest expense | -130.4 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 19.4 |
+| Non-Operating Income (Expense) | Loss on debt refinancing and prepayment | -29.0 |
+| Non-Operating Income (Expense) | Gain (loss) on divestiture of businesses | 10.2 |
+| Non-Operating Income (Expense) | Total other income (expense), net | -129.8 |
+| Income Before Tax | Income before income taxes | 1229.2 |
+| Income Tax Expense | Income tax provision | -155.6 |
+| Other | Restructuring, asset impairments and other charges, net of tax | -62.4 |
+| Net Income | Net income | 1011.2 |
+| Net Income Attributable | Less: Net income attributable to non-controlling interest | -1.6 |
+| Net Income Attributable | Net income attributable to ON Semiconductor Corporation | 1009.6 |
+| Earnings Per Share | Net income for diluted earnings per share of common stock (Note 10) | 1009.6 |
+| Earnings Per Share | Net income per share of common stock attributable to ON Semiconductor Corporation — Basic | 2.37 |
+| Earnings Per Share | Net income per share of common stock attributable to ON Semiconductor Corporation — Diluted | 2.27 |
+| Earnings Per Share | Weighted-average shares of common stock outstanding — Basic | 425.7 |
+| Earnings Per Share | Weighted-average shares of common stock outstanding — Diluted | 443.8 |
+
+### Pinduoduo — 2023 US$ — H3978a2bd
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues (including services provided to a related party of nil, RMB10,765 and RMB4,272 (US$602) for the years ended December 31, 2021, 2022 and 2023, respectively) | 34879253 |
+| Cost of Revenue | Costs of revenues (including services received from related parties of RMB5,166,381, RMB5,353,661 and RMB6,031,719 (US$849,550) for the years ended December 31, 2021, 2022 and 2023, respectively) | -12918996 |
+| Operating Expenses | Sales and marketing expenses (including services received from related parties of RMB2,857,063, RMB2,004,654 and RMB1,795,959 (US$252,956) for the years ended December 31, 2021, 2022 and 2023, respectively) | -11576060 |
+| Operating Expenses | General and administrative expenses | -574039 |
+| Operating Expenses | Research and development expenses (including services received from related parties of RMB604,605, RMB356,789 and RMB194,803 (US$27,437) for the years ended December 31, 2021, 2022 and 2023, respectively) | -1542610 |
+| Operating Expenses | Foreign exchange gain/(loss) | 5031 |
+| Operating Expenses | Total operating expenses | -13687678 |
+| Operating Income | Operating profit | 8272579 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 1857865 |
+| Non-Operating Income (Expense) | Interest expenses | -6195 |
+| Income Before Tax | Profit before income tax and share of results of equity investees | 10124249 |
+| Income Tax Expense | Income tax expenses | -1669024 |
+| Other | Share of results of equity investees | -663 |
+| Net Income | Net income | 8454562 |
+| Net Income Attributable | Net income attributable to ordinary shareholders | 8454562 |
+| Earnings Per Share | Earnings per share — Basic | 1.56 |
+| Earnings Per Share | Shares used in earnings per share computation — Basic | 5416106022 |
+
+### Snap — 2023 — Hd822f072
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 4606115 |
+| Operating Expenses | Cost of revenue | 2114117 |
+| Operating Expenses | Research and development | 1910862 |
+| Operating Expenses | Sales and marketing | 1122092 |
+| Operating Expenses | General and administrative | 857423 |
+| Operating Expenses | Total costs and expenses | 6004494 |
+| Operating Income | Operating loss | -1398379 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 125980 |
+| Non-Operating Income (Expense) | Interest expense | -22024 |
+| Income Before Tax | Loss before income taxes | -1294423 |
+| Income Tax Expense | Income tax benefit (expense) | -28062 |
+| Net Income | Net loss | -1322485 |
+| Earnings Per Share | Net loss per share attributable to Class A, Class B, and Class C common stockholders — Basic | -0.82 |
+| Earnings Per Share | Net loss per share attributable to Class A, Class B, and Class C common stockholders — Diluted | -0.82 |
+| Earnings Per Share | Weighted average shares used in computation of net loss per share — Basic | 1612504 |
+| Earnings Per Share | Weighted average shares used in computation of net loss per share — Diluted | 1612504 |
+
+### Honda — Years ended March 31, 2022 — H33b9c652
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Retail | 1599 |
+| Revenue | Dealer | 67 |
+| Revenue | Operating leases | 7778 |
+| Revenue | Total revenues | 9444 |
+| Cost of Revenue | Leased vehicle expenses | 5630 |
+| Cost of Revenue | Interest expense | 713 |
+| Revenue | Net revenues | 3101 |
+| Revenue | Other income, net | 50 |
+| Revenue | Total net revenues | 3151 |
+| Operating Expenses | General and administrative expenses | 479 |
+| Operating Expenses | Provision for credit losses | -22 |
+| Operating Expenses | Early termination loss on operating leases | 16 |
+| Operating Expenses | (Gain)/Loss on derivative instruments | 571 |
+| Operating Expenses | (Gain)/Loss on foreign currency revaluation of debt | -470 |
+| Operating Expenses | Total expenses | 574 |
+| Income Before Tax | Income before income taxes | 2577 |
+| Income Tax Expense | Income tax expense | 675 |
+| Net Income | Net income | 1902 |
+| Net Income Attributable | Less: Net income attributable to noncontrolling interest | 134 |
+| Net Income Attributable | Net income attributable to American Honda Finance Corporation | 1768 |
+
+### NVIDIA — January 29, 2023 — H1f68ae18
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 26974 |
+| Cost of Revenue | Cost of revenue | 11618 |
+| Gross Profit | Gross profit | 15356 |
+| Operating Expenses | Research and development | 7339 |
+| Operating Expenses | Sales, general and administrative | 2440 |
+| Operating Expenses | Acquisition termination cost | 1353 |
+| Operating Expenses | Total operating expenses | 11132 |
+| Operating Income | Income from operations | 4224 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 219 |
+| Non-Operating Income (Expense) | Interest expense | -262 |
+| Non-Operating Income (Expense) | Other income (expense), net | -43 |
+| Income Before Tax | Income before income tax | 4181 |
+| Income Tax Expense | Income tax expense (benefit) | -187 |
+| Net Income | Net income | 4368 |
+| Earnings Per Share | Net income per share — Basic | 1.76 |
+| Earnings Per Share | Net income per share — Diluted | 1.74 |
+| Earnings Per Share | Weighted average shares used in per share computation — Basic | 2487 |
+| Earnings Per Share | Weighted average shares used in per share computation — Diluted | 2507 |
+
+### Pinduoduo — 2021 RMB — He810b06f
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues (including services provided to a related party of nil, RMB10,765 and RMB4,272 (US$602) for the years ended December 31, 2021, 2022 and 2023, respectively) | 93949939 |
+| Cost of Revenue | Costs of revenues (including services received from related parties of RMB5,166,381, RMB5,353,661 and RMB6,031,719 (US$849,550) for the years ended December 31, 2021, 2022 and 2023, respectively) | -31718093 |
+| Operating Expenses | Sales and marketing expenses (including services received from related parties of RMB2,857,063, RMB2,004,654 and RMB1,795,959 (US$252,956) for the years ended December 31, 2021, 2022 and 2023, respectively) | -44801720 |
+| Operating Expenses | General and administrative expenses | -1540774 |
+| Operating Expenses | Research and development expenses (including services received from related parties of RMB604,605, RMB356,789 and RMB194,803 (US$27,437) for the years ended December 31, 2021, 2022 and 2023, respectively) | -8992590 |
+| Operating Expenses | Other income, net | 656255 |
+| Operating Expenses | Total operating expenses | -54678829 |
+| Operating Income | Operating profit | 7553017 |
+| Non-Operating Income (Expense) | Miscellaneous income | 3061662 |
+| Non-Operating Income (Expense) | Interest expenses | -1231002 |
+| Non-Operating Income (Expense) | Foreign exchange gain/(loss) | 71750 |
+| Income Before Tax | Profit before income tax and share of results of equity investees | 9455427 |
+| Income Tax Expense | Income tax expenses | -1933585 |
+| Other | Share of results of equity investees | 246828 |
+| Net Income | Net income | 7768670 |
+| Net Income Attributable | Net income attributable to ordinary shareholders | 7768670 |
+| Earnings Per Share | Earnings per share — Basic | 1.55 |
+| Earnings Per Share | Earnings per share — Diluted | 1.36 |
+| Earnings Per Share | Shares used in earnings per share computation — Basic | 5012651334 |
+| Earnings Per Share | Shares used in earnings per share computation — Diluted | 5713764297 |
+
+### Marriott — 2023 — H183e7d7d
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Base management fees | 1238 |
+| Revenue | Franchise fees | 2831 |
+| Revenue | Incentive management fees | 755 |
+| Revenue | Gross fee revenues | 4824 |
+| Revenue | Contract investment amortization | -88 |
+| Revenue | Net fee revenues | 4736 |
+| Revenue | Owned, leased, and other revenue | 1564 |
+| Revenue | Cost reimbursement revenue (1) | 17413 |
+| Revenue | Total revenues | 23713 |
+| Operating Expenses | Owned, leased, and other - direct | 1165 |
+| Operating Expenses | General, administrative, and other | 1011 |
+| Operating Expenses | Reimbursed expenses (1) | 17424 |
+| Operating Expenses | Total operating costs and expenses | 19600 |
+| Operating Income | OPERATING INCOME | 4113 |
+| Non-Operating Income (Expense) | Depreciation, amortization, and other | -189 |
+| Non-Operating Income (Expense) | Miscellaneous income | 40 |
+| Non-Operating Income (Expense) | Loss on extinguishment of debt | — |
+| Non-Operating Income (Expense) | Interest expense | -565 |
+| Non-Operating Income (Expense) | Interest income | 30 |
+| Non-Operating Income (Expense) | Equity in earnings (losses) (1) | 9 |
+| Income Before Tax | INCOME BEFORE INCOME TAXES | 3438 |
+| Income Tax Expense | Provision for income taxes | -300 |
+| Other | Merger-related charges and other, net of tax | -55 |
+| Net Income | NET INCOME | 3083 |
+| Earnings Per Share | Earnings per share – basic | 10.23 |
+| Earnings Per Share | Earnings per share – diluted | 10.18 |
+
+### Asana — Year Ended January 31, 2023 — H2d14d623
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues | 547212 |
+| Cost of Revenue | Cost of revenues | 56559 |
+| Gross Profit | Gross profit | 490653 |
+| Operating Expenses | Research and development | 297209 |
+| Operating Expenses | Sales and marketing | 434961 |
+| Operating Expenses | General and administrative | 166309 |
+| Operating Expenses | Interest income and other income (expense), net | -6933 |
+| Operating Expenses | Total operating expenses | 891546 |
+| Operating Income | Loss from operations | -400893 |
+| Non-Operating Income (Expense) | Interest expense | -2000 |
+| Income Before Tax | Loss before provision for income taxes | -402893 |
+| Income Tax Expense | Provision for income taxes | 4875 |
+| Net Income | Net loss | -407768 |
+| Earnings Per Share | Net loss per share — basic and diluted | -2.04 |
+| Earnings Per Share | Weighted-average shares used in calculating net loss per share — basic and diluted | 200034 |
+
+### Allstate — 2023 — H32208d4a
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Property and casualty insurance premiums | 50670 |
+| Revenue | Accident and health insurance premiums and contract charges | 1846 |
+| Revenue | Other revenue | 2400 |
+| Revenue | Net investment income | 2478 |
+| Revenue | Net gains (losses) on investments and derivatives | -300 |
+| Revenue | Total revenues | 57094 |
+| Operating Expenses | Property and casualty insurance claims and claims expense | 41070 |
+| Operating Expenses | Shelter-in-Place Payback expense | — |
+| Operating Expenses | Accident, health and other policy benefits (including remeasurement (gains) losses of $0, $(4), and $(11)) | 1071 |
+| Operating Expenses | Amortization of deferred policy acquisition costs | 7278 |
+| Operating Expenses | Operating costs and expenses | 7137 |
+| Operating Expenses | Pension and other postretirement remeasurement (gains) losses | 9 |
+| Operating Expenses | Amortization of purchased intangibles | 329 |
+| Operating Expenses | Interest expense | 379 |
+| Operating Expenses | Total costs and expenses | 57273 |
+| Income Before Tax | (Loss) income from operations before income tax expense | -179 |
+| Income Tax Expense | Income tax (benefit) expense | -100 |
+| Other | Restructuring and related charges, net of tax | -134 |
+| Net Income | Net (loss) income from continuing operations | -213 |
+| Net Income | Loss from discontinued operations, net of tax | — |
+| Net Income | Net (loss) income | -213 |
+| Net Income Attributable | Less: Net loss attributable to noncontrolling interest | -25 |
+| Net Income Attributable | Net (loss) income attributable to Allstate | -188 |
+| Net Income Attributable | Less: Preferred stock dividends | 128 |
+| Net Income Attributable | Net (loss) income applicable to common shareholders | -316 |
+| Earnings Per Share | Basic earnings per common share — Continuing operations | -1.20 |
+| Earnings Per Share | Basic earnings per common share — Discontinued operations | — |
+| Earnings Per Share | Basic earnings per common share — Total | -1.20 |
+| Earnings Per Share | Weighted average common shares - Basic | 262.5 |
+
+### Box — 2023 — H96d92c01
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 990874 |
+| Cost of Revenue | Cost of revenue | 252556 |
+| Gross Profit | Gross profit | 738318 |
+| Operating Expenses | Research and development | 243529 |
+| Operating Expenses | Sales and marketing | 329553 |
+| Operating Expenses | Amortization of goodwill | 1847 |
+| Operating Expenses | General and administrative | 126549 |
+| Operating Expenses | Total operating expenses | 701478 |
+| Operating Income | Income (loss) from operations | 36840 |
+| Non-Operating Income (Expense) | Interest and other expense, net | -2433 |
+| Income Before Tax | Income (loss) before provision for income taxes | 34407 |
+| Income Tax Expense | Provision for income taxes | 7624 |
+| Net Income | Net income (loss) | 26783 |
+| Net Income Attributable | Accretion and dividend on series A convertible preferred stock | -17110 |
+| Net Income Attributable | Undistributed earnings attributable to preferred stockholders | -1106 |
+| Net Income Attributable | Net income (loss) attributable to common stockholders | 8567 |
+| Earnings Per Share | Net income (loss) per share attributable to common stockholders, basic and diluted | 0.06 |
+| Earnings Per Share | Basic | 143592 |
+| Earnings Per Share | Diluted | 150192 |
+
+### Robinhood — Year Ended December 31, 2023 — H8c60efb9
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Transaction-based revenues | 785 |
+| Revenue | Net interest revenues | 929 |
+| Revenue | Other revenues | 151 |
+| Revenue | Total net revenues | 1865 |
+| Operating Expenses | Brokerage and transaction | 146 |
+| Operating Expenses | Technology and development | 805 |
+| Operating Expenses | Operations | 159 |
+| Operating Expenses | Marketing | 122 |
+| Operating Expenses | General and administrative | 1169 |
+| Operating Expenses | Total operating expenses | 2401 |
+| Non-Operating Income (Expense) | Change in fair value of convertible notes and warrant liability | — |
+| Non-Operating Income (Expense) | Other (income) expense, net | -3 |
+| Income Before Tax | Loss before income taxes | -533 |
+| Income Tax Expense | Provision for income taxes | 8 |
+| Net Income | Net loss | -541 |
+| Net Income Attributable | Net loss attributable to common stockholders — Basic | -541 |
+| Earnings Per Share | Net loss per share attributable to common stockholders — Basic | -0.61 |
+| Earnings Per Share | Weighted-average shares used to compute net loss per share attributable to common stockholders — Basic | 890857659 |
+
+### Whirlpool — 2021 — H371470d6
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 21985 |
+| Cost of Revenue | Cost of products sold | 17576 |
+| Gross Profit | Gross margin | 4409 |
+| Operating Expenses | Selling, general and administrative | 2081 |
+| Operating Expenses | Intangible amortization | 47 |
+| Operating Expenses | Restructuring costs | 38 |
+| Operating Expenses | Impairment of goodwill and other intangibles | — |
+| Operating Income | Operating profit (loss) | 2243 |
+| Non-Operating Income (Expense) | Interest and sundry (income) expense | -159 |
+| Non-Operating Income (Expense) | Interest expense | 175 |
+| Income Before Tax | Earnings (loss) before income taxes | 2227 |
+| Income Tax Expense | Income tax expense (benefit) | 495 |
+| Other | Loss (gain) on sale and disposal of businesses, net of tax | 82 |
+| Other | Equity method investment income (loss), net of tax | -8 |
+| Net Income | Net earnings (loss) | 1806 |
+| Net Income Attributable | Less: Net earnings (loss) available to noncontrolling interests | -23 |
+| Net Income Attributable | Net earnings (loss) available to Whirlpool | 1783 |
+| Earnings Per Share | Basic net earnings (loss) available to Whirlpool per share of common stock | 28.73 |
+| Earnings Per Share | Diluted net earnings available to Whirlpool per share of common stock | 28.36 |
+| Earnings Per Share | Weighted-average shares outstanding (in millions) — Basic | 62.1 |
+| Earnings Per Share | Weighted-average shares outstanding (in millions) — Diluted | 62.9 |
+
+### Qualcomm — Year Ended September 24, 2023 — Had2983ee
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Equipment and services | 30028 |
+| Revenue | Licensing | 5792 |
+| Revenue | Total revenues | 35820 |
+| Operating Expenses | Cost of revenues | 15869 |
+| Operating Expenses | Research and development | 8818 |
+| Operating Expenses | Selling, general and administrative | 2483 |
+| Operating Expenses | Other (Note 2) | 862 |
+| Operating Expenses | Total costs and expenses | 28032 |
+| Operating Income | Operating income | 7788 |
+| Non-Operating Income (Expense) | Interest expense | -694 |
+| Non-Operating Income (Expense) | Investment and other income (expense), net | 349 |
+| Income Before Tax | Income from continuing operations before income taxes | 7443 |
+| Income Tax Expense | Income tax expense | -104 |
+| Net Income | Income from continuing operations | 7339 |
+| Net Income | Discontinued operations, net of income taxes | -107 |
+| Net Income | Net income | 7232 |
+| Earnings Per Share | Basic earnings (loss) per share — Continuing operations | 6.57 |
+| Earnings Per Share | Basic earnings (loss) per share — Discontinued operations | -0.10 |
+| Earnings Per Share | Basic earnings (loss) per share — Net income | 6.47 |
+| Earnings Per Share | Diluted earnings (loss) per share — Continuing operations | 6.52 |
+| Earnings Per Share | Diluted earnings (loss) per share — Discontinued operations | -0.10 |
+| Earnings Per Share | Diluted earnings (loss) per share — Net income | 6.42 |
+| Earnings Per Share | Shares used in per share calculations — Basic | 1117 |
+| Earnings Per Share | Shares used in per share calculations — Diluted | 1126 |
+
+### Adobe — December 2, 2022 — H36319596
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Subscription | 16388 |
+| Revenue | Product | 532 |
+| Revenue | Services and other | 686 |
+| Revenue | Total revenue | 17606 |
+| Cost of Revenue | Subscription | 1646 |
+| Cost of Revenue | Product | 35 |
+| Cost of Revenue | Services and other | 484 |
+| Cost of Revenue | Total cost of revenue | 2165 |
+| Gross Profit | Gross profit | 15441 |
+| Operating Expenses | Research and development | 2987 |
+| Operating Expenses | Sales and marketing | 4968 |
+| Operating Expenses | General and administrative | 1219 |
+| Operating Expenses | Amortization of goodwill and intangibles | 169 |
+| Operating Expenses | Investment gains (losses), net | 19 |
+| Operating Expenses | Total operating expenses | 9362 |
+| Operating Income | Operating income | 6079 |
+| Non-Operating Income (Expense) | Interest expense | -112 |
+| Non-Operating Income (Expense) | Other income (expense), net | 41 |
+| Non-Operating Income (Expense) | Total non-operating income (expense), net | -71 |
+| Income Before Tax | Income before income taxes | 6008 |
+| Income Tax Expense | Provision for income taxes | 1252 |
+| Net Income | Net income | 4756 |
+| Earnings Per Share | Basic net income per share | 10.13 |
+| Earnings Per Share | Shares used to compute basic net income per share | 470 |
+| Earnings Per Share | Diluted net income per share | 10.10 |
+| Earnings Per Share | Shares used to compute diluted net income per share | 471 |
+
+### General Motors — 2021 — Hd5cc9337
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales and revenue — Automotive | 113590 |
+| Revenue | Net sales and revenue — GM Financial | 13414 |
+| Revenue | Total net sales and revenue (Note 3) | 127004 |
+| Operating Expenses | Automotive and other cost of sales | 100420 |
+| Operating Expenses | Amortization of goodwill | 124 |
+| Operating Expenses | GM Financial interest, operating and other expenses | 8582 |
+| Operating Expenses | Automotive and other selling, general and administrative expense | 8554 |
+| Operating Expenses | Total costs and expenses | 117680 |
+| Operating Income | Operating income (loss) | 9324 |
+| Non-Operating Income (Expense) | Automotive interest expense | 950 |
+| Non-Operating Income (Expense) | Miscellaneous income | 3041 |
+| Other | Equity income (loss) (Note 8) | 1301 |
+| Income Before Tax | Income (loss) before income taxes | 12716 |
+| Income Tax Expense | Income tax expense (benefit) (Note 17) | 2771 |
+| Net Income | Net income (loss) | 9945 |
+| Net Income Attributable | Net loss (income) attributable to noncontrolling interests | 74 |
+| Net Income Attributable | Net income (loss) attributable to stockholders | 10019 |
+| Net Income Attributable | Net income (loss) attributable to common stockholders | 9837 |
+| Earnings Per Share | Basic earnings per common share | 6.78 |
+| Earnings Per Share | Weighted-average common shares outstanding – basic | 1451 |
+
+### Intel — Dec 26, 2020 — H8b22f29b
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue | 77867 |
+| Cost of Revenue | Cost of sales | 34255 |
+| Gross Profit | Gross margin | 43612 |
+| Operating Expenses | Research and development | 12882 |
+| Operating Expenses | Amortization of goodwill | 674 |
+| Operating Expenses | Marketing, general and administrative | 6180 |
+| Operating Expenses | Restructuring and other charges | 198 |
+| Operating Expenses | Operating expenses | 19934 |
+| Operating Income | Operating income | 23678 |
+| Non-Operating Income (Expense) | Gains (losses) on equity investments, net | 1904 |
+| Non-Operating Income (Expense) | Interest and other, net | -504 |
+| Income Before Tax | Income before taxes | 25078 |
+| Income Tax Expense | Provision for (benefit from) taxes | 4179 |
+| Net Income | Net income | 20899 |
+| Net Income Attributable | Less: Net income attributable to non-controlling interests | — |
+| Net Income Attributable | Net income attributable to Intel | 20899 |
+| Earnings Per Share | Earnings per share attributable to Intel—basic | 4.98 |
+| Earnings Per Share | Earnings per share attributable to Intel—diluted | 4.94 |
+| Earnings Per Share | Weighted average shares of common stock outstanding — Basic | 4199 |
+| Earnings Per Share | Weighted average shares of common stock outstanding — Diluted | 4232 |
+
+### AMD — Year Ended December 30, 2023 — H6c086c58
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue | 22680 |
+| Cost of Revenue | Cost of sales | 11278 |
+| Cost of Revenue | Amortization of acquisition-related intangibles | 942 |
+| Cost of Revenue | Total cost of sales | 12220 |
+| Gross Profit | Gross profit | 10460 |
+| Operating Expenses | Research and development | 5872 |
+| Operating Expenses | Marketing, general and administrative | 2352 |
+| Operating Expenses | Amortization of acquisition-related intangibles | 1869 |
+| Operating Expenses | Licensing gain | -34 |
+| Operating Income | Operating income | 401 |
+| Non-Operating Income (Expense) | Interest expense | -106 |
+| Non-Operating Income (Expense) | Other income (expense), net | 197 |
+| Income Before Tax | Income before income taxes and equity income | 492 |
+| Income Tax Expense | Income tax provision (benefit) | -346 |
+| Other | Equity income in investee | 16 |
+| Net Income | Net income | 854 |
+| Earnings Per Share | Earnings per share — Basic | 0.53 |
+| Earnings Per Share | Earnings per share — Diluted | 0.53 |
+| Earnings Per Share | Shares used in per share calculation — Basic | 1614 |
+| Earnings Per Share | Shares used in per share calculation — Diluted | 1625 |
+
+### Merck — 2023 — Hce700bcd
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales | 60115 |
+| Cost of Revenue | Cost of sales | 16126 |
+| Operating Expenses | Selling, general and administrative | 10504 |
+| Operating Expenses | Research and development | 30531 |
+| Non-Operating Income (Expense) | Other (income) expense, net | 466 |
+| Other | Total costs, expenses and other | 58226 |
+| Income Before Tax | Income from Continuing Operations Before Taxes | 2488 |
+| Income Tax Expense | Taxes on Income from Continuing Operations | 1638 |
+| Other | Restructuring costs, net of tax | -473 |
+| Net Income | Net Income from Continuing Operations | 377 |
+| Net Income Attributable | Less: Net Income Attributable to Noncontrolling Interests | 12 |
+| Net Income Attributable | Net Income from Continuing Operations Attributable to Merck & Co., Inc. | 365 |
+| Net Income | Income from Discontinued Operations, Net of Taxes and Amounts Attributable to Noncontrolling Interests | — |
+| Net Income Attributable | Net Income Attributable to Merck & Co., Inc. | 365 |
+| Earnings Per Share | Basic Earnings per Common Share Attributable to Merck & Co., Inc. Common Shareholders — Income from Continuing Operations | 0.14 |
+| Earnings Per Share | Basic Earnings per Common Share — Income from Discontinued Operations | — |
+| Earnings Per Share | Basic Earnings per Common Share — Net Income | 0.14 |
+
+### Robinhood — Year Ended December 31, 2022 — He98af04b
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Transaction-based revenues | 814 |
+| Revenue | Net interest revenues | 424 |
+| Revenue | Other revenues | 120 |
+| Revenue | Total net revenues | 1358 |
+| Operating Expenses | Brokerage and transaction | 179 |
+| Operating Expenses | Technology and development | 878 |
+| Operating Expenses | Operations | 285 |
+| Operating Expenses | Marketing | 103 |
+| Operating Expenses | General and administrative | 924 |
+| Operating Expenses | Total operating expenses | 2369 |
+| Non-Operating Income (Expense) | Change in fair value of convertible notes and warrant liability | — |
+| Non-Operating Income (Expense) | Other (income) expense, net | 16 |
+| Income Before Tax | Loss before income taxes | -1027 |
+| Income Tax Expense | Provision for income taxes | 1 |
+| Net Income | Net loss | -1028 |
+| Net Income Attributable | Net loss attributable to common stockholders — Basic | -1028 |
+| Net Income Attributable | Net loss attributable to common stockholders — Diluted | -1028 |
+| Earnings Per Share | Net loss per share attributable to common stockholders — Basic | -1.17 |
+| Earnings Per Share | Net loss per share attributable to common stockholders — Diluted | -1.17 |
+| Earnings Per Share | Weighted-average shares used to compute net loss per share attributable to common stockholders — Basic | 878630024 |
+| Earnings Per Share | Weighted-average shares used to compute net loss per share attributable to common stockholders — Diluted | 878630024 |
+
+### Virgin Galactic — Year Ended December 31, 2023 — H87d31e3e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 6800 |
+| Operating Expenses | Spaceline operations | 50538 |
+| Operating Expenses | Research and development | 295140 |
+| Operating Expenses | Selling, general and administrative | 174864 |
+| Operating Expenses | Special charges | 4398 |
+| Operating Expenses | Total operating expenses | 524940 |
+| Operating Income | Operating loss | -518140 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -13369 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 42497 |
+| Non-Operating Income (Expense) | Interest expense | -12872 |
+| Non-Operating Income (Expense) | Change in fair value of warrants | — |
+| Income Before Tax | Loss before income taxes | -501884 |
+| Income Tax Expense | Income tax expense | 453 |
+| Net Income | Net loss | -502337 |
+| Earnings Per Share | Net loss per share — Basic and diluted | -1.49 |
+| Earnings Per Share | Weighted-average shares outstanding — Basic and diluted | 337262 |
+
+### Boston Scientific — Year Ended December 31, 2021 — H16dd7189
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 11888 |
+| Cost of Revenue | Cost of products sold | 3711 |
+| Gross Profit | Gross profit | 8177 |
+| Operating Expenses | Selling, general and administrative expenses | 4036 |
+| Operating Expenses | Amortization of goodwill | 323 |
+| Operating Expenses | Research and development expenses | 1204 |
+| Operating Expenses | Royalty expense | 49 |
+| Operating Expenses | Amortization expense | 741 |
+| Operating Expenses | Intangible asset impairment charges | 370 |
+| Operating Expenses | Contingent consideration net expense (benefit) | -136 |
+| Operating Expenses | Restructuring net charges (credits) | 40 |
+| Operating Expenses | Litigation-related net charges (credits) | 430 |
+| Operating Expenses |  | 7056 |
+| Operating Income | Operating income (loss) | 1121 |
+| Non-Operating Income (Expense) | Interest expense | -341 |
+| Non-Operating Income (Expense) | Other, net | 218 |
+| Income Before Tax | Income (loss) before income taxes | 998 |
+| Income Tax Expense | Income tax expense (benefit) | 19 |
+| Other | Loss (gain) on disposal of businesses and assets, net of tax | 62 |
+| Net Income | Net income (loss) | 1041 |
+| Net Income Attributable | Preferred stock dividends | -65 |
+| Net Income Attributable | Net income (loss) attributable to Boston Scientific common stockholders | 985 |
+| Earnings Per Share | Net income (loss) per common share — basic | 0.69 |
+| Earnings Per Share | Net income (loss) per common share — diluted | 0.69 |
+| Earnings Per Share | Basic | 1422.3 |
+| Earnings Per Share | Diluted | 1433.8 |
+
+### Palantir — 2022 — Hea5cde93
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 1905871 |
+| Cost of Revenue | Cost of revenue | 408549 |
+| Gross Profit | Gross profit | 1497322 |
+| Operating Expenses | Sales and marketing | 702511 |
+| Operating Expenses | Research and development | 359679 |
+| Operating Expenses | General and administrative | 596333 |
+| Operating Expenses | Total operating expenses | 1658523 |
+| Operating Income | Income (loss) from operations | -161201 |
+| Non-Operating Income (Expense) | Miscellaneous income (expense), net | -195768 |
+| Non-Operating Income (Expense) | Interest expense | -4058 |
+| Income Before Tax | Income (loss) before provision for income taxes | -361027 |
+| Income Tax Expense | Provision for income taxes | 10067 |
+| Net Income | Net income (loss) | -371094 |
+| Net Income Attributable | Less: Net income attributable to noncontrolling interests | 2611 |
+| Net Income Attributable | Net income (loss) attributable to common stockholders | -373705 |
+| Earnings Per Share | Net earnings (loss) per share attributable to common stockholders, basic | -0.18 |
+| Earnings Per Share | Weighted-average shares of common stock outstanding used in computing net earnings (loss) per share attributable to common stockholders, basic | 2063793 |
+
+### AbbVie — 2021 — Hf62bdcac
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenues | 56197 |
+| Operating Expenses | Cost of products sold | 16642 |
+| Operating Expenses | Amortization of goodwill | 804 |
+| Operating Expenses | Selling, general and administrative | 12349 |
+| Operating Expenses | Research and development | 6922 |
+| Operating Expenses | Acquired IPR&D and milestones | 1124 |
+| Operating Expenses | Other operating expense (income), net | 432 |
+| Operating Expenses | Total operating costs and expenses | 38273 |
+| Operating Income | Operating earnings | 17924 |
+| Non-Operating Income (Expense) | Interest expense, net | 2384 |
+| Non-Operating Income (Expense) | Net foreign exchange loss | 51 |
+| Non-Operating Income (Expense) | Other expense, net | 2500 |
+| Income Before Tax | Earnings before income tax expense | 12989 |
+| Income Tax Expense | Income tax expense | 1440 |
+| Net Income | Net earnings | 11549 |
+| Net Income Attributable | Net earnings attributable to noncontrolling interest | 7 |
+| Net Income Attributable | Net earnings attributable to AbbVie Inc. | 11542 |
+| Earnings Per Share | Basic earnings per share attributable to AbbVie Inc. | 6.48 |
+| Earnings Per Share | Diluted earnings per share attributable to AbbVie Inc. | 6.45 |
+| Earnings Per Share | Weighted-average basic shares outstanding | 1770 |
+| Earnings Per Share | Weighted-average diluted shares outstanding | 1777 |
+
+### Microchip Technology — Fiscal Year Ended March 31, 2023 — H6311850b
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 8438.7 |
+| Cost of Revenue | Cost of sales | 2740.8 |
+| Gross Profit | Gross profit | 5697.9 |
+| Operating Expenses | Research and development | 1118.3 |
+| Operating Expenses | Selling, general and administrative | 797.7 |
+| Operating Expenses | Amortization of goodwill and acquired intangible assets | 669.9 |
+| Operating Expenses | Special (income) charges and other, net | -4.0 |
+| Operating Expenses | Operating expenses | 2581.9 |
+| Operating Income | Operating income | 3116.0 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 5.9 |
+| Non-Operating Income (Expense) | Interest expense | -203.9 |
+| Non-Operating Income (Expense) | Loss on settlement of debt | -8.3 |
+| Income Before Tax | Income before income taxes | 2909.7 |
+| Income Tax Expense | Income tax provision (benefit) | 672.0 |
+| Net Income | Net income | 2237.7 |
+| Earnings Per Share | Basic net income per common share | 4.07 |
+| Earnings Per Share | Diluted net income per common share | 4.02 |
+| Earnings Per Share | Dividends declared per common share | 1.263 |
+| Earnings Per Share | Basic common shares outstanding | 550.4 |
+| Earnings Per Share | Diluted common shares outstanding | 557.3 |
+
+### Johnson and Johnson — 2023 — H234de6d0
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales to customers | 85159 |
+| Cost of Revenue | Cost of products sold | 26553 |
+| Gross Profit | Gross profit | 58606 |
+| Operating Expenses | Selling, marketing and administrative expenses | 20598 |
+| Operating Expenses | Amortization of goodwill | 914 |
+| Operating Expenses | Research and development expense | 15085 |
+| Operating Expenses | In-process research and development impairments | 313 |
+| Non-Operating Income (Expense) | Interest expense, net of portion capitalized (Note 4) | 772 |
+| Non-Operating Income (Expense) | Other (income) expense, net | 6634 |
+| Operating Expenses | Interest income | 1261 |
+| Income Before Tax | Earnings before provision for taxes on income | 15551 |
+| Income Tax Expense | Provision for taxes on income (Note 8) | 1792 |
+| Other | Restructuring (Note 20), net of tax | -433 |
+| Net Income | Net earnings from continuing operations | 13326 |
+| Net Income | Net earnings from discontinued operations, net of tax (Note 21) | 21827 |
+| Net Income | Net earnings | 35153 |
+| Earnings Per Share | Continuing operations - basic | 5.26 |
+| Earnings Per Share | Discontinued operations - basic | 8.62 |
+| Earnings Per Share | Total net earnings per share - basic | 13.88 |
+| Earnings Per Share | Continuing operations - diluted | 5.20 |
+| Earnings Per Share | Discontinued operations - diluted | 8.52 |
+| Earnings Per Share | Total net earnings per share - diluted | 13.72 |
+| Earnings Per Share | Average shares outstanding — Basic | 2533.5 |
+| Earnings Per Share | Average shares outstanding — Diluted | 2560.4 |
+
+### JPMorgan Chase — 2023 — Hb9225927
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Investment banking fees | 6519 |
+| Revenue | Principal transactions | 24460 |
+| Revenue | Lending- and deposit-related fees | 7413 |
+| Revenue | Asset management fees | 15220 |
+| Revenue | Commissions and other fees | 6836 |
+| Revenue | Investment securities losses | -3180 |
+| Revenue | Mortgage fees and related income | 1176 |
+| Revenue | Card income | 4784 |
+| Revenue | Other income | 5609 |
+| Revenue | Noninterest revenue | 68837 |
+| Other | Interest income | 170588 |
+| Other | Interest expense | 81321 |
+| Revenue | Net interest income | 89267 |
+| Revenue | Total net revenue | 158104 |
+| Other | Provision for credit losses | 9320 |
+| Operating Expenses | Compensation expense | 46465 |
+| Operating Expenses | Occupancy expense | 4590 |
+| Operating Expenses | Technology, communications and equipment expense | 9246 |
+| Operating Expenses | Professional and outside services | 10235 |
+| Operating Expenses | Marketing | 4591 |
+| Operating Expenses | Other expense | 12045 |
+| Operating Expenses | Total noninterest expense | 87172 |
+| Income Before Tax | Income before income tax expense | 61612 |
+| Income Tax Expense | Income tax expense | 12060 |
+| Net Income | Net income | 49552 |
+| Net Income Attributable | Net income applicable to common stockholders | 47760 |
+| Earnings Per Share | Basic earnings per share | 16.25 |
+| Earnings Per Share | Diluted earnings per share | 16.23 |
+| Earnings Per Share | Weighted-average basic shares | 2938.6 |
+| Earnings Per Share | Weighted-average diluted shares | 2943.1 |
+
+### Marriott — 2021 — H7add9f14
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Base management fees | 669 |
+| Revenue | Franchise fees | 1790 |
+| Revenue | Incentive management fees | 235 |
+| Revenue | Gross fee revenues | 2694 |
+| Revenue | Contract investment amortization | -75 |
+| Revenue | Net fee revenues | 2619 |
+| Revenue | Owned, leased, and other revenue | 796 |
+| Revenue | Cost reimbursement revenue (1) | 10442 |
+| Revenue | Total revenues | 13857 |
+| Operating Expenses | Owned, leased, and other - direct | 734 |
+| Operating Expenses | General, administrative, and other | 823 |
+| Operating Expenses | Merger-related charges and other | 8 |
+| Operating Expenses | Reimbursed expenses (1) | 10322 |
+| Operating Expenses | Total operating costs and expenses | 11887 |
+| Operating Income | OPERATING INCOME | 1970 |
+| Non-Operating Income (Expense) | Depreciation, amortization, and other | -220 |
+| Non-Operating Income (Expense) | Gains and other income, net | 10 |
+| Non-Operating Income (Expense) | Interest expense | -420 |
+| Non-Operating Income (Expense) | Miscellaneous income | 28 |
+| Non-Operating Income (Expense) | Equity in earnings (losses) (1) | -24 |
+| Income Before Tax | INCOME BEFORE INCOME TAXES | 1344 |
+| Income Tax Expense | Provision for income taxes | -92 |
+| Other | Loss on extinguishment of debt, net of tax | -153 |
+| Net Income | NET INCOME | 1099 |
+| Earnings Per Share | Earnings per share – basic | 3.36 |
+| Earnings Per Share | Earnings per share – diluted | 3.34 |
+
+### Philip Morris — 2021 — Hb7b5ff20
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenues 1 & 2 (Notes 6 & 13) | 31405 |
+| Cost of Revenue | Cost of sales 3 (Notes 4 & 5) | 10030 |
+| Gross Profit | Gross profit | 21375 |
+| Operating Expenses | Marketing, administration and research costs 4 (Notes 3, 4, 5, 13, 18 & 20) | 7909 |
+| Operating Expenses | Amortization of goodwill | 491 |
+| Operating Expenses | Impairment of goodwill (Note 5) | — |
+| Operating Income | Operating income | 12975 |
+| Non-Operating Income (Expense) | Interest expense, net (Note 15) | 628 |
+| Non-Operating Income (Expense) | Pension and other employee benefit costs (Note 14) | 115 |
+| Income Before Tax | Earnings before income taxes | 12232 |
+| Income Tax Expense | Provision for income taxes (Note 12) | 2671 |
+| Other | Equity investments and securities (income)/loss, net | -149 |
+| Net Income | Net earnings | 9710 |
+| Net Income Attributable | Net earnings attributable to noncontrolling interests | 601 |
+| Net Income Attributable | Net earnings attributable to PMI | 9109 |
+| Earnings Per Share | Basic earnings per share | 5.83 |
+| Earnings Per Share | Diluted earnings per share | 5.83 |
+
+### Boston Scientific — Year Ended December 31, 2023 — Hf06d8bc5
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 14240 |
+| Cost of Revenue | Cost of products sold | 4345 |
+| Gross Profit | Gross profit | 9896 |
+| Operating Expenses | Selling, general and administrative expenses | 5190 |
+| Operating Expenses | Research and development expenses | 1414 |
+| Operating Expenses | Royalty expense | 46 |
+| Operating Expenses | Amortization expense | 828 |
+| Operating Expenses | Intangible asset impairment charges | 58 |
+| Operating Expenses | Contingent consideration net expense (benefit) | 58 |
+| Operating Expenses | Restructuring net charges (credits) | 69 |
+| Operating Expenses |  | 7664 |
+| Operating Income | Operating income (loss) | 2232 |
+| Non-Operating Income (Expense) | Interest expense | -265 |
+| Non-Operating Income (Expense) | Other, net | -93 |
+| Income Before Tax | Income (loss) before income taxes | 1874 |
+| Income Tax Expense | Income tax expense (benefit) | 371 |
+| Other | Litigation-related net charges (credits), net of tax | 89 |
+| Net Income | Net income (loss) | 1592 |
+| Net Income Attributable | Preferred stock dividends | -23 |
+| Net Income Attributable | Net income (loss) attributable to noncontrolling interests | -1 |
+| Net Income Attributable | Net income (loss) attributable to Boston Scientific common stockholders | 1570 |
+| Earnings Per Share | Net income (loss) per common share — basic | 1.08 |
+| Earnings Per Share | Basic | 1453.0 |
+
+### Bank of America — 2023 — H1ea4f1b2
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Interest income | 130262 |
+| Revenue | Interest expense | 73331 |
+| Revenue | Net interest income | 56931 |
+| Revenue | Fees and commissions | 32009 |
+| Revenue | Market making and similar activities | 12732 |
+| Revenue | Other income | -3091 |
+| Revenue | Total noninterest income | 41650 |
+| Revenue | Total revenue, net of interest expense | 98581 |
+| Other | Provision for credit losses | 4394 |
+| Operating Expenses | Compensation and benefits | 38330 |
+| Operating Expenses | Occupancy and equipment | 7164 |
+| Operating Expenses | Information processing and communications | 6707 |
+| Operating Expenses | Product delivery and transaction related | 3608 |
+| Operating Expenses | Professional fees | 2159 |
+| Operating Expenses | Marketing | 1927 |
+| Operating Expenses | Other general operating | 5950 |
+| Operating Expenses | Total noninterest expense | 65845 |
+| Income Before Tax | Income before income taxes | 28342 |
+| Income Tax Expense | Income tax expense | 1827 |
+| Net Income | Net income | 26515 |
+| Net Income Attributable | Preferred stock dividends and other | 1649 |
+| Net Income Attributable | Net income applicable to common shareholders | 24866 |
+| Earnings Per Share | Earnings per common share | 3.10 |
+| Earnings Per Share | Diluted earnings per common share | 3.08 |
+| Earnings Per Share | Average common shares issued and outstanding | 8028.6 |
+| Earnings Per Share | Average diluted common shares issued and outstanding | 8080.5 |
+
+### MasterCard — 2021 — H059d7919
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net Revenue | 18884 |
+| Operating Expenses | General and administrative | 6899 |
+| Operating Expenses | Amortization of goodwill | 188 |
+| Operating Expenses | Advertising and marketing | 895 |
+| Operating Expenses | Provision for litigation | 94 |
+| Operating Expenses | Total operating expenses | 8076 |
+| Operating Income | Operating income | 10808 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -726 |
+| Non-Operating Income (Expense) | Miscellaneous income | 11 |
+| Non-Operating Income (Expense) | Gains (losses) on equity investments, net | 645 |
+| Non-Operating Income (Expense) | Interest expense | -431 |
+| Non-Operating Income (Expense) | Other income (expense), net | — |
+| Non-Operating Income (Expense) | Total other income (expense) | -501 |
+| Income Before Tax | Income before income taxes | 10307 |
+| Income Tax Expense | Income tax expense | 1620 |
+| Net Income | Net Income | 8687 |
+| Earnings Per Share | Basic Earnings per Share | 8.79 |
+| Earnings Per Share | Basic weighted-average shares outstanding | 988 |
+| Earnings Per Share | Diluted Earnings per Share | 8.76 |
+| Earnings Per Share | Diluted weighted-average shares outstanding | 992 |
+
+### Honda — Years ended March 31, 2023 — H43ce4f62
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Retail | 1468 |
+| Revenue | Dealer | 116 |
+| Revenue | Operating leases | 6600 |
+| Revenue | Total revenues | 8184 |
+| Cost of Revenue | Leased vehicle expenses | 4891 |
+| Cost of Revenue | Interest expense | 887 |
+| Revenue | Net revenues | 2406 |
+| Revenue | Other income, net | 92 |
+| Revenue | Total net revenues | 2498 |
+| Operating Expenses | General and administrative expenses | 485 |
+| Operating Expenses | Provision for credit losses | 146 |
+| Operating Expenses | Early termination loss on operating leases | 38 |
+| Operating Expenses | (Gain)/Loss on derivative instruments | 697 |
+| Operating Expenses | (Gain)/Loss on foreign currency revaluation of debt | -410 |
+| Operating Expenses | Total expenses | 956 |
+| Income Before Tax | Income before income taxes | 1542 |
+| Income Tax Expense | Income tax expense | 403 |
+| Net Income | Net income | 1139 |
+| Net Income Attributable | Less: Net income attributable to noncontrolling interest | 86 |
+| Net Income Attributable | Net income attributable to American Honda Finance Corporation | 1053 |
+
+### Uber — Year Ended December 31, 2023 — Ha1d0526b
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 37281 |
+| Operating Expenses | Operations and support | 2689 |
+| Operating Expenses | Sales and marketing | 4152 |
+| Operating Expenses | Amortization of goodwill | 204 |
+| Operating Expenses | Research and development | 3164 |
+| Operating Expenses | General and administrative | 2682 |
+| Operating Expenses | Depreciation and amortization | 823 |
+| Operating Expenses | Other income (expense), net | -1844 |
+| Operating Expenses | Total costs and expenses | 11870 |
+| Operating Income | Income (loss) from operations | 25411 |
+| Non-Operating Income (Expense) | Cost of revenue, exclusive of depreciation and amortization shown separately below | -22457 |
+| Non-Operating Income (Expense) | Interest expense | -633 |
+| Income Before Tax | Income (loss) before income taxes and income from equity method investments | 2321 |
+| Income Tax Expense | Provision for (benefit from) income taxes | 213 |
+| Other | Income (loss) from equity method investments | 48 |
+| Net Income | Net income (loss) including non-controlling interests | 2156 |
+| Net Income Attributable | Less: net income (loss) attributable to non-controlling interests, net of tax | 269 |
+| Net Income Attributable | Net income (loss) attributable to Uber Technologies, Inc. | 1887 |
+| Earnings Per Share | Net income (loss) per share attributable to Uber Technologies, Inc. common stockholders — Basic | 0.93 |
+| Earnings Per Share | Net income (loss) per share attributable to Uber Technologies, Inc. common stockholders — Diluted | 0.87 |
+| Earnings Per Share | Weighted-average shares used to compute net income (loss) per share attributable to common stockholders — Basic | 2035651 |
+| Earnings Per Share | Weighted-average shares used to compute net income (loss) per share attributable to common stockholders — Diluted | 2091782 |
+
+### Take-Two Interactive — Fiscal Year Ended March 31, 2022 — Hdfaa0afd
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue — Game | 3423.2 |
+| Revenue | Net revenue — Advertising | 81.6 |
+| Revenue | Total net revenue | 3504.8 |
+| Cost of Revenue | Cost of revenue | 1535.4 |
+| Gross Profit | Gross profit | 1969.4 |
+| Operating Expenses | Selling and marketing | 516.4 |
+| Operating Expenses | Research and development | 406.6 |
+| Operating Expenses | General and administrative | 511.7 |
+| Operating Expenses | Total operating expenses | 1434.7 |
+| Operating Income | (Loss) income from operations | 534.7 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -61.1 |
+| Non-Operating Income (Expense) | Interest and other, net | -14.2 |
+| Non-Operating Income (Expense) | (Loss) gain on fair value adjustments, net | 6.0 |
+| Income Before Tax | (Loss) income before income taxes | 465.4 |
+| Income Tax Expense | (Benefit from) provision for income taxes | 47.4 |
+| Net Income | Net (loss) income | 418.0 |
+| Earnings Per Share | Basic (loss) earnings per share | 3.62 |
+
+### Block — 2023 — H2e19a252
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Transaction-based revenue | 6315301 |
+| Revenue | Subscription and services-based revenue | 5944842 |
+| Revenue | Hardware revenue | 157178 |
+| Revenue | Bitcoin revenue | 9498302 |
+| Revenue | Total net revenue | 21915623 |
+| Cost of Revenue | Transaction-based costs | 3702016 |
+| Cost of Revenue | Subscription and services-based costs | 1075129 |
+| Cost of Revenue | Hardware costs | 267650 |
+| Cost of Revenue | Bitcoin costs | 9293113 |
+| Cost of Revenue | Amortization of acquired technology assets | 72829 |
+| Cost of Revenue | Total cost of revenue | 14410737 |
+| Gross Profit | Gross profit | 7504886 |
+| Operating Expenses | Product development | 2720819 |
+| Operating Expenses | Sales and marketing | 2019009 |
+| Operating Expenses | General and administrative | 2209190 |
+| Operating Expenses | Transaction, loan, and consumer receivable losses | 660663 |
+| Operating Expenses | Bitcoin impairment losses | — |
+| Operating Expenses | Amortization of customer and other acquired intangible assets | 174044 |
+| Operating Expenses | Total operating expenses | 7783725 |
+| Operating Income | Operating income (loss) | -278839 |
+| Non-Operating Income (Expense) | Interest expense (income), net | -47221 |
+| Non-Operating Income (Expense) | Other income, net | -202475 |
+| Income Before Tax | Income (loss) before income tax | -29143 |
+| Income Tax Expense | Benefit for income taxes | -8019 |
+| Net Income | Net income (loss) | -21124 |
+| Net Income Attributable | Less: Net loss attributable to noncontrolling interests | -30896 |
+| Net Income Attributable | Net income (loss) attributable to common stockholders | 9772 |
+| Earnings Per Share | Net income (loss) per share attributable to common stockholders — Basic | 0.02 |
+| Earnings Per Share | Net income (loss) per share attributable to common stockholders — Diluted | 0.02 |
+| Earnings Per Share | Weighted-average shares used to compute net income (loss) per share — Basic | 608856 |
+| Earnings Per Share | Weighted-average shares used to compute net income (loss) per share — Diluted | 614024 |
+
+### Disney — 2021 — H248a1f86
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Services | 61768 |
+| Revenue | Products | 5650 |
+| Revenue | Total revenues | 67418 |
+| Operating Expenses | Cost of services (exclusive of depreciation and amortization) | -41129 |
+| Operating Expenses | Cost of products (exclusive of depreciation and amortization) | -4002 |
+| Operating Expenses | Selling, general, administrative and other | -13517 |
+| Operating Expenses | Depreciation and amortization | -5111 |
+| Operating Expenses | Other income (expense), net | 201 |
+| Operating Expenses | Total costs and expenses | -63558 |
+| Other | Restructuring and impairment charges | -654 |
+| Non-Operating Income (Expense) | Interest expense, net | -1406 |
+| Other | Equity in the income of investees | 761 |
+| Income Before Tax | Income from continuing operations before income taxes | 2561 |
+| Income Tax Expense | Income taxes on continuing operations | -25 |
+| Net Income | Net income from continuing operations | 2536 |
+| Net Income | Loss from discontinued operations, net of income tax benefit of $0, $14 and $9, respectively | -29 |
+| Net Income | Net income | 2507 |
+| Net Income Attributable | Net income from continuing operations attributable to noncontrolling and redeemable noncontrolling interests | -512 |
+| Net Income Attributable | Net income attributable to The Walt Disney Company (Disney) | 1995 |
+| Earnings Per Share | Earnings per share attributable to Disney — Basic — Continuing operations | 1.11 |
+| Earnings Per Share | Earnings per share attributable to Disney — Basic — Discontinued operations | -0.02 |
+| Earnings Per Share | Earnings per share attributable to Disney — Basic | 1.10 |
+| Earnings Per Share | Weighted average number of common and common equivalent shares outstanding — Basic | 1816 |
+
+### Microsoft — Year Ended June 30, 2021 — Hf90bc14f
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue — Product | 71074 |
+| Revenue | Revenue — Service and other | 97014 |
+| Revenue | Total revenue | 168088 |
+| Cost of Revenue | Cost of revenue — Product | 18219 |
+| Cost of Revenue | Cost of revenue — Service and other | 34013 |
+| Cost of Revenue | Total cost of revenue | 52232 |
+| Gross Profit | Gross margin | 115856 |
+| Operating Expenses | Research and development | 20716 |
+| Operating Expenses | Sales and marketing | 20117 |
+| Operating Expenses | General and administrative | 5107 |
+| Operating Income | Operating income | 69916 |
+| Non-Operating Income (Expense) | Other income, net | 1186 |
+| Income Before Tax | Income before income taxes | 71102 |
+| Income Tax Expense | Provision for income taxes | 9831 |
+| Net Income | Net income | 61271 |
+| Earnings Per Share | Earnings per share — Basic | 8.12 |
+| Earnings Per Share | Earnings per share — Diluted | 8.05 |
+| Earnings Per Share | Weighted average shares outstanding — Basic | 7547 |
+| Earnings Per Share | Weighted average shares outstanding — Diluted | 7608 |
+
+### Applied Materials — 2022 — H71566385
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 25785 |
+| Cost of Revenue | Cost of products sold | 13792 |
+| Gross Profit | Gross profit | 11993 |
+| Operating Expenses | Research, development and engineering | 2771 |
+| Operating Expenses | Marketing and selling | 703 |
+| Operating Expenses | General and administrative | 735 |
+| Operating Expenses | Severance and related charges | -4 |
+| Operating Expenses | Interest and other income (expense), net | -39 |
+| Operating Expenses | Total operating expenses | 4166 |
+| Operating Income | Income from operations | 7827 |
+| Non-Operating Income (Expense) | Interest expense | 228 |
+| Income Before Tax | Income before income taxes | 7599 |
+| Income Tax Expense | Provision for income taxes | 1074 |
+| Net Income | Net income | 6525 |
+| Earnings Per Share | Earnings per share — Basic | 7.49 |
+| Earnings Per Share | Earnings per share — Diluted | 7.44 |
+| Earnings Per Share | Weighted average number of shares — Basic | 871 |
+| Earnings Per Share | Weighted average number of shares — Diluted | 877 |
+
+### Honeywell International — Years Ended December 31, 2023 — H553e6962
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Product sales | 25773 |
+| Revenue | Service sales | 10889 |
+| Revenue | Net sales | 36662 |
+| Cost of Revenue | Cost of products sold | 16977 |
+| Cost of Revenue | Cost of services sold | 6018 |
+| Cost of Revenue | Total Cost of products and services sold | 22995 |
+| Operating Expenses | Research and development expenses | 1456 |
+| Operating Expenses | Selling, general and administrative expenses | 4676 |
+| Operating Expenses | Amortization of goodwill | 451 |
+| Non-Operating Income (Expense) | Other (income) expense | -840 |
+| Non-Operating Income (Expense) | Interest and other financial charges | 765 |
+| Other | Total costs, expenses and other | 29503 |
+| Income Before Tax | Income before taxes | 7159 |
+| Income Tax Expense | Tax expense | 1487 |
+| Net Income | Net income | 5672 |
+| Net Income Attributable | Less: Net income attributable to noncontrolling interest | 14 |
+| Net Income Attributable | Net income attributable to Honeywell | 5658 |
+| Earnings Per Share | Earnings per share of common stock—basic | 8.53 |
+| Earnings Per Share | Earnings per share of common stock—assuming dilution | 8.47 |
+
+### Roku — 2021 — H48de9058
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net Revenue — Platform | 2264920 |
+| Revenue | Net Revenue — Devices | 499664 |
+| Revenue | Total net revenue | 2764584 |
+| Cost of Revenue | Cost of Revenue — Platform | 818506 |
+| Cost of Revenue | Cost of Revenue — Devices | 537478 |
+| Cost of Revenue | Total cost of revenue | 1355984 |
+| Gross Profit | Gross Profit (Loss) — Platform | 1446414 |
+| Gross Profit | Gross Profit (Loss) — Devices | -37814 |
+| Gross Profit | Total gross profit | 1408600 |
+| Operating Expenses | Research and development | 457564 |
+| Operating Expenses | Amortization of goodwill | 4038 |
+| Operating Expenses | Sales and marketing | 455601 |
+| Operating Expenses | General and administrative | 256297 |
+| Operating Expenses | Other income, net | -4467 |
+| Operating Expenses | Total operating expenses | 1169033 |
+| Operating Income | Income (Loss) from Operations | 239567 |
+| Non-Operating Income (Expense) | Interest expense | -2980 |
+| Non-Operating Income (Expense) | Total other income, net | -2980 |
+| Income Before Tax | Income (Loss) Before Income Taxes | 236587 |
+| Income Tax Expense | Income tax expense (benefit) | -5798 |
+| Net Income | Net Income (Loss) | 242385 |
+| Earnings Per Share | Net income (loss) per share — basic | 1.83 |
+| Earnings Per Share | Net income (loss) per share — diluted | 1.71 |
+| Earnings Per Share | Weighted-average common shares outstanding — basic | 132710 |
+| Earnings Per Share | Weighted-average common shares outstanding — diluted | 141668 |
+
+### Morgan Stanley — 2022 — H7c67cc05
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Investment banking | 5599 |
+| Revenue | Trading | 13928 |
+| Revenue | Investments | 15 |
+| Revenue | Commissions and fees | 4938 |
+| Revenue | Asset management | 19578 |
+| Revenue | Other | 283 |
+| Revenue | Total non-interest revenues | 44341 |
+| Other | Interest income | 21595 |
+| Other | Interest expense | 12268 |
+| Revenue | Net interest | 9327 |
+| Revenue | Net revenues | 53668 |
+| Other | Provision for credit losses | 280 |
+| Operating Expenses | Compensation and benefits | 23053 |
+| Operating Expenses | Brokerage, clearing and exchange fees | 3458 |
+| Operating Expenses | Information processing and communications | 3493 |
+| Operating Expenses | Professional services | 3070 |
+| Operating Expenses | Occupancy and equipment | 1729 |
+| Operating Expenses | Marketing and business development | 905 |
+| Operating Expenses | Other | 3591 |
+| Operating Expenses | Total non-interest expenses | 39299 |
+| Income Before Tax | Income before provision for income taxes | 14089 |
+| Income Tax Expense | Provision for income taxes | 2910 |
+| Net Income | Net income | 11179 |
+| Net Income Attributable | Net income applicable to noncontrolling interests | 150 |
+| Net Income Attributable | Net income applicable to Morgan Stanley | 11029 |
+| Net Income Attributable | Preferred stock dividends | 489 |
+| Net Income Attributable | Earnings applicable to Morgan Stanley common shareholders | 10540 |
+| Earnings Per Share | Earnings per common share — Basic | 6.23 |
+| Earnings Per Share | Earnings per common share — Diluted | 6.15 |
+| Earnings Per Share | Average common shares outstanding — Basic | 1691 |
+| Earnings Per Share | Average common shares outstanding — Diluted | 1713 |
+
+### ON Semiconductor — 2023 — Hbc584d32
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 8253.0 |
+| Cost of Revenue | Cost of revenue | 4369.5 |
+| Gross Profit | Gross profit | 3883.5 |
+| Operating Expenses | Research and development | 577.3 |
+| Operating Expenses | Selling and marketing | 279.1 |
+| Operating Expenses | General and administrative | 362.4 |
+| Operating Expenses | Amortization of acquisition-related intangible assets | 51.1 |
+| Operating Expenses | Goodwill and intangible asset impairment | — |
+| Operating Expenses | Total operating expenses | 1269.9 |
+| Operating Income | Operating income | 2613.6 |
+| Non-Operating Income (Expense) | Interest expense | -74.8 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 85.9 |
+| Non-Operating Income (Expense) | Loss on debt refinancing and prepayment | -13.3 |
+| Non-Operating Income (Expense) | Gain (loss) on divestiture of businesses | -0.7 |
+| Non-Operating Income (Expense) | Total other income (expense), net | -2.9 |
+| Income Before Tax | Income before income taxes | 2610.7 |
+| Income Tax Expense | Income tax provision | -360.5 |
+| Other | Restructuring, asset impairments and other charges, net of tax | -64.6 |
+| Net Income | Net income | 2185.6 |
+| Net Income Attributable | Less: Net income attributable to non-controlling interest | -1.9 |
+| Net Income Attributable | Net income attributable to ON Semiconductor Corporation | 2183.7 |
+| Earnings Per Share | Net income for diluted earnings per share of common stock (Note 10) | 2185.0 |
+| Earnings Per Share | Net income per share of common stock attributable to ON Semiconductor Corporation — Basic | 5.07 |
+| Earnings Per Share | Net income per share of common stock attributable to ON Semiconductor Corporation — Diluted | 4.89 |
+| Earnings Per Share | Weighted-average shares of common stock outstanding — Basic | 430.7 |
+| Earnings Per Share | Weighted-average shares of common stock outstanding — Diluted | 446.8 |
+
+### Best Buy — February 3, 2024 — Heed68dd5
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 43452 |
+| Cost of Revenue | Cost of sales | 33849 |
+| Gross Profit | Gross profit | 9603 |
+| Operating Expenses | Selling, general and administrative expenses | 7876 |
+| Operating Income | Operating income | 1727 |
+| Non-Operating Income (Expense) | Gain on sale of subsidiary, net | 21 |
+| Non-Operating Income (Expense) | Miscellaneous income | 78 |
+| Non-Operating Income (Expense) | Interest expense | -52 |
+| Income Before Tax | Earnings before income tax expense and equity in income of affiliates | 1774 |
+| Income Tax Expense | Income tax expense | 417 |
+| Other | Restructuring charges, net of tax | -117 |
+| Other | Equity in income of affiliates | 1 |
+| Net Income | Net earnings | 1241 |
+| Earnings Per Share | Basic earnings per share | 5.70 |
+| Earnings Per Share | Diluted earnings per share | 5.68 |
+| Earnings Per Share | Weighted-average common shares outstanding — Basic | 217.7 |
+| Earnings Per Share | Weighted-average common shares outstanding — Diluted | 218.5 |
+
+### Cisco Systems — July 30, 2022 — H6b997304
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Product | 38018 |
+| Revenue | Service | 13539 |
+| Revenue | Total revenue | 51557 |
+| Cost of Revenue | Cost of sales — Product | 14814 |
+| Cost of Revenue | Cost of sales — Service | 4495 |
+| Cost of Revenue | Total cost of sales | 19309 |
+| Gross Profit | GROSS MARGIN | 32248 |
+| Operating Expenses | Research and development | 6774 |
+| Operating Expenses | Sales and marketing | 9085 |
+| Operating Expenses | General and administrative | 2101 |
+| Operating Expenses | Amortization of goodwill and purchased intangible assets | 313 |
+| Operating Expenses | Restructuring and other charges | 6 |
+| Operating Expenses | Interest income | -476 |
+| Operating Expenses | Total operating expenses | 17803 |
+| Operating Income | OPERATING INCOME | 14445 |
+| Non-Operating Income (Expense) | Interest expense | -360 |
+| Non-Operating Income (Expense) | Other income (loss), net | 392 |
+| Non-Operating Income (Expense) | Interest and other income (loss), net | 32 |
+| Income Before Tax | INCOME BEFORE PROVISION FOR INCOME TAXES | 14477 |
+| Income Tax Expense | Provision for income taxes | 2665 |
+| Net Income | NET INCOME | 11812 |
+| Earnings Per Share | Net income per share — Basic | 2.83 |
+| Earnings Per Share | Shares used in per-share calculation — Basic | 4170 |
+
+### Johnson and Johnson — 2022 — H95d5c0b7
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales to customers | 79990 |
+| Cost of Revenue | Cost of products sold | 24596 |
+| Gross Profit | Gross profit | 55394 |
+| Operating Expenses | Selling, marketing and administrative expenses | 20246 |
+| Operating Expenses | Research and development expense | 14135 |
+| Non-Operating Income (Expense) | Interest expense, net of portion capitalized (Note 4) | 276 |
+| Non-Operating Income (Expense) | Other (income) expense, net | 810 |
+| Operating Expenses | Restructuring (Note 20) | 275 |
+| Operating Expenses | Interest income | 490 |
+| Income Before Tax | Earnings before provision for taxes on income | 20142 |
+| Income Tax Expense | Provision for taxes on income (Note 8) | 3110 |
+| Other | In-process research and development impairments, net of tax | -662 |
+| Net Income | Net earnings from continuing operations | 16370 |
+| Net Income | Net earnings from discontinued operations, net of tax (Note 21) | 1571 |
+| Net Income | Net earnings | 17941 |
+| Earnings Per Share | Continuing operations - basic | 6.23 |
+| Earnings Per Share | Discontinued operations - basic | 0.60 |
+| Earnings Per Share | Total net earnings per share - basic | 6.83 |
+| Earnings Per Share | Continuing operations - diluted | 6.14 |
+| Earnings Per Share | Discontinued operations - diluted | 0.59 |
+| Earnings Per Share | Total net earnings per share - diluted | 6.73 |
+| Earnings Per Share | Average shares outstanding — Basic | 2625.2 |
+| Earnings Per Share | Average shares outstanding — Diluted | 2663.9 |
+
+### Philip Morris — 2023 — H34c897ba
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenues 1 & 2 (Notes 6 & 13) | 35174 |
+| Cost of Revenue | Cost of sales 3 (Notes 4 & 5) | 12893 |
+| Gross Profit | Gross profit | 22281 |
+| Operating Expenses | Marketing, administration and research costs 4 (Notes 3, 4, 5, 13, 18 & 20) | 10060 |
+| Operating Income | Operating income | 12221 |
+| Non-Operating Income (Expense) | Interest expense, net (Note 15) | 1061 |
+| Non-Operating Income (Expense) | Pension and other employee benefit costs (Note 14) | 45 |
+| Income Before Tax | Earnings before income taxes | 11115 |
+| Income Tax Expense | Provision for income taxes (Note 12) | 2488 |
+| Other | Impairment of goodwill (Note 5), net of tax | -516 |
+| Other | Equity investments and securities (income)/loss, net | -157 |
+| Net Income | Net earnings | 8268 |
+| Net Income Attributable | Net earnings attributable to noncontrolling interests | 455 |
+| Net Income Attributable | Net earnings attributable to PMI | 7813 |
+| Earnings Per Share | Basic earnings per share | 5.02 |
+| Earnings Per Share | Diluted earnings per share | 5.02 |
+
+### Microchip Technology — Fiscal Year Ended March 31, 2021 — Ha84fa070
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 5438.4 |
+| Cost of Revenue | Cost of sales | 2059.6 |
+| Gross Profit | Gross profit | 3378.8 |
+| Operating Expenses | Research and development | 836.4 |
+| Operating Expenses | Selling, general and administrative | 610.3 |
+| Operating Expenses | Amortization of acquired intangible assets | 932.3 |
+| Operating Expenses | Special (income) charges and other, net | 1.7 |
+| Operating Expenses | Operating expenses | 2380.7 |
+| Operating Expenses | Other income (loss), net | 3.8 |
+| Operating Income | Operating income | 994.3 |
+| Non-Operating Income (Expense) | Miscellaneous income | 1.7 |
+| Non-Operating Income (Expense) | Interest expense | -356.9 |
+| Income Before Tax | Income before income taxes | 639.1 |
+| Income Tax Expense | Income tax provision (benefit) | 53.0 |
+| Other | Loss on settlement of debt, net of tax | -236.7 |
+| Net Income | Net income | 349.4 |
+| Earnings Per Share | Basic net income per common share | 0.67 |
+| Earnings Per Share | Diluted net income per common share | 0.65 |
+| Earnings Per Share | Dividends declared per common share | 0.747 |
+| Earnings Per Share | Basic common shares outstanding | 519.2 |
+| Earnings Per Share | Diluted common shares outstanding | 541.2 |
+
+### Electronic Arts — Year Ended March 31, 2021 — He08b7812
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue | 5629 |
+| Cost of Revenue | Cost of revenue | 1494 |
+| Gross Profit | Gross profit | 4135 |
+| Operating Expenses | Research and development | 1778 |
+| Operating Expenses | Marketing and sales | 689 |
+| Operating Expenses | General and administrative | 592 |
+| Operating Expenses | Amortization and impairment of intangibles | 30 |
+| Operating Expenses | Restructuring | — |
+| Operating Expenses | Total operating expenses | 3089 |
+| Operating Income | Operating income | 1046 |
+| Non-Operating Income (Expense) | Interest and other income (expense), net | -29 |
+| Income Before Tax | Income before provision for income taxes | 1017 |
+| Income Tax Expense | Provision for income taxes | 180 |
+| Net Income | Net income | 837 |
+| Earnings Per Share | Earnings per share — Basic | 2.90 |
+| Earnings Per Share | Earnings per share — Diluted | 2.87 |
+| Earnings Per Share | Number of shares used in computation — Basic | 289 |
+| Earnings Per Share | Number of shares used in computation — Diluted | 292 |
+
+### Logitech — 2023 — H58ac5801
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 4538818 |
+| Cost of Revenue | Cost of goods sold | 2806438 |
+| Cost of Revenue | Amortization of intangible assets | 12865 |
+| Gross Profit | Gross profit | 1719515 |
+| Operating Expenses | Marketing and selling | 809182 |
+| Operating Expenses | Research and development | 280796 |
+| Operating Expenses | General and administrative | 124652 |
+| Operating Expenses | Amortization of intangible assets and acquisition-related costs | 11843 |
+| Operating Expenses | Impairment of intangible assets | — |
+| Operating Expenses | Change in fair value of contingent consideration for business acquisition | — |
+| Operating Expenses | Total operating expenses | 1226473 |
+| Operating Income | Operating income | 493042 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 5053 |
+| Income Before Tax | Income before income taxes | 498095 |
+| Income Tax Expense | Provision for income taxes | 106327 |
+| Other | Restructuring charges (credits), net of tax | -27193 |
+| Net Income | Net income | 364575 |
+| Earnings Per Share | Net income per share — Basic | 2.25 |
+| Earnings Per Share | Net income per share — Diluted | 2.23 |
+| Earnings Per Share | Weighted average shares used to compute net income per share — Basic | 162302 |
+| Earnings Per Share | Weighted average shares used to compute net income per share — Diluted | 163704 |
+
+### General Motors — 2023 — H5da7f5f1
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales and revenue — Automotive | 157658 |
+| Revenue | Net sales and revenue — GM Financial | 14184 |
+| Revenue | Total net sales and revenue (Note 3) | 171842 |
+| Operating Expenses | Automotive and other cost of sales | 141330 |
+| Operating Expenses | GM Financial interest, operating and other expenses | 11374 |
+| Operating Expenses | Automotive and other selling, general and administrative expense | 9840 |
+| Operating Expenses | Total costs and expenses | 162544 |
+| Operating Income | Operating income (loss) | 9298 |
+| Non-Operating Income (Expense) | Automotive interest expense | 911 |
+| Non-Operating Income (Expense) | Miscellaneous income | 1537 |
+| Other | Equity income (loss) (Note 8) | 480 |
+| Income Before Tax | Income (loss) before income taxes | 10403 |
+| Income Tax Expense | Income tax expense (benefit) (Note 17) | 563 |
+| Net Income | Net income (loss) | 9840 |
+| Net Income Attributable | Net loss (income) attributable to noncontrolling interests | 287 |
+| Net Income Attributable | Net income (loss) attributable to stockholders | 10127 |
+| Net Income Attributable | Net income (loss) attributable to common stockholders | 10022 |
+| Earnings Per Share | Basic earnings per common share | 7.35 |
+| Earnings Per Share | Weighted-average common shares outstanding – basic | 1364 |
+
+### IBM — 2021 — H5b864420
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue — Services | 29225 |
+| Revenue | Revenue — Sales | 27346 |
+| Revenue | Revenue — Financing | 780 |
+| Revenue | Total revenue | 57350 |
+| Cost of Revenue | Cost — Services | 19147 |
+| Cost of Revenue | Cost — Sales | 6184 |
+| Cost of Revenue | Cost — Financing | 534 |
+| Cost of Revenue | Total cost | 25865 |
+| Gross Profit | Gross profit | 31486 |
+| Operating Expenses | Selling, general and administrative | 17346 |
+| Operating Expenses | Amortization of goodwill | 1399 |
+| Operating Expenses | Research, development and engineering | 6488 |
+| Operating Expenses | Intellectual property and custom development income | -612 |
+| Non-Operating Income (Expense) | Other (income) and expense | 873 |
+| Non-Operating Income (Expense) | Interest expense | 1155 |
+| Other | Total expense and other (income) | 26649 |
+| Income Before Tax | Income from continuing operations before income taxes | 4837 |
+| Income Tax Expense | Provision for/(benefit from) income taxes | 124 |
+| Net Income | Income from continuing operations | 4712 |
+| Net Income | Income/(loss) from discontinued operations, net of tax | 1030 |
+| Net Income | Net income | 5743 |
+| Earnings Per Share | Earnings/(loss) per share of common stock — Basic — Continuing operations | 5.26 |
+| Earnings Per Share | Earnings/(loss) per share of common stock — Basic — Discontinued operations | 1.15 |
+| Earnings Per Share | Earnings/(loss) per share of common stock — Basic — Total | 6.41 |
+| Earnings Per Share | Weighted-average number of common shares outstanding — Basic | 895990771 |
+
+### FedEx — 2022 — H4a73a42d
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | REVENUE | 93512 |
+| Operating Expenses | Salaries and employee benefits | 32058 |
+| Operating Expenses | Purchased transportation | 24118 |
+| Operating Expenses | Rentals and landing fees | 4712 |
+| Operating Expenses | Fuel | 5115 |
+| Operating Expenses | Maintenance and repairs | 3372 |
+| Operating Expenses | Goodwill and other asset impairment charges | — |
+| Operating Expenses | Business optimization and realignment costs | 278 |
+| Operating Expenses | Other | 13644 |
+| Operating Expenses | TOTAL OPERATING EXPENSES | 83297 |
+| Operating Income | OPERATING INCOME | 10215 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -3970 |
+| Non-Operating Income (Expense) | Interest expense | -689 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 66 |
+| Non-Operating Income (Expense) | Other retirement plans income (expense) | -726 |
+| Non-Operating Income (Expense) | Loss on debt extinguishment | — |
+| Non-Operating Income (Expense) | TOTAL OTHER INCOME (EXPENSE) | -5319 |
+| Income Before Tax | INCOME BEFORE INCOME TAXES | 4896 |
+| Income Tax Expense | PROVISION FOR INCOME TAXES | 1070 |
+| Net Income | NET INCOME | 3826 |
+| Earnings Per Share | BASIC EARNINGS PER COMMON SHARE | 14.54 |
+
+### Coca-Cola — Year Ended December 31, 2022 — H898b087a
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net Operating Revenues | 43004 |
+| Cost of Revenue | Cost of goods sold | 18000 |
+| Gross Profit | Gross Profit | 25004 |
+| Operating Expenses | Selling, general and administrative expenses | 12880 |
+| Operating Expenses | Other operating charges | 1215 |
+| Operating Expenses | Other income (loss) — net | 262 |
+| Operating Income | Operating Income | 10647 |
+| Non-Operating Income (Expense) | Miscellaneous income | 449 |
+| Non-Operating Income (Expense) | Interest expense | 882 |
+| Non-Operating Income (Expense) | Equity income (loss) — net | 1472 |
+| Income Before Tax | Income Before Income Taxes | 11686 |
+| Income Tax Expense | Income taxes | 2115 |
+| Net Income | Consolidated Net Income | 9571 |
+| Net Income Attributable | Less: Net income (loss) attributable to noncontrolling interests | -29 |
+| Net Income Attributable | Net Income Attributable to Shareowners of The Coca-Cola Company | 9542 |
+| Earnings Per Share | Basic Net Income Per Share | 2.20 |
+| Earnings Per Share | Diluted Net Income Per Share | 2.19 |
+| Earnings Per Share | Average Shares Outstanding — Basic | 4328 |
+| Earnings Per Share | Effect of dilutive securities | 22 |
+| Earnings Per Share | Average Shares Outstanding — Diluted | 4350 |
+
+### 3M — 2022 — H4f1e2f5e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 34229 |
+| Operating Expenses | Cost of sales | 18912 |
+| Operating Expenses | Amortization of goodwill | 320 |
+| Operating Expenses | Selling, general and administrative expenses | 9049 |
+| Operating Expenses | Research, development and related expenses | 1862 |
+| Operating Expenses | Goodwill impairment expense | 271 |
+| Operating Expenses | Total operating expenses | 30414 |
+| Operating Income | Operating income (loss) | 3815 |
+| Non-Operating Income (Expense) | Other expense (income), net | 147 |
+| Income Before Tax | Income (loss) before income taxes | 3668 |
+| Income Tax Expense | Provision (benefit) for income taxes | 351 |
+| Other | Gain on business divestitures, net of tax | 2463 |
+| Net Income | Income (loss) of consolidated group | 5780 |
+| Other | Income (loss) from unconsolidated subsidiaries, net of taxes | 11 |
+| Net Income | Net income (loss) including noncontrolling interest | 5791 |
+| Net Income Attributable | Less: Net income (loss) attributable to noncontrolling interest | 14 |
+| Net Income Attributable | Net income (loss) attributable to 3M | 5777 |
+| Earnings Per Share | Weighted average 3M common shares outstanding — basic | 566.0 |
+| Earnings Per Share | Earnings (loss) per share attributable to 3M common shareholders — basic | 10.21 |
+| Earnings Per Share | Weighted average 3M common shares outstanding — diluted | 567.6 |
+| Earnings Per Share | Earnings (loss) per share attributable to 3M common shareholders — diluted | 10.18 |
+
+### Lyft — Year Ended December 31, 2022 — H4faa3fd1
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 4095135 |
+| Operating Expenses | Cost of revenue | 2429196 |
+| Operating Expenses | Amortization of goodwill | 6540 |
+| Operating Expenses | Operations and support | 443846 |
+| Operating Expenses | Research and development | 856777 |
+| Operating Expenses | Sales and marketing | 531512 |
+| Operating Expenses | General and administrative | 1286180 |
+| Operating Expenses | Total costs and expenses | 5554051 |
+| Operating Income | Loss from operations | -1458916 |
+| Non-Operating Income (Expense) | Interest expense | -19735 |
+| Non-Operating Income (Expense) | Other income (expense), net | -99988 |
+| Income Before Tax | Loss before income taxes | -1578639 |
+| Income Tax Expense | Provision for (benefit from) income taxes | 5872 |
+| Net Income | Net loss | -1584511 |
+| Earnings Per Share | Net loss per share, basic and diluted | -4.47 |
+| Earnings Per Share | Weighted-average number of shares outstanding used to compute net loss per share, basic and diluted | 354731 |
+
+### Honeywell International — Years Ended December 31, 2022 — H354da534
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Product sales | 25960 |
+| Revenue | Service sales | 9506 |
+| Revenue | Net sales | 35466 |
+| Cost of Revenue | Cost of products sold | 16955 |
+| Cost of Revenue | Cost of services sold | 5392 |
+| Cost of Revenue | Total Cost of products and services sold | 22347 |
+| Operating Expenses | Research and development expenses | 1478 |
+| Operating Expenses | Selling, general and administrative expenses | 4777 |
+| Operating Expenses | Amortization of goodwill | 437 |
+| Non-Operating Income (Expense) | Other (income) expense | -366 |
+| Non-Operating Income (Expense) | Interest and other financial charges | 414 |
+| Other | Total costs, expenses and other | 29087 |
+| Income Before Tax | Income before taxes | 6379 |
+| Income Tax Expense | Tax expense | 1412 |
+| Net Income | Net income | 4967 |
+| Net Income Attributable | Less: Net income attributable to noncontrolling interest | 1 |
+| Net Income Attributable | Net income attributable to Honeywell | 4966 |
+| Earnings Per Share | Earnings per share of common stock—basic | 7.33 |
+| Earnings Per Share | Earnings per share of common stock—assuming dilution | 7.27 |
+
+### Adobe — December 3, 2021 — He7d7e59e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Subscription | 14573 |
+| Revenue | Product | 555 |
+| Revenue | Services and other | 657 |
+| Revenue | Total revenue | 15785 |
+| Cost of Revenue | Subscription | 1374 |
+| Cost of Revenue | Product | 41 |
+| Cost of Revenue | Services and other | 450 |
+| Cost of Revenue | Total cost of revenue | 1865 |
+| Gross Profit | Gross profit | 13920 |
+| Operating Expenses | Research and development | 2540 |
+| Operating Expenses | Sales and marketing | 4321 |
+| Operating Expenses | General and administrative | 1085 |
+| Operating Expenses | Amortization of goodwill and intangibles | 172 |
+| Operating Expenses | Investment gains (losses), net | -16 |
+| Operating Expenses | Total operating expenses | 8102 |
+| Operating Income | Operating income | 5818 |
+| Non-Operating Income (Expense) | Interest expense | -113 |
+| Non-Operating Income (Expense) | Other income (expense), net | — |
+| Non-Operating Income (Expense) | Total non-operating income (expense), net | -113 |
+| Income Before Tax | Income before income taxes | 5705 |
+| Income Tax Expense | Provision for income taxes | 883 |
+| Net Income | Net income | 4822 |
+| Earnings Per Share | Basic net income per share | 10.10 |
+| Earnings Per Share | Shares used to compute basic net income per share | 477 |
+| Earnings Per Share | Diluted net income per share | 10.02 |
+| Earnings Per Share | Shares used to compute diluted net income per share | 481 |
+
+### Target — 2023 — Hf3eaec3a
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales | 105803 |
+| Revenue | Other revenue | 1609 |
+| Revenue | Total revenue | 107412 |
+| Cost of Revenue | Cost of sales | 77736 |
+| Operating Expenses | Selling, general and administrative expenses | 21554 |
+| Operating Expenses | Net other income | -92 |
+| Operating Income | Operating income | 8214 |
+| Non-Operating Income (Expense) | Depreciation and amortization (exclusive of depreciation included in cost of sales) | 2415 |
+| Non-Operating Income (Expense) | Net interest expense | 502 |
+| Income Before Tax | Earnings before income taxes | 5297 |
+| Income Tax Expense | Provision for income taxes | 1159 |
+| Net Income | Net earnings | 4138 |
+| Earnings Per Share | Basic earnings per share | 8.96 |
+| Earnings Per Share | Diluted earnings per share | 8.94 |
+| Earnings Per Share | Weighted average common shares outstanding — Basic | 461.5 |
+| Earnings Per Share | Weighted average common shares outstanding — Diluted | 462.8 |
+| Earnings Per Share | Antidilutive shares | 2.1 |
+
+### Qualcomm — Year Ended September 26, 2021 — H51594711
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Equipment and services | 26741 |
+| Revenue | Licensing | 6825 |
+| Revenue | Total revenues | 33566 |
+| Operating Expenses | Cost of revenues | 14262 |
+| Operating Expenses | Research and development | 7176 |
+| Operating Expenses | Selling, general and administrative | 2339 |
+| Operating Expenses | Other (Note 2) | — |
+| Operating Expenses | Total costs and expenses | 23777 |
+| Operating Income | Operating income | 9789 |
+| Non-Operating Income (Expense) | Interest expense | -559 |
+| Non-Operating Income (Expense) | Investment and other income (expense), net | 1044 |
+| Income Before Tax | Income from continuing operations before income taxes | 10274 |
+| Income Tax Expense | Income tax expense | -1231 |
+| Net Income | Income from continuing operations | 9043 |
+| Net Income | Discontinued operations, net of income taxes | — |
+| Net Income | Net income | 9043 |
+| Earnings Per Share | Basic earnings (loss) per share — Continuing operations | 7.99 |
+| Earnings Per Share | Basic earnings (loss) per share — Discontinued operations | — |
+| Earnings Per Share | Basic earnings (loss) per share — Net income | 7.99 |
+| Earnings Per Share | Shares used in per share calculations — Basic | 1131 |
+
+### Snap — 2022 — H35786831
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 4601847 |
+| Operating Expenses | Cost of revenue | 1815342 |
+| Operating Expenses | Research and development | 2109800 |
+| Operating Expenses | Sales and marketing | 1118746 |
+| Operating Expenses | General and administrative | 953265 |
+| Operating Expenses | Other income (expense), net | 42529 |
+| Operating Expenses | Total costs and expenses | 6039682 |
+| Operating Income | Operating loss | -1437835 |
+| Non-Operating Income (Expense) | Miscellaneous income | 58597 |
+| Non-Operating Income (Expense) | Interest expense | -21459 |
+| Income Before Tax | Loss before income taxes | -1400697 |
+| Income Tax Expense | Income tax benefit (expense) | -28956 |
+| Net Income | Net loss | -1429653 |
+| Earnings Per Share | Net loss per share attributable to Class A, Class B, and Class C common stockholders — Basic | -0.89 |
+| Earnings Per Share | Weighted average shares used in computation of net loss per share — Basic | 1608304 |
+
+### FedEx — 2021 — H9e7a04c8
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | REVENUE | 83959 |
+| Operating Expenses | Salaries and employee benefits | 30173 |
+| Operating Expenses | Purchased transportation | 21674 |
+| Operating Expenses | Rentals and landing fees | 4155 |
+| Operating Expenses | Fuel | 2882 |
+| Operating Expenses | Maintenance and repairs | 3328 |
+| Operating Expenses | Goodwill and other asset impairment charges | — |
+| Operating Expenses | Business optimization and realignment costs | 116 |
+| Operating Expenses | Other | 11981 |
+| Operating Expenses | TOTAL OPERATING EXPENSES | 74309 |
+| Operating Income | OPERATING INCOME | 9650 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -3793 |
+| Non-Operating Income (Expense) | Interest expense | -793 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 20 |
+| Non-Operating Income (Expense) | Other retirement plans income (expense) | 1983 |
+| Non-Operating Income (Expense) | TOTAL OTHER INCOME (EXPENSE) | -2583 |
+| Income Before Tax | INCOME BEFORE INCOME TAXES | 7067 |
+| Income Tax Expense | PROVISION FOR INCOME TAXES | 1528 |
+| Other | Loss on debt extinguishment, net of tax | -308 |
+| Net Income | NET INCOME | 5231 |
+| Earnings Per Share | BASIC EARNINGS PER COMMON SHARE | 19.79 |
+| Earnings Per Share | DILUTED EARNINGS PER COMMON SHARE | 19.45 |
+
+### Box — 2021 — H56e68e2b
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 770770 |
+| Cost of Revenue | Cost of revenue | 224738 |
+| Gross Profit | Gross profit | 546032 |
+| Operating Expenses | Research and development | 201262 |
+| Operating Expenses | Sales and marketing | 275742 |
+| Operating Expenses | General and administrative | 106670 |
+| Operating Expenses | Total operating expenses | 583674 |
+| Operating Income | Income (loss) from operations | -37642 |
+| Non-Operating Income (Expense) | Interest and other expense, net | -4584 |
+| Income Before Tax | Income (loss) before provision for income taxes | -42226 |
+| Income Tax Expense | Provision for income taxes | 1207 |
+| Net Income | Net income (loss) | -43433 |
+| Net Income Attributable | Net income (loss) attributable to common stockholders | -43433 |
+| Earnings Per Share | Net income (loss) per share attributable to common stockholders, basic and diluted | -0.28 |
+| Earnings Per Share | Basic | 155849 |
+| Earnings Per Share | Diluted | 155849 |
+
+### Allstate — 2021 — Heaa6993c
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Property and casualty insurance premiums | 42218 |
+| Revenue | Accident and health insurance premiums and contract charges | 1834 |
+| Revenue | Other revenue | 2172 |
+| Revenue | Net investment income | 3293 |
+| Revenue | Net gains (losses) on investments and derivatives | 1084 |
+| Revenue | Total revenues | 50601 |
+| Operating Expenses | Property and casualty insurance claims and claims expense | 29318 |
+| Operating Expenses | Shelter-in-Place Payback expense | 29 |
+| Operating Expenses | Accident, health and other policy benefits (including remeasurement (gains) losses of $0, $(4), and $(11)) | 1060 |
+| Operating Expenses | Amortization of deferred policy acquisition costs | 6236 |
+| Operating Expenses | Operating costs and expenses | 7260 |
+| Operating Expenses | Pension and other postretirement remeasurement (gains) losses | -644 |
+| Operating Expenses | Amortization of purchased intangibles | 376 |
+| Operating Expenses | Interest expense | 330 |
+| Operating Expenses | Total costs and expenses | 43965 |
+| Income Before Tax | (Loss) income from operations before income tax expense | 6636 |
+| Income Tax Expense | Income tax (benefit) expense | 1326 |
+| Other | Restructuring and related charges, net of tax | -136 |
+| Net Income | Net (loss) income from continuing operations | 5174 |
+| Net Income | Loss from discontinued operations, net of tax | -3593 |
+| Net Income | Net (loss) income | 1581 |
+| Net Income Attributable | Less: Net loss attributable to noncontrolling interest | -33 |
+| Net Income Attributable | Net (loss) income attributable to Allstate | 1614 |
+| Net Income Attributable | Less: Preferred stock dividends | 114 |
+| Net Income Attributable | Net (loss) income applicable to common shareholders | 1500 |
+| Earnings Per Share | Basic earnings per common share — Continuing operations | 17.28 |
+| Earnings Per Share | Basic earnings per common share — Discontinued operations | -12.19 |
+| Earnings Per Share | Basic earnings per common share — Total | 5.09 |
+| Earnings Per Share | Weighted average common shares - Basic | 294.8 |
+
+### Uber — Year Ended December 31, 2022 — H5d39ee2c
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 31877 |
+| Operating Expenses | Operations and support | 2413 |
+| Operating Expenses | Sales and marketing | 4549 |
+| Operating Expenses | Amortization of goodwill | 207 |
+| Operating Expenses | Research and development | 2798 |
+| Operating Expenses | General and administrative | 3136 |
+| Operating Expenses | Depreciation and amortization | 947 |
+| Operating Expenses | Total costs and expenses | 14050 |
+| Operating Income | Income (loss) from operations | 17827 |
+| Non-Operating Income (Expense) | Cost of revenue, exclusive of depreciation and amortization shown separately below | -19659 |
+| Non-Operating Income (Expense) | Interest expense | -565 |
+| Non-Operating Income (Expense) | Other income (expense), net | -7029 |
+| Income Before Tax | Income (loss) before income taxes and income from equity method investments | -9426 |
+| Income Tax Expense | Provision for (benefit from) income taxes | -181 |
+| Other | Income (loss) from equity method investments | 107 |
+| Net Income | Net income (loss) including non-controlling interests | -9138 |
+| Net Income Attributable | Less: net income (loss) attributable to non-controlling interests, net of tax | 3 |
+| Net Income Attributable | Net income (loss) attributable to Uber Technologies, Inc. | -9141 |
+| Earnings Per Share | Net income (loss) per share attributable to Uber Technologies, Inc. common stockholders — Basic | -4.64 |
+| Earnings Per Share | Weighted-average shares used to compute net income (loss) per share attributable to common stockholders — Basic | 1972131 |
+
+### 3M — 2023 — Hcf0bb1ba
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 32681 |
+| Operating Expenses | Cost of sales | 18477 |
+| Operating Expenses | Selling, general and administrative expenses | 21526 |
+| Operating Expenses | Research, development and related expenses | 1842 |
+| Operating Expenses | Gain on business divestitures | -36 |
+| Operating Expenses | Goodwill impairment expense | — |
+| Operating Expenses | Total operating expenses | 41809 |
+| Operating Income | Operating income (loss) | -9128 |
+| Non-Operating Income (Expense) | Other expense (income), net | 560 |
+| Income Before Tax | Income (loss) before income taxes | -9688 |
+| Income Tax Expense | Provision (benefit) for income taxes | -2691 |
+| Net Income | Income (loss) of consolidated group | -6997 |
+| Other | Income (loss) from unconsolidated subsidiaries, net of taxes | 18 |
+| Net Income | Net income (loss) including noncontrolling interest | -6979 |
+| Net Income Attributable | Less: Net income (loss) attributable to noncontrolling interest | 16 |
+| Net Income Attributable | Net income (loss) attributable to 3M | -6995 |
+| Earnings Per Share | Weighted average 3M common shares outstanding — basic | 553.9 |
+| Earnings Per Share | Earnings (loss) per share attributable to 3M common shareholders — basic | -12.63 |
+
+### Abbott Laboratories — 2022 — H8af3b857
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net Sales | 43653 |
+| Operating Expenses | Cost of products sold, excluding amortization of goodwill and intangible assets | 19142 |
+| Operating Expenses | Amortization of intangible assets | 2013 |
+| Operating Expenses | Research and development | 2888 |
+| Operating Expenses | Selling, general and administrative | 11248 |
+| Operating Expenses | Net foreign exchange (gain) loss | 2 |
+| Operating Expenses | Total Operating Cost and Expenses | 35293 |
+| Operating Income | Operating Earnings | 8360 |
+| Non-Operating Income (Expense) | Interest expense | 558 |
+| Non-Operating Income (Expense) | Miscellaneous (income) expense, net | -504 |
+| Income Before Tax | Earnings before Taxes | 8306 |
+| Income Tax Expense | Taxes on Earnings | 1373 |
+| Net Income | Net Earnings | 6933 |
+| Earnings Per Share | Basic Earnings Per Common Share | 3.94 |
+| Earnings Per Share | Diluted Earnings Per Common Share | 3.91 |
+| Earnings Per Share | Average Number of Common Shares Outstanding Used for Basic Earnings Per Common Share | 1753 |
+| Earnings Per Share | Dilutive Common Stock Options | 11 |
+| Earnings Per Share | Average Number of Common Shares Outstanding Plus Dilutive Common Stock Options | 1764 |
+| Earnings Per Share | Outstanding Common Stock Options Having No Dilutive Effect | 3 |
+
+### Pinduoduo — 2022 RMB — Hc2c0be16
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues (including services provided to a related party of nil, RMB10,765 and RMB4,272 (US$602) for the years ended December 31, 2021, 2022 and 2023, respectively) | 130557589 |
+| Cost of Revenue | Costs of revenues (including services received from related parties of RMB5,166,381, RMB5,353,661 and RMB6,031,719 (US$849,550) for the years ended December 31, 2021, 2022 and 2023, respectively) | -31462298 |
+| Operating Expenses | Sales and marketing expenses (including services received from related parties of RMB2,857,063, RMB2,004,654 and RMB1,795,959 (US$252,956) for the years ended December 31, 2021, 2022 and 2023, respectively) | -54343719 |
+| Operating Expenses | General and administrative expenses | -3964935 |
+| Operating Expenses | Research and development expenses (including services received from related parties of RMB604,605, RMB356,789 and RMB194,803 (US$27,437) for the years ended December 31, 2021, 2022 and 2023, respectively) | -10384716 |
+| Operating Expenses | Foreign exchange gain/(loss) | -149710 |
+| Operating Expenses | Total operating expenses | -68843080 |
+| Operating Income | Operating profit | 30252211 |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 6218458 |
+| Non-Operating Income (Expense) | Interest expenses | -51655 |
+| Income Before Tax | Profit before income tax and share of results of equity investees | 36419014 |
+| Income Tax Expense | Income tax expenses | -4725667 |
+| Other | Share of results of equity investees | -155285 |
+| Net Income | Net income | 31538062 |
+| Net Income Attributable | Net income attributable to ordinary shareholders | 31538062 |
+| Earnings Per Share | Earnings per share — Basic | 6.24 |
+| Earnings Per Share | Earnings per share — Diluted | 5.48 |
+| Earnings Per Share | Shares used in earnings per share computation — Basic | 5057540124 |
+| Earnings Per Share | Shares used in earnings per share computation — Diluted | 5761291439 |
+
+### Home Depot — Fiscal 2022 — H80277cd4
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 157403 |
+| Cost of Revenue | Cost of sales | 104625 |
+| Gross Profit | Gross profit | 52778 |
+| Operating Expenses | Selling, general and administrative | 26284 |
+| Operating Expenses | Total operating expenses | 26284 |
+| Operating Income | Operating income | 26494 |
+| Non-Operating Income (Expense) | Depreciation and amortization | 2455 |
+| Non-Operating Income (Expense) | Interest income and other, net | -55 |
+| Non-Operating Income (Expense) | Interest expense | 1617 |
+| Non-Operating Income (Expense) | Interest and other, net | 4017 |
+| Income Before Tax | Earnings before provision for income taxes | 22477 |
+| Income Tax Expense | Provision for income taxes | 5372 |
+| Net Income | Net earnings | 17105 |
+| Earnings Per Share | Basic weighted average common shares | 1022 |
+| Earnings Per Share | Basic earnings per share | 16.74 |
+| Earnings Per Share | Diluted weighted average common shares | 1025 |
+| Earnings Per Share | Diluted earnings per share | 16.69 |
+
+### Home Depot — Fiscal 2023 — H8504b05e
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 152669 |
+| Cost of Revenue | Cost of sales | 101709 |
+| Gross Profit | Gross profit | 50960 |
+| Operating Expenses | Selling, general and administrative | 26387 |
+| Operating Expenses | Amortization of goodwill | 211 |
+| Operating Expenses | Interest income and other, net | -178 |
+| Operating Expenses | Total operating expenses | 26420 |
+| Operating Income | Operating income | 24540 |
+| Non-Operating Income (Expense) | Depreciation and amortization | 2673 |
+| Non-Operating Income (Expense) | Interest expense | 1943 |
+| Non-Operating Income (Expense) | Interest and other, net | 4616 |
+| Income Before Tax | Earnings before provision for income taxes | 19924 |
+| Income Tax Expense | Provision for income taxes | 4781 |
+| Net Income | Net earnings | 15143 |
+| Earnings Per Share | Basic weighted average common shares | 999 |
+| Earnings Per Share | Basic earnings per share | 15.16 |
+| Earnings Per Share | Diluted weighted average common shares | 1002 |
+| Earnings Per Share | Diluted earnings per share | 15.11 |
+
+### Boston Scientific — Year Ended December 31, 2022 — Hcb0190da
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 12682 |
+| Cost of Revenue | Cost of products sold | 3956 |
+| Gross Profit | Gross profit | 8727 |
+| Operating Expenses | Selling, general and administrative expenses | 4520 |
+| Operating Expenses | Research and development expenses | 1323 |
+| Operating Expenses | Royalty expense | 47 |
+| Operating Expenses | Amortization expense | 803 |
+| Operating Expenses | Contingent consideration net expense (benefit) | 35 |
+| Operating Expenses | Restructuring net charges (credits) | 24 |
+| Operating Expenses | Litigation-related net charges (credits) | 173 |
+| Operating Expenses | Loss (gain) on disposal of businesses and assets | 22 |
+| Operating Expenses |  | 6946 |
+| Operating Income | Operating income (loss) | 1781 |
+| Non-Operating Income (Expense) | Interest expense | -470 |
+| Non-Operating Income (Expense) | Other, net | -38 |
+| Income Before Tax | Income (loss) before income taxes | 1273 |
+| Income Tax Expense | Income tax expense (benefit) | 494 |
+| Other | Intangible asset impairment charges, net of tax | -81 |
+| Net Income | Net income (loss) | 698 |
+| Net Income Attributable | Preferred stock dividends | -55 |
+| Net Income Attributable | Net income (loss) attributable to Boston Scientific common stockholders | 642 |
+| Earnings Per Share | Net income (loss) per common share — basic | 0.45 |
+| Earnings Per Share | Net income (loss) per common share — diluted | 0.45 |
+| Earnings Per Share | Basic | 1430.5 |
+| Earnings Per Share | Diluted | 1439.7 |
+
+### Lockheed Martin — 2021 — H84ccc5a1
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales — Products | 56435 |
+| Revenue | Net sales — Services | 10609 |
+| Revenue | Total net sales | 67044 |
+| Cost of Revenue | Cost of sales — Products | -50017 |
+| Cost of Revenue | Cost of sales — Services | -9434 |
+| Cost of Revenue | Severance and other charges | -36 |
+| Cost of Revenue | Other unallocated, net | 1504 |
+| Cost of Revenue | Total cost of sales | -57983 |
+| Gross Profit | Gross profit | 9061 |
+| Other | Other income, net | 62 |
+| Operating Income | Operating profit | 9123 |
+| Non-Operating Income (Expense) | Interest expense | -569 |
+| Non-Operating Income (Expense) | Non-service FAS pension income (expense) | -1292 |
+| Non-Operating Income (Expense) | Other non-operating income (expense), net | 288 |
+| Income Before Tax | Earnings before income taxes | 7550 |
+| Income Tax Expense | Income tax expense | -1235 |
+| Net Income | Net earnings | 6315 |
+| Earnings Per Share | Earnings per common share — Basic | 22.85 |
+
+### Eli Lilly — 2021 — H61e239a3
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue (Note 2) | 28318.4 |
+| Operating Expenses | Cost of sales | 7312.8 |
+| Operating Expenses | Research and development | 6930.7 |
+| Operating Expenses | Marketing, selling, and administrative | 6431.6 |
+| Operating Expenses | Acquired in-process research and development (Note 3) | 970.1 |
+| Operating Expenses | Other—net, (income) expense (Note 18) | 201.6 |
+| Operating Expenses | Total costs, expenses, and other | 21846.8 |
+| Income Before Tax | Income before income taxes | 6471.6 |
+| Income Tax Expense | Income taxes (Note 14) | 603.3 |
+| Other | Asset impairment, restructuring, and other special charges (Note 5), net of tax | -286.6 |
+| Net Income | Net income | 5581.7 |
+| Earnings Per Share | Earnings per share — Basic | 6.15 |
+| Earnings Per Share | Shares used in calculation of earnings per share — Basic | 906963 |
+
+### Dell — February 2, 2024 — Hf7679144
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue — Products | 64353 |
+| Revenue | Net revenue — Services | 24072 |
+| Revenue | Total net revenue | 88425 |
+| Cost of Revenue | Cost of net revenue — Products | 53316 |
+| Cost of Revenue | Cost of net revenue — Services | 14240 |
+| Cost of Revenue | Total cost of net revenue | 67556 |
+| Gross Profit | Gross margin | 20869 |
+| Operating Expenses | Selling, general, and administrative | 12857 |
+| Operating Expenses | Research and development | 2801 |
+| Operating Expenses | Interest and other, net | 1324 |
+| Operating Expenses | Total operating expenses | 16982 |
+| Operating Income | Operating income | 3887 |
+| Income Before Tax | Income before income taxes | 3887 |
+| Income Tax Expense | Income tax expense | 692 |
+| Net Income | Net income from continuing operations | 3195 |
+| Net Income | Income from discontinued operations, net of income taxes (Note 3) | — |
+| Net Income | Net income | 3195 |
+| Net Income Attributable | Less: Net loss attributable to non-controlling interests | -16 |
+| Net Income Attributable | Less: Net income attributable to non-controlling interests of discontinued operations | — |
+| Net Income Attributable | Net income attributable to Dell Technologies Inc. | 3211 |
+| Earnings Per Share | Earnings per share attributable to Dell Technologies Inc. — basic — Continuing operations | 4.46 |
+| Earnings Per Share | Earnings per share attributable to Dell Technologies Inc. — basic — Discontinued operations | — |
+| Earnings Per Share | Earnings per share attributable to Dell Technologies Inc. — diluted — Continuing operations | 4.36 |
+| Earnings Per Share | Earnings per share attributable to Dell Technologies Inc. — diluted — Discontinued operations | — |
+
+### Toyota — For the year ended March 31, 2022 — H4d2136f5
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales revenues — Sales of products | 29073428 |
+| Revenue | Sales revenues — Financial services | 2306079 |
+| Revenue | Total sales revenues | 31379507 |
+| Operating Expenses | Cost of products sold | 24250784 |
+| Operating Expenses | Cost of financial services | 1157050 |
+| Operating Expenses | Selling, general and administrative | 2975977 |
+| Operating Expenses | Total costs and expenses | 28383811 |
+| Operating Income | Operating income | 2995697 |
+| Non-Operating Income (Expense) | Share of profit (loss) of investments accounted for using the equity method | 560346 |
+| Non-Operating Income (Expense) | Other finance income | 334760 |
+| Non-Operating Income (Expense) | Other finance costs | -43997 |
+| Non-Operating Income (Expense) | Foreign exchange gain (loss), net | 216187 |
+| Non-Operating Income (Expense) | Other income (loss), net | -72461 |
+| Income Before Tax | Income before income taxes | 3990532 |
+| Income Tax Expense | Income tax expense | 1115918 |
+| Net Income | Net income | 2874614 |
+| Net Income Attributable | Net income attributable to Toyota Motor Corporation | 2850110 |
+| Net Income Attributable | Net income attributable to non-controlling interests | 24504 |
+| Earnings Per Share | Earnings per share attributable to Toyota Motor Corporation (yen) — Basic | 205.23 |
+
+### HP — 2023 — H87265270
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue | 53718 |
+| Operating Expenses | Cost of revenue | 42210 |
+| Operating Expenses | Research and development | 1578 |
+| Operating Expenses | Selling, general and administrative | 5357 |
+| Operating Expenses | Acquisition and divestiture charges | 240 |
+| Operating Expenses | Amortization of intangible assets | 350 |
+| Operating Expenses | Russia exit charges | — |
+| Operating Expenses | Total costs and expenses | 49735 |
+| Operating Income | Earnings from operations | 3983 |
+| Non-Operating Income (Expense) | Interest and other, net | -519 |
+| Income Before Tax | Earnings before taxes | 3464 |
+| Income Tax Expense | Benefit from (provision for) taxes | 215 |
+| Other | Restructuring and other charges, net of tax | -416 |
+| Net Income | Net earnings | 3263 |
+| Earnings Per Share | Net earnings per share — Basic | 3.29 |
+| Earnings Per Share | Net earnings per share — Diluted | 3.26 |
+| Earnings Per Share | Weighted-average shares used to compute net earnings per share — Basic | 992 |
+| Earnings Per Share | Weighted-average shares used to compute net earnings per share — Diluted | 1000 |
+
+### Lockheed Martin — 2022 — Ha0b79343
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales — Products | 55466 |
+| Revenue | Net sales — Services | 10518 |
+| Revenue | Total net sales | 65984 |
+| Cost of Revenue | Cost of sales — Products | -49357 |
+| Cost of Revenue | Cost of sales — Services | -9252 |
+| Cost of Revenue | Severance and other charges | -100 |
+| Cost of Revenue | Other unallocated, net | 1012 |
+| Cost of Revenue | Total cost of sales | -57697 |
+| Gross Profit | Gross profit | 8287 |
+| Other | Other income, net | 61 |
+| Operating Income | Operating profit | 8348 |
+| Non-Operating Income (Expense) | Interest expense | -623 |
+| Non-Operating Income (Expense) | Non-service FAS pension income (expense) | -971 |
+| Non-Operating Income (Expense) | Other non-operating income (expense), net | -74 |
+| Income Before Tax | Earnings before income taxes | 6680 |
+| Income Tax Expense | Income tax expense | -948 |
+| Net Income | Net earnings | 5732 |
+| Earnings Per Share | Earnings per common share — Basic | 21.74 |
+
+### Oracle — 2022 — Hbf10bfaa
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Cloud services and license support | 30174 |
+| Revenue | Cloud license and on-premise license | 5878 |
+| Revenue | Hardware | 3183 |
+| Revenue | Services | 3205 |
+| Revenue | Total revenues | 42440 |
+| Operating Expenses | Cloud services and license support(1) | 5213 |
+| Operating Expenses | Hardware(1) | 972 |
+| Operating Expenses | Services(1) | 2692 |
+| Operating Expenses | Sales and marketing(1) | 8047 |
+| Operating Expenses | Research and development | 7219 |
+| Operating Expenses | General and administrative | 1317 |
+| Operating Expenses | Amortization of intangible assets | 1150 |
+| Operating Expenses | Restructuring | 191 |
+| Operating Expenses | Non-operating (expenses) income, net | 522 |
+| Operating Expenses | Total operating expenses | 27323 |
+| Operating Income | Operating income | 15117 |
+| Non-Operating Income (Expense) | Interest expense | -2755 |
+| Income Before Tax | Income before income taxes | 12362 |
+| Income Tax Expense | (Provision for) benefit from income taxes | -1506 |
+| Other | Acquisition related and other, net of tax | -4139 |
+| Net Income | Net income | 6717 |
+| Earnings Per Share | Earnings per share — Basic | 2.49 |
+| Earnings Per Share | Earnings per share — Diluted | 2.41 |
+| Earnings Per Share | Weighted average common shares outstanding — Basic | 2700 |
+| Earnings Per Share | Weighted average common shares outstanding — Diluted | 2786 |
+
+### Caterpillar — 2023 — Hcd2d5c03
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales of Machinery, Energy & Transportation | 63869 |
+| Revenue | Revenues of Financial Products | 3191 |
+| Revenue | Total sales and revenues | 67060 |
+| Operating Expenses | Cost of goods sold | 42767 |
+| Operating Expenses | Selling, general and administrative expenses | 6371 |
+| Operating Expenses | Research and development expenses | 2108 |
+| Operating Expenses | Interest expense of Financial Products | 1030 |
+| Operating Expenses | Goodwill impairment charge | — |
+| Operating Expenses | Other operating (income) expenses | 1818 |
+| Operating Expenses | Total operating costs | 54094 |
+| Operating Income | Operating profit | 12966 |
+| Non-Operating Income (Expense) | Interest expense excluding Financial Products | 511 |
+| Non-Operating Income (Expense) | Other income (expense) | 595 |
+| Income Before Tax | Consolidated profit before taxes | 13050 |
+| Income Tax Expense | Provision (benefit) for income taxes | 2781 |
+| Net Income | Profit of consolidated companies | 10269 |
+| Other | Equity in profit (loss) of unconsolidated affiliated companies | 63 |
+| Net Income | Profit of consolidated and affiliated companies | 10332 |
+| Net Income Attributable | Less: Profit (loss) attributable to noncontrolling interests | -3 |
+| Net Income Attributable | Profit | 10335 |
+| Earnings Per Share | Profit per common share | 20.24 |
+| Earnings Per Share | Profit per common share — diluted | 20.12 |
+| Earnings Per Share | Weighted-average common shares outstanding (millions) — Basic | 510.6 |
+| Earnings Per Share | Weighted-average common shares outstanding (millions) — Diluted | 513.6 |
+
+### Applied Materials — 2021 — Hf5728a93
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 23063 |
+| Cost of Revenue | Cost of products sold | 12149 |
+| Gross Profit | Gross profit | 10914 |
+| Operating Expenses | Research, development and engineering | 2485 |
+| Operating Expenses | Marketing and selling | 609 |
+| Operating Expenses | General and administrative | 620 |
+| Operating Expenses | Deal termination fee | 154 |
+| Operating Expenses | Total operating expenses | 3868 |
+| Operating Income | Income from operations | 7046 |
+| Non-Operating Income (Expense) | Interest expense | 236 |
+| Non-Operating Income (Expense) | Interest and other income (expense), net | 118 |
+| Income Before Tax | Income before income taxes | 6928 |
+| Income Tax Expense | Provision for income taxes | 903 |
+| Other | Severance and related charges, net of tax | -137 |
+| Net Income | Net income | 5888 |
+| Earnings Per Share | Earnings per share — Basic | 6.47 |
+| Earnings Per Share | Weighted average number of shares — Basic | 910 |
+
+### Lucid Motors — 2023 — H9469f805
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 595271 |
+| Operating Expenses | Cost of revenue | 1936066 |
+| Operating Expenses | Research and development | 937012 |
+| Operating Expenses | Selling, general and administrative | 797235 |
+| Operating Expenses | Restructuring charges | 24546 |
+| Operating Expenses | Total cost and expenses | 3694859 |
+| Operating Income | Loss from operations | -3099588 |
+| Non-Operating Income (Expense) | Change in fair value of forward contracts | — |
+| Non-Operating Income (Expense) | Change in fair value of convertible preferred stock warrant liability | — |
+| Non-Operating Income (Expense) | Change in fair value of common stock warrant liability | 86926 |
+| Non-Operating Income (Expense) | Change in fair value of equity securities | 5999 |
+| Non-Operating Income (Expense) | Transaction costs expensed | — |
+| Non-Operating Income (Expense) | Miscellaneous income, net | 204184 |
+| Non-Operating Income (Expense) | Interest expense | -24915 |
+| Non-Operating Income (Expense) | Total other income (expense), net | 272194 |
+| Income Before Tax | Loss before provision for income taxes | -2827394 |
+| Income Tax Expense | Provision for income taxes | 1026 |
+| Net Income | Net loss | -2828420 |
+| Net Income Attributable | Deemed dividend related to the issuance of Series E convertible preferred stock | — |
+| Net Income Attributable | Net loss attributable to common stockholders, basic | -2828420 |
+| Net Income Attributable | Change in fair value of dilutive warrants | — |
+| Net Income Attributable | Net loss attributable to common stockholders, diluted | -2828420 |
+| Earnings Per Share | Weighted average shares outstanding attributable to common stockholders — Basic | 2081772622 |
+| Earnings Per Share | Weighted average shares outstanding attributable to common stockholders — Diluted | 2081772622 |
+| Earnings Per Share | Net loss per share attributable to common stockholders — Basic | -1.36 |
+| Earnings Per Share | Net loss per share attributable to common stockholders — Diluted | -1.36 |
+
+### Abbott Laboratories — 2021 — Hccc11d94
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net Sales | 43075 |
+| Operating Expenses | Cost of products sold, excluding amortization of intangible assets | 18537 |
+| Operating Expenses | Amortization of intangible assets | 2047 |
+| Operating Expenses | Research and development | 2742 |
+| Operating Expenses | Selling, general and administrative | 11324 |
+| Operating Expenses | Total Operating Cost and Expenses | 34650 |
+| Operating Income | Operating Earnings | 8425 |
+| Non-Operating Income (Expense) | Interest expense | 533 |
+| Non-Operating Income (Expense) | Interest income | -43 |
+| Non-Operating Income (Expense) | Net foreign exchange (gain) loss | 1 |
+| Non-Operating Income (Expense) | Other (income) expense, net | -277 |
+| Income Before Tax | Earnings before Taxes | 8211 |
+| Income Tax Expense | Taxes on Earnings | 1140 |
+| Net Income | Net Earnings | 7071 |
+| Earnings Per Share | Basic Earnings Per Common Share | 3.97 |
+| Earnings Per Share | Diluted Earnings Per Common Share | 3.94 |
+| Earnings Per Share | Average Number of Common Shares Outstanding Used for Basic Earnings Per Common Share | 1775 |
+| Earnings Per Share | Dilutive Common Stock Options | 14 |
+| Earnings Per Share | Average Number of Common Shares Outstanding Plus Dilutive Common Stock Options | 1789 |
+| Earnings Per Share | Outstanding Common Stock Options Having No Dilutive Effect | — |
+
+### Starbucks — Oct 1, 2023 — H929b6159
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Company-operated stores | 29462.3 |
+| Revenue | Licensed stores | 4512.7 |
+| Revenue | Other | 2000.6 |
+| Revenue | Total net revenues | 35975.6 |
+| Operating Expenses | Product and distribution costs | 11409.1 |
+| Operating Expenses | Store operating expenses | 14720.3 |
+| Operating Expenses | Other operating expenses | 539.4 |
+| Operating Expenses | General and administrative expenses | 2441.3 |
+| Operating Expenses | Restructuring and impairments | 21.8 |
+| Operating Expenses | Total operating expenses | 29131.9 |
+| Other | Income from equity investees | 298.4 |
+| Other | Gain from sale of assets | 91.3 |
+| Operating Income | Operating income | 7233.4 |
+| Non-Operating Income (Expense) | Depreciation and amortization expenses | -1362.6 |
+| Non-Operating Income (Expense) | Net gain resulting from divestiture of certain operations | — |
+| Non-Operating Income (Expense) | Miscellaneous income | 81.2 |
+| Non-Operating Income (Expense) | Interest expense | -550.1 |
+| Income Before Tax | Earnings before income taxes | 5401.9 |
+| Income Tax Expense | Income tax expense | 1277.2 |
+| Net Income | Net earnings including noncontrolling interests | 4124.7 |
+| Net Income Attributable | Net earnings attributable to noncontrolling interests | 0.2 |
+| Net Income Attributable | Net earnings attributable to Starbucks | 4124.5 |
+| Earnings Per Share | Earnings per share — basic | 3.60 |
+| Earnings Per Share | Earnings per share — diluted | 3.58 |
+| Earnings Per Share | Weighted average shares outstanding — Basic | 1146.8 |
+| Earnings Per Share | Weighted average shares outstanding — Diluted | 1151.3 |
+
+### Salesforce — Fiscal Year Ended January 31, 2023 — H5eb6fb24
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues — Subscription and support | 29021 |
+| Revenue | Revenues — Professional services and other | 2331 |
+| Revenue | Total revenues | 31352 |
+| Cost of Revenue | Cost of revenues (1)(2) — Subscription and support | 5821 |
+| Cost of Revenue | Cost of revenues (1)(2) — Professional services and other | 2539 |
+| Cost of Revenue | Total cost of revenues | 8360 |
+| Gross Profit | Gross profit | 22992 |
+| Operating Expenses | Research and development | 5055 |
+| Operating Expenses | Marketing and sales | 12312 |
+| Operating Expenses | Amortization of goodwill | 1214 |
+| Operating Expenses | General and administrative | 2553 |
+| Operating Expenses | Total operating expenses | 21134 |
+| Operating Income | Income from operations | 1858 |
+| Non-Operating Income (Expense) | Gains (losses) on strategic investments, net | -239 |
+| Non-Operating Income (Expense) | Other expense | -131 |
+| Income Before Tax | Income before benefit from (provision for) income taxes | 1488 |
+| Income Tax Expense | Benefit from (provision for) income taxes (3) | -626 |
+| Other | Restructuring (Note 10), net of tax | -654 |
+| Net Income | Net income | 208 |
+| Earnings Per Share | Basic net income per share | 0.21 |
+| Earnings Per Share | Diluted net income per share | 0.21 |
+| Earnings Per Share | Shares used in computing basic net income per share | 992 |
+| Earnings Per Share | Shares used in computing diluted net income per share | 997 |
+
+### Apple — Years ended September 30, 2023 — H8c10bf26
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Products | 298085 |
+| Revenue | Services | 85200 |
+| Revenue | Total net sales | 383285 |
+| Cost of Revenue | Cost of sales — Products | 189282 |
+| Cost of Revenue | Cost of sales — Services | 24855 |
+| Cost of Revenue | Total cost of sales | 214137 |
+| Gross Profit | Gross margin | 169148 |
+| Operating Expenses | Research and development | 29915 |
+| Operating Expenses | Selling, general and administrative | 24932 |
+| Operating Expenses | Other income/(expense), net | 565 |
+| Operating Expenses | Total operating expenses | 55412 |
+| Operating Income | Operating income | 113736 |
+| Income Before Tax | Income before provision for income taxes | 113736 |
+| Income Tax Expense | Provision for income taxes | 16741 |
+| Net Income | Net income | 96995 |
+| Earnings Per Share | Earnings per share — Basic | 6.16 |
+| Earnings Per Share | Shares used in computing earnings per share — Basic | 15744231 |
+
+### Etsy — Year Ended December 31, 2021 — H3d3e2ba9
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 2329114 |
+| Cost of Revenue | Cost of revenue | 654512 |
+| Gross Profit | Gross profit | 1674602 |
+| Operating Expenses | Marketing | 651361 |
+| Operating Expenses | Amortization of goodwill | 3443 |
+| Operating Expenses | Product development | 271535 |
+| Operating Expenses | General and administrative | 282531 |
+| Operating Expenses | Total operating expenses | 1208870 |
+| Operating Income | Income (loss) from operations | 465732 |
+| Non-Operating Income (Expense) | Interest expense | -9885 |
+| Non-Operating Income (Expense) | Miscellaneous income | 2137 |
+| Non-Operating Income (Expense) | Foreign exchange (loss) gain | 13670 |
+| Non-Operating Income (Expense) | Total other income (expense) | 5922 |
+| Income Before Tax | Income (loss) before income taxes | 471654 |
+| Income Tax Expense | Benefit (provision) for income taxes | 21853 |
+| Net Income | Net income (loss) | 493507 |
+| Earnings Per Share | Basic | 3.88 |
+| Earnings Per Share | Basic | 127224974 |
+
+### Roku — 2022 — Ha6173272
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net Revenue — Platform | 2711441 |
+| Revenue | Net Revenue — Devices | 415093 |
+| Revenue | Total net revenue | 3126534 |
+| Cost of Revenue | Cost of Revenue — Platform | 1179675 |
+| Cost of Revenue | Cost of Revenue — Devices | 505737 |
+| Cost of Revenue | Total cost of revenue | 1685412 |
+| Gross Profit | Gross Profit (Loss) — Platform | 1531766 |
+| Gross Profit | Gross Profit (Loss) — Devices | -90644 |
+| Gross Profit | Total gross profit | 1441122 |
+| Operating Expenses | Research and development | 788913 |
+| Operating Expenses | Sales and marketing | 838419 |
+| Operating Expenses | General and administrative | 344678 |
+| Operating Expenses | Other income, net | -43766 |
+| Operating Expenses | Total operating expenses | 1928244 |
+| Operating Income | Income (Loss) from Operations | -487122 |
+| Non-Operating Income (Expense) | Interest expense | -5161 |
+| Non-Operating Income (Expense) | Total other income, net | -5161 |
+| Income Before Tax | Income (Loss) Before Income Taxes | -492283 |
+| Income Tax Expense | Income tax expense (benefit) | 5722 |
+| Net Income | Net Income (Loss) | -498005 |
+| Earnings Per Share | Net income (loss) per share — basic | -3.62 |
+| Earnings Per Share | Net income (loss) per share — diluted | -3.62 |
+| Earnings Per Share | Weighted-average common shares outstanding — basic | 137668 |
+| Earnings Per Share | Weighted-average common shares outstanding — diluted | 137668 |
+
+### Walgreens Boots Alliance — 2023 — Hc6f5e524
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales | 139081 |
+| Cost of Revenue | Cost of sales | 112009 |
+| Gross Profit | Gross profit | 27072 |
+| Operating Expenses | Selling, general and administrative expenses | 34205 |
+| Other | Equity earnings (loss) in Cencora | 252 |
+| Operating Income | Operating (loss) income | -6882 |
+| Non-Operating Income (Expense) | Other income, net | 2043 |
+| Other | (Loss) earnings before interest and income tax (benefit) provision | -4839 |
+| Non-Operating Income (Expense) | Interest expense, net | 580 |
+| Income Before Tax | (Loss) earnings before income tax (benefit) provision | -5419 |
+| Income Tax Expense | Income tax (benefit) provision | -1858 |
+| Other | Post-tax earnings from other equity method investments | 33 |
+| Net Income | Net (loss) earnings from continuing operations | -3528 |
+| Net Income | Net earnings from discontinued operations | — |
+| Net Income | Net (loss) earnings | -3528 |
+| Net Income Attributable | Net loss attributable to non-controlling interests - continuing operations | -448 |
+| Net Income Attributable | Net earnings attributable to non-controlling interests - discontinued operations | — |
+| Net Income Attributable | Net (loss) earnings attributable to Walgreens Boots Alliance, Inc. | -3080 |
+| Net Income Attributable | Net (loss) earnings attributable to Walgreens Boots Alliance, Inc. — Continuing operations | -3080 |
+| Net Income Attributable | Net (loss) earnings attributable to Walgreens Boots Alliance, Inc. — Discontinued operations | — |
+| Net Income Attributable | Net (loss) earnings attributable to Walgreens Boots Alliance, Inc. — Total | -3080 |
+| Earnings Per Share | Basic net (loss) earnings per common share — Continuing operations | -3.57 |
+| Earnings Per Share | Basic net (loss) earnings per common share — Discontinued operations | — |
+| Earnings Per Share | Basic net (loss) earnings per common share — Total | -3.57 |
+| Earnings Per Share | Diluted net (loss) earnings per common share — Continuing operations | -3.57 |
+| Earnings Per Share | Diluted net (loss) earnings per common share — Discontinued operations | — |
+| Earnings Per Share | Diluted net (loss) earnings per common share — Total | -3.57 |
+| Earnings Per Share | Weighted average common shares outstanding — Basic | 863.2 |
+| Earnings Per Share | Weighted average common shares outstanding — Diluted | 863.2 |
+
+### Target — 2022 — Hf4a0e9a6
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales | 107588 |
+| Revenue | Other revenue | 1532 |
+| Revenue | Total revenue | 109120 |
+| Cost of Revenue | Cost of sales | 82229 |
+| Operating Expenses | Selling, general and administrative expenses | 20658 |
+| Operating Expenses | Net other income | -48 |
+| Operating Income | Operating income | 6281 |
+| Non-Operating Income (Expense) | Depreciation and amortization (exclusive of depreciation included in cost of sales) | 2385 |
+| Non-Operating Income (Expense) | Net interest expense | 478 |
+| Income Before Tax | Earnings before income taxes | 3418 |
+| Income Tax Expense | Provision for income taxes | 638 |
+| Net Income | Net earnings | 2780 |
+| Earnings Per Share | Basic earnings per share | 6.02 |
+| Earnings Per Share | Weighted average common shares outstanding — Basic | 462.1 |
+
+### AMD — Year Ended December 31, 2022 — Ha9db78dd
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue | 23601 |
+| Cost of Revenue | Cost of sales | 11550 |
+| Cost of Revenue | Amortization of acquisition-related intangibles | 1448 |
+| Cost of Revenue | Total cost of sales | 12998 |
+| Gross Profit | Gross profit | 10603 |
+| Operating Expenses | Research and development | 5005 |
+| Operating Expenses | Marketing, general and administrative | 2336 |
+| Operating Expenses | Amortization of acquisition-related intangibles | 2100 |
+| Operating Expenses | Licensing gain | -102 |
+| Operating Expenses | Other income (expense), net | -8 |
+| Operating Income | Operating income | 1272 |
+| Non-Operating Income (Expense) | Interest expense | -88 |
+| Income Before Tax | Income before income taxes and equity income | 1184 |
+| Income Tax Expense | Income tax provision (benefit) | -122 |
+| Other | Equity income in investee | 14 |
+| Net Income | Net income | 1320 |
+| Earnings Per Share | Earnings per share — Basic | 0.85 |
+| Earnings Per Share | Earnings per share — Diluted | 0.84 |
+| Earnings Per Share | Shares used in per share calculation — Basic | 1561 |
+| Earnings Per Share | Shares used in per share calculation — Diluted | 1571 |
+
+### Walmart — Fiscal Year Ended January 31, 2023 — H26c07c03
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 605881 |
+| Revenue | Membership and other income | 5408 |
+| Revenue | Total revenues | 611289 |
+| Cost of Revenue | Cost of sales | 463721 |
+| Operating Expenses | Operating, selling, general and administrative expenses | 126436 |
+| Operating Expenses | Amortization of goodwill | 704 |
+| Operating Expenses | Interest income | -254 |
+| Operating Income | Operating income | 20682 |
+| Non-Operating Income (Expense) | Debt | 1787 |
+| Non-Operating Income (Expense) | Finance lease | 341 |
+| Non-Operating Income (Expense) | Interest, net | 2128 |
+| Non-Operating Income (Expense) | Other (gains) and losses | 1538 |
+| Income Before Tax | Income before income taxes | 17016 |
+| Income Tax Expense | Provision for income taxes | 5724 |
+| Net Income | Consolidated net income | 11292 |
+| Net Income Attributable | Consolidated net (income) loss attributable to noncontrolling interest | 388 |
+| Net Income Attributable | Consolidated net income attributable to Walmart | 11680 |
+| Earnings Per Share | Basic net income per common share attributable to Walmart | 4.29 |
+| Earnings Per Share | Basic | 2724 |
+| Earnings Per Share | Dividends declared per common share | 2.24 |
+
+### HP — 2022 — Ha44f4068
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net revenue | 62910 |
+| Operating Expenses | Cost of revenue | 50647 |
+| Operating Expenses | Research and development | 1653 |
+| Operating Expenses | Selling, general and administrative | 5264 |
+| Operating Expenses | Restructuring and other charges | 218 |
+| Operating Expenses | Amortization of intangible assets | 228 |
+| Operating Expenses | Russia exit charges | 23 |
+| Operating Expenses | Interest and other, net | 235 |
+| Operating Expenses | Total costs and expenses | 58268 |
+| Operating Income | Earnings from operations | 4642 |
+| Income Before Tax | Earnings before taxes | 4642 |
+| Income Tax Expense | Benefit from (provision for) taxes | -1280 |
+| Other | Acquisition and divestiture charges, net of tax | -230 |
+| Net Income | Net earnings | 3132 |
+| Earnings Per Share | Net earnings per share — Basic | 3.02 |
+| Earnings Per Share | Net earnings per share — Diluted | 2.98 |
+| Earnings Per Share | Weighted-average shares used to compute net earnings per share — Basic | 1038 |
+| Earnings Per Share | Weighted-average shares used to compute net earnings per share — Diluted | 1050 |
+
+### Johnson and Johnson — 2021 — H0b3d924f
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales to customers | 78740 |
+| Cost of Revenue | Cost of products sold | 23402 |
+| Gross Profit | Gross profit | 55338 |
+| Operating Expenses | Selling, marketing and administrative expenses | 20118 |
+| Operating Expenses | Research and development expense | 14277 |
+| Non-Operating Income (Expense) | Interest income | -53 |
+| Non-Operating Income (Expense) | Interest expense, net of portion capitalized (Note 4) | 183 |
+| Non-Operating Income (Expense) | Other (income) expense, net | 526 |
+| Operating Expenses | Restructuring (Note 20) | 209 |
+| Income Before Tax | Earnings before provision for taxes on income | 20078 |
+| Income Tax Expense | Provision for taxes on income (Note 8) | 1442 |
+| Other | In-process research and development impairments, net of tax | -835 |
+| Net Income | Net earnings from continuing operations | 17801 |
+| Net Income | Net earnings from discontinued operations, net of tax (Note 21) | 3077 |
+| Net Income | Net earnings | 20878 |
+| Earnings Per Share | Continuing operations - basic | 6.76 |
+| Earnings Per Share | Discontinued operations - basic | 1.17 |
+| Earnings Per Share | Total net earnings per share - basic | 7.93 |
+| Earnings Per Share | Continuing operations - diluted | 6.66 |
+| Earnings Per Share | Discontinued operations - diluted | 1.15 |
+| Earnings Per Share | Total net earnings per share - diluted | 7.81 |
+| Earnings Per Share | Average shares outstanding — Basic | 2632.1 |
+| Earnings Per Share | Average shares outstanding — Diluted | 2674.0 |
+
+### Alphabet (Google) — 2023 — H3765619f
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues | 307394 |
+| Operating Expenses | Cost of revenues | 133332 |
+| Operating Expenses | Research and development | 45427 |
+| Operating Expenses | Sales and marketing | 27917 |
+| Operating Expenses | General and administrative | 16425 |
+| Operating Expenses | Total costs and expenses | 223101 |
+| Operating Income | Income from operations | 84293 |
+| Non-Operating Income (Expense) | Other income (expense), net | 1424 |
+| Income Before Tax | Income before income taxes | 85717 |
+| Income Tax Expense | Provision for income taxes | 11922 |
+| Net Income | Net income | 73795 |
+| Earnings Per Share | Basic net income per share of Class A, Class B, and Class C stock | 5.84 |
+| Earnings Per Share | Diluted net income per share of Class A, Class B, and Class C stock | 5.80 |
+
+### Baxter International — 2023 — H9e63cd38
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net sales | 14813 |
+| Cost of Revenue | Cost of sales | 9838 |
+| Gross Profit | Gross margin | 4975 |
+| Operating Expenses | Selling, general and administrative expenses | 3783 |
+| Operating Expenses | Amortization of goodwill | 163 |
+| Operating Expenses | Research and development expenses | 667 |
+| Operating Expenses | Goodwill impairments | — |
+| Operating Expenses | Other operating expense (income), net | -28 |
+| Operating Expenses | Other (income) expense, net | 51 |
+| Operating Income | Operating income (loss) | 339 |
+| Non-Operating Income (Expense) | Interest expense, net | 442 |
+| Income Before Tax | Income (loss) from continuing operations before income taxes | -103 |
+| Income Tax Expense | Income tax (benefit) expense | -34 |
+| Net Income | Income (loss) from continuing operations | -69 |
+| Net Income | Income from discontinued operations, net of tax | 2732 |
+| Net Income | Net income (loss) | 2663 |
+| Net Income Attributable | Net income attributable to noncontrolling interests | 7 |
+| Net Income Attributable | Net income (loss) attributable to Baxter stockholders | 2656 |
+| Earnings Per Share | Income (loss) from continuing operations per common share — Basic | -0.15 |
+| Earnings Per Share | Income (loss) from continuing operations per common share — Diluted | -0.15 |
+| Earnings Per Share | Income from discontinued operations per common share — Basic | 5.40 |
+| Earnings Per Share | Income from discontinued operations per common share — Diluted | 5.40 |
+| Earnings Per Share | Net Income (loss) per common share — Basic | 5.25 |
+| Earnings Per Share | Net Income (loss) per common share — Diluted | 5.25 |
+| Earnings Per Share | Weighted-average number of shares outstanding — Basic | 506 |
+| Earnings Per Share | Weighted-average number of shares outstanding — Diluted | 506 |
+
+### Broadcom — October 31, 2021 — H688bee39
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Products | 20886 |
+| Revenue | Subscriptions and services | 6564 |
+| Revenue | Total net revenue | 27450 |
+| Cost of Revenue | Cost of products sold | 6555 |
+| Cost of Revenue | Cost of subscriptions and services | 607 |
+| Cost of Revenue | Amortization of acquisition-related intangible assets | 3427 |
+| Cost of Revenue | Restructuring charges | 17 |
+| Cost of Revenue | Total cost of revenue | 10606 |
+| Gross Profit | Gross margin | 16844 |
+| Operating Expenses | Research and development | 4854 |
+| Operating Expenses | Selling, general and administrative | 1347 |
+| Operating Expenses | Amortization of acquisition-related intangible assets | 1976 |
+| Operating Expenses | Other income (expense), net | -131 |
+| Operating Expenses | Total operating expenses | 8046 |
+| Operating Income | Operating income | 8798 |
+| Non-Operating Income (Expense) | Interest expense | -1885 |
+| Income Before Tax | Income before income taxes | 6913 |
+| Income Tax Expense | Provision for income taxes | 60 |
+| Other | Restructuring and other charges, net of tax | -117 |
+| Net Income | Net income | 6736 |
+| Net Income Attributable | Dividends on preferred stock | -299 |
+| Net Income Attributable | Net income attributable to common stock | 6437 |
+| Earnings Per Share | Basic | 15.70 |
+| Earnings Per Share | Diluted | 15.00 |
+| Earnings Per Share | Basic | 410 |
+| Earnings Per Share | Diluted | 429 |
+
+### Toyota — For the year ended March 31, 2023 — Hea408545
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Sales revenues — Sales of products | 34367619 |
+| Revenue | Sales revenues — Financial services | 2786679 |
+| Revenue | Total sales revenues | 37154298 |
+| Operating Expenses | Cost of products sold | 29128561 |
+| Operating Expenses | Cost of financial services | 1712721 |
+| Operating Expenses | Selling, general and administrative | 3587990 |
+| Operating Expenses | Other income (loss), net | 78109 |
+| Operating Expenses | Total costs and expenses | 34507382 |
+| Operating Income | Operating income | 2646916 |
+| Non-Operating Income (Expense) | Share of profit (loss) of investments accounted for using the equity method | 643063 |
+| Non-Operating Income (Expense) | Other finance income | 379350 |
+| Non-Operating Income (Expense) | Other finance costs | -125113 |
+| Non-Operating Income (Expense) | Foreign exchange gain (loss), net | 124516 |
+| Income Before Tax | Income before income taxes | 3668733 |
+| Income Tax Expense | Income tax expense | 1175765 |
+| Net Income | Net income | 2492967 |
+| Net Income Attributable | Net income attributable to Toyota Motor Corporation | 2451318 |
+| Net Income Attributable | Net income attributable to non-controlling interests | 41650 |
+| Earnings Per Share | Earnings per share attributable to Toyota Motor Corporation (yen) — Basic | 179.47 |
+| Earnings Per Share | Earnings per share attributable to Toyota Motor Corporation (yen) — Diluted | 179.47 |
+
+### Palantir — 2023 — H3d441294
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenue | 2225012 |
+| Cost of Revenue | Cost of revenue | 431105 |
+| Gross Profit | Gross profit | 1793907 |
+| Operating Expenses | Sales and marketing | 744992 |
+| Operating Expenses | Research and development | 404624 |
+| Operating Expenses | General and administrative | 524325 |
+| Operating Expenses | Other income (expense), net | 11977 |
+| Operating Expenses | Total operating expenses | 1685918 |
+| Operating Income | Income (loss) from operations | 107989 |
+| Non-Operating Income (Expense) | Miscellaneous income | 132572 |
+| Non-Operating Income (Expense) | Interest expense | -3470 |
+| Income Before Tax | Income (loss) before provision for income taxes | 237091 |
+| Income Tax Expense | Provision for income taxes | 19716 |
+| Net Income | Net income (loss) | 217375 |
+| Net Income Attributable | Less: Net income attributable to noncontrolling interests | 7550 |
+| Net Income Attributable | Net income (loss) attributable to common stockholders | 209825 |
+| Earnings Per Share | Net earnings (loss) per share attributable to common stockholders, basic | 0.10 |
+| Earnings Per Share | Net earnings (loss) per share attributable to common stockholders, diluted | 0.09 |
+| Earnings Per Share | Weighted-average shares of common stock outstanding used in computing net earnings (loss) per share attributable to common stockholders, basic | 2147446 |
+| Earnings Per Share | Weighted-average shares of common stock outstanding used in computing net earnings (loss) per share attributable to common stockholders, diluted | 2297927 |
+
+### MasterCard — 2023 — H148ffc54
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net Revenue | 25098 |
+| Operating Expenses | General and administrative | 8927 |
+| Operating Expenses | Advertising and marketing | 825 |
+| Operating Expenses | Investment income | -274 |
+| Operating Expenses | Total operating expenses | 9478 |
+| Operating Income | Operating income | 15620 |
+| Non-Operating Income (Expense) | Depreciation and amortization | -799 |
+| Non-Operating Income (Expense) | Gains (losses) on equity investments, net | -61 |
+| Non-Operating Income (Expense) | Interest expense | -575 |
+| Non-Operating Income (Expense) | Other income (expense), net | -7 |
+| Non-Operating Income (Expense) | Total other income (expense) | -1442 |
+| Income Before Tax | Income before income taxes | 14178 |
+| Income Tax Expense | Income tax expense | 2541 |
+| Other | Provision for litigation, net of tax | -442 |
+| Net Income | Net Income | 11195 |
+| Earnings Per Share | Basic Earnings per Share | 11.86 |
+| Earnings Per Share | Basic weighted-average shares outstanding | 944 |
+| Earnings Per Share | Diluted Earnings per Share | 11.83 |
+| Earnings Per Share | Diluted weighted-average shares outstanding | 946 |
+
+### Ford Motor — 2021 — H8041fcee
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues — Company Excluding Ford Credit | 126268 |
+| Revenue | Revenues — Ford Credit | 10073 |
+| Revenue | Total revenues (Note 4) | 136341 |
+| Operating Expenses | Cost of sales | 114651 |
+| Operating Expenses | Selling, administrative, and other expenses | 11915 |
+| Operating Expenses | Ford Credit interest, operating, and other expenses | 5252 |
+| Operating Expenses | Other income/(loss), net (Note 5) | -14733 |
+| Operating Expenses | Total costs and expenses | 117085 |
+| Operating Income | Operating income/(loss) | 19256 |
+| Non-Operating Income (Expense) | Interest expense on Company debt excluding Ford Credit | 1803 |
+| Other | Equity in net income/(loss) of affiliated companies (Note 14) | 327 |
+| Income Before Tax | Income/(Loss) before income taxes | 17780 |
+| Income Tax Expense | Provision for/(Benefit from) income taxes (Note 7) | -130 |
+| Net Income | Net income/(loss) | 17910 |
+| Net Income Attributable | Less: Income/(Loss) attributable to noncontrolling interests | -27 |
+| Net Income Attributable | Net income/(loss) attributable to Ford Motor Company | 17937 |
+| Earnings Per Share | Earnings/(loss) per share attributable to Ford Motor Company common and Class B stock — Basic income/(loss) | 4.49 |
+| Earnings Per Share | Weighted-average shares used in computation of earnings/(loss) per share — Basic shares | 3991 |
+
+### Tesla — 2021 — Hab005ca7
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues — Automotive sales | 44125 |
+| Revenue | Revenues — Automotive regulatory credits | 1465 |
+| Revenue | Revenues — Automotive leasing | 1642 |
+| Revenue | Total automotive revenues | 47232 |
+| Revenue | Revenues — Energy generation and storage | 2789 |
+| Revenue | Revenues — Services and other | 3802 |
+| Revenue | Total revenues | 53823 |
+| Cost of Revenue | Cost of revenues — Automotive sales | 32415 |
+| Cost of Revenue | Cost of revenues — Automotive leasing | 978 |
+| Cost of Revenue | Total automotive cost of revenues | 33393 |
+| Cost of Revenue | Cost of revenues — Energy generation and storage | 2918 |
+| Cost of Revenue | Cost of revenues — Services and other | 3906 |
+| Cost of Revenue | Total cost of revenues | 40217 |
+| Gross Profit | Gross profit | 13606 |
+| Operating Expenses | Research and development | 2593 |
+| Operating Expenses | Selling, general and administrative | 4517 |
+| Operating Expenses | Restructuring and other | -27 |
+| Operating Expenses | Other income (expense), net | -135 |
+| Operating Expenses | Total operating expenses | 6948 |
+| Operating Income | Income from operations | 6658 |
+| Non-Operating Income (Expense) | Miscellaneous income | 56 |
+| Non-Operating Income (Expense) | Interest expense | -371 |
+| Income Before Tax | Income before income taxes | 6343 |
+| Income Tax Expense | (Benefit from) provision for income taxes | 699 |
+| Net Income | Net income | 5644 |
+| Net Income Attributable | Net (loss) income attributable to noncontrolling interests and redeemable noncontrolling interests in subsidiaries | 125 |
+| Net Income Attributable | Net income attributable to common stockholders | 5519 |
+| Earnings Per Share | Net income per share of common stock attributable to common stockholders — Basic | 1.87 |
+| Earnings Per Share | Net income per share of common stock attributable to common stockholders — Diluted | 1.63 |
+| Earnings Per Share | Weighted average shares used in computing net income per share of common stock — Basic | 2959 |
+| Earnings Per Share | Weighted average shares used in computing net income per share of common stock — Diluted | 3386 |
+
+### Goldman Sachs — Year Ended December 2022 — H33dd3d63
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Investment banking | 7360 |
+| Revenue | Investment management | 9005 |
+| Revenue | Commissions and fees | 4034 |
+| Revenue | Market making | 18634 |
+| Revenue | Other principal transactions | 654 |
+| Revenue | Total non-interest revenues | 39687 |
+| Other | Interest income | 29024 |
+| Other | Interest expense | 21346 |
+| Revenue | Net interest income | 7678 |
+| Revenue | Total net revenues | 47365 |
+| Other | Provision for credit losses | 2715 |
+| Operating Expenses | Compensation and benefits | 15148 |
+| Operating Expenses | Transaction based | 5312 |
+| Operating Expenses | Market development | 812 |
+| Operating Expenses | Communications and technology | 1808 |
+| Operating Expenses | Depreciation and amortization | 2455 |
+| Operating Expenses | Occupancy | 1026 |
+| Operating Expenses | Professional fees | 1887 |
+| Operating Expenses | Other expenses | 2716 |
+| Operating Expenses | Total operating expenses | 31164 |
+| Income Before Tax | Pre-tax earnings | 13486 |
+| Income Tax Expense | Provision for taxes | 2225 |
+| Net Income | Net earnings | 11261 |
+| Net Income Attributable | Preferred stock dividends | 497 |
+| Net Income Attributable | Net earnings applicable to common shareholders | 10764 |
+| Earnings Per Share | Earnings per common share — Basic | 30.42 |
+| Earnings Per Share | Earnings per common share — Diluted | 30.06 |
+| Earnings Per Share | Average common shares — Basic | 352.1 |
+| Earnings Per Share | Average common shares — Diluted | 358.1 |
+
+### Disney — 2023 — Ha8bb06dc
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Services | 79562 |
+| Revenue | Products | 9336 |
+| Revenue | Total revenues | 88898 |
+| Operating Expenses | Cost of services (exclusive of depreciation and amortization) | -53139 |
+| Operating Expenses | Cost of products (exclusive of depreciation and amortization) | -6062 |
+| Operating Expenses | Selling, general, administrative and other | -15336 |
+| Operating Expenses | Depreciation and amortization | -5369 |
+| Operating Expenses | Total costs and expenses | -79906 |
+| Other | Restructuring and impairment charges | -3892 |
+| Non-Operating Income (Expense) | Other income (expense), net | 96 |
+| Non-Operating Income (Expense) | Interest expense, net | -1209 |
+| Other | Equity in the income of investees | 782 |
+| Income Before Tax | Income from continuing operations before income taxes | 4769 |
+| Income Tax Expense | Income taxes on continuing operations | -1379 |
+| Net Income | Net income from continuing operations | 3390 |
+| Net Income | Loss from discontinued operations, net of income tax benefit of $0, $14 and $9, respectively | — |
+| Net Income | Net income | 3390 |
+| Net Income Attributable | Net income from continuing operations attributable to noncontrolling and redeemable noncontrolling interests | -1036 |
+| Net Income Attributable | Net income attributable to The Walt Disney Company (Disney) | 2354 |
+| Earnings Per Share | Earnings per share attributable to Disney — Diluted — Continuing operations | 1.29 |
+| Earnings Per Share | Earnings per share attributable to Disney — Diluted — Discontinued operations | — |
+| Earnings Per Share | Earnings per share attributable to Disney — Diluted | 1.29 |
+| Earnings Per Share | Earnings per share attributable to Disney — Basic — Continuing operations | 1.29 |
+| Earnings Per Share | Earnings per share attributable to Disney — Basic — Discontinued operations | — |
+| Earnings Per Share | Earnings per share attributable to Disney — Basic | 1.29 |
+| Earnings Per Share | Weighted average number of common and common equivalent shares outstanding — Diluted | 1830 |
+| Earnings Per Share | Weighted average number of common and common equivalent shares outstanding — Basic | 1828 |
+
+### Abbott Laboratories — 2023 — H6eda1177
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net Sales | 40109 |
+| Operating Expenses | Cost of products sold, excluding amortization of intangible assets | 17975 |
+| Operating Expenses | Amortization of intangible assets | 1966 |
+| Operating Expenses | Research and development | 2741 |
+| Operating Expenses | Selling, general and administrative | 10949 |
+| Operating Expenses | Net foreign exchange (gain) loss | 41 |
+| Operating Expenses | Total Operating Cost and Expenses | 33672 |
+| Operating Income | Operating Earnings | 6437 |
+| Non-Operating Income (Expense) | Interest expense | 637 |
+| Non-Operating Income (Expense) | Miscellaneous (income) expense, net | -864 |
+| Income Before Tax | Earnings before Taxes | 6664 |
+| Income Tax Expense | Taxes on Earnings | 941 |
+| Net Income | Net Earnings | 5723 |
+| Earnings Per Share | Basic Earnings Per Common Share | 3.28 |
+| Earnings Per Share | Diluted Earnings Per Common Share | 3.26 |
+| Earnings Per Share | Average Number of Common Shares Outstanding Used for Basic Earnings Per Common Share | 1740 |
+| Earnings Per Share | Dilutive Common Stock Options | 9 |
+| Earnings Per Share | Average Number of Common Shares Outstanding Plus Dilutive Common Stock Options | 1749 |
+| Earnings Per Share | Outstanding Common Stock Options Having No Dilutive Effect | 5 |
+
+### Amazon — 2021 — H610185e8
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Net product sales | 241787 |
+| Revenue | Net service sales | 228035 |
+| Revenue | Total net sales | 469822 |
+| Operating Expenses | Cost of sales | 272344 |
+| Operating Expenses | Fulfillment | 75111 |
+| Operating Expenses | Technology and infrastructure | 56052 |
+| Operating Expenses | Sales and marketing | 32551 |
+| Operating Expenses | General and administrative | 8823 |
+| Operating Expenses | Other operating expense (income), net | 62 |
+| Operating Expenses | Other income (expense), net | -14633 |
+| Operating Expenses | Total operating expenses | 430310 |
+| Operating Income | Operating income | 39512 |
+| Non-Operating Income (Expense) | Miscellaneous income | 448 |
+| Non-Operating Income (Expense) | Interest expense | -1809 |
+| Non-Operating Income (Expense) | Total non-operating income (expense) | -1361 |
+| Income Before Tax | Income (loss) before income taxes | 38151 |
+| Income Tax Expense | Benefit (provision) for income taxes | -4791 |
+| Other | Equity-method investment activity, net of tax | 4 |
+| Net Income | Net income (loss) | 33364 |
+| Earnings Per Share | Basic earnings per share | 3.30 |
+| Earnings Per Share | Weighted-average shares used in computation of earnings per share — Basic | 10117 |
+
+### Asana — Year Ended January 31, 2022 — H4c069871
+
+| Group | Line Item | Value |
+|---|---|---|
+| Revenue | Revenues | 378437 |
+| Cost of Revenue | Cost of revenues | 38897 |
+| Gross Profit | Gross profit | 339540 |
+| Operating Expenses | Research and development | 203124 |
+| Operating Expenses | Sales and marketing | 282897 |
+| Operating Expenses | General and administrative | 118703 |
+| Operating Expenses | Total operating expenses | 604724 |
+| Operating Income | Loss from operations | -265184 |
+| Non-Operating Income (Expense) | Interest income and other income (expense), net | -1536 |
+| Non-Operating Income (Expense) | Interest expense | -18385 |
+| Income Before Tax | Loss before provision for income taxes | -285105 |
+| Income Tax Expense | Provision for income taxes | 3237 |
+| Net Income | Net loss | -288342 |
+| Earnings Per Share | Net loss per share — basic and diluted | -1.63 |
+| Earnings Per Share | Weighted-average shares used in calculating net loss per share — basic and diluted | 176401 |

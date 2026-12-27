@@ -1,0 +1,7536 @@
+[
+ {
+  "table": "MasterCard — 2023",
+  "source_index": 1,
+  "source_sha": "463c8a2a32cc7cb9",
+  "issuer": "MasterCard",
+  "company_folder": "MasterCard",
+  "period": "2023",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "MasterCard — 2022",
+  "source_index": 2,
+  "source_sha": "e0b9ba2969b8ae90",
+  "issuer": "MasterCard",
+  "company_folder": "MasterCard",
+  "period": "2022",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "MasterCard — 2021",
+  "source_index": 3,
+  "source_sha": "c2a0e0b88744544f",
+  "issuer": "MasterCard",
+  "company_folder": "MasterCard",
+  "period": "2021",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "FedEx — 2023",
+  "source_index": 4,
+  "source_sha": "5d160111e4f18d18",
+  "issuer": "FedEx",
+  "company_folder": "FedEx",
+  "period": "2023",
+  "n_rows": 23,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "FedEx — 2022",
+  "source_index": 5,
+  "source_sha": "136d633a08204663",
+  "issuer": "FedEx",
+  "company_folder": "FedEx",
+  "period": "2022",
+  "n_rows": 23,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "FedEx — 2021",
+  "source_index": 6,
+  "source_sha": "2dbf4c94d3643840",
+  "issuer": "FedEx",
+  "company_folder": "FedEx",
+  "period": "2021",
+  "n_rows": 23,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Intel — Dec 31, 2022",
+  "source_index": 7,
+  "source_sha": "4f437d7b7f16abd5",
+  "issuer": "Intel",
+  "company_folder": "Intel",
+  "period": "dec 31 2022",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Intel — Dec 25, 2021",
+  "source_index": 8,
+  "source_sha": "a0486f998109f16e",
+  "issuer": "Intel",
+  "company_folder": "Intel",
+  "period": "dec 25 2021",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Intel — Dec 26, 2020",
+  "source_index": 9,
+  "source_sha": "5709831b260aa53f",
+  "issuer": "Intel",
+  "company_folder": "Intel",
+  "period": "dec 26 2020",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Tesla — 2023",
+  "source_index": 10,
+  "source_sha": "698193c3c9a24003",
+  "issuer": "Tesla",
+  "company_folder": "Tesla",
+  "period": "2023",
+  "n_rows": 31,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Tesla — 2022",
+  "source_index": 11,
+  "source_sha": "1e8b3520daf7c1c6",
+  "issuer": "Tesla",
+  "company_folder": "Tesla",
+  "period": "2022",
+  "n_rows": 31,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Tesla — 2021",
+  "source_index": 12,
+  "source_sha": "042731849c0dc61b",
+  "issuer": "Tesla",
+  "company_folder": "Tesla",
+  "period": "2021",
+  "n_rows": 31,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Berkshire Hathaway — 2023",
+  "source_index": 13,
+  "source_sha": "319d1b1f3c0ff261",
+  "issuer": "Berkshire Hathaway",
+  "company_folder": "Berkshire Hathaway",
+  "period": "2023",
+  "n_rows": 36,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "NA",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Berkshire Hathaway — 2022",
+  "source_index": 14,
+  "source_sha": "d7522ea6e34f05e2",
+  "issuer": "Berkshire Hathaway",
+  "company_folder": "Berkshire Hathaway",
+  "period": "2022",
+  "n_rows": 36,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "NA",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Berkshire Hathaway — 2021",
+  "source_index": 15,
+  "source_sha": "3a79d454abdda714",
+  "issuer": "Berkshire Hathaway",
+  "company_folder": "Berkshire Hathaway",
+  "period": "2021",
+  "n_rows": 36,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "NA",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Delta Air Lines — Year Ended December 31, 2023",
+  "source_index": 16,
+  "source_sha": "beab711d7ebba915",
+  "issuer": "Delta Air Lines",
+  "company_folder": "Delta Air Lines",
+  "period": "december 31 2023",
+  "n_rows": 32,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Delta Air Lines — Year Ended December 31, 2022",
+  "source_index": 17,
+  "source_sha": "d02884c0fa0ea423",
+  "issuer": "Delta Air Lines",
+  "company_folder": "Delta Air Lines",
+  "period": "december 31 2022",
+  "n_rows": 32,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Delta Air Lines — Year Ended December 31, 2021",
+  "source_index": 18,
+  "source_sha": "1de4513ba0b6ea6f",
+  "issuer": "Delta Air Lines",
+  "company_folder": "Delta Air Lines",
+  "period": "december 31 2021",
+  "n_rows": 32,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Qualcomm — Year Ended September 24, 2023",
+  "source_index": 19,
+  "source_sha": "66f886140f89ce8f",
+  "issuer": "Qualcomm",
+  "company_folder": "Qualcomm",
+  "period": "september 24 2023",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Qualcomm — Year Ended September 25, 2022",
+  "source_index": 20,
+  "source_sha": "05da1e1be361225f",
+  "issuer": "Qualcomm",
+  "company_folder": "Qualcomm",
+  "period": "september 25 2022",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Qualcomm — Year Ended September 26, 2021",
+  "source_index": 21,
+  "source_sha": "710c6e3a2d5a1fe9",
+  "issuer": "Qualcomm",
+  "company_folder": "Qualcomm",
+  "period": "september 26 2021",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Procter and Gamble — 2023",
+  "source_index": 22,
+  "source_sha": "58ee248f070c5fe1",
+  "issuer": "Procter and Gamble",
+  "company_folder": "Procter and Gamble",
+  "period": "2023",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Procter and Gamble — 2022",
+  "source_index": 23,
+  "source_sha": "c16a974ad58cc07f",
+  "issuer": "Procter and Gamble",
+  "company_folder": "Procter and Gamble",
+  "period": "2022",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Procter and Gamble — 2021",
+  "source_index": 24,
+  "source_sha": "ca2fe7f3b78ce67d",
+  "issuer": "Procter and Gamble",
+  "company_folder": "Procter and Gamble",
+  "period": "2021",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Zoom Video Communications — Year Ended January 31, 2023",
+  "source_index": 25,
+  "source_sha": "f5d6a3bc2f70c00d",
+  "issuer": "Zoom Video Communications",
+  "company_folder": "Zoom Video Communications",
+  "period": "january 31 2023",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Zoom Video Communications — Year Ended January 31, 2022",
+  "source_index": 26,
+  "source_sha": "bc0f3aa0f7cc3d48",
+  "issuer": "Zoom Video Communications",
+  "company_folder": "Zoom Video Communications",
+  "period": "january 31 2022",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Zoom Video Communications — Year Ended January 31, 2021",
+  "source_index": 27,
+  "source_sha": "1f706db7a8c2e431",
+  "issuer": "Zoom Video Communications",
+  "company_folder": "Zoom Video Communications",
+  "period": "january 31 2021",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Whirlpool — 2023",
+  "source_index": 28,
+  "source_sha": "9f1ca1e0000e9394",
+  "issuer": "Whirlpool",
+  "company_folder": "Whirlpool",
+  "period": "2023",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Whirlpool — 2022",
+  "source_index": 29,
+  "source_sha": "6ca45d91095838b6",
+  "issuer": "Whirlpool",
+  "company_folder": "Whirlpool",
+  "period": "2022",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Whirlpool — 2021",
+  "source_index": 30,
+  "source_sha": "a9295f0faf8eddfd",
+  "issuer": "Whirlpool",
+  "company_folder": "Whirlpool",
+  "period": "2021",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Kellogg_s — 2023",
+  "source_index": 31,
+  "source_sha": "e869760050152afe",
+  "issuer": "Kellogg_s",
+  "company_folder": "Kellogg_s",
+  "period": "2023",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Kellogg_s — 2022",
+  "source_index": 32,
+  "source_sha": "548895d9821d8919",
+  "issuer": "Kellogg_s",
+  "company_folder": "Kellogg_s",
+  "period": "2022",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Kellogg_s — 2021",
+  "source_index": 33,
+  "source_sha": "a52639b42ef90ce0",
+  "issuer": "Kellogg_s",
+  "company_folder": "Kellogg_s",
+  "period": "2021",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "NVIDIA — January 29, 2023",
+  "source_index": 34,
+  "source_sha": "c4a283c186e66b6e",
+  "issuer": "NVIDIA",
+  "company_folder": "NVIDIA",
+  "period": "january 29 2023",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "NVIDIA — January 30, 2022",
+  "source_index": 35,
+  "source_sha": "e3b7e066a7d8cf1c",
+  "issuer": "NVIDIA",
+  "company_folder": "NVIDIA",
+  "period": "january 30 2022",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "NVIDIA — January 31, 2021",
+  "source_index": 36,
+  "source_sha": "fcb25fc43b5686c7",
+  "issuer": "NVIDIA",
+  "company_folder": "NVIDIA",
+  "period": "january 31 2021",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "General Motors — 2023",
+  "source_index": 37,
+  "source_sha": "93bee4871d9d97d8",
+  "issuer": "General Motors",
+  "company_folder": "General Motors",
+  "period": "2023",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "General Motors — 2022",
+  "source_index": 38,
+  "source_sha": "18e651f5d632ef5f",
+  "issuer": "General Motors",
+  "company_folder": "General Motors",
+  "period": "2022",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "General Motors — 2021",
+  "source_index": 39,
+  "source_sha": "0042d1d522166bd2",
+  "issuer": "General Motors",
+  "company_folder": "General Motors",
+  "period": "2021",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "HP — 2023",
+  "source_index": 40,
+  "source_sha": "e253bd5fade045b3",
+  "issuer": "HP",
+  "company_folder": "HP",
+  "period": "2023",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "HP — 2022",
+  "source_index": 41,
+  "source_sha": "400fffec8a79f3d0",
+  "issuer": "HP",
+  "company_folder": "HP",
+  "period": "2022",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "HP — 2021",
+  "source_index": 42,
+  "source_sha": "82a4b1b8351b00d0",
+  "issuer": "HP",
+  "company_folder": "HP",
+  "period": "2021",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "AbbVie — 2023",
+  "source_index": 43,
+  "source_sha": "c769572e5e865727",
+  "issuer": "AbbVie",
+  "company_folder": "AbbVie",
+  "period": "2023",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "AbbVie — 2022",
+  "source_index": 44,
+  "source_sha": "7ac7d150d5e6c766",
+  "issuer": "AbbVie",
+  "company_folder": "AbbVie",
+  "period": "2022",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "AbbVie — 2021",
+  "source_index": 45,
+  "source_sha": "78aecb3a78bfe59a",
+  "issuer": "AbbVie",
+  "company_folder": "AbbVie",
+  "period": "2021",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Box — 2023",
+  "source_index": 46,
+  "source_sha": "cfee7a276dd7d196",
+  "issuer": "Box",
+  "company_folder": "Box",
+  "period": "2023",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Box — 2022",
+  "source_index": 47,
+  "source_sha": "9a14ff7660da75da",
+  "issuer": "Box",
+  "company_folder": "Box",
+  "period": "2022",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Box — 2021",
+  "source_index": 48,
+  "source_sha": "feb5d874ac871a2c",
+  "issuer": "Box",
+  "company_folder": "Box",
+  "period": "2021",
+  "n_rows": 16,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Seagate Technology — Fiscal Year Ended June 30, 2023",
+  "source_index": 49,
+  "source_sha": "6c88425ba64bc609",
+  "issuer": "Seagate Technology",
+  "company_folder": "Seagate Technology",
+  "period": "june 30 2023",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Seagate Technology — Fiscal Year Ended July 1, 2022",
+  "source_index": 50,
+  "source_sha": "739d3a88c4e53bec",
+  "issuer": "Seagate Technology",
+  "company_folder": "Seagate Technology",
+  "period": "july 1 2022",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Seagate Technology — Fiscal Year Ended July 2, 2021",
+  "source_index": 51,
+  "source_sha": "d6f191875d5b6b6b",
+  "issuer": "Seagate Technology",
+  "company_folder": "Seagate Technology",
+  "period": "july 2 2021",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Chevron — Year ended December 31, 2023",
+  "source_index": 52,
+  "source_sha": "bf224cfe36665c94",
+  "issuer": "Chevron",
+  "company_folder": "Chevron",
+  "period": "december 31 2023",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Chevron — Year ended December 31, 2022",
+  "source_index": 53,
+  "source_sha": "77709026da4da1db",
+  "issuer": "Chevron",
+  "company_folder": "Chevron",
+  "period": "december 31 2022",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Chevron — Year ended December 31, 2021",
+  "source_index": 54,
+  "source_sha": "188bfb8fd0ff9517",
+  "issuer": "Chevron",
+  "company_folder": "Chevron",
+  "period": "december 31 2021",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "NXP Semiconductors — For the year ended December 31, 2023",
+  "source_index": 55,
+  "source_sha": "7cc40614821dcea9",
+  "issuer": "NXP Semiconductors",
+  "company_folder": "NXP Semiconductors",
+  "period": "december 31 2023",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "NXP Semiconductors — For the year ended December 31, 2022",
+  "source_index": 56,
+  "source_sha": "283122d04f37267c",
+  "issuer": "NXP Semiconductors",
+  "company_folder": "NXP Semiconductors",
+  "period": "december 31 2022",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "NXP Semiconductors — For the year ended December 31, 2021",
+  "source_index": 57,
+  "source_sha": "d6733ac243ed9a3d",
+  "issuer": "NXP Semiconductors",
+  "company_folder": "NXP Semiconductors",
+  "period": "december 31 2021",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Microsoft — Year Ended June 30, 2023",
+  "source_index": 58,
+  "source_sha": "bac2264018d2fcb6",
+  "issuer": "Microsoft",
+  "company_folder": "Microsoft",
+  "period": "june 30 2023",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Microsoft — Year Ended June 30, 2022",
+  "source_index": 59,
+  "source_sha": "3d4df33b959d2ec8",
+  "issuer": "Microsoft",
+  "company_folder": "Microsoft",
+  "period": "june 30 2022",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Microsoft — Year Ended June 30, 2021",
+  "source_index": 60,
+  "source_sha": "e7219cd4c39d796c",
+  "issuer": "Microsoft",
+  "company_folder": "Microsoft",
+  "period": "june 30 2021",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "3M — 2023",
+  "source_index": 61,
+  "source_sha": "08460a380aef146b",
+  "issuer": "3M",
+  "company_folder": "3M",
+  "period": "2023",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "3M — 2022",
+  "source_index": 62,
+  "source_sha": "77499c78dd9fb2b9",
+  "issuer": "3M",
+  "company_folder": "3M",
+  "period": "2022",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "3M — 2021",
+  "source_index": 63,
+  "source_sha": "334a7c0b727603d4",
+  "issuer": "3M",
+  "company_folder": "3M",
+  "period": "2021",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "DraftKings — 2023",
+  "source_index": 64,
+  "source_sha": "380f5a386c9a9824",
+  "issuer": "DraftKings",
+  "company_folder": "DraftKings",
+  "period": "2023",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "DraftKings — 2022",
+  "source_index": 65,
+  "source_sha": "7e3b947236403e3b",
+  "issuer": "DraftKings",
+  "company_folder": "DraftKings",
+  "period": "2022",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "DraftKings — 2021",
+  "source_index": 66,
+  "source_sha": "b8f0d9c31ce24588",
+  "issuer": "DraftKings",
+  "company_folder": "DraftKings",
+  "period": "2021",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Etsy — Year Ended December 31, 2023",
+  "source_index": 67,
+  "source_sha": "77d40da87fc2337f",
+  "issuer": "Etsy",
+  "company_folder": "Etsy",
+  "period": "december 31 2023",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Etsy — Year Ended December 31, 2022",
+  "source_index": 68,
+  "source_sha": "0e0dafd52ea9effc",
+  "issuer": "Etsy",
+  "company_folder": "Etsy",
+  "period": "december 31 2022",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Etsy — Year Ended December 31, 2021",
+  "source_index": 69,
+  "source_sha": "faa884572464402f",
+  "issuer": "Etsy",
+  "company_folder": "Etsy",
+  "period": "december 31 2021",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Caterpillar — 2023",
+  "source_index": 70,
+  "source_sha": "49b0069fb11a1706",
+  "issuer": "Caterpillar",
+  "company_folder": "Caterpillar",
+  "period": "2023",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Caterpillar — 2022",
+  "source_index": 71,
+  "source_sha": "2de85f98da3f4818",
+  "issuer": "Caterpillar",
+  "company_folder": "Caterpillar",
+  "period": "2022",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Caterpillar — 2021",
+  "source_index": 72,
+  "source_sha": "b1d00a5d3d2b1edd",
+  "issuer": "Caterpillar",
+  "company_folder": "Caterpillar",
+  "period": "2021",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Costco — 53 Weeks Ended September 3, 2023",
+  "source_index": 73,
+  "source_sha": "986e30c8085e66e7",
+  "issuer": "Costco",
+  "company_folder": "Costco",
+  "period": "53 weeks ended september 3 2023",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Costco — 52 Weeks Ended August 28, 2022",
+  "source_index": 74,
+  "source_sha": "2da39992200ab5e3",
+  "issuer": "Costco",
+  "company_folder": "Costco",
+  "period": "52 weeks ended august 28 2022",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Costco — 52 Weeks Ended August 29, 2021",
+  "source_index": 75,
+  "source_sha": "9c92125661fc693f",
+  "issuer": "Costco",
+  "company_folder": "Costco",
+  "period": "52 weeks ended august 29 2021",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Luckin Coffee — 2021 RMB",
+  "source_index": 76,
+  "source_sha": "91a077467acf33aa",
+  "issuer": "Luckin Coffee",
+  "company_folder": "Luckin Coffee",
+  "period": "2021",
+  "n_rows": 31,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Luckin Coffee — 2022 RMB",
+  "source_index": 77,
+  "source_sha": "55ef7b247d97a671",
+  "issuer": "Luckin Coffee",
+  "company_folder": "Luckin Coffee",
+  "period": "2022",
+  "n_rows": 31,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Luckin Coffee — 2023 RMB",
+  "source_index": 78,
+  "source_sha": "378a13cf5f6a7a40",
+  "issuer": "Luckin Coffee",
+  "company_folder": "Luckin Coffee",
+  "period": "2023",
+  "n_rows": 31,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Luckin Coffee — 2023 US$",
+  "source_index": 79,
+  "source_sha": "b2a6ad2d5e14e2aa",
+  "issuer": "Luckin Coffee",
+  "company_folder": "Luckin Coffee",
+  "period": "2023",
+  "n_rows": 31,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Broadcom — October 29, 2023",
+  "source_index": 80,
+  "source_sha": "0aec500de627616c",
+  "issuer": "Broadcom",
+  "company_folder": "Broadcom",
+  "period": "october 29 2023",
+  "n_rows": 25,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Broadcom — October 30, 2022",
+  "source_index": 81,
+  "source_sha": "8fbd3a01bcf32993",
+  "issuer": "Broadcom",
+  "company_folder": "Broadcom",
+  "period": "october 30 2022",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Broadcom — October 31, 2021",
+  "source_index": 82,
+  "source_sha": "b872bda53989f195",
+  "issuer": "Broadcom",
+  "company_folder": "Broadcom",
+  "period": "october 31 2021",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "AMD — Year Ended December 30, 2023",
+  "source_index": 83,
+  "source_sha": "6cbf9761a639c057",
+  "issuer": "AMD",
+  "company_folder": "AMD",
+  "period": "december 30 2023",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "AMD — Year Ended December 31, 2022",
+  "source_index": 84,
+  "source_sha": "636c43d10fdbf07b",
+  "issuer": "AMD",
+  "company_folder": "AMD",
+  "period": "december 31 2022",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "AMD — Year Ended December 25, 2021",
+  "source_index": 85,
+  "source_sha": "24c974c9202f3286",
+  "issuer": "AMD",
+  "company_folder": "AMD",
+  "period": "december 25 2021",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Salesforce — Fiscal Year Ended January 31, 2023",
+  "source_index": 86,
+  "source_sha": "a77c2f3b070b759f",
+  "issuer": "Salesforce",
+  "company_folder": "Salesforce",
+  "period": "january 31 2023",
+  "n_rows": 22,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Texas Instruments — For Years Ended December 31, 2023",
+  "source_index": 87,
+  "source_sha": "938ae70636615e17",
+  "issuer": "Texas Instruments",
+  "company_folder": "Texas Instruments",
+  "period": "for years ended december 31 2023",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Texas Instruments — For Years Ended December 31, 2022",
+  "source_index": 88,
+  "source_sha": "9d428915d51be6bb",
+  "issuer": "Texas Instruments",
+  "company_folder": "Texas Instruments",
+  "period": "for years ended december 31 2022",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Texas Instruments — For Years Ended December 31, 2021",
+  "source_index": 89,
+  "source_sha": "dfc574e51f9bd950",
+  "issuer": "Texas Instruments",
+  "company_folder": "Texas Instruments",
+  "period": "for years ended december 31 2021",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Block — 2023",
+  "source_index": 90,
+  "source_sha": "db0a2fc23883bb93",
+  "issuer": "Block",
+  "company_folder": "Block",
+  "period": "2023",
+  "n_rows": 31,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Block — 2022",
+  "source_index": 91,
+  "source_sha": "5857b8c0fb3d82ba",
+  "issuer": "Block",
+  "company_folder": "Block",
+  "period": "2022",
+  "n_rows": 31,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Block — 2021",
+  "source_index": 92,
+  "source_sha": "f9b7018832ca33b9",
+  "issuer": "Block",
+  "company_folder": "Block",
+  "period": "2021",
+  "n_rows": 31,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Goldman Sachs — Year Ended December 2023",
+  "source_index": 93,
+  "source_sha": "54fead6b799d1719",
+  "issuer": "Goldman Sachs",
+  "company_folder": "Goldman Sachs",
+  "period": "december 2023",
+  "n_rows": 29,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Goldman Sachs — Year Ended December 2022",
+  "source_index": 94,
+  "source_sha": "2523475a945f0f47",
+  "issuer": "Goldman Sachs",
+  "company_folder": "Goldman Sachs",
+  "period": "december 2022",
+  "n_rows": 29,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Goldman Sachs — Year Ended December 2021",
+  "source_index": 95,
+  "source_sha": "5f15364cee3059a0",
+  "issuer": "Goldman Sachs",
+  "company_folder": "Goldman Sachs",
+  "period": "december 2021",
+  "n_rows": 29,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Allstate — 2023",
+  "source_index": 96,
+  "source_sha": "e0cceeae4c8d87ef",
+  "issuer": "Allstate",
+  "company_folder": "Allstate",
+  "period": "2023",
+  "n_rows": 33,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Allstate — 2022",
+  "source_index": 97,
+  "source_sha": "05404ba4127e579d",
+  "issuer": "Allstate",
+  "company_folder": "Allstate",
+  "period": "2022",
+  "n_rows": 33,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Allstate — 2021",
+  "source_index": 98,
+  "source_sha": "ae8b1ab784ad230a",
+  "issuer": "Allstate",
+  "company_folder": "Allstate",
+  "period": "2021",
+  "n_rows": 33,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Johnson and Johnson — 2023",
+  "source_index": 99,
+  "source_sha": "a6c47e5acd5cc37f",
+  "issuer": "Johnson and Johnson",
+  "company_folder": "Johnson and Johnson",
+  "period": "2023",
+  "n_rows": 23,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Johnson and Johnson — 2022",
+  "source_index": 100,
+  "source_sha": "cb34b628df348171",
+  "issuer": "Johnson and Johnson",
+  "company_folder": "Johnson and Johnson",
+  "period": "2022",
+  "n_rows": 23,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Johnson and Johnson — 2021",
+  "source_index": 101,
+  "source_sha": "016ee05ee3bf0499",
+  "issuer": "Johnson and Johnson",
+  "company_folder": "Johnson and Johnson",
+  "period": "2021",
+  "n_rows": 23,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Coca-Cola — Year Ended December 31, 2022",
+  "source_index": 102,
+  "source_sha": "d0f6be91386efd67",
+  "issuer": "Coca-Cola",
+  "company_folder": "Coca-Cola",
+  "period": "december 31 2022",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Coca-Cola — Year Ended December 31, 2021",
+  "source_index": 103,
+  "source_sha": "2abc0face5f115be",
+  "issuer": "Coca-Cola",
+  "company_folder": "Coca-Cola",
+  "period": "december 31 2021",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Coca-Cola — Year Ended December 31, 2020",
+  "source_index": 104,
+  "source_sha": "7cd395e4590109c0",
+  "issuer": "Coca-Cola",
+  "company_folder": "Coca-Cola",
+  "period": "december 31 2020",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Merck — 2023",
+  "source_index": 105,
+  "source_sha": "251ee390ba67cd32",
+  "issuer": "Merck",
+  "company_folder": "Merck",
+  "period": "2023",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Merck — 2022",
+  "source_index": 106,
+  "source_sha": "12cdce0f5f3dd894",
+  "issuer": "Merck",
+  "company_folder": "Merck",
+  "period": "2022",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Merck — 2021",
+  "source_index": 107,
+  "source_sha": "df97cdb24a6c39ef",
+  "issuer": "Merck",
+  "company_folder": "Merck",
+  "period": "2021",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Logitech — 2023",
+  "source_index": 108,
+  "source_sha": "3eb305609c3891e9",
+  "issuer": "Logitech",
+  "company_folder": "Logitech",
+  "period": "2023",
+  "n_rows": 22,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Logitech — 2022",
+  "source_index": 109,
+  "source_sha": "69829f509d3cf138",
+  "issuer": "Logitech",
+  "company_folder": "Logitech",
+  "period": "2022",
+  "n_rows": 22,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Logitech — 2021",
+  "source_index": 110,
+  "source_sha": "38fd80b7a28442b2",
+  "issuer": "Logitech",
+  "company_folder": "Logitech",
+  "period": "2021",
+  "n_rows": 22,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Baxter International — 2023",
+  "source_index": 111,
+  "source_sha": "f43115b3524f2c88",
+  "issuer": "Baxter International",
+  "company_folder": "Baxter International",
+  "period": "2023",
+  "n_rows": 25,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Baxter International — 2022",
+  "source_index": 112,
+  "source_sha": "cbd916f2fcef53dd",
+  "issuer": "Baxter International",
+  "company_folder": "Baxter International",
+  "period": "2022",
+  "n_rows": 25,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Baxter International — 2021",
+  "source_index": 113,
+  "source_sha": "ea9c07d9325d62df",
+  "issuer": "Baxter International",
+  "company_folder": "Baxter International",
+  "period": "2021",
+  "n_rows": 25,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Boston Scientific — Year Ended December 31, 2023",
+  "source_index": 114,
+  "source_sha": "718cdfe321d0c7e6",
+  "issuer": "Boston Scientific",
+  "company_folder": "Boston Scientific",
+  "period": "december 31 2023",
+  "n_rows": 25,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Boston Scientific — Year Ended December 31, 2022",
+  "source_index": 115,
+  "source_sha": "15631efbc5c71141",
+  "issuer": "Boston Scientific",
+  "company_folder": "Boston Scientific",
+  "period": "december 31 2022",
+  "n_rows": 25,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Boston Scientific — Year Ended December 31, 2021",
+  "source_index": 116,
+  "source_sha": "cae74b72975d35f0",
+  "issuer": "Boston Scientific",
+  "company_folder": "Boston Scientific",
+  "period": "december 31 2021",
+  "n_rows": 25,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Home Depot — Fiscal 2023",
+  "source_index": 117,
+  "source_sha": "ccea3a8083abf414",
+  "issuer": "Home Depot",
+  "company_folder": "Home Depot",
+  "period": "fiscal 2023",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Home Depot — Fiscal 2022",
+  "source_index": 118,
+  "source_sha": "302cbd2b964c04b8",
+  "issuer": "Home Depot",
+  "company_folder": "Home Depot",
+  "period": "fiscal 2022",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Home Depot — Fiscal 2021",
+  "source_index": 119,
+  "source_sha": "9b43cb10dfe17fde",
+  "issuer": "Home Depot",
+  "company_folder": "Home Depot",
+  "period": "fiscal 2021",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Visa — 2023",
+  "source_index": 120,
+  "source_sha": "6950448db2980350",
+  "issuer": "Visa",
+  "company_folder": "Visa",
+  "period": "2023",
+  "n_rows": 28,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Visa — 2022",
+  "source_index": 121,
+  "source_sha": "07f9ff70b9efc214",
+  "issuer": "Visa",
+  "company_folder": "Visa",
+  "period": "2022",
+  "n_rows": 28,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Visa — 2021",
+  "source_index": 122,
+  "source_sha": "5b3712edc92d3040",
+  "issuer": "Visa",
+  "company_folder": "Visa",
+  "period": "2021",
+  "n_rows": 28,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Alphabet (Google) — 2021",
+  "source_index": 123,
+  "source_sha": "1fd973becd4107df",
+  "issuer": "Alphabet (Google)",
+  "company_folder": "Alphabet (Google)",
+  "period": "2021",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Alphabet (Google) — 2022",
+  "source_index": 124,
+  "source_sha": "4f5bf06057c84a32",
+  "issuer": "Alphabet (Google)",
+  "company_folder": "Alphabet (Google)",
+  "period": "2022",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Alphabet (Google) — 2023",
+  "source_index": 125,
+  "source_sha": "8e4ac1aaac1d72ef",
+  "issuer": "Alphabet (Google)",
+  "company_folder": "Alphabet (Google)",
+  "period": "2023",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Microchip Technology — Fiscal Year Ended March 31, 2023",
+  "source_index": 126,
+  "source_sha": "7c6a7f8614b60705",
+  "issuer": "Microchip Technology",
+  "company_folder": "Microchip Technology",
+  "period": "march 31 2023",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Microchip Technology — Fiscal Year Ended March 31, 2022",
+  "source_index": 127,
+  "source_sha": "ab55a5560f5bf5ab",
+  "issuer": "Microchip Technology",
+  "company_folder": "Microchip Technology",
+  "period": "march 31 2022",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Microchip Technology — Fiscal Year Ended March 31, 2021",
+  "source_index": 128,
+  "source_sha": "f2101d113d9df9a6",
+  "issuer": "Microchip Technology",
+  "company_folder": "Microchip Technology",
+  "period": "march 31 2021",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Netflix — 2023",
+  "source_index": 129,
+  "source_sha": "5dca057548acae35",
+  "issuer": "Netflix",
+  "company_folder": "Netflix",
+  "period": "2023",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Netflix — 2022",
+  "source_index": 130,
+  "source_sha": "62c0459ac634a599",
+  "issuer": "Netflix",
+  "company_folder": "Netflix",
+  "period": "2022",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Netflix — 2021",
+  "source_index": 131,
+  "source_sha": "30242f3ea8f69d20",
+  "issuer": "Netflix",
+  "company_folder": "Netflix",
+  "period": "2021",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Robinhood — Year Ended December 31, 2021",
+  "source_index": 132,
+  "source_sha": "79d587be85a213e3",
+  "issuer": "Robinhood",
+  "company_folder": "Robinhood",
+  "period": "december 31 2021",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Robinhood — Year Ended December 31, 2022",
+  "source_index": 133,
+  "source_sha": "19f9c01801721913",
+  "issuer": "Robinhood",
+  "company_folder": "Robinhood",
+  "period": "december 31 2022",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Robinhood — Year Ended December 31, 2023",
+  "source_index": 134,
+  "source_sha": "aedae54dd8fad12b",
+  "issuer": "Robinhood",
+  "company_folder": "Robinhood",
+  "period": "december 31 2023",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "DuPont — 2023",
+  "source_index": 135,
+  "source_sha": "b960ed5f8717dee8",
+  "issuer": "DuPont",
+  "company_folder": "DuPont",
+  "period": "2023",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "DuPont — 2022",
+  "source_index": 136,
+  "source_sha": "532d40244edadf0c",
+  "issuer": "DuPont",
+  "company_folder": "DuPont",
+  "period": "2022",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "DuPont — 2021",
+  "source_index": 137,
+  "source_sha": "519503bfa868ae57",
+  "issuer": "DuPont",
+  "company_folder": "DuPont",
+  "period": "2021",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Walgreens Boots Alliance — 2023",
+  "source_index": 138,
+  "source_sha": "f79e6ed59ed6003d",
+  "issuer": "Walgreens Boots Alliance",
+  "company_folder": "Walgreens Boots Alliance",
+  "period": "2023",
+  "n_rows": 29,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Walgreens Boots Alliance — 2022",
+  "source_index": 139,
+  "source_sha": "556266fd8d566ba3",
+  "issuer": "Walgreens Boots Alliance",
+  "company_folder": "Walgreens Boots Alliance",
+  "period": "2022",
+  "n_rows": 29,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Walgreens Boots Alliance — 2021",
+  "source_index": 140,
+  "source_sha": "e663e1ec25795749",
+  "issuer": "Walgreens Boots Alliance",
+  "company_folder": "Walgreens Boots Alliance",
+  "period": "2021",
+  "n_rows": 29,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Peloton — Fiscal Year Ended June 30, 2024",
+  "source_index": 141,
+  "source_sha": "89fbada9293cd60e",
+  "issuer": "Peloton",
+  "company_folder": "Peloton",
+  "period": "june 30 2024",
+  "n_rows": 28,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Peloton — Fiscal Year Ended June 30, 2023",
+  "source_index": 142,
+  "source_sha": "25c9b747be97e653",
+  "issuer": "Peloton",
+  "company_folder": "Peloton",
+  "period": "june 30 2023",
+  "n_rows": 28,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Peloton — Fiscal Year Ended June 30, 2022",
+  "source_index": 143,
+  "source_sha": "1374aa76fe8ecd65",
+  "issuer": "Peloton",
+  "company_folder": "Peloton",
+  "period": "june 30 2022",
+  "n_rows": 28,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Palantir — 2023",
+  "source_index": 144,
+  "source_sha": "88a14ed577b64e4d",
+  "issuer": "Palantir",
+  "company_folder": "Palantir",
+  "period": "2023",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Palantir — 2022",
+  "source_index": 145,
+  "source_sha": "4fb893f2c77e6415",
+  "issuer": "Palantir",
+  "company_folder": "Palantir",
+  "period": "2022",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Palantir — 2021",
+  "source_index": 146,
+  "source_sha": "0eaa8d2eb707faf6",
+  "issuer": "Palantir",
+  "company_folder": "Palantir",
+  "period": "2021",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "ExxonMobil — 2023",
+  "source_index": 147,
+  "source_sha": "78d18a718e114e1e",
+  "issuer": "ExxonMobil",
+  "company_folder": "ExxonMobil",
+  "period": "2023",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "ExxonMobil — 2022",
+  "source_index": 148,
+  "source_sha": "f7713ce5c079195c",
+  "issuer": "ExxonMobil",
+  "company_folder": "ExxonMobil",
+  "period": "2022",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "ExxonMobil — 2021",
+  "source_index": 149,
+  "source_sha": "87e00672ebc895f3",
+  "issuer": "ExxonMobil",
+  "company_folder": "ExxonMobil",
+  "period": "2021",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Honeywell International — Years Ended December 31, 2023",
+  "source_index": 150,
+  "source_sha": "82c8b9b7cf38be9b",
+  "issuer": "Honeywell International",
+  "company_folder": "Honeywell International",
+  "period": "years ended december 31 2023",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Honeywell International — Years Ended December 31, 2022",
+  "source_index": 151,
+  "source_sha": "0f679d6742c889d0",
+  "issuer": "Honeywell International",
+  "company_folder": "Honeywell International",
+  "period": "years ended december 31 2022",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Honeywell International — Years Ended December 31, 2021",
+  "source_index": 152,
+  "source_sha": "562dacc34a5aeaf2",
+  "issuer": "Honeywell International",
+  "company_folder": "Honeywell International",
+  "period": "years ended december 31 2021",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Boeing — 2023",
+  "source_index": 153,
+  "source_sha": "768d19e457c17714",
+  "issuer": "Boeing",
+  "company_folder": "Boeing",
+  "period": "2023",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Boeing — 2022",
+  "source_index": 154,
+  "source_sha": "cda5a7d3d6a6ff17",
+  "issuer": "Boeing",
+  "company_folder": "Boeing",
+  "period": "2022",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Boeing — 2021",
+  "source_index": 155,
+  "source_sha": "a84a42ceff5ed18c",
+  "issuer": "Boeing",
+  "company_folder": "Boeing",
+  "period": "2021",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "IBM — 2023",
+  "source_index": 156,
+  "source_sha": "c14e8f0ab7a8d7f3",
+  "issuer": "IBM",
+  "company_folder": "IBM",
+  "period": "2023",
+  "n_rows": 28,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "IBM — 2022",
+  "source_index": 157,
+  "source_sha": "ad31a5bff66a8233",
+  "issuer": "IBM",
+  "company_folder": "IBM",
+  "period": "2022",
+  "n_rows": 28,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "IBM — 2021",
+  "source_index": 158,
+  "source_sha": "a87af384d368ffec",
+  "issuer": "IBM",
+  "company_folder": "IBM",
+  "period": "2021",
+  "n_rows": 28,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Ford Motor — 2021",
+  "source_index": 159,
+  "source_sha": "e14681f555b04e86",
+  "issuer": "Ford Motor",
+  "company_folder": "Ford Motor",
+  "period": "2021",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Ford Motor — 2022",
+  "source_index": 160,
+  "source_sha": "1ad83245cb06f934",
+  "issuer": "Ford Motor",
+  "company_folder": "Ford Motor",
+  "period": "2022",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Ford Motor — 2023",
+  "source_index": 161,
+  "source_sha": "4b43d8082c1597e7",
+  "issuer": "Ford Motor",
+  "company_folder": "Ford Motor",
+  "period": "2023",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Toyota — For the year ended March 31, 2021",
+  "source_index": 162,
+  "source_sha": "6f1c5c0bc902a0af",
+  "issuer": "Toyota",
+  "company_folder": "Toyota",
+  "period": "march 31 2021",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Toyota — For the year ended March 31, 2022",
+  "source_index": 163,
+  "source_sha": "79a5d0cc55fcdecb",
+  "issuer": "Toyota",
+  "company_folder": "Toyota",
+  "period": "march 31 2022",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Toyota — For the year ended March 31, 2023",
+  "source_index": 164,
+  "source_sha": "a2eebb960c0effdc",
+  "issuer": "Toyota",
+  "company_folder": "Toyota",
+  "period": "march 31 2023",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Walmart — Fiscal Year Ended January 31, 2023",
+  "source_index": 165,
+  "source_sha": "9bb260cf606440aa",
+  "issuer": "Walmart",
+  "company_folder": "Walmart",
+  "period": "january 31 2023",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Walmart — Fiscal Year Ended January 31, 2022",
+  "source_index": 166,
+  "source_sha": "a9db5b4b60154d21",
+  "issuer": "Walmart",
+  "company_folder": "Walmart",
+  "period": "january 31 2022",
+  "n_rows": 22,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Walmart — Fiscal Year Ended January 31, 2021",
+  "source_index": 167,
+  "source_sha": "aa707472490d002c",
+  "issuer": "Walmart",
+  "company_folder": "Walmart",
+  "period": "january 31 2021",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Amazon — 2021",
+  "source_index": 168,
+  "source_sha": "6a6d83fef57bc295",
+  "issuer": "Amazon",
+  "company_folder": "Amazon",
+  "period": "2021",
+  "n_rows": 23,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Amazon — 2022",
+  "source_index": 169,
+  "source_sha": "fe3af5c674f7c11b",
+  "issuer": "Amazon",
+  "company_folder": "Amazon",
+  "period": "2022",
+  "n_rows": 23,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Amazon — 2023",
+  "source_index": 170,
+  "source_sha": "4198e9f27928de36",
+  "issuer": "Amazon",
+  "company_folder": "Amazon",
+  "period": "2023",
+  "n_rows": 23,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Lucid Motors — 2023",
+  "source_index": 171,
+  "source_sha": "842565344b785057",
+  "issuer": "Lucid Motors",
+  "company_folder": "Lucid Motors",
+  "period": "2023",
+  "n_rows": 27,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Lucid Motors — 2022",
+  "source_index": 172,
+  "source_sha": "dcd01973a00e0cc4",
+  "issuer": "Lucid Motors",
+  "company_folder": "Lucid Motors",
+  "period": "2022",
+  "n_rows": 27,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Lucid Motors — 2021",
+  "source_index": 173,
+  "source_sha": "cd43cadee5b23d50",
+  "issuer": "Lucid Motors",
+  "company_folder": "Lucid Motors",
+  "period": "2021",
+  "n_rows": 27,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Cisco Systems — July 29, 2023",
+  "source_index": 174,
+  "source_sha": "9737be4593bb0f78",
+  "issuer": "Cisco Systems",
+  "company_folder": "Cisco Systems",
+  "period": "july 29 2023",
+  "n_rows": 25,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Cisco Systems — July 30, 2022",
+  "source_index": 175,
+  "source_sha": "ca2f76db1e9722b6",
+  "issuer": "Cisco Systems",
+  "company_folder": "Cisco Systems",
+  "period": "july 30 2022",
+  "n_rows": 25,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Cisco Systems — July 31, 2021",
+  "source_index": 176,
+  "source_sha": "31ef8e9165892e10",
+  "issuer": "Cisco Systems",
+  "company_folder": "Cisco Systems",
+  "period": "july 31 2021",
+  "n_rows": 25,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Best Buy — February 3, 2024",
+  "source_index": 177,
+  "source_sha": "c33a6f620c0bbc6b",
+  "issuer": "Best Buy",
+  "company_folder": "Best Buy",
+  "period": "february 3 2024",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Best Buy — January 28, 2023",
+  "source_index": 178,
+  "source_sha": "68ce83fd3eaf9599",
+  "issuer": "Best Buy",
+  "company_folder": "Best Buy",
+  "period": "january 28 2023",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Best Buy — January 29, 2022",
+  "source_index": 179,
+  "source_sha": "094db4f4ab9a7397",
+  "issuer": "Best Buy",
+  "company_folder": "Best Buy",
+  "period": "january 29 2022",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Honda — Years ended March 31, 2023",
+  "source_index": 180,
+  "source_sha": "8cda69445610da5f",
+  "issuer": "Honda",
+  "company_folder": "Honda",
+  "period": "years ended march 31 2023",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "NA",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Honda — Years ended March 31, 2022",
+  "source_index": 181,
+  "source_sha": "1e5b16c450f0e2c7",
+  "issuer": "Honda",
+  "company_folder": "Honda",
+  "period": "years ended march 31 2022",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "NA",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Honda — Years ended March 31, 2021",
+  "source_index": 182,
+  "source_sha": "68ef2b5ef9a1a4d1",
+  "issuer": "Honda",
+  "company_folder": "Honda",
+  "period": "years ended march 31 2021",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "NA",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Virgin Galactic — Year Ended December 31, 2023",
+  "source_index": 183,
+  "source_sha": "43c27649e0cdc537",
+  "issuer": "Virgin Galactic",
+  "company_folder": "Virgin Galactic",
+  "period": "december 31 2023",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Virgin Galactic — Year Ended December 31, 2022",
+  "source_index": 184,
+  "source_sha": "7faca45e00e8666a",
+  "issuer": "Virgin Galactic",
+  "company_folder": "Virgin Galactic",
+  "period": "december 31 2022",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Virgin Galactic — Year Ended December 31, 2021",
+  "source_index": 185,
+  "source_sha": "206d5774c3527148",
+  "issuer": "Virgin Galactic",
+  "company_folder": "Virgin Galactic",
+  "period": "december 31 2021",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Dell Technologies — February 3, 2023",
+  "source_index": 186,
+  "source_sha": "0e56ccb73e0b0bf3",
+  "issuer": "Dell",
+  "company_folder": "Dell Technologies",
+  "period": "february 3 2023",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Dell Technologies — January 28, 2022",
+  "source_index": 187,
+  "source_sha": "7df86eac8a6f3fb0",
+  "issuer": "Dell",
+  "company_folder": "Dell Technologies",
+  "period": "january 28 2022",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Dell Technologies — January 29, 2021",
+  "source_index": 188,
+  "source_sha": "d31d2f4c5aa9fcdb",
+  "issuer": "Dell",
+  "company_folder": "Dell Technologies",
+  "period": "january 29 2021",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Roku — 2023",
+  "source_index": 189,
+  "source_sha": "d368bf1bc8d84593",
+  "issuer": "Roku",
+  "company_folder": "Roku",
+  "period": "2023",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Roku — 2022",
+  "source_index": 190,
+  "source_sha": "b3659d324ca2aed6",
+  "issuer": "Roku",
+  "company_folder": "Roku",
+  "period": "2022",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Roku — 2021",
+  "source_index": 191,
+  "source_sha": "b814b8db0fa0299c",
+  "issuer": "Roku",
+  "company_folder": "Roku",
+  "period": "2021",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Abbott Laboratories — 2023",
+  "source_index": 192,
+  "source_sha": "bf92c88791a0c1df",
+  "issuer": "Abbott Laboratories",
+  "company_folder": "Abbott Laboratories",
+  "period": "2023",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Abbott Laboratories — 2022",
+  "source_index": 193,
+  "source_sha": "422f6893ea686f19",
+  "issuer": "Abbott Laboratories",
+  "company_folder": "Abbott Laboratories",
+  "period": "2022",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Abbott Laboratories — 2021",
+  "source_index": 194,
+  "source_sha": "9f636d8250b1c740",
+  "issuer": "Abbott Laboratories",
+  "company_folder": "Abbott Laboratories",
+  "period": "2021",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "UnitedHealth Group — 2023",
+  "source_index": 195,
+  "source_sha": "b071c4e00c83c70f",
+  "issuer": "UnitedHealth Group",
+  "company_folder": "UnitedHealth Group",
+  "period": "2023",
+  "n_rows": 23,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "UnitedHealth Group — 2022",
+  "source_index": 196,
+  "source_sha": "9eeb873f4f3d9bcc",
+  "issuer": "UnitedHealth Group",
+  "company_folder": "UnitedHealth Group",
+  "period": "2022",
+  "n_rows": 23,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "UnitedHealth Group — 2021",
+  "source_index": 197,
+  "source_sha": "f7abb786fd0ff5c5",
+  "issuer": "UnitedHealth Group",
+  "company_folder": "UnitedHealth Group",
+  "period": "2021",
+  "n_rows": 23,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Snap — 2023",
+  "source_index": 198,
+  "source_sha": "d7fd3efd1d1f698d",
+  "issuer": "Snap",
+  "company_folder": "Snap",
+  "period": "2023",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Snap — 2022",
+  "source_index": 199,
+  "source_sha": "a83f808a1c78bcfb",
+  "issuer": "Snap",
+  "company_folder": "Snap",
+  "period": "2022",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Snap — 2021",
+  "source_index": 200,
+  "source_sha": "bb2b9023c3e6d4f1",
+  "issuer": "Snap",
+  "company_folder": "Snap",
+  "period": "2021",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Uber — Year Ended December 31, 2021",
+  "source_index": 201,
+  "source_sha": "43fe6382a6b526c8",
+  "issuer": "Uber",
+  "company_folder": "Uber",
+  "period": "december 31 2021",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Uber — Year Ended December 31, 2022",
+  "source_index": 202,
+  "source_sha": "1be8909d207b4e92",
+  "issuer": "Uber",
+  "company_folder": "Uber",
+  "period": "december 31 2022",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Uber — Year Ended December 31, 2023",
+  "source_index": 203,
+  "source_sha": "02d0db3ff68137a4",
+  "issuer": "Uber",
+  "company_folder": "Uber",
+  "period": "december 31 2023",
+  "n_rows": 21,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "ON Semiconductor — 2023",
+  "source_index": 204,
+  "source_sha": "47ba0b9ca05e78ad",
+  "issuer": "ON Semiconductor",
+  "company_folder": "ON Semiconductor",
+  "period": "2023",
+  "n_rows": 27,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "ON Semiconductor — 2022",
+  "source_index": 205,
+  "source_sha": "9e99fe319811be6f",
+  "issuer": "ON Semiconductor",
+  "company_folder": "ON Semiconductor",
+  "period": "2022",
+  "n_rows": 27,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "ON Semiconductor — 2021",
+  "source_index": 206,
+  "source_sha": "be563542e948d43f",
+  "issuer": "ON Semiconductor",
+  "company_folder": "ON Semiconductor",
+  "period": "2021",
+  "n_rows": 27,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Morgan Stanley — 2023",
+  "source_index": 207,
+  "source_sha": "dcd6c90bb4d741ea",
+  "issuer": "Morgan Stanley",
+  "company_folder": "Morgan Stanley",
+  "period": "2023",
+  "n_rows": 31,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Morgan Stanley — 2022",
+  "source_index": 208,
+  "source_sha": "8a82639ddb824666",
+  "issuer": "Morgan Stanley",
+  "company_folder": "Morgan Stanley",
+  "period": "2022",
+  "n_rows": 31,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Morgan Stanley — 2021",
+  "source_index": 209,
+  "source_sha": "fa02c55adaadaf16",
+  "issuer": "Morgan Stanley",
+  "company_folder": "Morgan Stanley",
+  "period": "2021",
+  "n_rows": 31,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Pfizer — Year Ended December 31, 2023",
+  "source_index": 210,
+  "source_sha": "d2de31c21f3b428c",
+  "issuer": "Pfizer",
+  "company_folder": "Pfizer",
+  "period": "december 31 2023",
+  "n_rows": 25,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Pfizer — Year Ended December 31, 2022",
+  "source_index": 211,
+  "source_sha": "691a10888fdcaf1f",
+  "issuer": "Pfizer",
+  "company_folder": "Pfizer",
+  "period": "december 31 2022",
+  "n_rows": 25,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Pfizer — Year Ended December 31, 2021",
+  "source_index": 212,
+  "source_sha": "3b83c33fe4053568",
+  "issuer": "Pfizer",
+  "company_folder": "Pfizer",
+  "period": "december 31 2021",
+  "n_rows": 25,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "JPMorgan Chase — 2023",
+  "source_index": 213,
+  "source_sha": "42cc7928b2bf7a17",
+  "issuer": "JPMorgan Chase",
+  "company_folder": "JPMorgan Chase",
+  "period": "2023",
+  "n_rows": 30,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "JPMorgan Chase — 2022",
+  "source_index": 214,
+  "source_sha": "f7351f124a428c15",
+  "issuer": "JPMorgan Chase",
+  "company_folder": "JPMorgan Chase",
+  "period": "2022",
+  "n_rows": 30,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "JPMorgan Chase — 2021",
+  "source_index": 215,
+  "source_sha": "ab7b482843a8ec9f",
+  "issuer": "JPMorgan Chase",
+  "company_folder": "JPMorgan Chase",
+  "period": "2021",
+  "n_rows": 30,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Oracle — 2023",
+  "source_index": 216,
+  "source_sha": "25d54dac65ec4ef4",
+  "issuer": "Oracle",
+  "company_folder": "Oracle",
+  "period": "2023",
+  "n_rows": 25,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Oracle — 2022",
+  "source_index": 217,
+  "source_sha": "437e22a219c706b8",
+  "issuer": "Oracle",
+  "company_folder": "Oracle",
+  "period": "2022",
+  "n_rows": 25,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Oracle — 2021",
+  "source_index": 218,
+  "source_sha": "c353913fe27e148c",
+  "issuer": "Oracle",
+  "company_folder": "Oracle",
+  "period": "2021",
+  "n_rows": 25,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Marriott — 2023",
+  "source_index": 219,
+  "source_sha": "260ed0a24c14f49c",
+  "issuer": "Marriott",
+  "company_folder": "Marriott",
+  "period": "2023",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Marriott — 2022",
+  "source_index": 220,
+  "source_sha": "0d52b5531a94059c",
+  "issuer": "Marriott",
+  "company_folder": "Marriott",
+  "period": "2022",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Marriott — 2021",
+  "source_index": 221,
+  "source_sha": "9a220f5b820bc0d7",
+  "issuer": "Marriott",
+  "company_folder": "Marriott",
+  "period": "2021",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Dell — February 2, 2024",
+  "source_index": 222,
+  "source_sha": "a54e54e2788ffd73",
+  "issuer": "Dell",
+  "company_folder": "Dell",
+  "period": "february 2 2024",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Dell — February 3, 2023",
+  "source_index": 223,
+  "source_sha": "309b7240ce9dd461",
+  "issuer": "Dell",
+  "company_folder": "Dell",
+  "period": "february 3 2023",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Dell — January 28, 2022",
+  "source_index": 224,
+  "source_sha": "ac187ce6c6a612b6",
+  "issuer": "Dell",
+  "company_folder": "Dell",
+  "period": "january 28 2022",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Philip Morris — 2023",
+  "source_index": 225,
+  "source_sha": "ea7a6a1da5dc290a",
+  "issuer": "Philip Morris",
+  "company_folder": "Philip Morris",
+  "period": "2023",
+  "n_rows": 16,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Philip Morris — 2022",
+  "source_index": 226,
+  "source_sha": "fedd093fa255c6ea",
+  "issuer": "Philip Morris",
+  "company_folder": "Philip Morris",
+  "period": "2022",
+  "n_rows": 16,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Philip Morris — 2021",
+  "source_index": 227,
+  "source_sha": "37d27e365d2fba43",
+  "issuer": "Philip Morris",
+  "company_folder": "Philip Morris",
+  "period": "2021",
+  "n_rows": 16,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Lockheed Martin — 2023",
+  "source_index": 228,
+  "source_sha": "2a5c1256d5f6484a",
+  "issuer": "Lockheed Martin",
+  "company_folder": "Lockheed Martin",
+  "period": "2023",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Lockheed Martin — 2022",
+  "source_index": 229,
+  "source_sha": "1b6e08e840c37dda",
+  "issuer": "Lockheed Martin",
+  "company_folder": "Lockheed Martin",
+  "period": "2022",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Lockheed Martin — 2021",
+  "source_index": 230,
+  "source_sha": "6b9cb5c7efab611e",
+  "issuer": "Lockheed Martin",
+  "company_folder": "Lockheed Martin",
+  "period": "2021",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Apple — Years ended September 30, 2023",
+  "source_index": 231,
+  "source_sha": "205a1749975ea0a9",
+  "issuer": "Apple",
+  "company_folder": "Apple",
+  "period": "years ended september 30 2023",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Apple — Years ended September 24, 2022",
+  "source_index": 232,
+  "source_sha": "ba67a06b0c867715",
+  "issuer": "Apple",
+  "company_folder": "Apple",
+  "period": "years ended september 24 2022",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Apple — Years ended September 25, 2021",
+  "source_index": 233,
+  "source_sha": "699a6b17bc2a8671",
+  "issuer": "Apple",
+  "company_folder": "Apple",
+  "period": "years ended september 25 2021",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Starbucks — Oct 1, 2023",
+  "source_index": 234,
+  "source_sha": "e30e9f4d4cb39001",
+  "issuer": "Starbucks",
+  "company_folder": "Starbucks",
+  "period": "oct 1 2023",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Starbucks — Oct 2, 2022",
+  "source_index": 235,
+  "source_sha": "e87a99160318f0ad",
+  "issuer": "Starbucks",
+  "company_folder": "Starbucks",
+  "period": "oct 2 2022",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Starbucks — Oct 3, 2021",
+  "source_index": 236,
+  "source_sha": "3f033b28fd9f3b19",
+  "issuer": "Starbucks",
+  "company_folder": "Starbucks",
+  "period": "oct 3 2021",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "PepsiCo — 2023",
+  "source_index": 237,
+  "source_sha": "573e4be7c71b82c0",
+  "issuer": "PepsiCo",
+  "company_folder": "PepsiCo",
+  "period": "2023",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "PepsiCo — 2022",
+  "source_index": 238,
+  "source_sha": "f6f22be5628717f6",
+  "issuer": "PepsiCo",
+  "company_folder": "PepsiCo",
+  "period": "2022",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "PepsiCo — 2021",
+  "source_index": 239,
+  "source_sha": "01628a03c5812b61",
+  "issuer": "PepsiCo",
+  "company_folder": "PepsiCo",
+  "period": "2021",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Adobe — December 1, 2023",
+  "source_index": 240,
+  "source_sha": "0c37744a15d6a992",
+  "issuer": "Adobe",
+  "company_folder": "Adobe",
+  "period": "december 1 2023",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Adobe — December 2, 2022",
+  "source_index": 241,
+  "source_sha": "b68488682cc6e6f7",
+  "issuer": "Adobe",
+  "company_folder": "Adobe",
+  "period": "december 2 2022",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Adobe — December 3, 2021",
+  "source_index": 242,
+  "source_sha": "09afcd74c94d65bc",
+  "issuer": "Adobe",
+  "company_folder": "Adobe",
+  "period": "december 3 2021",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "McDonald_s — Years ended December 31, 2022",
+  "source_index": 243,
+  "source_sha": "64bdc06896465472",
+  "issuer": "McDonald_s",
+  "company_folder": "McDonald_s",
+  "period": "years ended december 31 2022",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "McDonald_s — 2021",
+  "source_index": 244,
+  "source_sha": "115c421b0a355eeb",
+  "issuer": "McDonald_s",
+  "company_folder": "McDonald_s",
+  "period": "2021",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "McDonald_s — 2020",
+  "source_index": 245,
+  "source_sha": "9710eb282f88b374",
+  "issuer": "McDonald_s",
+  "company_folder": "McDonald_s",
+  "period": "2020",
+  "n_rows": 24,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Pinduoduo — 2021 RMB",
+  "source_index": 246,
+  "source_sha": "5307cd90f6fbcc2f",
+  "issuer": "Pinduoduo",
+  "company_folder": "Pinduoduo",
+  "period": "2021",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Pinduoduo — 2022 RMB",
+  "source_index": 247,
+  "source_sha": "32385e8ebae59941",
+  "issuer": "Pinduoduo",
+  "company_folder": "Pinduoduo",
+  "period": "2022",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Pinduoduo — 2023 RMB",
+  "source_index": 248,
+  "source_sha": "023a68c899fefe17",
+  "issuer": "Pinduoduo",
+  "company_folder": "Pinduoduo",
+  "period": "2023",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Pinduoduo — 2023 US$",
+  "source_index": 249,
+  "source_sha": "f08fa30b81c03c88",
+  "issuer": "Pinduoduo",
+  "company_folder": "Pinduoduo",
+  "period": "2023",
+  "n_rows": 20,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Applied Materials — 2023",
+  "source_index": 250,
+  "source_sha": "36db363841018ee2",
+  "issuer": "Applied Materials",
+  "company_folder": "Applied Materials",
+  "period": "2023",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Applied Materials — 2022",
+  "source_index": 251,
+  "source_sha": "724605d872fd0532",
+  "issuer": "Applied Materials",
+  "company_folder": "Applied Materials",
+  "period": "2022",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Applied Materials — 2021",
+  "source_index": 252,
+  "source_sha": "164c1abbcca8f6d5",
+  "issuer": "Applied Materials",
+  "company_folder": "Applied Materials",
+  "period": "2021",
+  "n_rows": 19,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Meta Platforms — 2023",
+  "source_index": 253,
+  "source_sha": "25bcd5a7b1279d53",
+  "issuer": "Meta Platforms",
+  "company_folder": "Meta Platforms",
+  "period": "2023",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Meta Platforms — 2022",
+  "source_index": 254,
+  "source_sha": "e7dd6cfea96e85e1",
+  "issuer": "Meta Platforms",
+  "company_folder": "Meta Platforms",
+  "period": "2022",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Meta Platforms — 2021",
+  "source_index": 255,
+  "source_sha": "810c22ad6b932ecf",
+  "issuer": "Meta Platforms",
+  "company_folder": "Meta Platforms",
+  "period": "2021",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "American Express — Year Ended December 31, 2023",
+  "source_index": 256,
+  "source_sha": "a5024c608519be38",
+  "issuer": "American Express",
+  "company_folder": "American Express",
+  "period": "december 31 2023",
+  "n_rows": 33,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "American Express — Year Ended December 31, 2022",
+  "source_index": 257,
+  "source_sha": "9d63331cf4f0375e",
+  "issuer": "American Express",
+  "company_folder": "American Express",
+  "period": "december 31 2022",
+  "n_rows": 33,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "American Express — Year Ended December 31, 2021",
+  "source_index": 258,
+  "source_sha": "54c84965ef8110e7",
+  "issuer": "American Express",
+  "company_folder": "American Express",
+  "period": "december 31 2021",
+  "n_rows": 33,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Take-Two Interactive — Fiscal Year Ended March 31, 2023",
+  "source_index": 259,
+  "source_sha": "951dd4e83a69d60f",
+  "issuer": "Take-Two Interactive",
+  "company_folder": "Take-Two Interactive",
+  "period": "march 31 2023",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Take-Two Interactive — Fiscal Year Ended March 31, 2022",
+  "source_index": 260,
+  "source_sha": "4f660180d88e9995",
+  "issuer": "Take-Two Interactive",
+  "company_folder": "Take-Two Interactive",
+  "period": "march 31 2022",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Take-Two Interactive — Fiscal Year Ended March 31, 2021",
+  "source_index": 261,
+  "source_sha": "60539606151ba8de",
+  "issuer": "Take-Two Interactive",
+  "company_folder": "Take-Two Interactive",
+  "period": "march 31 2021",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Target — 2023",
+  "source_index": 262,
+  "source_sha": "f269b0e317b14e8f",
+  "issuer": "Target",
+  "company_folder": "Target",
+  "period": "2023",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Bank of America — 2023",
+  "source_index": 263,
+  "source_sha": "771aecb7b2b4443c",
+  "issuer": "Bank of America",
+  "company_folder": "Bank of America",
+  "period": "2023",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Bank of America — 2022",
+  "source_index": 264,
+  "source_sha": "98458e07a472d08a",
+  "issuer": "Bank of America",
+  "company_folder": "Bank of America",
+  "period": "2022",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Bank of America — 2021",
+  "source_index": 265,
+  "source_sha": "192d4ccb7324a2ee",
+  "issuer": "Bank of America",
+  "company_folder": "Bank of America",
+  "period": "2021",
+  "n_rows": 26,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Eli Lilly — 2023",
+  "source_index": 266,
+  "source_sha": "9b659fa01047a072",
+  "issuer": "Eli Lilly",
+  "company_folder": "Eli Lilly",
+  "period": "2023",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Eli Lilly — 2022",
+  "source_index": 267,
+  "source_sha": "35514d96db3a0e13",
+  "issuer": "Eli Lilly",
+  "company_folder": "Eli Lilly",
+  "period": "2022",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Eli Lilly — 2021",
+  "source_index": 268,
+  "source_sha": "83b24e3c8b6ecc4a",
+  "issuer": "Eli Lilly",
+  "company_folder": "Eli Lilly",
+  "period": "2021",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Disney — 2023",
+  "source_index": 269,
+  "source_sha": "31c2d324760d761a",
+  "issuer": "Disney",
+  "company_folder": "Disney",
+  "period": "2023",
+  "n_rows": 27,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Disney — 2022",
+  "source_index": 270,
+  "source_sha": "22f97cb286a675bb",
+  "issuer": "Disney",
+  "company_folder": "Disney",
+  "period": "2022",
+  "n_rows": 27,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Disney — 2021",
+  "source_index": 271,
+  "source_sha": "c1d71d2907a970b8",
+  "issuer": "Disney",
+  "company_folder": "Disney",
+  "period": "2021",
+  "n_rows": 27,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "General Electric — 2023",
+  "source_index": 272,
+  "source_sha": "e7f7ecf60d841029",
+  "issuer": "General Electric",
+  "company_folder": "General Electric",
+  "period": "2023",
+  "n_rows": 35,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "General Electric — 2022",
+  "source_index": 273,
+  "source_sha": "66905af3a2a27c22",
+  "issuer": "General Electric",
+  "company_folder": "General Electric",
+  "period": "2022",
+  "n_rows": 35,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "General Electric — 2021",
+  "source_index": 274,
+  "source_sha": "a8c781f0fa6e8fc0",
+  "issuer": "General Electric",
+  "company_folder": "General Electric",
+  "period": "2021",
+  "n_rows": 35,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Lyft — Year Ended December 31, 2023",
+  "source_index": 275,
+  "source_sha": "109e14890bce944f",
+  "issuer": "Lyft",
+  "company_folder": "Lyft",
+  "period": "december 31 2023",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Lyft — Year Ended December 31, 2022",
+  "source_index": 276,
+  "source_sha": "548c56d18fb24b98",
+  "issuer": "Lyft",
+  "company_folder": "Lyft",
+  "period": "december 31 2022",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Lyft — Year Ended December 31, 2021",
+  "source_index": 277,
+  "source_sha": "726e1e697988c776",
+  "issuer": "Lyft",
+  "company_folder": "Lyft",
+  "period": "december 31 2021",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Electronic Arts — Year Ended March 31, 2023",
+  "source_index": 278,
+  "source_sha": "d0edda2eefaa2da7",
+  "issuer": "Electronic Arts",
+  "company_folder": "Electronic Arts",
+  "period": "march 31 2023",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Electronic Arts — Year Ended March 31, 2022",
+  "source_index": 279,
+  "source_sha": "461c5e2447661a49",
+  "issuer": "Electronic Arts",
+  "company_folder": "Electronic Arts",
+  "period": "march 31 2022",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Electronic Arts — Year Ended March 31, 2021",
+  "source_index": 280,
+  "source_sha": "76945c9eb9b41ae3",
+  "issuer": "Electronic Arts",
+  "company_folder": "Electronic Arts",
+  "period": "march 31 2021",
+  "n_rows": 18,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Nike — 2023",
+  "source_index": 281,
+  "source_sha": "e7b03bec41a21ef8",
+  "issuer": "Nike",
+  "company_folder": "Nike",
+  "period": "2023",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Nike — 2022",
+  "source_index": 282,
+  "source_sha": "4fd17d1f1da45d16",
+  "issuer": "Nike",
+  "company_folder": "Nike",
+  "period": "2022",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Nike — 2021",
+  "source_index": 283,
+  "source_sha": "f47d4b8f5d17ef0a",
+  "issuer": "Nike",
+  "company_folder": "Nike",
+  "period": "2021",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Asana — Year Ended January 31, 2023",
+  "source_index": 284,
+  "source_sha": "99448ff160f4ea79",
+  "issuer": "Asana",
+  "company_folder": "Asana",
+  "period": "january 31 2023",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Asana — Year Ended January 31, 2022",
+  "source_index": 285,
+  "source_sha": "3fcf97ba43ddb593",
+  "issuer": "Asana",
+  "company_folder": "Asana",
+  "period": "january 31 2022",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Asana — Year Ended January 31, 2021",
+  "source_index": 286,
+  "source_sha": "0c9f6f5288689ca1",
+  "issuer": "Asana",
+  "company_folder": "Asana",
+  "period": "january 31 2021",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Salesforce — Fiscal Year Ended January 31, 2022",
+  "source_index": 287,
+  "source_sha": "aaecff962116d530",
+  "issuer": "Salesforce",
+  "company_folder": "Salesforce",
+  "period": "january 31 2022",
+  "n_rows": 22,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Salesforce — Fiscal Year Ended January 31, 2021",
+  "source_index": 288,
+  "source_sha": "5cd909d4829261e5",
+  "issuer": "Salesforce",
+  "company_folder": "Salesforce",
+  "period": "january 31 2021",
+  "n_rows": 22,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Target — 2022",
+  "source_index": 289,
+  "source_sha": "a8ab90be32144d86",
+  "issuer": "Target",
+  "company_folder": "Target",
+  "period": "2022",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ },
+ {
+  "table": "Target — 2021",
+  "source_index": 290,
+  "source_sha": "b2db790b36cfc881",
+  "issuer": "Target",
+  "company_folder": "Target",
+  "period": "2021",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SI-01": "PASS",
+   "SI-02": "PASS",
+   "SI-03": "PASS",
+   "SI-04": "PASS",
+   "SI-05": "PASS",
+   "SI-06": "PASS"
+  },
+  "applicable": [
+   "SI-01",
+   "SI-02",
+   "SI-03",
+   "SI-04",
+   "SI-05",
+   "SI-06"
+  ]
+ }
+]

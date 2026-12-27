@@ -1,0 +1,20 @@
+rule	00_tables	injected	not_applicable	no_clean_edit	skip_reasons
+BS-01	204	204	0	0	
+BS-02	204	188	16	0	
+BS-03	204	202	0	2	2 no cash caption among assets
+BS-04	204	204	0	0	
+BS-05	204	113	90	1	1 treasury stock nil this year
+CF-01	298	292	6	0	
+CF-02	298	269	0	29	15 no matching SI table for this company-year; 14 no EPS in the matching SI table
+CF-03	298	292	0	6	6 no cash caption in the reconciliation
+CF-04	298	296	0	2	2 no capex / dividends paid / debt repayment row with a value
+CF-05	298	295	0	3	3 side effect CF-#: PASS -> FAIL
+SE-01	281	281	0	0	
+SE-02	281	270	0	11	11 no separate net income row
+SE-03	281	264	3	14	10 side effect SE-#: PASS -> FAIL; 4 validator SE-# NA: AOCI unchanged during the period
+SI-01	290	207	0	83	72 no non-operating gain / income line to move; 7 non-operating sign convention not determinable; 3 no operating-expense group; 1 footing broken: SI-chain | Net income (loss) attributable to #M
+SI-02	290	42	0	248	235 no separate depreciation line in operating expenses; 12 no operating income subtotal; 1 non-operating sign convention not determinable
+SI-03	290	278	6	6	6 validator SI-# NA: single EPS without basic/diluted split (simple capital structure, ASC #-#-#-
+SI-04	290	81	0	209	200 no descriptively labelled non-operating income line; 7 non-operating sign convention not determinable; 2 footing broken: SI-chain | Net Income Attributable to Shareowners of The Coca
+SI-05	290	77	0	213	186 no unusual / infrequent pre-tax item; 21 unusual items present but immaterial (< #% of pre-tax income); 4 tax sign convention not determinable; 1 footing broken: SI-chain | (Loss) income from operations; 1 footing broken: SI-chain | Earnings (loss) from continuing operations before 
+SI-06	290	231	0	59	56 no goodwill on the matching balance sheet; 3 no operating-expense line to carve from

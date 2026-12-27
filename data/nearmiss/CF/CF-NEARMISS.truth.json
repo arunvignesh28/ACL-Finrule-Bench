@@ -1,0 +1,1349 @@
+{
+ "metadata": {
+  "task": "hard_joint_diagnosis_nearmiss",
+  "statement": "CF",
+  "version": "v2-nearmiss",
+  "n_instances": 37,
+  "seed": "finrule-v2-nearmiss",
+  "decoys": [
+   "CF-03"
+  ],
+  "gold": "every table is compliant (no violation); decoy rows carry a rule's surface cue",
+  "prompt": "identical to the Hard task (data/prompts/hard/<S>.templates.json)",
+  "pairing": "base_id = the unedited compliant table in the main Hard set"
+ },
+ "instances": [
+  {
+   "id": "H72cc03a1",
+   "header": "UnitedHealth Group — 2022 — H72cc03a1",
+   "table": "UnitedHealth Group — 2022",
+   "issuer": "UnitedHealth Group",
+   "company_folder": "UnitedHealth Group",
+   "period": "2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "3abb23a15e3e9856",
+   "n_rows": 35,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     12
+    ],
+    "labels": [
+     "Purchases of investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 12,
+      "column": "Item",
+      "old": "Purchases of investments",
+      "new": "Purchases of investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of investments' -> 'Purchases of investments, including mutual funds'"
+   },
+   "base_id": "H6eda4d49",
+   "base_header": "UnitedHealth Group — 2022 — H6eda4d49"
+  },
+  {
+   "id": "H595b20d1",
+   "header": "Take-Two Interactive — 2021 — H595b20d1",
+   "table": "Take-Two Interactive — 2021",
+   "issuer": "Take-Two Interactive",
+   "company_folder": "Take-Two Interactive",
+   "period": "2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "9c7fbdad72102838",
+   "n_rows": 42,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     20
+    ],
+    "labels": [
+     "Purchases of available-for-sale securities, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 20,
+      "column": "Item",
+      "old": "Purchases of available-for-sale securities",
+      "new": "Purchases of available-for-sale securities, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of available-for-sale securities' -> 'Purchases of available-for-sale securities, including mutual funds'"
+   },
+   "base_id": "Hbb997595",
+   "base_header": "Take-Two Interactive — 2021 — Hbb997595"
+  },
+  {
+   "id": "H7f6f3875",
+   "header": "Palantir — Years Ended December 31, 2023 — H7f6f3875",
+   "table": "Palantir — Years Ended December 31, 2023",
+   "issuer": "Palantir",
+   "company_folder": "Palantir",
+   "period": "years ended december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "f8e53cf2c65ba0d9",
+   "n_rows": 37,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     21
+    ],
+    "labels": [
+     "Purchases of marketable securities, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 21,
+      "column": "Item",
+      "old": "Purchases of marketable securities",
+      "new": "Purchases of marketable securities, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of marketable securities' -> 'Purchases of marketable securities, including mutual funds'"
+   },
+   "base_id": "H11239358",
+   "base_header": "Palantir — Years Ended December 31, 2023 — H11239358"
+  },
+  {
+   "id": "H77eb88f9",
+   "header": "DuPont — 2021 — H77eb88f9",
+   "table": "DuPont — 2021",
+   "issuer": "DuPont",
+   "company_folder": "DuPont",
+   "period": "2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "5fbac685a66ef752",
+   "n_rows": 52,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     22
+    ],
+    "labels": [
+     "Purchases of investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 22,
+      "column": "Item",
+      "old": "Purchases of investments",
+      "new": "Purchases of investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of investments' -> 'Purchases of investments, including mutual funds'"
+   },
+   "base_id": "Hcfc7d0cb",
+   "base_header": "DuPont — 2021 — Hcfc7d0cb"
+  },
+  {
+   "id": "H2876cb04",
+   "header": "Apple — September 24, 2022 — H2876cb04",
+   "table": "Apple — September 24, 2022",
+   "issuer": "Apple",
+   "company_folder": "Apple",
+   "period": "september 24 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "64b81628bf733d24",
+   "n_rows": 30,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     12
+    ],
+    "labels": [
+     "Purchases of marketable securities, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 12,
+      "column": "Item",
+      "old": "Purchases of marketable securities",
+      "new": "Purchases of marketable securities, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of marketable securities' -> 'Purchases of marketable securities, including mutual funds'"
+   },
+   "base_id": "Hb5d7ce24",
+   "base_header": "Apple — September 24, 2022 — Hb5d7ce24"
+  },
+  {
+   "id": "Hc76d0d9b",
+   "header": "Alphabet (Google) — 2023 — Hc76d0d9b",
+   "table": "Alphabet (Google) — 2023",
+   "issuer": "Alphabet (Google)",
+   "company_folder": "Alphabet (Google)",
+   "period": "2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "39451de05d270c4a",
+   "n_rows": 33,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     16
+    ],
+    "labels": [
+     "Purchases of marketable securities, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 16,
+      "column": "Item",
+      "old": "Purchases of marketable securities",
+      "new": "Purchases of marketable securities, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of marketable securities' -> 'Purchases of marketable securities, including mutual funds'"
+   },
+   "base_id": "H3765619f",
+   "base_header": "Alphabet (Google) — 2023 — H3765619f"
+  },
+  {
+   "id": "He8470e73",
+   "header": "Goldman Sachs — Year Ended December 2023 — He8470e73",
+   "table": "Goldman Sachs — Year Ended December 2023",
+   "issuer": "Goldman Sachs",
+   "company_folder": "Goldman Sachs",
+   "period": "december 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "ce3254323b8e7d36",
+   "n_rows": 40,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     16
+    ],
+    "labels": [
+     "Purchase of investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 16,
+      "column": "Item",
+      "old": "Purchase of investments",
+      "new": "Purchase of investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchase of investments' -> 'Purchase of investments, including mutual funds'"
+   },
+   "base_id": "H2371b63f",
+   "base_header": "Goldman Sachs — Year Ended December 2023 — H2371b63f"
+  },
+  {
+   "id": "Hb435364f",
+   "header": "Adobe — December 3, 2021 — Hb435364f",
+   "table": "Adobe — December 3, 2021",
+   "issuer": "Adobe",
+   "company_folder": "Adobe",
+   "period": "december 3 2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "428baac87c679bb3",
+   "n_rows": 34,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     15
+    ],
+    "labels": [
+     "Purchases of short-term investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 15,
+      "column": "Item",
+      "old": "Purchases of short-term investments",
+      "new": "Purchases of short-term investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of short-term investments' -> 'Purchases of short-term investments, including mutual funds'"
+   },
+   "base_id": "H2dcff52c",
+   "base_header": "Adobe — December 3, 2021 — H2dcff52c"
+  },
+  {
+   "id": "Hc4d95a0d",
+   "header": "NVIDIA — January 30, 2022 — Hc4d95a0d",
+   "table": "NVIDIA — January 30, 2022",
+   "issuer": "NVIDIA",
+   "company_folder": "NVIDIA",
+   "period": "january 30 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "fab3077f34518b58",
+   "n_rows": 35,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     17
+    ],
+    "labels": [
+     "Purchases of marketable securities, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 17,
+      "column": "Item",
+      "old": "Purchases of marketable securities",
+      "new": "Purchases of marketable securities, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of marketable securities' -> 'Purchases of marketable securities, including mutual funds'"
+   },
+   "base_id": "Hb53391cf",
+   "base_header": "NVIDIA — January 30, 2022 — Hb53391cf"
+  },
+  {
+   "id": "H6e860bc9",
+   "header": "3M — 2022 — H6e860bc9",
+   "table": "3M — 2022",
+   "issuer": "3M",
+   "company_folder": "3M",
+   "period": "2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "9eef9dbe33d36f91",
+   "n_rows": 35,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     18
+    ],
+    "labels": [
+     "Purchases of marketable securities and investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 18,
+      "column": "Item",
+      "old": "Purchases of marketable securities and investments",
+      "new": "Purchases of marketable securities and investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of marketable securities and investments' -> 'Purchases of marketable securities and investments, including mutual funds'"
+   },
+   "base_id": "H6b54a438",
+   "base_header": "3M — 2022 — H6b54a438"
+  },
+  {
+   "id": "H30c68d6e",
+   "header": "Dell Technologies — January 29, 2021 — H30c68d6e",
+   "table": "Dell Technologies — January 29, 2021",
+   "issuer": "Dell",
+   "company_folder": "Dell Technologies",
+   "period": "january 29 2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "d504d0400549778b",
+   "n_rows": 39,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     14
+    ],
+    "labels": [
+     "Purchases of equity and other investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 14,
+      "column": "Item",
+      "old": "Purchases of equity and other investments",
+      "new": "Purchases of equity and other investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of equity and other investments' -> 'Purchases of equity and other investments, including mutual funds'"
+   },
+   "base_id": "Hbb6e3a5c",
+   "base_header": "Dell Technologies — January 29, 2021 — Hbb6e3a5c"
+  },
+  {
+   "id": "H641972b6",
+   "header": "Li Auto — 2023 US$ Note 2(e) — H641972b6",
+   "table": "Li Auto — 2023 US$ Note 2(e)",
+   "issuer": "Li Auto",
+   "company_folder": "Li Auto",
+   "period": "2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "d10536b0f90e4fc6",
+   "n_rows": 54,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     27
+    ],
+    "labels": [
+     "Purchase of long-term investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 27,
+      "column": "Item",
+      "old": "Purchase of long-term investments",
+      "new": "Purchase of long-term investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchase of long-term investments' -> 'Purchase of long-term investments, including mutual funds'"
+   },
+   "base_id": "H3622bfc6",
+   "base_header": "Li Auto — 2023 US$ Note 2(e) — H3622bfc6"
+  },
+  {
+   "id": "Hd569442b",
+   "header": "AMD — December 25, 2021 — Hd569442b",
+   "table": "AMD — December 25, 2021",
+   "issuer": "AMD",
+   "company_folder": "AMD",
+   "period": "december 25 2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "ba3ba5eb3e01e22a",
+   "n_rows": 36,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     20
+    ],
+    "labels": [
+     "Purchases of short-term investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 20,
+      "column": "Item",
+      "old": "Purchases of short-term investments",
+      "new": "Purchases of short-term investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of short-term investments' -> 'Purchases of short-term investments, including mutual funds'"
+   },
+   "base_id": "H884d0b4c",
+   "base_header": "AMD — December 25, 2021 — H884d0b4c"
+  },
+  {
+   "id": "H3932ba51",
+   "header": "Nike — 2022 — H3932ba51",
+   "table": "Nike — 2022",
+   "issuer": "Nike",
+   "company_folder": "Nike",
+   "period": "2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "85d531f9ab53afab",
+   "n_rows": 32,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     12
+    ],
+    "labels": [
+     "Purchases of short-term investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 12,
+      "column": "Item",
+      "old": "Purchases of short-term investments",
+      "new": "Purchases of short-term investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of short-term investments' -> 'Purchases of short-term investments, including mutual funds'"
+   },
+   "base_id": "H56d4a69a",
+   "base_header": "Nike — 2022 — H56d4a69a"
+  },
+  {
+   "id": "H7a2f74f9",
+   "header": "Coca-Cola — 2020 — H7a2f74f9",
+   "table": "Coca-Cola — 2020",
+   "issuer": "Coca-Cola",
+   "company_folder": "Coca-Cola",
+   "period": "2020",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "158c01b6c80db5f5",
+   "n_rows": 33,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     12
+    ],
+    "labels": [
+     "Purchases of investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 12,
+      "column": "Item",
+      "old": "Purchases of investments",
+      "new": "Purchases of investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of investments' -> 'Purchases of investments, including mutual funds'"
+   },
+   "base_id": "H845ef306",
+   "base_header": "Coca-Cola — 2020 — H845ef306"
+  },
+  {
+   "id": "Haa7e8004",
+   "header": "Applied Materials — 2022 — Haa7e8004",
+   "table": "Applied Materials — 2022",
+   "issuer": "Applied Materials",
+   "company_folder": "Applied Materials",
+   "period": "2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "bf223fafe4b47faa",
+   "n_rows": 36,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     18
+    ],
+    "labels": [
+     "Purchases of investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 18,
+      "column": "Item",
+      "old": "Purchases of investments",
+      "new": "Purchases of investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of investments' -> 'Purchases of investments, including mutual funds'"
+   },
+   "base_id": "H10fb4a40",
+   "base_header": "Applied Materials — 2022 — H10fb4a40"
+  },
+  {
+   "id": "H5718a412",
+   "header": "Apple — September 25, 2021 — H5718a412",
+   "table": "Apple — September 25, 2021",
+   "issuer": "Apple",
+   "company_folder": "Apple",
+   "period": "september 25 2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "2dd5bc6fdee07754",
+   "n_rows": 30,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     12
+    ],
+    "labels": [
+     "Purchases of marketable securities, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 12,
+      "column": "Item",
+      "old": "Purchases of marketable securities",
+      "new": "Purchases of marketable securities, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of marketable securities' -> 'Purchases of marketable securities, including mutual funds'"
+   },
+   "base_id": "H7908ad0a",
+   "base_header": "Apple — September 25, 2021 — H7908ad0a"
+  },
+  {
+   "id": "H161ceda0",
+   "header": "Apple — September 30, 2023 — H161ceda0",
+   "table": "Apple — September 30, 2023",
+   "issuer": "Apple",
+   "company_folder": "Apple",
+   "period": "september 30 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "592cdf30614013d2",
+   "n_rows": 30,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     12
+    ],
+    "labels": [
+     "Purchases of marketable securities, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 12,
+      "column": "Item",
+      "old": "Purchases of marketable securities",
+      "new": "Purchases of marketable securities, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of marketable securities' -> 'Purchases of marketable securities, including mutual funds'"
+   },
+   "base_id": "H08838855",
+   "base_header": "Apple — September 30, 2023 — H08838855"
+  },
+  {
+   "id": "H8d1435ef",
+   "header": "Pfizer — Year Ended December 31, 2023 — H8d1435ef",
+   "table": "Pfizer — Year Ended December 31, 2023",
+   "issuer": "Pfizer",
+   "company_folder": "Pfizer",
+   "period": "december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "0c251fc7cc7843c2",
+   "n_rows": 44,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     21
+    ],
+    "labels": [
+     "Purchases of short-term investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 21,
+      "column": "Item",
+      "old": "Purchases of short-term investments",
+      "new": "Purchases of short-term investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of short-term investments' -> 'Purchases of short-term investments, including mutual funds'"
+   },
+   "base_id": "Hdb28f26e",
+   "base_header": "Pfizer — Year Ended December 31, 2023 — Hdb28f26e"
+  },
+  {
+   "id": "H3500529c",
+   "header": "NXP Semiconductors — 2023 — H3500529c",
+   "table": "NXP Semiconductors — 2023",
+   "issuer": "NXP Semiconductors",
+   "company_folder": "NXP Semiconductors",
+   "period": "2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "18ee09133536ab4c",
+   "n_rows": 45,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     25
+    ],
+    "labels": [
+     "Purchase of investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 25,
+      "column": "Item",
+      "old": "Purchase of investments",
+      "new": "Purchase of investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchase of investments' -> 'Purchase of investments, including mutual funds'"
+   },
+   "base_id": "H917979a1",
+   "base_header": "NXP Semiconductors — 2023 — H917979a1"
+  },
+  {
+   "id": "H1a888be0",
+   "header": "Texas Instruments — 2023 — H1a888be0",
+   "table": "Texas Instruments — 2023",
+   "issuer": "Texas Instruments",
+   "company_folder": "Texas Instruments",
+   "period": "2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "edfba9cfe6b87f27",
+   "n_rows": 32,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     19
+    ],
+    "labels": [
+     "Purchases of short-term investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 19,
+      "column": "Item",
+      "old": "Purchases of short-term investments",
+      "new": "Purchases of short-term investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of short-term investments' -> 'Purchases of short-term investments, including mutual funds'"
+   },
+   "base_id": "H855e71e7",
+   "base_header": "Texas Instruments — 2023 — H855e71e7"
+  },
+  {
+   "id": "Hd5fbbfe4",
+   "header": "Robinhood — 2023 — Hd5fbbfe4",
+   "table": "Robinhood — 2023",
+   "issuer": "Robinhood",
+   "company_folder": "Robinhood",
+   "period": "2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "a83bf01ec5144a10",
+   "n_rows": 50,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     24
+    ],
+    "labels": [
+     "Purchases of held-to-maturity investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 24,
+      "column": "Item",
+      "old": "Purchases of held-to-maturity investments",
+      "new": "Purchases of held-to-maturity investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of held-to-maturity investments' -> 'Purchases of held-to-maturity investments, including mutual funds'"
+   },
+   "base_id": "Hcf3a316f",
+   "base_header": "Robinhood — 2023 — Hcf3a316f"
+  },
+  {
+   "id": "Hbfdae498",
+   "header": "UnitedHealth Group — 2023 — Hbfdae498",
+   "table": "UnitedHealth Group — 2023",
+   "issuer": "UnitedHealth Group",
+   "company_folder": "UnitedHealth Group",
+   "period": "2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "7ca5764dd79cff7e",
+   "n_rows": 35,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     12
+    ],
+    "labels": [
+     "Purchases of investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 12,
+      "column": "Item",
+      "old": "Purchases of investments",
+      "new": "Purchases of investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of investments' -> 'Purchases of investments, including mutual funds'"
+   },
+   "base_id": "H763d8a1b",
+   "base_header": "UnitedHealth Group — 2023 — H763d8a1b"
+  },
+  {
+   "id": "Ha8d1540a",
+   "header": "Block — Year Ended December 31, 2022 — Ha8d1540a",
+   "table": "Block — Year Ended December 31, 2022",
+   "issuer": "Block",
+   "company_folder": "Block",
+   "period": "december 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "90bd4575eb030fae",
+   "n_rows": 54,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     19
+    ],
+    "labels": [
+     "Purchases of marketable debt securities, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 19,
+      "column": "Item",
+      "old": "Purchases of marketable debt securities",
+      "new": "Purchases of marketable debt securities, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of marketable debt securities' -> 'Purchases of marketable debt securities, including mutual funds'"
+   },
+   "base_id": "Hd5fb028a",
+   "base_header": "Block — Year Ended December 31, 2022 — Hd5fb028a"
+  },
+  {
+   "id": "H35691f2d",
+   "header": "IBM — 2023 — H35691f2d",
+   "table": "IBM — 2023",
+   "issuer": "IBM",
+   "company_folder": "IBM",
+   "period": "2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "0e9680cee0c27732",
+   "n_rows": 35,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     17
+    ],
+    "labels": [
+     "Purchases of marketable securities and other investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 17,
+      "column": "Item",
+      "old": "Purchases of marketable securities and other investments",
+      "new": "Purchases of marketable securities and other investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of marketable securities and other investments' -> 'Purchases of marketable securities and other investments, including mutual funds'"
+   },
+   "base_id": "H6cc35173",
+   "base_header": "IBM — 2023 — H6cc35173"
+  },
+  {
+   "id": "H949265d2",
+   "header": "AMD — December 31, 2022 — H949265d2",
+   "table": "AMD — December 31, 2022",
+   "issuer": "AMD",
+   "company_folder": "AMD",
+   "period": "december 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "24cf3ea03a62c4ac",
+   "n_rows": 36,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     20
+    ],
+    "labels": [
+     "Purchases of short-term investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 20,
+      "column": "Item",
+      "old": "Purchases of short-term investments",
+      "new": "Purchases of short-term investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of short-term investments' -> 'Purchases of short-term investments, including mutual funds'"
+   },
+   "base_id": "Hb0b8d5ed",
+   "base_header": "AMD — December 31, 2022 — Hb0b8d5ed"
+  },
+  {
+   "id": "Hb0040abf",
+   "header": "NVIDIA — January 31, 2021 — Hb0040abf",
+   "table": "NVIDIA — January 31, 2021",
+   "issuer": "NVIDIA",
+   "company_folder": "NVIDIA",
+   "period": "january 31 2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "305741ed04aa3ac8",
+   "n_rows": 35,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     17
+    ],
+    "labels": [
+     "Purchases of marketable securities, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 17,
+      "column": "Item",
+      "old": "Purchases of marketable securities",
+      "new": "Purchases of marketable securities, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of marketable securities' -> 'Purchases of marketable securities, including mutual funds'"
+   },
+   "base_id": "H6bc830db",
+   "base_header": "NVIDIA — January 31, 2021 — H6bc830db"
+  },
+  {
+   "id": "H59810977",
+   "header": "Virgin Galactic — 2021 — H59810977",
+   "table": "Virgin Galactic — 2021",
+   "issuer": "Virgin Galactic",
+   "company_folder": "Virgin Galactic",
+   "period": "2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "2292567ee2aa3c02",
+   "n_rows": 32,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     14
+    ],
+    "labels": [
+     "Purchases of marketable securities, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 14,
+      "column": "Item",
+      "old": "Purchases of marketable securities",
+      "new": "Purchases of marketable securities, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of marketable securities' -> 'Purchases of marketable securities, including mutual funds'"
+   },
+   "base_id": "H92e3706b",
+   "base_header": "Virgin Galactic — 2021 — H92e3706b"
+  },
+  {
+   "id": "H5777b7a2",
+   "header": "Starbucks — Oct 1, 2023 — H5777b7a2",
+   "table": "Starbucks — Oct 1, 2023",
+   "issuer": "Starbucks",
+   "company_folder": "Starbucks",
+   "period": "oct 1 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "a5b344b65a592a9f",
+   "n_rows": 44,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     20
+    ],
+    "labels": [
+     "Purchases of investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 20,
+      "column": "Item",
+      "old": "Purchases of investments",
+      "new": "Purchases of investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of investments' -> 'Purchases of investments, including mutual funds'"
+   },
+   "base_id": "H7810c4e5",
+   "base_header": "Starbucks — Oct 1, 2023 — H7810c4e5"
+  },
+  {
+   "id": "H2aa8af35",
+   "header": "Baxter International — 2022 — H2aa8af35",
+   "table": "Baxter International — 2022",
+   "issuer": "Baxter International",
+   "company_folder": "Baxter International",
+   "period": "2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "dcb36d2127a017c6",
+   "n_rows": 47,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     27
+    ],
+    "labels": [
+     "Acquisitions, net of cash acquired, and investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 27,
+      "column": "Item",
+      "old": "Acquisitions, net of cash acquired, and investments",
+      "new": "Acquisitions, net of cash acquired, and investments, including mutual funds"
+     }
+    ],
+    "note": "'Acquisitions, net of cash acquired, and investments' -> 'Acquisitions, net of cash acquired, and investments, including mutual funds'"
+   },
+   "base_id": "H45cbe365",
+   "base_header": "Baxter International — 2022 — H45cbe365"
+  },
+  {
+   "id": "H65faa54c",
+   "header": "Dell — January 28, 2022 — H65faa54c",
+   "table": "Dell — January 28, 2022",
+   "issuer": "Dell",
+   "company_folder": "Dell",
+   "period": "january 28 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "bb186a4702da2568",
+   "n_rows": 36,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     14
+    ],
+    "labels": [
+     "Purchases of investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 14,
+      "column": "Item",
+      "old": "Purchases of investments",
+      "new": "Purchases of investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of investments' -> 'Purchases of investments, including mutual funds'"
+   },
+   "base_id": "H66670b93",
+   "base_header": "Dell — January 28, 2022 — H66670b93"
+  },
+  {
+   "id": "Hddeacafb",
+   "header": "3M — 2021 — Hddeacafb",
+   "table": "3M — 2021",
+   "issuer": "3M",
+   "company_folder": "3M",
+   "period": "2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "73b79f3e0f126370",
+   "n_rows": 35,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     18
+    ],
+    "labels": [
+     "Purchases of marketable securities and investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 18,
+      "column": "Item",
+      "old": "Purchases of marketable securities and investments",
+      "new": "Purchases of marketable securities and investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of marketable securities and investments' -> 'Purchases of marketable securities and investments, including mutual funds'"
+   },
+   "base_id": "Hd636e5c6",
+   "base_header": "3M — 2021 — Hd636e5c6"
+  },
+  {
+   "id": "H1de29b4d",
+   "header": "Uber — Year Ended December 31, 2021 — H1de29b4d",
+   "table": "Uber — Year Ended December 31, 2021",
+   "issuer": "Uber",
+   "company_folder": "Uber",
+   "period": "december 31 2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "3f608a2b1447049e",
+   "n_rows": 55,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     25
+    ],
+    "labels": [
+     "Purchases of non-marketable equity securities, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 25,
+      "column": "Item",
+      "old": "Purchases of non-marketable equity securities",
+      "new": "Purchases of non-marketable equity securities, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of non-marketable equity securities' -> 'Purchases of non-marketable equity securities, including mutual funds'"
+   },
+   "base_id": "He5783f21",
+   "base_header": "Uber — Year Ended December 31, 2021 — He5783f21"
+  },
+  {
+   "id": "H1c6f25f8",
+   "header": "Merck — 2023 — H1c6f25f8",
+   "table": "Merck — 2023",
+   "issuer": "Merck",
+   "company_folder": "Merck",
+   "period": "2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "c039d9170ad2efcd",
+   "n_rows": 47,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     21
+    ],
+    "labels": [
+     "Purchases of securities and other investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 21,
+      "column": "Item",
+      "old": "Purchases of securities and other investments",
+      "new": "Purchases of securities and other investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of securities and other investments' -> 'Purchases of securities and other investments, including mutual funds'"
+   },
+   "base_id": "He2968633",
+   "base_header": "Merck — 2023 — He2968633"
+  },
+  {
+   "id": "Hcf531d61",
+   "header": "MasterCard — For the Years Ended December 31, 2021 — Hcf531d61",
+   "table": "MasterCard — For the Years Ended December 31, 2021",
+   "issuer": "MasterCard",
+   "company_folder": "MasterCard",
+   "period": "years ended december 31 2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "19a91c7bdc203bf5",
+   "n_rows": 46,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     20
+    ],
+    "labels": [
+     "Purchases of investment securities available-for-sale, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 20,
+      "column": "Item",
+      "old": "Purchases of investment securities available-for-sale",
+      "new": "Purchases of investment securities available-for-sale, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of investment securities available-for-sale' -> 'Purchases of investment securities available-for-sale, including mutual funds'"
+   },
+   "base_id": "He50dedef",
+   "base_header": "MasterCard — For the Years Ended December 31, 2021 — He50dedef"
+  },
+  {
+   "id": "Hc2766329",
+   "header": "Uber — Year Ended December 31, 2023 — Hc2766329",
+   "table": "Uber — Year Ended December 31, 2023",
+   "issuer": "Uber",
+   "company_folder": "Uber",
+   "period": "december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "7eb0fb3d03dd25fc",
+   "n_rows": 55,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     25
+    ],
+    "labels": [
+     "Purchases of non-marketable equity securities, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 25,
+      "column": "Item",
+      "old": "Purchases of non-marketable equity securities",
+      "new": "Purchases of non-marketable equity securities, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of non-marketable equity securities' -> 'Purchases of non-marketable equity securities, including mutual funds'"
+   },
+   "base_id": "H73e4d6c5",
+   "base_header": "Uber — Year Ended December 31, 2023 — H73e4d6c5"
+  },
+  {
+   "id": "Hd2d74c90",
+   "header": "Salesforce — Fiscal Year Ended January 31, 2021 — Hd2d74c90",
+   "table": "Salesforce — Fiscal Year Ended January 31, 2021",
+   "issuer": "Salesforce",
+   "company_folder": "Salesforce",
+   "period": "january 31 2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "CF-NEARMISS:CF-03",
+   "source_sha": "61c9a649715da939",
+   "n_rows": 32,
+   "per_rule": {},
+   "decoy": {
+    "type": "CF-03",
+    "mimics": "CF-03",
+    "rows": [
+     15
+    ],
+    "labels": [
+     "Purchases of strategic investments, including mutual funds"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 15,
+      "column": "Item",
+      "old": "Purchases of strategic investments",
+      "new": "Purchases of strategic investments, including mutual funds"
+     }
+    ],
+    "note": "'Purchases of strategic investments' -> 'Purchases of strategic investments, including mutual funds'"
+   },
+   "base_id": "Hd0b8f43d",
+   "base_header": "Salesforce — Fiscal Year Ended January 31, 2021 — Hd0b8f43d"
+  }
+ ]
+}

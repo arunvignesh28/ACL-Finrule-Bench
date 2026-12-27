@@ -1,0 +1,1818 @@
+{
+ "metadata": {
+  "task": "hard_joint_diagnosis_nearmiss",
+  "statement": "BS",
+  "version": "v2-nearmiss",
+  "n_instances": 50,
+  "seed": "finrule-v2-nearmiss",
+  "decoys": [
+   "BS-03",
+   "BS-04"
+  ],
+  "gold": "every table is compliant (no violation); decoy rows carry a rule's surface cue",
+  "prompt": "identical to the Hard task (data/prompts/hard/<S>.templates.json)",
+  "pairing": "base_id = the unedited compliant table in the main Hard set"
+ },
+ "instances": [
+  {
+   "id": "Hc4cceda9",
+   "header": "Bank of America — December 31, 2022 — Hc4cceda9",
+   "table": "Bank of America — December 31, 2022",
+   "issuer": "Bank of America",
+   "company_folder": "Bank of America",
+   "period": "december 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "7550fc422fed9eed",
+   "n_rows": 37,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     34
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 34,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "H7e44c7e8",
+   "base_header": "Bank of America — December 31, 2022 — H7e44c7e8"
+  },
+  {
+   "id": "H39b4ae5d",
+   "header": "Electronic Arts — March 31, 2023 — H39b4ae5d",
+   "table": "Electronic Arts — March 31, 2023",
+   "issuer": "Electronic Arts",
+   "company_folder": "Electronic Arts",
+   "period": "march 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "4d09373b95095752",
+   "n_rows": 27,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "H6c56a4f3",
+   "base_header": "Electronic Arts — March 31, 2023 — H6c56a4f3"
+  },
+  {
+   "id": "H06c22a2f",
+   "header": "AMD — December 30, 2023 — H06c22a2f",
+   "table": "AMD — December 30, 2023",
+   "issuer": "AMD",
+   "company_folder": "AMD",
+   "period": "december 30 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "9c550cc644caf87d",
+   "n_rows": 32,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "Ha6604cd0",
+   "base_header": "AMD — December 30, 2023 — Ha6604cd0"
+  },
+  {
+   "id": "H4d086ee0",
+   "header": "Corsair Gaming — December 31, 2022 — H4d086ee0",
+   "table": "Corsair Gaming — December 31, 2022",
+   "issuer": "Corsair Gaming",
+   "company_folder": "Corsair Gaming",
+   "period": "december 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "963d837fc0aec946",
+   "n_rows": 29,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     24
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 24,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "Hb0a07d71",
+   "base_header": "Corsair Gaming — December 31, 2022 — Hb0a07d71"
+  },
+  {
+   "id": "H610b5e2b",
+   "header": "Oracle — May 31, 2022 — H610b5e2b",
+   "table": "Oracle — May 31, 2022",
+   "issuer": "Oracle",
+   "company_folder": "Oracle",
+   "period": "may 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "b6b926bc2c415cb8",
+   "n_rows": 31,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "H8c034e1d",
+   "base_header": "Oracle — May 31, 2022 — H8c034e1d"
+  },
+  {
+   "id": "Hff6c3773",
+   "header": "Salesforce — January 31, 2022 — Hff6c3773",
+   "table": "Salesforce — January 31, 2022",
+   "issuer": "Salesforce",
+   "company_folder": "Salesforce",
+   "period": "january 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "ba8beabafe92a7d5",
+   "n_rows": 31,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     29
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 29,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "Hd13ee228",
+   "base_header": "Salesforce — January 31, 2022 — Hd13ee228"
+  },
+  {
+   "id": "H117e3eeb",
+   "header": "Microchip Technology — March 31, 2023 — H117e3eeb",
+   "table": "Microchip Technology — March 31, 2023",
+   "issuer": "Microchip Technology",
+   "company_folder": "Microchip Technology",
+   "period": "march 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "cedc0db4949ae882",
+   "n_rows": 28,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     26
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 26,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "H0e072dd0",
+   "base_header": "Microchip Technology — March 31, 2023 — H0e072dd0"
+  },
+  {
+   "id": "Hccbc54b5",
+   "header": "Applied Materials — October 29, 2023 — Hccbc54b5",
+   "table": "Applied Materials — October 29, 2023",
+   "issuer": "Applied Materials",
+   "company_folder": "Applied Materials",
+   "period": "october 29 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "9c3e5e7c27b3951c",
+   "n_rows": 28,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     24
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 24,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "Hb4d37aed",
+   "base_header": "Applied Materials — October 29, 2023 — Hb4d37aed"
+  },
+  {
+   "id": "Hb428b865",
+   "header": "Applied Materials — October 29, 2023 — Hb428b865",
+   "table": "Applied Materials — October 29, 2023",
+   "issuer": "Applied Materials",
+   "company_folder": "Applied Materials",
+   "period": "october 29 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "9c3e5e7c27b3951c",
+   "n_rows": 28,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "Hb4d37aed",
+   "base_header": "Applied Materials — October 29, 2023 — Hb4d37aed"
+  },
+  {
+   "id": "H753fb879",
+   "header": "Amazon — December 31, 2022 — H753fb879",
+   "table": "Amazon — December 31, 2022",
+   "issuer": "Amazon",
+   "company_folder": "Amazon",
+   "period": "december 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "56f8b36daf3c2b61",
+   "n_rows": 24,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "Hca0e55fe",
+   "base_header": "Amazon — December 31, 2022 — Hca0e55fe"
+  },
+  {
+   "id": "H3437ba4c",
+   "header": "Meta Platforms — December 31, 2022 — H3437ba4c",
+   "table": "Meta Platforms — December 31, 2022",
+   "issuer": "Meta Platforms",
+   "company_folder": "Meta Platforms",
+   "period": "december 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "c53480b478709ed5",
+   "n_rows": 27,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "H49ff564c",
+   "base_header": "Meta Platforms — December 31, 2022 — H49ff564c"
+  },
+  {
+   "id": "H680d43c6",
+   "header": "Qualcomm — September 24, 2023 — H680d43c6",
+   "table": "Qualcomm — September 24, 2023",
+   "issuer": "Qualcomm",
+   "company_folder": "Qualcomm",
+   "period": "september 24 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "e4b5a73fce6e9975",
+   "n_rows": 33,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "Hb514e7ef",
+   "base_header": "Qualcomm — September 24, 2023 — Hb514e7ef"
+  },
+  {
+   "id": "Hf2f186c9",
+   "header": "Bank of America — December 31, 2022 — Hf2f186c9",
+   "table": "Bank of America — December 31, 2022",
+   "issuer": "Bank of America",
+   "company_folder": "Bank of America",
+   "period": "december 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "7550fc422fed9eed",
+   "n_rows": 37,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     3
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 3,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "H7e44c7e8",
+   "base_header": "Bank of America — December 31, 2022 — H7e44c7e8"
+  },
+  {
+   "id": "H38676b80",
+   "header": "Logitech — March 31, 2023 — H38676b80",
+   "table": "Logitech — March 31, 2023",
+   "issuer": "Logitech",
+   "company_folder": "Logitech",
+   "period": "march 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "a636cf9538a075da",
+   "n_rows": 23,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     20
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 20,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "H040e07a1",
+   "base_header": "Logitech — March 31, 2023 — H040e07a1"
+  },
+  {
+   "id": "Hbca7b1cf",
+   "header": "UnitedHealth Group — December 31, 2023 — Hbca7b1cf",
+   "table": "UnitedHealth Group — December 31, 2023",
+   "issuer": "UnitedHealth Group",
+   "company_folder": "UnitedHealth Group",
+   "period": "december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "fee8cc26dfd18e75",
+   "n_rows": 31,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "Hd138ef41",
+   "base_header": "UnitedHealth Group — December 31, 2023 — Hd138ef41"
+  },
+  {
+   "id": "H92a94fb2",
+   "header": "Qualcomm — September 24, 2023 — H92a94fb2",
+   "table": "Qualcomm — September 24, 2023",
+   "issuer": "Qualcomm",
+   "company_folder": "Qualcomm",
+   "period": "september 24 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "e4b5a73fce6e9975",
+   "n_rows": 33,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     30
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 30,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "Hb514e7ef",
+   "base_header": "Qualcomm — September 24, 2023 — Hb514e7ef"
+  },
+  {
+   "id": "Hd4b3db3e",
+   "header": "Bank of America — December 31, 2023 — Hd4b3db3e",
+   "table": "Bank of America — December 31, 2023",
+   "issuer": "Bank of America",
+   "company_folder": "Bank of America",
+   "period": "december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "fdd0859e55c9fef5",
+   "n_rows": 37,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     3
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 3,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "H3f0d7c7f",
+   "base_header": "Bank of America — December 31, 2023 — H3f0d7c7f"
+  },
+  {
+   "id": "H99ba8016",
+   "header": "Microsoft — June 30, 2024 — H99ba8016",
+   "table": "Microsoft — June 30, 2024",
+   "issuer": "Microsoft",
+   "company_folder": "Microsoft",
+   "period": "june 30 2024",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "b72fc1d1f9c97deb",
+   "n_rows": 34,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "Had4a60d5",
+   "base_header": "Microsoft — June 30, 2024 — Had4a60d5"
+  },
+  {
+   "id": "H0112ed78",
+   "header": "Electronic Arts — March 31, 2023 — H0112ed78",
+   "table": "Electronic Arts — March 31, 2023",
+   "issuer": "Electronic Arts",
+   "company_folder": "Electronic Arts",
+   "period": "march 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "4d09373b95095752",
+   "n_rows": 27,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     24
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 24,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "H6c56a4f3",
+   "base_header": "Electronic Arts — March 31, 2023 — H6c56a4f3"
+  },
+  {
+   "id": "H4a9d49ab",
+   "header": "American Express — December 31, 2023 — H4a9d49ab",
+   "table": "American Express — December 31, 2023",
+   "issuer": "American Express",
+   "company_folder": "American Express",
+   "period": "december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "948c6a6c12be6da7",
+   "n_rows": 23,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     20
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 20,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "Habebe57b",
+   "base_header": "American Express — December 31, 2023 — Habebe57b"
+  },
+  {
+   "id": "H5ebc8dd7",
+   "header": "Boston Scientific — As of December 31, 2023 — H5ebc8dd7",
+   "table": "Boston Scientific — As of December 31, 2023",
+   "issuer": "Boston Scientific",
+   "company_folder": "Boston Scientific",
+   "period": "december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "c1090616b8421644",
+   "n_rows": 30,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "H369c53ff",
+   "base_header": "Boston Scientific — As of December 31, 2023 — H369c53ff"
+  },
+  {
+   "id": "H75998b2b",
+   "header": "Alphabet (Google) — As of December 31, 2023 — H75998b2b",
+   "table": "Alphabet (Google) — As of December 31, 2023",
+   "issuer": "Alphabet (Google)",
+   "company_folder": "Alphabet (Google)",
+   "period": "december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "4d1a80f87cf0cf93",
+   "n_rows": 32,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     30
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 30,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "H11b06dc2",
+   "base_header": "Alphabet (Google) — As of December 31, 2023 — H11b06dc2"
+  },
+  {
+   "id": "H290ccb2b",
+   "header": "McDonald_s — 2021 — H290ccb2b",
+   "table": "McDonald_s — 2021",
+   "issuer": "McDonald_s",
+   "company_folder": "McDonald_s",
+   "period": "2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "a98f6636ba8920a9",
+   "n_rows": 35,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     31
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 31,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "He9465cf0",
+   "base_header": "McDonald_s — 2021 — He9465cf0"
+  },
+  {
+   "id": "He984c67c",
+   "header": "Alphabet (Google) — As of December 31, 2023 — He984c67c",
+   "table": "Alphabet (Google) — As of December 31, 2023",
+   "issuer": "Alphabet (Google)",
+   "company_folder": "Alphabet (Google)",
+   "period": "december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "4d1a80f87cf0cf93",
+   "n_rows": 32,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "H11b06dc2",
+   "base_header": "Alphabet (Google) — As of December 31, 2023 — H11b06dc2"
+  },
+  {
+   "id": "Hc1660ba2",
+   "header": "Boston Scientific — As of December 31, 2023 — Hc1660ba2",
+   "table": "Boston Scientific — As of December 31, 2023",
+   "issuer": "Boston Scientific",
+   "company_folder": "Boston Scientific",
+   "period": "december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "c1090616b8421644",
+   "n_rows": 30,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     25
+    ],
+    "labels": [
+     "Reinvested earnings (Accumulated deficit)"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 25,
+      "column": "Item",
+      "old": "Retained earnings (Accumulated deficit)",
+      "new": "Reinvested earnings (Accumulated deficit)"
+     }
+    ],
+    "note": "'Retained earnings (Accumulated deficit)' -> 'Reinvested earnings (Accumulated deficit)'"
+   },
+   "base_id": "H369c53ff",
+   "base_header": "Boston Scientific — As of December 31, 2023 — H369c53ff"
+  },
+  {
+   "id": "H0f43c28c",
+   "header": "Salesforce — January 31, 2022 — H0f43c28c",
+   "table": "Salesforce — January 31, 2022",
+   "issuer": "Salesforce",
+   "company_folder": "Salesforce",
+   "period": "january 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "ba8beabafe92a7d5",
+   "n_rows": 31,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "Hd13ee228",
+   "base_header": "Salesforce — January 31, 2022 — Hd13ee228"
+  },
+  {
+   "id": "He66677fb",
+   "header": "Amazon — December 31, 2022 — He66677fb",
+   "table": "Amazon — December 31, 2022",
+   "issuer": "Amazon",
+   "company_folder": "Amazon",
+   "period": "december 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "56f8b36daf3c2b61",
+   "n_rows": 24,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     22
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 22,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "Hca0e55fe",
+   "base_header": "Amazon — December 31, 2022 — Hca0e55fe"
+  },
+  {
+   "id": "Hfd7ef121",
+   "header": "AMD — December 30, 2023 — Hfd7ef121",
+   "table": "AMD — December 30, 2023",
+   "issuer": "AMD",
+   "company_folder": "AMD",
+   "period": "december 30 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "9c550cc644caf87d",
+   "n_rows": 32,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     29
+    ],
+    "labels": [
+     "Reinvested earnings (Accumulated deficit)"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 29,
+      "column": "Item",
+      "old": "Retained earnings (Accumulated deficit)",
+      "new": "Reinvested earnings (Accumulated deficit)"
+     }
+    ],
+    "note": "'Retained earnings (Accumulated deficit)' -> 'Reinvested earnings (Accumulated deficit)'"
+   },
+   "base_id": "Ha6604cd0",
+   "base_header": "AMD — December 30, 2023 — Ha6604cd0"
+  },
+  {
+   "id": "H95a30de2",
+   "header": "Honda — March 31, 2023 — H95a30de2",
+   "table": "Honda — March 31, 2023",
+   "issuer": "Honda",
+   "company_folder": "Honda",
+   "period": "march 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "73070b5211f46d25",
+   "n_rows": 22,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     17
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 17,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "H6b1c2037",
+   "base_header": "Honda — March 31, 2023 — H6b1c2037"
+  },
+  {
+   "id": "Hce54235a",
+   "header": "Meta Platforms — December 31, 2022 — Hce54235a",
+   "table": "Meta Platforms — December 31, 2022",
+   "issuer": "Meta Platforms",
+   "company_folder": "Meta Platforms",
+   "period": "december 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "c53480b478709ed5",
+   "n_rows": 27,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     25
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 25,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "H49ff564c",
+   "base_header": "Meta Platforms — December 31, 2022 — H49ff564c"
+  },
+  {
+   "id": "H9f1f503a",
+   "header": "Robinhood — December 31, 2023 — H9f1f503a",
+   "table": "Robinhood — December 31, 2023",
+   "issuer": "Robinhood",
+   "company_folder": "Robinhood",
+   "period": "december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "e4cf59c2b2642a22",
+   "n_rows": 37,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "Hdb708c7c",
+   "base_header": "Robinhood — December 31, 2023 — Hdb708c7c"
+  },
+  {
+   "id": "H43400111",
+   "header": "FedEx — May 31, 2022 — H43400111",
+   "table": "FedEx — May 31, 2022",
+   "issuer": "FedEx",
+   "company_folder": "FedEx",
+   "period": "may 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "dcf2d6c46cda4a07",
+   "n_rows": 38,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     34
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 34,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "Hf8cfa6e3",
+   "base_header": "FedEx — May 31, 2022 — Hf8cfa6e3"
+  },
+  {
+   "id": "H126d3cac",
+   "header": "Palantir — As of December 31, 2022 — H126d3cac",
+   "table": "Palantir — As of December 31, 2022",
+   "issuer": "Palantir",
+   "company_folder": "Palantir",
+   "period": "december 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "e2fb27d04d27e7fc",
+   "n_rows": 28,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "H05d6d120",
+   "base_header": "Palantir — As of December 31, 2022 — H05d6d120"
+  },
+  {
+   "id": "H1bacd596",
+   "header": "Caterpillar — 2023 — H1bacd596",
+   "table": "Caterpillar — 2023",
+   "issuer": "Caterpillar",
+   "company_folder": "Caterpillar",
+   "period": "2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "1c00d9b0a03a1620",
+   "n_rows": 37,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "Hcd2d5c03",
+   "base_header": "Caterpillar — 2023 — Hcd2d5c03"
+  },
+  {
+   "id": "Hd81116fa",
+   "header": "Roku — As of December 31, 2023 — Hd81116fa",
+   "table": "Roku — As of December 31, 2023",
+   "issuer": "Roku",
+   "company_folder": "Roku",
+   "period": "december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "99d6a546e6ba1108",
+   "n_rows": 27,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "H745642cd",
+   "base_header": "Roku — As of December 31, 2023 — H745642cd"
+  },
+  {
+   "id": "H8b433400",
+   "header": "Starbucks — Oct 1, 2023 — H8b433400",
+   "table": "Starbucks — Oct 1, 2023",
+   "issuer": "Starbucks",
+   "company_folder": "Starbucks",
+   "period": "oct 1 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "eb0fc9235044e4ce",
+   "n_rows": 36,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "H7810c4e5",
+   "base_header": "Starbucks — Oct 1, 2023 — H7810c4e5"
+  },
+  {
+   "id": "H74c4383e",
+   "header": "Logitech — March 31, 2023 — H74c4383e",
+   "table": "Logitech — March 31, 2023",
+   "issuer": "Logitech",
+   "company_folder": "Logitech",
+   "period": "march 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "a636cf9538a075da",
+   "n_rows": 23,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "H040e07a1",
+   "base_header": "Logitech — March 31, 2023 — H040e07a1"
+  },
+  {
+   "id": "Hd4e77be1",
+   "header": "FedEx — May 31, 2022 — Hd4e77be1",
+   "table": "FedEx — May 31, 2022",
+   "issuer": "FedEx",
+   "company_folder": "FedEx",
+   "period": "may 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "dcf2d6c46cda4a07",
+   "n_rows": 38,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "Hf8cfa6e3",
+   "base_header": "FedEx — May 31, 2022 — Hf8cfa6e3"
+  },
+  {
+   "id": "H9fd1ed8f",
+   "header": "UnitedHealth Group — December 31, 2023 — H9fd1ed8f",
+   "table": "UnitedHealth Group — December 31, 2023",
+   "issuer": "UnitedHealth Group",
+   "company_folder": "UnitedHealth Group",
+   "period": "december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "fee8cc26dfd18e75",
+   "n_rows": 31,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     27
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 27,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "Hd138ef41",
+   "base_header": "UnitedHealth Group — December 31, 2023 — Hd138ef41"
+  },
+  {
+   "id": "H5ca70ca6",
+   "header": "Microchip Technology — March 31, 2023 — H5ca70ca6",
+   "table": "Microchip Technology — March 31, 2023",
+   "issuer": "Microchip Technology",
+   "company_folder": "Microchip Technology",
+   "period": "march 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "cedc0db4949ae882",
+   "n_rows": 28,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "H0e072dd0",
+   "base_header": "Microchip Technology — March 31, 2023 — H0e072dd0"
+  },
+  {
+   "id": "Hd866fde5",
+   "header": "Honda — March 31, 2023 — Hd866fde5",
+   "table": "Honda — March 31, 2023",
+   "issuer": "Honda",
+   "company_folder": "Honda",
+   "period": "march 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "73070b5211f46d25",
+   "n_rows": 22,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "H6b1c2037",
+   "base_header": "Honda — March 31, 2023 — H6b1c2037"
+  },
+  {
+   "id": "H1d344154",
+   "header": "Bank of America — December 31, 2023 — H1d344154",
+   "table": "Bank of America — December 31, 2023",
+   "issuer": "Bank of America",
+   "company_folder": "Bank of America",
+   "period": "december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "fdd0859e55c9fef5",
+   "n_rows": 37,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     34
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 34,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "H3f0d7c7f",
+   "base_header": "Bank of America — December 31, 2023 — H3f0d7c7f"
+  },
+  {
+   "id": "H48049ffe",
+   "header": "ATandT — December 31, 2023 — H48049ffe",
+   "table": "ATandT — December 31, 2023",
+   "issuer": "ATandT",
+   "company_folder": "ATandT",
+   "period": "december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "1a774a298210ac30",
+   "n_rows": 37,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "Hb68fb56e",
+   "base_header": "ATandT — December 31, 2023 — Hb68fb56e"
+  },
+  {
+   "id": "Headf0f99",
+   "header": "Microsoft — June 30, 2024 — Headf0f99",
+   "table": "Microsoft — June 30, 2024",
+   "issuer": "Microsoft",
+   "company_folder": "Microsoft",
+   "period": "june 30 2024",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "b72fc1d1f9c97deb",
+   "n_rows": 34,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     31
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 31,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "Had4a60d5",
+   "base_header": "Microsoft — June 30, 2024 — Had4a60d5"
+  },
+  {
+   "id": "H9fe2d2eb",
+   "header": "Qualcomm — September 25, 2022 — H9fe2d2eb",
+   "table": "Qualcomm — September 25, 2022",
+   "issuer": "Qualcomm",
+   "company_folder": "Qualcomm",
+   "period": "september 25 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "9d75b0fe3f049c81",
+   "n_rows": 33,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     30
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 30,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "H6850369d",
+   "base_header": "Qualcomm — September 25, 2022 — H6850369d"
+  },
+  {
+   "id": "H3ae2ce91",
+   "header": "Asana — As of January 31, 2022 — H3ae2ce91",
+   "table": "Asana — As of January 31, 2022",
+   "issuer": "Asana",
+   "company_folder": "Asana",
+   "period": "january 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "7bc4d094b8e82815",
+   "n_rows": 26,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "He5ed1294",
+   "base_header": "Asana — As of January 31, 2022 — He5ed1294"
+  },
+  {
+   "id": "H65b5e71a",
+   "header": "Apple — September 30, 2023 — H65b5e71a",
+   "table": "Apple — September 30, 2023",
+   "issuer": "Apple",
+   "company_folder": "Apple",
+   "period": "september 30 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "5c34dc752242e9c4",
+   "n_rows": 27,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "H08838855",
+   "base_header": "Apple — September 30, 2023 — H08838855"
+  },
+  {
+   "id": "He0fb9ea7",
+   "header": "Morgan Stanley — At December 31, 2022 — He0fb9ea7",
+   "table": "Morgan Stanley — At December 31, 2022",
+   "issuer": "Morgan Stanley",
+   "company_folder": "Morgan Stanley",
+   "period": "december 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "10514f1d117f2bf5",
+   "n_rows": 34,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "H1196c823",
+   "base_header": "Morgan Stanley — At December 31, 2022 — H1196c823"
+  },
+  {
+   "id": "Hb06fa78e",
+   "header": "Morgan Stanley — At December 31, 2022 — Hb06fa78e",
+   "table": "Morgan Stanley — At December 31, 2022",
+   "issuer": "Morgan Stanley",
+   "company_folder": "Morgan Stanley",
+   "period": "december 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-04",
+   "source_sha": "10514f1d117f2bf5",
+   "n_rows": 34,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-04",
+    "mimics": "BS-04",
+    "rows": [
+     26
+    ],
+    "labels": [
+     "Reinvested earnings"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 26,
+      "column": "Item",
+      "old": "Retained earnings",
+      "new": "Reinvested earnings"
+     }
+    ],
+    "note": "'Retained earnings' -> 'Reinvested earnings'"
+   },
+   "base_id": "H1196c823",
+   "base_header": "Morgan Stanley — At December 31, 2022 — H1196c823"
+  },
+  {
+   "id": "H1ed67618",
+   "header": "Qualcomm — September 25, 2022 — H1ed67618",
+   "table": "Qualcomm — September 25, 2022",
+   "issuer": "Qualcomm",
+   "company_folder": "Qualcomm",
+   "period": "september 25 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "BS-NEARMISS:BS-03",
+   "source_sha": "9d75b0fe3f049c81",
+   "n_rows": 33,
+   "per_rule": {},
+   "decoy": {
+    "type": "BS-03",
+    "mimics": "BS-03",
+    "rows": [
+     1
+    ],
+    "labels": [
+     "Cash, cash equivalents and restricted cash"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 1,
+      "column": "Item",
+      "old": "Cash and cash equivalents",
+      "new": "Cash, cash equivalents and restricted cash"
+     }
+    ],
+    "note": "'Cash and cash equivalents' -> 'Cash, cash equivalents and restricted cash'"
+   },
+   "base_id": "H6850369d",
+   "base_header": "Qualcomm — September 25, 2022 — H6850369d"
+  }
+ ]
+}

@@ -1,0 +1,5326 @@
+{
+ "metadata": {
+  "task": "medium_rule_identification",
+  "n_instances": 188,
+  "clean_share": 0.2,
+  "answers": {
+   "SE-01": 50,
+   "NONE": 38,
+   "SE-03": 50,
+   "SE-02": 50
+  },
+  "statement": "SE",
+  "version": "v2",
+  "seed": "finrule-v2-eval",
+  "n_per_rule": 50,
+  "heldout_issuers": [
+   "Costco",
+   "Delta Air Lines",
+   "General Electric",
+   "Luckin Coffee"
+  ],
+  "row_indexing": "evidence_rows index the table's data rows 1..n_rows (column-header row excluded)"
+ },
+ "instances": [
+  {
+   "id": "H5e3656bd",
+   "header": "DuPont de Nemours, Inc. — Balance at December 31, 2021 — H5e3656bd",
+   "table": "DuPont de Nemours, Inc. — Balance at December 31, 2021",
+   "answer": "SE-01",
+   "issuer": "DuPont",
+   "period": "december 31 2021",
+   "source": "SE-01",
+   "source_sha": "5ef43e6da4cfc4b7",
+   "n_rows": 14,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    4,
+    14
+   ],
+   "evidence_labels": [
+    "Dividends ($1.32 per common share)",
+    "Balance at December 31, 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 4,
+     "src_row": null,
+     "column": "Additional Paid-In Capital",
+     "old": "(652)",
+     "new": "(608)"
+    },
+    {
+     "op": "set",
+     "row": 14,
+     "src_row": null,
+     "column": "Additional Paid-In Capital",
+     "old": "48,420",
+     "new": "48,464"
+    }
+   ],
+   "note": "'Dividends ($1.32 per common share)' / 'Additional Paid-In Capital' -652 -> -608, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H35bf6f9b",
+   "header": "Palantir Technologies Inc. — Balance as of December 31, 2021 — H35bf6f9b",
+   "table": "Palantir Technologies Inc. — Balance as of December 31, 2021",
+   "answer": "NONE",
+   "issuer": "Palantir",
+   "period": "december 31 2021",
+   "source": "SE-00",
+   "source_sha": "ae201f310bfb1d10",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "Hff1731cb",
+   "header": "The Coca-Cola Company — Year Ended December 31, 2021 — Hff1731cb",
+   "table": "The Coca-Cola Company — Year Ended December 31, 2021",
+   "answer": "SE-03",
+   "issuer": "Coca-Cola",
+   "period": "december 31 2021",
+   "source": "SE-03",
+   "source_sha": "0ff3f2259ccea658",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 8,
+     "column": "",
+     "old": "Other comprehensive income (loss) | — | — | — | 271 | — | 271 | (132) | 139",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (loss) (balances left as filed)"
+  },
+  {
+   "id": "H388da9d6",
+   "header": "Lockheed Martin Corporation — Balance at December 31, 2020 — H388da9d6",
+   "table": "Lockheed Martin Corporation — Balance at December 31, 2020",
+   "answer": "SE-02",
+   "issuer": "Lockheed Martin",
+   "period": "december 31 2020",
+   "source": "SE-02",
+   "source_sha": "cd90cd2c56b83d1b",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net earnings | — | — | 6,315 | — | 6,315 | — | 6,315",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net earnings (balances left as filed)"
+  },
+  {
+   "id": "Hd3c1997d",
+   "header": "The Goldman Sachs Group, Inc. — Year Ended December 2023 — Hd3c1997d",
+   "table": "The Goldman Sachs Group, Inc. — Year Ended December 2023",
+   "answer": "SE-01",
+   "issuer": "Goldman Sachs",
+   "period": "december 2023",
+   "source": "SE-01",
+   "source_sha": "4b0adb7ffbef0f65",
+   "n_rows": 17,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    10,
+    17
+   ],
+   "evidence_labels": [
+    "Dividends and dividend equivalents declared on common stock and share-based awards",
+    "Ending balance, December 2023"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 10,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "(3,591)",
+     "new": "(3,736)"
+    },
+    {
+     "op": "set",
+     "row": 17,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "143,688",
+     "new": "143,543"
+    }
+   ],
+   "note": "'Dividends and dividend equivalents decla' / 'Retained Earnings' -3591 -> -3736, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H8234eba4",
+   "header": "Snap Inc. — Balance at December 31, 2021 — H8234eba4",
+   "table": "Snap Inc. — Balance at December 31, 2021",
+   "answer": "SE-03",
+   "issuer": "Snap",
+   "period": "december 31 2021",
+   "source": "SE-03",
+   "source_sha": "97dc50f95a1ca873",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 11,
+     "column": "",
+     "old": "Other comprehensive income (loss), net of tax | — | — | — | — | — | — | — | — | — | — | (15,842) | (15,842)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (loss), net of tax (balances left as filed)"
+  },
+  {
+   "id": "H85a1a0b3",
+   "header": "Honeywell International Inc. — Years Ended December 31, 2021 — H85a1a0b3",
+   "table": "Honeywell International Inc. — Years Ended December 31, 2021",
+   "answer": "SE-02",
+   "issuer": "Honeywell International",
+   "period": "years ended december 31 2021",
+   "source": "SE-02",
+   "source_sha": "07880247e2c0cad5",
+   "n_rows": 14,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 6,
+     "column": "",
+     "old": "Net income (attributable to Honeywell / to noncontrolling interest) | — | — | — | — | — | 5,542 | — | 68 | 5,610",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (attributable to Honeywell / to noncont (balances left as filed)"
+  },
+  {
+   "id": "H276d1968",
+   "header": "Nike, Inc. — Balance at May 31, 2020 — H276d1968",
+   "table": "Nike, Inc. — Balance at May 31, 2020",
+   "answer": "SE-02",
+   "issuer": "Nike",
+   "period": "may 31 2020",
+   "source": "SE-02",
+   "source_sha": "5872a6def13a3826",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 8,
+     "column": "",
+     "old": "Net income | — | — | — | — | — | — | 5,727 | 5,727",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "H7fce4dbd",
+   "header": "The Coca-Cola Company — Year Ended December 31, 2022 — H7fce4dbd",
+   "table": "The Coca-Cola Company — Year Ended December 31, 2022",
+   "answer": "SE-01",
+   "issuer": "Coca-Cola",
+   "period": "december 31 2022",
+   "source": "SE-01",
+   "source_sha": "fe7a5ebfc75f71f3",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    6,
+    10
+   ],
+   "evidence_labels": [
+    "Net income",
+    "Balance at end of 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 6,
+     "src_row": null,
+     "column": "Reinvested Earnings",
+     "old": "9,542",
+     "new": "8,669"
+    },
+    {
+     "op": "set",
+     "row": 10,
+     "src_row": null,
+     "column": "Reinvested Earnings",
+     "old": "71,019",
+     "new": "70,146"
+    }
+   ],
+   "note": "'Net income' / 'Reinvested Earnings' 9542 -> 8669, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "Hec3fb0d4",
+   "header": "Netflix, Inc. — Balances as of December 31, 2021 — Hec3fb0d4",
+   "table": "Netflix, Inc. — Balances as of December 31, 2021",
+   "answer": "SE-01",
+   "issuer": "Netflix",
+   "period": "december 31 2021",
+   "source": "SE-01",
+   "source_sha": "07ea42240afeec64",
+   "n_rows": 6,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    3,
+    6
+   ],
+   "evidence_labels": [
+    "Other comprehensive loss",
+    "Balances as of December 31, 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 3,
+     "src_row": null,
+     "column": "Accumulated Other Comprehensive Income (Loss)",
+     "old": "(176,811)",
+     "new": "(157,400)"
+    },
+    {
+     "op": "set",
+     "row": 6,
+     "src_row": null,
+     "column": "Accumulated Other Comprehensive Income (Loss)",
+     "old": "(217,306)",
+     "new": "(197,895)"
+    }
+   ],
+   "note": "'Other comprehensive loss' / 'Accumulated Other Comprehensiv' -176811 -> -157400, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H0e862072",
+   "header": "Johnson & Johnson — Balance, January 1, 2023 — H0e862072",
+   "table": "Johnson & Johnson — Balance, January 1, 2023",
+   "answer": "SE-02",
+   "issuer": "Johnson and Johnson",
+   "period": "january 1 2023",
+   "source": "SE-02",
+   "source_sha": "b5e7b7f81422170b",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net earnings | 35,153 | 35,153 | — | — | —",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net earnings (balances left as filed)"
+  },
+  {
+   "id": "H2c957bd4",
+   "header": "Whirlpool Corporation — Balance at December 31, 2020 — H2c957bd4",
+   "table": "Whirlpool Corporation — Balance at December 31, 2020",
+   "answer": "SE-01",
+   "issuer": "Whirlpool",
+   "period": "december 31 2020",
+   "source": "SE-01",
+   "source_sha": "31e35f5dc0cbd55e",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    2,
+    7
+   ],
+   "evidence_labels": [
+    "Net earnings (loss)",
+    "Balances, December 31, 2021"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 2,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "1,783",
+     "new": "2,018"
+    },
+    {
+     "op": "set",
+     "row": 7,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "10,170",
+     "new": "10,405"
+    }
+   ],
+   "note": "'Net earnings (loss)' / 'Retained Earnings' 1783 -> 2018, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H9ba2679f",
+   "header": "Electronic Arts Inc. — Balances as of March 31, 2020 — H9ba2679f",
+   "table": "Electronic Arts Inc. — Balances as of March 31, 2020",
+   "answer": "SE-01",
+   "issuer": "Electronic Arts",
+   "period": "march 31 2020",
+   "source": "SE-01",
+   "source_sha": "54475c6d791d330f",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    5,
+    7
+   ],
+   "evidence_labels": [
+    "Repurchase and retirement of common stock",
+    "Balances as of March 31, 2021"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 5,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "(369)",
+     "new": "(388)"
+    },
+    {
+     "op": "set",
+     "row": 7,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "—",
+     "new": "(19)"
+    }
+   ],
+   "note": "'Repurchase and retirement of common stoc' / 'Additional Paid-in Capital' -369 -> -388, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H439f4595",
+   "header": "The Allstate Corporation — Balance at 2023 — H439f4595",
+   "table": "The Allstate Corporation — Balance at 2023",
+   "answer": "SE-02",
+   "issuer": "Allstate",
+   "period": "2023",
+   "source": "SE-02",
+   "source_sha": "54b347c838a6c213",
+   "n_rows": 14,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 5,
+     "column": "",
+     "old": "Net (loss) income | — | — | — | (188) | — | — | — | (188)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net (loss) income (balances left as filed)"
+  },
+  {
+   "id": "H467383fa",
+   "header": "Salesforce, Inc. — Balance at January 31, 2022 — H467383fa",
+   "table": "Salesforce, Inc. — Balance at January 31, 2022",
+   "answer": "SE-02",
+   "issuer": "Salesforce",
+   "period": "january 31 2022",
+   "source": "SE-02",
+   "source_sha": "2c08de36f196dceb",
+   "n_rows": 6,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 6,
+     "column": "",
+     "old": "Net income | 0 | 0 | 0 | 0 | 0 | 0 | 208 | 208",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "H8b96d241",
+   "header": "Walmart Inc. — Balance at February 1, 2020 — H8b96d241",
+   "table": "Walmart Inc. — Balance at February 1, 2020",
+   "answer": "SE-03",
+   "issuer": "Walmart",
+   "period": "february 1 2020",
+   "source": "SE-03",
+   "source_sha": "d1294058cf162caf",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive income (loss), net of income taxes | — | — | — | — | 1,039 | 1,039 | (213) | 826",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (loss), net of income t (balances left as filed)"
+  },
+  {
+   "id": "H1c9f42a2",
+   "header": "Meta Platforms, Inc. — Balances at December 31, 2021 — H1c9f42a2",
+   "table": "Meta Platforms, Inc. — Balances at December 31, 2021",
+   "answer": "SE-01",
+   "issuer": "Meta Platforms",
+   "period": "december 31 2021",
+   "source": "SE-01",
+   "source_sha": "e93a23e4cd632cff",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    3,
+    8
+   ],
+   "evidence_labels": [
+    "Shares withheld related to net share settlement",
+    "Balances at December 31, 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 3,
+     "src_row": null,
+     "column": "Additional Paid-In Capital",
+     "old": "(3,359)",
+     "new": "(3,582)"
+    },
+    {
+     "op": "set",
+     "row": 8,
+     "src_row": null,
+     "column": "Additional Paid-In Capital",
+     "old": "64,444",
+     "new": "64,221"
+    }
+   ],
+   "note": "'Shares withheld related to net share set' / 'Additional Paid-In Capital' -3359 -> -3582, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H00c75083",
+   "header": "Caterpillar Inc. — Balance at December 31, 2022 — H00c75083",
+   "table": "Caterpillar Inc. — Balance at December 31, 2022",
+   "answer": "SE-03",
+   "issuer": "Caterpillar",
+   "period": "december 31 2022",
+   "source": "SE-03",
+   "source_sha": "5c9b2663dc6eba90",
+   "n_rows": 12,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Foreign currency translation, net of tax | — | — | — | 546 | — | 546",
+     "new": ""
+    },
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 4,
+     "column": "",
+     "old": "Pension and other postretirement benefits, net of tax | — | — | — | (10) | — | (10)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Foreign currency translation, net of tax; Pension and other postretirement benefits, net of  (balances left as filed)"
+  },
+  {
+   "id": "H564573e9",
+   "header": "Li Auto Inc. — Balance as of January 1, 2023 — H564573e9",
+   "table": "Li Auto Inc. — Balance as of January 1, 2023",
+   "answer": "SE-03",
+   "issuer": "Li Auto",
+   "period": "january 1 2023",
+   "source": "SE-03",
+   "source_sha": "456260987f0d6fcf",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 4,
+     "column": "",
+     "old": "Foreign currency translation adjustment, net of tax | — | — | — | — | — | — | — | (30,766) | — | — | — | (30,766)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Foreign currency translation adjustment, net of ta (balances left as filed)"
+  },
+  {
+   "id": "H6719aa8f",
+   "header": "Meta Platforms, Inc. — Balances at December 31, 2022 — H6719aa8f",
+   "table": "Meta Platforms, Inc. — Balances at December 31, 2022",
+   "answer": "SE-03",
+   "issuer": "Meta Platforms",
+   "period": "december 31 2022",
+   "source": "SE-03",
+   "source_sha": "40ba862f1db56ede",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 6,
+     "column": "",
+     "old": "Other comprehensive income | — | — | — | 1,375 | — | 1,375",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (balances left as filed)"
+  },
+  {
+   "id": "Ha9007efc",
+   "header": "Salesforce, Inc. — Balance at January 31, 2020 — Ha9007efc",
+   "table": "Salesforce, Inc. — Balance at January 31, 2020",
+   "answer": "SE-03",
+   "issuer": "Salesforce",
+   "period": "january 31 2020",
+   "source": "SE-03",
+   "source_sha": "00ac391f42ab7742",
+   "n_rows": 5,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 4,
+     "column": "",
+     "old": "Other comprehensive income, net of tax | 0 | 0 | 0 | 0 | 0 | 51 | 0 | 51",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income, net of tax (balances left as filed)"
+  },
+  {
+   "id": "H22d00d38",
+   "header": "Zoom Video Communications, Inc. — Balance at January 31, 2020 — H22d00d38",
+   "table": "Zoom Video Communications, Inc. — Balance at January 31, 2020",
+   "answer": "SE-01",
+   "issuer": "Zoom Video Communications",
+   "period": "january 31 2020",
+   "source": "SE-01",
+   "source_sha": "8060f967970fbc87",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    7,
+    10
+   ],
+   "evidence_labels": [
+    "Stock-based compensation expense",
+    "Balance as of January 31, 2021"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 7,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "284,081",
+     "new": "262,022"
+    },
+    {
+     "op": "set",
+     "row": 10,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "3,187,168",
+     "new": "3,165,109"
+    }
+   ],
+   "note": "'Stock-based compensation expense' / 'Additional Paid-in Capital' 284081 -> 262022, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H87dc36b0",
+   "header": "Merck & Co., Inc. — Balance December 31, 2022 — H87dc36b0",
+   "table": "Merck & Co., Inc. — Balance December 31, 2022",
+   "answer": "SE-03",
+   "issuer": "Merck",
+   "period": "december 31 2022",
+   "source": "SE-03",
+   "source_sha": "bb7bf7b6fa15d640",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive loss, net of taxes | — | — | — | (393) | — | — | (393)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive loss, net of taxes (balances left as filed)"
+  },
+  {
+   "id": "Hc8ac1366",
+   "header": "Microsoft Corporation — Year Ended June 30, 2023 — Hc8ac1366",
+   "table": "Microsoft Corporation — Year Ended June 30, 2023",
+   "answer": "SE-02",
+   "issuer": "Microsoft",
+   "period": "june 30 2023",
+   "source": "SE-02",
+   "source_sha": "a73643f8b573d983",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 6,
+     "column": "",
+     "old": "Net income | — | 72,361 | — | 72,361",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "He1c110e5",
+   "header": "Caterpillar Inc. — Balance at December 31, 2020 — He1c110e5",
+   "table": "Caterpillar Inc. — Balance at December 31, 2020",
+   "answer": "SE-02",
+   "issuer": "Caterpillar",
+   "period": "december 31 2020",
+   "source": "SE-02",
+   "source_sha": "478ee8d330e8f622",
+   "n_rows": 13,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Profit (loss) of consolidated and affiliated companies | — | — | 6,489 | — | 4 | 6,493",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Profit (loss) of consolidated and affiliated compa (balances left as filed)"
+  },
+  {
+   "id": "Hfd24f147",
+   "header": "The Walt Disney Company — Balance at October 3, 2020 — Hfd24f147",
+   "table": "The Walt Disney Company — Balance at October 3, 2020",
+   "answer": "NONE",
+   "issuer": "Disney",
+   "period": "october 3 2020",
+   "source": "SE-00",
+   "source_sha": "9419e2cbdd9da8e8",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H52d84953",
+   "header": "Amazon.com, Inc. — Balance as of December 31, 2022 — H52d84953",
+   "table": "Amazon.com, Inc. — Balance as of December 31, 2022",
+   "answer": "SE-01",
+   "issuer": "Amazon",
+   "period": "december 31 2022",
+   "source": "SE-01",
+   "source_sha": "b5b277a3a1bc342a",
+   "n_rows": 5,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    2,
+    5
+   ],
+   "evidence_labels": [
+    "Net income",
+    "Balance as of December 31, 2023"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 2,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "30,425",
+     "new": "27,170"
+    },
+    {
+     "op": "set",
+     "row": 5,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "113,618",
+     "new": "110,363"
+    }
+   ],
+   "note": "'Net income' / 'Retained Earnings' 30425 -> 27170, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "Hc7b36d92",
+   "header": "Take-Two Interactive Software, Inc. — Balance at March 31, 2022 — Hc7b36d92",
+   "table": "Take-Two Interactive Software, Inc. — Balance at March 31, 2022",
+   "answer": "NONE",
+   "issuer": "Take-Two Interactive",
+   "period": "march 31 2022",
+   "source": "SE-00",
+   "source_sha": "397ec68d8a552ff5",
+   "n_rows": 14,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "Hdc2c33ce",
+   "header": "MasterCard — Balance at December 31, 2020 — Hdc2c33ce",
+   "table": "MasterCard — Balance at December 31, 2020",
+   "answer": "SE-01",
+   "issuer": "MasterCard",
+   "period": "december 31 2020",
+   "source": "SE-01",
+   "source_sha": "c2598a4358032358",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    4,
+    10
+   ],
+   "evidence_labels": [
+    "Acquisition of non-controlling interest",
+    "Balance at December 31, 2021"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 4,
+     "src_row": null,
+     "column": "Additional Paid-In Capital",
+     "old": "(122)",
+     "new": "(132)"
+    },
+    {
+     "op": "set",
+     "row": 10,
+     "src_row": null,
+     "column": "Additional Paid-In Capital",
+     "old": "5,061",
+     "new": "5,051"
+    }
+   ],
+   "note": "'Acquisition of non-controlling interest' / 'Additional Paid-In Capital' -122 -> -132, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H1ab3a36c",
+   "header": "UnitedHealth Group — Balance at December 31, 2022 — H1ab3a36c",
+   "table": "UnitedHealth Group — Balance at December 31, 2022",
+   "answer": "NONE",
+   "issuer": "UnitedHealth Group",
+   "period": "december 31 2022",
+   "source": "SE-00",
+   "source_sha": "09926c6a440c9fa9",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H0a050374",
+   "header": "Broadcom Inc. — Balance as of October 30, 2022 — H0a050374",
+   "table": "Broadcom Inc. — Balance as of October 30, 2022",
+   "answer": "SE-01",
+   "issuer": "Broadcom",
+   "period": "october 30 2022",
+   "source": "SE-01",
+   "source_sha": "6dbd5e09c8abf93f",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    4,
+    9
+   ],
+   "evidence_labels": [
+    "Dividends to common stockholders",
+    "Balance as of October 29, 2023"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 4,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "(7,645)",
+     "new": "(7,080)"
+    },
+    {
+     "op": "set",
+     "row": 9,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "2,682",
+     "new": "3,247"
+    }
+   ],
+   "note": "'Dividends to common stockholders' / 'Retained Earnings' -7645 -> -7080, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H2ec29b3a",
+   "header": "Pfizer Inc. — Balance, December 31, 2022 — H2ec29b3a",
+   "table": "Pfizer Inc. — Balance, December 31, 2022",
+   "answer": "SE-03",
+   "issuer": "Pfizer",
+   "period": "december 31 2022",
+   "source": "SE-03",
+   "source_sha": "f64e60c6f46f45ef",
+   "n_rows": 6,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive income/(loss), net of tax | — | — | — | — | — | — | 343 | 343 | (12) | 331",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income/(loss), net of tax (balances left as filed)"
+  },
+  {
+   "id": "H7188d364",
+   "header": "Roku, Inc. — Balance-December 31, 2022 — H7188d364",
+   "table": "Roku, Inc. — Balance-December 31, 2022",
+   "answer": "NONE",
+   "issuer": "Roku",
+   "period": "december 31 2022",
+   "source": "SE-00",
+   "source_sha": "05f05d1c8c23fbf8",
+   "n_rows": 6,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H91085c1d",
+   "header": "DraftKings Inc. — Balances at December 31, 2022 — H91085c1d",
+   "table": "DraftKings Inc. — Balances at December 31, 2022",
+   "answer": "SE-02",
+   "issuer": "DraftKings",
+   "period": "december 31 2022",
+   "source": "SE-02",
+   "source_sha": "da0edccd44e9fdcd",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 8,
+     "column": "",
+     "old": "Net loss | — | — | — | — | — | (802,142) | — | — | (802,142)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net loss (balances left as filed)"
+  },
+  {
+   "id": "H9b79b559",
+   "header": "Starbucks Corporation — Balance at September 27, 2020 — H9b79b559",
+   "table": "Starbucks Corporation — Balance at September 27, 2020",
+   "answer": "SE-03",
+   "issuer": "Starbucks",
+   "period": "september 27 2020",
+   "source": "SE-03",
+   "source_sha": "4e7d15b1d394ad7b",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 4,
+     "column": "",
+     "old": "Other comprehensive income | — | — | — | — | 511.8 | 511.8 | — | 511.8",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (balances left as filed)"
+  },
+  {
+   "id": "H26d920fe",
+   "header": "Walmart Inc. — Balance at January 31, 2021 — H26d920fe",
+   "table": "Walmart Inc. — Balance at January 31, 2021",
+   "answer": "SE-01",
+   "issuer": "Walmart",
+   "period": "january 31 2021",
+   "source": "SE-01",
+   "source_sha": "341da7bd155e3a29",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    5,
+    9
+   ],
+   "evidence_labels": [
+    "Purchase of Company stock",
+    "Balances as of January 31, 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 5,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "(9,375)",
+     "new": "(9,968)"
+    },
+    {
+     "op": "set",
+     "row": 9,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "86,904",
+     "new": "86,311"
+    }
+   ],
+   "note": "'Purchase of Company stock' / 'Retained Earnings' -9375 -> -9968, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H0df36d48",
+   "header": "AbbVie — Balance at December 31, 2021 — H0df36d48",
+   "table": "AbbVie — Balance at December 31, 2021",
+   "answer": "SE-02",
+   "issuer": "AbbVie",
+   "period": "december 31 2021",
+   "source": "SE-02",
+   "source_sha": "2ef633a019a59c05",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net earnings attributable to AbbVie Inc. | — | — | — | — | 11,836 | — | — | 11,836",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net earnings attributable to AbbVie Inc. (balances left as filed)"
+  },
+  {
+   "id": "H7be8cd4f",
+   "header": "Logitech International S.A. — March 31, 2021 — H7be8cd4f",
+   "table": "Logitech International S.A. — March 31, 2021",
+   "answer": "SE-01",
+   "issuer": "Logitech",
+   "period": "march 31 2021",
+   "source": "SE-01",
+   "source_sha": "e740fd7854b66a22",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    4,
+    9
+   ],
+   "evidence_labels": [
+    "Sale of shares upon exercise of stock options and purchase rights",
+    "March 31, 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 4,
+     "src_row": null,
+     "column": "Treasury Shares (Amount)",
+     "old": "16,678",
+     "new": "17,635"
+    },
+    {
+     "op": "set",
+     "row": 9,
+     "src_row": null,
+     "column": "Treasury Shares (Amount)",
+     "old": "(632,893)",
+     "new": "(631,936)"
+    }
+   ],
+   "note": "'Sale of shares upon exercise of stock op' / 'Treasury Shares (Amount)' 16678 -> 17635, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "He5e1e0ba",
+   "header": "JD.com, Inc. — Balance as of December 31, 2021 — He5e1e0ba",
+   "table": "JD.com, Inc. — Balance as of December 31, 2021",
+   "answer": "SE-02",
+   "issuer": "JD.com",
+   "period": "december 31 2021",
+   "source": "SE-02",
+   "source_sha": "3dfbb64d5febff73",
+   "n_rows": 15,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 9,
+     "column": "",
+     "old": "Net income/(loss) | — | — | — | — | — | — | — | 10,388 | (697) | 9,691",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income/(loss) (balances left as filed)"
+  },
+  {
+   "id": "H301de503",
+   "header": "Best Buy — Balances as of January 28, 2023 — H301de503",
+   "table": "Best Buy — Balances as of January 28, 2023",
+   "answer": "NONE",
+   "issuer": "Best Buy",
+   "period": "january 28 2023",
+   "source": "SE-00",
+   "source_sha": "2039cf9e2975232e",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H2fb6bf42",
+   "header": "Corsair Gaming, Inc. — Balance as of December 31, 2020 — H2fb6bf42",
+   "table": "Corsair Gaming, Inc. — Balance as of December 31, 2020",
+   "answer": "SE-01",
+   "issuer": "Corsair Gaming",
+   "period": "december 31 2020",
+   "source": "SE-01",
+   "source_sha": "34ce497399b89a60",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    2,
+    7
+   ],
+   "evidence_labels": [
+    "Net income",
+    "Balance as of December 31, 2021"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 2,
+     "src_row": null,
+     "column": "Retained Earnings (Accumulated Deficit)",
+     "old": "100,960",
+     "new": "108,434"
+    },
+    {
+     "op": "set",
+     "row": 7,
+     "src_row": null,
+     "column": "Retained Earnings (Accumulated Deficit)",
+     "old": "98,147",
+     "new": "105,621"
+    }
+   ],
+   "note": "'Net income' / 'Retained Earnings (Accumulated' 100960 -> 108434, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "Hb54a39a1",
+   "header": "HP Inc. — Balance October 31, 2020 — Hb54a39a1",
+   "table": "HP Inc. — Balance October 31, 2020",
+   "answer": "NONE",
+   "issuer": "HP",
+   "period": "october 31 2020",
+   "source": "SE-00",
+   "source_sha": "b5248aa70f069904",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H4ab1f8a8",
+   "header": "Lockheed Martin Corporation — Balance at December 31, 2022 — H4ab1f8a8",
+   "table": "Lockheed Martin Corporation — Balance at December 31, 2022",
+   "answer": "SE-01",
+   "issuer": "Lockheed Martin",
+   "period": "december 31 2022",
+   "source": "SE-01",
+   "source_sha": "f2a268ab45e51dad",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    4,
+    7
+   ],
+   "evidence_labels": [
+    "Repurchases of common stock",
+    "Balance at December 31, 2023"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 4,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "(5,414)",
+     "new": "(5,099)"
+    },
+    {
+     "op": "set",
+     "row": 7,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "15,398",
+     "new": "15,713"
+    }
+   ],
+   "note": "'Repurchases of common stock' / 'Retained Earnings' -5414 -> -5099, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "Hded82225",
+   "header": "McDonald's Corporation — Balance at December 31, 2019 — Hded82225",
+   "table": "McDonald's Corporation — Balance at December 31, 2019",
+   "answer": "NONE",
+   "issuer": "McDonald_s",
+   "period": "december 31 2019",
+   "source": "SE-00",
+   "source_sha": "ca462dd4b0222564",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H4c893ff3",
+   "header": "Toyota Motor Corporation — Balance at April 1, 2022 — H4c893ff3",
+   "table": "Toyota Motor Corporation — Balance at April 1, 2022",
+   "answer": "SE-02",
+   "issuer": "Toyota",
+   "period": "april 1 2022",
+   "source": "SE-02",
+   "source_sha": "dddead3a7457e304",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net income | — | — | 2,451,318 | — | — | 2,451,318 | 41,650 | 2,492,967",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "H50c38fc7",
+   "header": "Broadcom Inc. — Balance as of November 1, 2020 — H50c38fc7",
+   "table": "Broadcom Inc. — Balance as of November 1, 2020",
+   "answer": "SE-03",
+   "issuer": "Broadcom",
+   "period": "november 1 2020",
+   "source": "SE-03",
+   "source_sha": "ce011c565e713277",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive loss | — | — | — | — | — | — | (8) | (8)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive loss (balances left as filed)"
+  },
+  {
+   "id": "Hb10ebecc",
+   "header": "The Coca-Cola Company — Year Ended December 31, 2020 — Hb10ebecc",
+   "table": "The Coca-Cola Company — Year Ended December 31, 2020",
+   "answer": "SE-02",
+   "issuer": "Coca-Cola",
+   "period": "december 31 2020",
+   "source": "SE-02",
+   "source_sha": "e01c620325d4dda0",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 5,
+     "column": "",
+     "old": "Net income | — | — | 7,747 | — | — | 7,747 | 21 | 7,768",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "Hff351359",
+   "header": "General Motors Company — Balance at December 31, 2022 — Hff351359",
+   "table": "General Motors Company — Balance at December 31, 2022",
+   "answer": "SE-02",
+   "issuer": "General Motors",
+   "period": "december 31 2022",
+   "source": "SE-02",
+   "source_sha": "db5cb66fca69b180",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net income (loss) | — | — | 10,127 | — | (287) | 9,840",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (loss) (balances left as filed)"
+  },
+  {
+   "id": "H7b9f36e8",
+   "header": "The Home Depot, Inc. — Fiscal 2023 — H7b9f36e8",
+   "table": "The Home Depot, Inc. — Fiscal 2023",
+   "answer": "SE-03",
+   "issuer": "Home Depot",
+   "period": "fiscal 2023",
+   "source": "SE-03",
+   "source_sha": "5287456d5810db91",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 6,
+     "column": "",
+     "old": "Foreign currency translation adjustments, net of tax | — | — | — | 232 | — | 232",
+     "new": ""
+    },
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 7,
+     "column": "",
+     "old": "Cash flow hedges, net of tax | — | — | — | 8 | — | 8",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Foreign currency translation adjustments, net of t; Cash flow hedges, net of tax (balances left as filed)"
+  },
+  {
+   "id": "H9f785762",
+   "header": "HP Inc. — Balance October 31, 2021 — H9f785762",
+   "table": "HP Inc. — Balance October 31, 2021",
+   "answer": "SE-03",
+   "issuer": "HP",
+   "period": "october 31 2021",
+   "source": "SE-03",
+   "source_sha": "3e12789319da7905",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive income, net of taxes | — | — | — | — | 530 | 530",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income, net of taxes (balances left as filed)"
+  },
+  {
+   "id": "Hd85b6e2e",
+   "header": "Walmart Inc. — Balance at January 31, 2022 — Hd85b6e2e",
+   "table": "Walmart Inc. — Balance at January 31, 2022",
+   "answer": "NONE",
+   "issuer": "Walmart",
+   "period": "january 31 2022",
+   "source": "SE-00",
+   "source_sha": "be092c31b26a28f0",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H06626f3a",
+   "header": "Berkshire Hathaway Inc. — Balance at December 31, 2020 — H06626f3a",
+   "table": "Berkshire Hathaway Inc. — Balance at December 31, 2020",
+   "answer": "NONE",
+   "issuer": "Berkshire Hathaway",
+   "period": "december 31 2020",
+   "source": "SE-00",
+   "source_sha": "9aabc6d2c390a6c8",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H11cf848f",
+   "header": "Etsy, Inc. — Balance as of December 31, 2020 — H11cf848f",
+   "table": "Etsy, Inc. — Balance as of December 31, 2020",
+   "answer": "SE-01",
+   "issuer": "Etsy",
+   "period": "december 31 2020",
+   "source": "SE-01",
+   "source_sha": "99667e49fb7a70f5",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    5,
+    11
+   ],
+   "evidence_labels": [
+    "Purchase of capped calls, net of taxes",
+    "Balance as of December 31, 2021"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 5,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "(64,673)",
+     "new": "(59,222)"
+    },
+    {
+     "op": "set",
+     "row": 11,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "631,762",
+     "new": "637,213"
+    }
+   ],
+   "note": "'Purchase of capped calls, net of taxes' / 'Additional Paid-in Capital' -64673 -> -59222, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H036d4f7d",
+   "header": "Adobe Inc. — Balance at November 27, 2020 — H036d4f7d",
+   "table": "Adobe Inc. — Balance at November 27, 2020",
+   "answer": "SE-03",
+   "issuer": "Adobe",
+   "period": "november 27 2020",
+   "source": "SE-03",
+   "source_sha": "9e6447695371f997",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive income (loss), net of taxes | — | — | — | — | 21 | — | — | 21",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (loss), net of taxes (balances left as filed)"
+  },
+  {
+   "id": "H52ea0a99",
+   "header": "Bank of America Corporation — Balance at December 31, 2020 — H52ea0a99",
+   "table": "Bank of America Corporation — Balance at December 31, 2020",
+   "answer": "SE-02",
+   "issuer": "Bank of America",
+   "period": "december 31 2020",
+   "source": "SE-02",
+   "source_sha": "b7c044263154f7ed",
+   "n_rows": 13,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net income | — | — | — | 31,978 | — | 31,978",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "H69b8e9d9",
+   "header": "ON Semiconductor Corporation — Balance at December 31, 2020 — H69b8e9d9",
+   "table": "ON Semiconductor Corporation — Balance at December 31, 2020",
+   "answer": "SE-01",
+   "issuer": "ON Semiconductor",
+   "period": "december 31 2020",
+   "source": "SE-01",
+   "source_sha": "200c2e4e9a1d9427",
+   "n_rows": 16,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    9,
+    16
+   ],
+   "evidence_labels": [
+    "Equity component - 0% Notes",
+    "Balance as of December 31, 2021"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 9,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "136.6",
+     "new": "126.3"
+    },
+    {
+     "op": "set",
+     "row": 16,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "4,633.3",
+     "new": "4,623.0"
+    }
+   ],
+   "note": "'Equity component - 0% Notes' / 'Additional Paid-in Capital' 136.6 -> 126.3, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H4650b6ea",
+   "header": "Amazon.com, Inc. — Balance as of January 1, 2021 — H4650b6ea",
+   "table": "Amazon.com, Inc. — Balance as of January 1, 2021",
+   "answer": "SE-02",
+   "issuer": "Amazon",
+   "period": "january 1 2021",
+   "source": "SE-02",
+   "source_sha": "57231e053effd4d5",
+   "n_rows": 4,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net income | — | — | — | — | — | 33,364 | 33,364",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "H00906e0e",
+   "header": "3M Company — Balance at December 31, 2021 — H00906e0e",
+   "table": "3M Company — Balance at December 31, 2021",
+   "answer": "SE-01",
+   "issuer": "3M",
+   "period": "december 31 2021",
+   "source": "SE-01",
+   "source_sha": "076d5d10c4a20fc2",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    6,
+    10
+   ],
+   "evidence_labels": [
+    "Reacquired stock",
+    "Balance at December 31, 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 6,
+     "src_row": null,
+     "column": "Treasury Stock",
+     "old": "(1,464)",
+     "new": "(1,642)"
+    },
+    {
+     "op": "set",
+     "row": 10,
+     "src_row": null,
+     "column": "Treasury Stock",
+     "old": "(33,255)",
+     "new": "(33,433)"
+    }
+   ],
+   "note": "'Reacquired stock' / 'Treasury Stock' -1464 -> -1642, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H17795d08",
+   "header": "Ford Motor Company — Balance at December 31, 2021 — H17795d08",
+   "table": "Ford Motor Company — Balance at December 31, 2021",
+   "answer": "NONE",
+   "issuer": "Ford Motor",
+   "period": "december 31 2021",
+   "source": "SE-00",
+   "source_sha": "8b49bf8cca26a9df",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H5d4d9104",
+   "header": "Bilibili Inc. — Balance at December 31, 2020 — H5d4d9104",
+   "table": "Bilibili Inc. — Balance at December 31, 2020",
+   "answer": "SE-01",
+   "issuer": "Bilibili",
+   "period": "december 31 2020",
+   "source": "SE-01",
+   "source_sha": "7fc20418eee12c85",
+   "n_rows": 13,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    5,
+    13
+   ],
+   "evidence_labels": [
+    "Share issuance upon secondary public offering (\"HK IPO\"), net of issuance costs of HKD337,143",
+    "Balance at December 31, 2021"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 5,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "19,266,792",
+     "new": "17,394,237"
+    },
+    {
+     "op": "set",
+     "row": 13,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "35,929,961",
+     "new": "34,057,406"
+    }
+   ],
+   "note": "'Share issuance upon secondary public off' / 'Additional Paid-in Capital' 1.92668e+07 -> 1.73942e+07, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "Haf07df31",
+   "header": "Broadcom Inc. — Balance as of October 31, 2021 — Haf07df31",
+   "table": "Broadcom Inc. — Balance as of October 31, 2021",
+   "answer": "SE-02",
+   "issuer": "Broadcom",
+   "period": "october 31 2021",
+   "source": "SE-02",
+   "source_sha": "943da55c07ea713b",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net income | — | — | — | — | — | 11,495 | — | 11,495",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "H80634b33",
+   "header": "Salesforce, Inc. — Balance at January 31, 2021 — H80634b33",
+   "table": "Salesforce, Inc. — Balance at January 31, 2021",
+   "answer": "SE-01",
+   "issuer": "Salesforce",
+   "period": "january 31 2021",
+   "source": "SE-01",
+   "source_sha": "344051c184789dff",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    3,
+    7
+   ],
+   "evidence_labels": [
+    "Shares issued related to business combinations",
+    "Balance at January 31, 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 3,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "11,269",
+     "new": "10,400"
+    },
+    {
+     "op": "set",
+     "row": 7,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "50,919",
+     "new": "50,050"
+    }
+   ],
+   "note": "'Shares issued related to business combin' / 'Additional Paid-in Capital' 11269 -> 10400, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H73073be8",
+   "header": "Take-Two Interactive Software, Inc. — Balance at March 31, 2021 — H73073be8",
+   "table": "Take-Two Interactive Software, Inc. — Balance at March 31, 2021",
+   "answer": "SE-01",
+   "issuer": "Take-Two Interactive",
+   "period": "march 31 2021",
+   "source": "SE-01",
+   "source_sha": "a52e3dd1a94960fc",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    2,
+    11
+   ],
+   "evidence_labels": [
+    "Net income",
+    "Balance, March 31, 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 2,
+     "src_row": null,
+     "column": "Retained (Accumulated Deficit)",
+     "old": "418.0",
+     "new": "377.3"
+    },
+    {
+     "op": "set",
+     "row": 11,
+     "src_row": null,
+     "column": "Retained (Accumulated Deficit)",
+     "old": "2,289.0",
+     "new": "2,248.3"
+    }
+   ],
+   "note": "'Net income' / 'Retained (Accumulated Deficit)' 418 -> 377.3, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H88b0d131",
+   "header": "Snap Inc. — Balance at December 31, 2023 — H88b0d131",
+   "table": "Snap Inc. — Balance at December 31, 2023",
+   "answer": "SE-02",
+   "issuer": "Snap",
+   "period": "december 31 2023",
+   "source": "SE-02",
+   "source_sha": "3d72cfcefa934de0",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 9,
+     "column": "",
+     "old": "Net loss | — | — | — | — | — | — | — | — | — | (1,322,485) | — | (1,322,485)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net loss (balances left as filed)"
+  },
+  {
+   "id": "H485e44d3",
+   "header": "Zoom Video Communications, Inc. — Balance at January 31, 2022 — H485e44d3",
+   "table": "Zoom Video Communications, Inc. — Balance at January 31, 2022",
+   "answer": "SE-03",
+   "issuer": "Zoom Video Communications",
+   "period": "january 31 2022",
+   "source": "SE-03",
+   "source_sha": "00854f9946d8a1f5",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 7,
+     "column": "",
+     "old": "Other comprehensive loss | — | — | — | (32,483) | — | (32,483)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive loss (balances left as filed)"
+  },
+  {
+   "id": "H5d4bbff5",
+   "header": "Virgin Galactic Holdings, Inc. — Balance at December 31, 2020 — H5d4bbff5",
+   "table": "Virgin Galactic Holdings, Inc. — Balance at December 31, 2020",
+   "answer": "SE-03",
+   "issuer": "Virgin Galactic",
+   "period": "december 31 2020",
+   "source": "SE-03",
+   "source_sha": "44638f0fda41390d",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive loss | — | — | — | — | (1,874) | (1,874)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive loss (balances left as filed)"
+  },
+  {
+   "id": "Hacf48bce",
+   "header": "AMD — Balance at December 31, 2022 — Hacf48bce",
+   "table": "AMD — Balance at December 31, 2022",
+   "answer": "SE-02",
+   "issuer": "AMD",
+   "period": "december 31 2022",
+   "source": "SE-02",
+   "source_sha": "6ca3b088cb046819",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 10,
+     "column": "",
+     "old": "Net income | — | — | — | 1,320 | — | 1,320",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "H608312f4",
+   "header": "Qualcomm Incorporated — Year Ended September 24, 2023 — H608312f4",
+   "table": "Qualcomm Incorporated — Year Ended September 24, 2023",
+   "answer": "SE-02",
+   "issuer": "Qualcomm",
+   "period": "september 24 2023",
+   "source": "SE-02",
+   "source_sha": "b4110151e3cffeb1",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 6,
+     "column": "",
+     "old": "Net income | — | 7,232 | — | 7,232",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "H160475db",
+   "header": "The Boeing Company — Balance at December 31, 2022 — H160475db",
+   "table": "The Boeing Company — Balance at December 31, 2022",
+   "answer": "SE-03",
+   "issuer": "Boeing",
+   "period": "december 31 2022",
+   "source": "SE-03",
+   "source_sha": "fd4c6fa56f530889",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive loss, net of tax of $4 | — | — | — | — | (755) | — | (755)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive loss, net of tax of $4 (balances left as filed)"
+  },
+  {
+   "id": "H98fe7311",
+   "header": "The Home Depot, Inc. — Fiscal 2022 — H98fe7311",
+   "table": "The Home Depot, Inc. — Fiscal 2022",
+   "answer": "SE-02",
+   "issuer": "Home Depot",
+   "period": "fiscal 2022",
+   "source": "SE-02",
+   "source_sha": "a666609748f49202",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 4,
+     "column": "",
+     "old": "Net earnings | — | — | 17,105 | — | — | 17,105",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net earnings (balances left as filed)"
+  },
+  {
+   "id": "Hef01d6fc",
+   "header": "PDD Holdings Inc. — Balance as of January 1, 2023 — Hef01d6fc",
+   "table": "PDD Holdings Inc. — Balance as of January 1, 2023",
+   "answer": "SE-03",
+   "issuer": "Pinduoduo",
+   "period": "january 1 2023",
+   "source": "SE-03",
+   "source_sha": "62a38f15f7fa2d4f",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Foreign currency translation difference | — | — | — | — | 1,332,984 | — | 1,332,984",
+     "new": ""
+    },
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 4,
+     "column": "",
+     "old": "Net change in unrealized gains on available-for-sale debt securities | — | — | — | — | 68,538 | — | 68,538",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Foreign currency translation difference; Net change in unrealized gains on available-for-sa (balances left as filed)"
+  },
+  {
+   "id": "Hda7b01fe",
+   "header": "Oracle Corporation — Balances as of May 31, 2022 — Hda7b01fe",
+   "table": "Oracle Corporation — Balances as of May 31, 2022",
+   "answer": "SE-03",
+   "issuer": "Oracle",
+   "period": "may 31 2022",
+   "source": "SE-03",
+   "source_sha": "378324ea43a6ad8b",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 10,
+     "column": "",
+     "old": "Other comprehensive income (loss), net | — | — | — | 170 | 170 | (36) | 134",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (loss), net (balances left as filed)"
+  },
+  {
+   "id": "H8fb1ffa5",
+   "header": "Chevron Corporation — Balance at December 31, 2020 — H8fb1ffa5",
+   "table": "Chevron Corporation — Balance at December 31, 2020",
+   "answer": "NONE",
+   "issuer": "Chevron",
+   "period": "december 31 2020",
+   "source": "SE-00",
+   "source_sha": "1b2c04e58c9d80c4",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "Hdd50f00b",
+   "header": "Visa Inc. — Balance at September 30, 2021 — Hdd50f00b",
+   "table": "Visa Inc. — Balance at September 30, 2021",
+   "answer": "SE-02",
+   "issuer": "Visa",
+   "period": "september 30 2021",
+   "source": "SE-02",
+   "source_sha": "7304703b3f0c58be",
+   "n_rows": 12,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net income | — | — | — | — | — | 14,957 | — | 14,957",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "H26328cb6",
+   "header": "Roku, Inc. — Balance-December 31, 2020 — H26328cb6",
+   "table": "Roku, Inc. — Balance-December 31, 2020",
+   "answer": "SE-01",
+   "issuer": "Roku",
+   "period": "december 31 2020",
+   "source": "SE-01",
+   "source_sha": "94181fd71166ea06",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    5,
+    8
+   ],
+   "evidence_labels": [
+    "Stock-based compensation expense",
+    "Balance-December 31, 2021"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 5,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "188,043",
+     "new": "209,577"
+    },
+    {
+     "op": "set",
+     "row": 8,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "2,856,572",
+     "new": "2,878,106"
+    }
+   ],
+   "note": "'Stock-based compensation expense' / 'Additional Paid-in Capital' 188043 -> 209577, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "Hdff00208",
+   "header": "Lyft, Inc. — Balance as of December 31, 2020 — Hdff00208",
+   "table": "Lyft, Inc. — Balance as of December 31, 2020",
+   "answer": "NONE",
+   "issuer": "Lyft",
+   "period": "december 31 2020",
+   "source": "SE-00",
+   "source_sha": "0decb642c1af60d8",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "He8b59e94",
+   "header": "Chevron Corporation — Balance at December 31, 2022 — He8b59e94",
+   "table": "Chevron Corporation — Balance at December 31, 2022",
+   "answer": "SE-03",
+   "issuer": "Chevron",
+   "period": "december 31 2022",
+   "source": "SE-03",
+   "source_sha": "70b5deefd65be1c6",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 7,
+     "column": "",
+     "old": "Other comprehensive income | — | — | (162) | — | (162) | — | (162)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (balances left as filed)"
+  },
+  {
+   "id": "H7a707643",
+   "header": "The Home Depot, Inc. — Fiscal 2021 — H7a707643",
+   "table": "The Home Depot, Inc. — Fiscal 2021",
+   "answer": "SE-01",
+   "issuer": "Home Depot",
+   "period": "fiscal 2021",
+   "source": "SE-01",
+   "source_sha": "f518f24b204ce288",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    5,
+    11
+   ],
+   "evidence_labels": [
+    "Cash dividends",
+    "Balance at end of fiscal 2021"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 5,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "(6,985)",
+     "new": "(6,477)"
+    },
+    {
+     "op": "set",
+     "row": 11,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "67,580",
+     "new": "68,088"
+    }
+   ],
+   "note": "'Cash dividends' / 'Retained Earnings' -6985 -> -6477, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "Hc38719ff",
+   "header": "Boston Scientific Corporation — Balance at Year Ended December 31, 2023 — Hc38719ff",
+   "table": "Boston Scientific Corporation — Balance at Year Ended December 31, 2023",
+   "answer": "SE-02",
+   "issuer": "Boston Scientific",
+   "period": "december 31 2023",
+   "source": "SE-02",
+   "source_sha": "a163d0b234dfc3d6",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 4,
+     "column": "",
+     "old": "Net income (loss) | — | — | — | — | — | — | 1,592 | — | 1,592 | — | 1,592",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (loss) (balances left as filed)"
+  },
+  {
+   "id": "Haddbe651",
+   "header": "Amazon.com, Inc. — Balance as of December 31, 2021 — Haddbe651",
+   "table": "Amazon.com, Inc. — Balance as of December 31, 2021",
+   "answer": "SE-03",
+   "issuer": "Amazon",
+   "period": "december 31 2021",
+   "source": "SE-03",
+   "source_sha": "0b5aeacf4a07b7c1",
+   "n_rows": 5,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive income (loss) | — | — | — | — | (3,111) | — | (3,111)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (loss) (balances left as filed)"
+  },
+  {
+   "id": "Hb9a74b0f",
+   "header": "ON Semiconductor Corporation — Balance as of December 31, 2021 — Hb9a74b0f",
+   "table": "ON Semiconductor Corporation — Balance as of December 31, 2021",
+   "answer": "NONE",
+   "issuer": "ON Semiconductor",
+   "period": "december 31 2021",
+   "source": "SE-00",
+   "source_sha": "5d9df7ffb98546d0",
+   "n_rows": 13,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H8a8351a9",
+   "header": "Meta Platforms, Inc. — Balances at December 31, 2020 — H8a8351a9",
+   "table": "Meta Platforms, Inc. — Balances at December 31, 2020",
+   "answer": "NONE",
+   "issuer": "Meta Platforms",
+   "period": "december 31 2020",
+   "source": "SE-00",
+   "source_sha": "fe0de2d738c7e6f0",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H713d00fb",
+   "header": "NXP Semiconductors N.V. — Balance as of December 31, 2022 — H713d00fb",
+   "table": "NXP Semiconductors N.V. — Balance as of December 31, 2022",
+   "answer": "SE-01",
+   "issuer": "NXP Semiconductors",
+   "period": "december 31 2022",
+   "source": "SE-01",
+   "source_sha": "229cb76360a90661",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    5,
+    8
+   ],
+   "evidence_labels": [
+    "Shares issued pursuant to stock awards",
+    "December 31, 2023"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 5,
+     "src_row": null,
+     "column": "Treasury Shares at Cost",
+     "old": "638",
+     "new": "732"
+    },
+    {
+     "op": "set",
+     "row": 8,
+     "src_row": null,
+     "column": "Treasury Shares at Cost",
+     "old": "(3,210)",
+     "new": "(3,116)"
+    }
+   ],
+   "note": "'Shares issued pursuant to stock awards' / 'Treasury Shares at Cost' 638 -> 732, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H5071ceb7",
+   "header": "Etsy, Inc. — Balance as of December 31, 2022 — H5071ceb7",
+   "table": "Etsy, Inc. — Balance as of December 31, 2022",
+   "answer": "SE-03",
+   "issuer": "Etsy",
+   "period": "december 31 2022",
+   "source": "SE-03",
+   "source_sha": "176e2454da8ee3a3",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 8,
+     "column": "",
+     "old": "Other comprehensive income | — | — | — | — | 46,747 | 46,747",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (balances left as filed)"
+  },
+  {
+   "id": "H9bc05258",
+   "header": "Seagate Technology Holdings PLC — Balance at, July 3, 2020 — H9bc05258",
+   "table": "Seagate Technology Holdings PLC — Balance at, July 3, 2020",
+   "answer": "NONE",
+   "issuer": "Seagate Technology",
+   "period": "july 3 2020",
+   "source": "SE-00",
+   "source_sha": "0eb5a7e53843e2d4",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H234bd233",
+   "header": "ExxonMobil Corporation — Balance as of December 31, 2021 — H234bd233",
+   "table": "ExxonMobil Corporation — Balance as of December 31, 2021",
+   "answer": "NONE",
+   "issuer": "ExxonMobil",
+   "period": "december 31 2021",
+   "source": "SE-00",
+   "source_sha": "73873a95416a32ce",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H8c806a6e",
+   "header": "Berkshire Hathaway Inc. — Balance at December 31, 2022 — H8c806a6e",
+   "table": "Berkshire Hathaway Inc. — Balance at December 31, 2022",
+   "answer": "SE-02",
+   "issuer": "Berkshire Hathaway",
+   "period": "december 31 2022",
+   "source": "SE-02",
+   "source_sha": "29b327587dc1051c",
+   "n_rows": 5,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net earnings (loss) | — | — | 96,223 | — | 924 | 97,147",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net earnings (loss) (balances left as filed)"
+  },
+  {
+   "id": "H88118997",
+   "header": "Baxter International Inc. — Balance as of January 1, 2021 — H88118997",
+   "table": "Baxter International Inc. — Balance as of January 1, 2021",
+   "answer": "NONE",
+   "issuer": "Baxter International",
+   "period": "january 1 2021",
+   "source": "SE-00",
+   "source_sha": "196ceed13e8d7866",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "Heb0fc25d",
+   "header": "Peloton Interactive, Inc. — Balance - June 30, 2023 — Heb0fc25d",
+   "table": "Peloton Interactive, Inc. — Balance - June 30, 2023",
+   "answer": "SE-02",
+   "issuer": "Peloton",
+   "period": "june 30 2023",
+   "source": "SE-02",
+   "source_sha": "6905b0052ee4822e",
+   "n_rows": 5,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 5,
+     "column": "",
+     "old": "Net loss | — | — | — | — | (551.9) | (551.9)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net loss (balances left as filed)"
+  },
+  {
+   "id": "H2347ccea",
+   "header": "Robinhood Markets, Inc. — Balance as of December 31, 2022 — H2347ccea",
+   "table": "Robinhood Markets, Inc. — Balance as of December 31, 2022",
+   "answer": "SE-02",
+   "issuer": "Robinhood",
+   "period": "december 31 2022",
+   "source": "SE-02",
+   "source_sha": "1e7646d642f5fcfb",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net loss | — | — | — | — | (541) | (541)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net loss (balances left as filed)"
+  },
+  {
+   "id": "Hf236d854",
+   "header": "AMD — Balance at December 30, 2023 — Hf236d854",
+   "table": "AMD — Balance at December 30, 2023",
+   "answer": "SE-03",
+   "issuer": "AMD",
+   "period": "december 30 2023",
+   "source": "SE-03",
+   "source_sha": "dad80f43fbd402bc",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 9,
+     "column": "",
+     "old": "Other comprehensive income (loss) | — | — | — | — | 31 | 31",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (loss) (balances left as filed)"
+  },
+  {
+   "id": "Hbd34ca35",
+   "header": "Microchip Technology Incorporated — Balance at March 31, 2021 — Hbd34ca35",
+   "table": "Microchip Technology Incorporated — Balance at March 31, 2021",
+   "answer": "NONE",
+   "issuer": "Microchip Technology",
+   "period": "march 31 2021",
+   "source": "SE-00",
+   "source_sha": "967a2d7ab0e0ea8c",
+   "n_rows": 12,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H9dc7b8f4",
+   "header": "Cisco Systems, Inc. — BALANCE AT JULY 31, 2021 — H9dc7b8f4",
+   "table": "Cisco Systems, Inc. — BALANCE AT JULY 31, 2021",
+   "answer": "NONE",
+   "issuer": "Cisco Systems",
+   "period": "july 31 2021",
+   "source": "SE-00",
+   "source_sha": "d13f7680dc61f834",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H4305f874",
+   "header": "NVIDIA Corporation — Balances, January 30, 2022 — H4305f874",
+   "table": "NVIDIA Corporation — Balances, January 30, 2022",
+   "answer": "SE-03",
+   "issuer": "NVIDIA",
+   "period": "january 30 2022",
+   "source": "SE-03",
+   "source_sha": "33e09e50588ed3c3",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive loss | — | — | — | — | (32) | — | (32)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive loss (balances left as filed)"
+  },
+  {
+   "id": "H29ea0c20",
+   "header": "AMD — Balance at December 25, 2021 — H29ea0c20",
+   "table": "AMD — Balance at December 25, 2021",
+   "answer": "SE-01",
+   "issuer": "AMD",
+   "period": "december 25 2021",
+   "source": "SE-01",
+   "source_sha": "89a6b5a491c0bdc5",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    3,
+    11
+   ],
+   "evidence_labels": [
+    "Stock-based compensation",
+    "Balance at December 25, 2021"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 3,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "379",
+     "new": "422"
+    },
+    {
+     "op": "set",
+     "row": 11,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "11,069",
+     "new": "11,112"
+    }
+   ],
+   "note": "'Stock-based compensation' / 'Additional Paid-in Capital' 379 -> 422, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H6981269f",
+   "header": "Virgin Galactic Holdings, Inc. — Balance at December 31, 2021 — H6981269f",
+   "table": "Virgin Galactic Holdings, Inc. — Balance at December 31, 2021",
+   "answer": "NONE",
+   "issuer": "Virgin Galactic",
+   "period": "december 31 2021",
+   "source": "SE-00",
+   "source_sha": "dadab803432e065a",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "Hb0508a06",
+   "header": "UnitedHealth Group — Balance at January 1, 2021 — Hb0508a06",
+   "table": "UnitedHealth Group — Balance at January 1, 2021",
+   "answer": "SE-03",
+   "issuer": "UnitedHealth Group",
+   "period": "january 1 2021",
+   "source": "SE-03",
+   "source_sha": "77ba0558a4a77278",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive loss | — | — | — | — | (913) | (657) | — | (1,570)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive loss (balances left as filed)"
+  },
+  {
+   "id": "Hb457c4cb",
+   "header": "Tesla, Inc. — Balance at December 31, 2020 — Hb457c4cb",
+   "table": "Tesla, Inc. — Balance at December 31, 2020",
+   "answer": "SE-03",
+   "issuer": "Tesla",
+   "period": "december 31 2020",
+   "source": "SE-03",
+   "source_sha": "cff25b163e98a3cd",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 11,
+     "column": "",
+     "old": "Other comprehensive loss | — | — | — | (309) | — | (309) | — | (309)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive loss (balances left as filed)"
+  },
+  {
+   "id": "Hbccbad19",
+   "header": "Philip Morris International Inc. — Balances, January 1, 2021 — Hbccbad19",
+   "table": "Philip Morris International Inc. — Balances, January 1, 2021",
+   "answer": "SE-03",
+   "issuer": "Philip Morris",
+   "period": "january 1 2021",
+   "source": "SE-03",
+   "source_sha": "f744085b2c9ebb78",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive earnings (losses), net of income taxes | — | — | — | 1,604 | — | (79) | 1,525",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive earnings (losses), net of inco (balances left as filed)"
+  },
+  {
+   "id": "He08dcf93",
+   "header": "Cisco Systems, Inc. — BALANCE AT JULY 30, 2022 — He08dcf93",
+   "table": "Cisco Systems, Inc. — BALANCE AT JULY 30, 2022",
+   "answer": "SE-01",
+   "issuer": "Cisco Systems",
+   "period": "july 30 2022",
+   "source": "SE-01",
+   "source_sha": "01b9aa214da39a9d",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    6,
+    10
+   ],
+   "evidence_labels": [
+    "Shares repurchased for tax withholdings on vesting of restricted stock units and other",
+    "BALANCE AT JULY 29, 2023"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 6,
+     "src_row": null,
+     "column": "Common Stock and Additional Paid-in Capital",
+     "old": "(551)",
+     "new": "(609)"
+    },
+    {
+     "op": "set",
+     "row": 10,
+     "src_row": null,
+     "column": "Common Stock and Additional Paid-in Capital",
+     "old": "44,289",
+     "new": "44,231"
+    }
+   ],
+   "note": "'Shares repurchased for tax withholdings ' / 'Common Stock and Additional Pa' -551 -> -609, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "Hcd405f1e",
+   "header": "Box — Balance as of January 31, 2021 — Hcd405f1e",
+   "table": "Box — Balance as of January 31, 2021",
+   "answer": "SE-02",
+   "issuer": "Box",
+   "period": "january 31 2021",
+   "source": "SE-02",
+   "source_sha": "6d59c69f0bd2b7a7",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 9,
+     "column": "",
+     "old": "Net loss | — | — | — | — | (41,459) | (41,459)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net loss (balances left as filed)"
+  },
+  {
+   "id": "H2839a882",
+   "header": "Abbott Laboratories — Balance at 2023 — H2839a882",
+   "table": "Abbott Laboratories — Balance at 2023",
+   "answer": "SE-01",
+   "issuer": "Abbott Laboratories",
+   "period": "2023",
+   "source": "SE-01",
+   "source_sha": "804d6d6b9e074e54",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    6,
+    11
+   ],
+   "evidence_labels": [
+    "Net earnings",
+    "End of Year 2023"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 6,
+     "src_row": null,
+     "column": "Earnings Employed in the Business",
+     "old": "5,723",
+     "new": "4,950"
+    },
+    {
+     "op": "set",
+     "row": 11,
+     "src_row": null,
+     "column": "Earnings Employed in the Business",
+     "old": "37,554",
+     "new": "36,781"
+    }
+   ],
+   "note": "'Net earnings' / 'Earnings Employed in the Busin' 5723 -> 4950, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "Hd2beedc3",
+   "header": "Netflix, Inc. — Balances as of December 31, 2020 — Hd2beedc3",
+   "table": "Netflix, Inc. — Balances as of December 31, 2020",
+   "answer": "SE-03",
+   "issuer": "Netflix",
+   "period": "december 31 2020",
+   "source": "SE-03",
+   "source_sha": "45e597c2e82a4e55",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive loss | — | — | — | (84,893) | — | (84,893)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive loss (balances left as filed)"
+  },
+  {
+   "id": "H1b4df794",
+   "header": "The Allstate Corporation — Balance at 2022 — H1b4df794",
+   "table": "The Allstate Corporation — Balance at 2022",
+   "answer": "NONE",
+   "issuer": "Allstate",
+   "period": "2022",
+   "source": "SE-00",
+   "source_sha": "b5b7bb07febc87ff",
+   "n_rows": 13,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H5c992d5d",
+   "header": "FedEx Corporation — Balance at May 31, 2020 — H5c992d5d",
+   "table": "FedEx Corporation — Balance at May 31, 2020",
+   "answer": "SE-02",
+   "issuer": "FedEx",
+   "period": "may 31 2020",
+   "source": "SE-02",
+   "source_sha": "72597f6522e1a01f",
+   "n_rows": 5,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net income | — | — | 5,231 | — | — | 5,231",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "H04c6ec03",
+   "header": "Caterpillar Inc. — Balance at December 31, 2021 — H04c6ec03",
+   "table": "Caterpillar Inc. — Balance at December 31, 2021",
+   "answer": "NONE",
+   "issuer": "Caterpillar",
+   "period": "december 31 2021",
+   "source": "SE-00",
+   "source_sha": "eea4bc5a0525124b",
+   "n_rows": 14,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "Hd7c8f2e9",
+   "header": "NIO Inc. — Balance as of December 31, 2022 — Hd7c8f2e9",
+   "table": "NIO Inc. — Balance as of December 31, 2022",
+   "answer": "SE-02",
+   "issuer": "NIO",
+   "period": "december 31 2022",
+   "source": "SE-02",
+   "source_sha": "625ebed097eb419c",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 9,
+     "column": "",
+     "old": "Net loss | — | — | — | — | — | — | (20,843,804) | (20,843,804) | 124,051 | (20,719,753)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net loss (balances left as filed)"
+  },
+  {
+   "id": "H4d48cce9",
+   "header": "Morgan Stanley — Year 2023 — H4d48cce9",
+   "table": "Morgan Stanley — Year 2023",
+   "answer": "SE-03",
+   "issuer": "Morgan Stanley",
+   "period": "year 2023",
+   "source": "SE-03",
+   "source_sha": "7e3d8b19a59325dd",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 7,
+     "column": "",
+     "old": "Net change in Accumulated other comprehensive income (loss) | — | — | — | — | — | (168) | — | — | — | (168)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net change in Accumulated other comprehensive inco (balances left as filed)"
+  },
+  {
+   "id": "H8b612ab6",
+   "header": "Starbucks Corporation — Balance at October 3, 2021 — H8b612ab6",
+   "table": "Starbucks Corporation — Balance at October 3, 2021",
+   "answer": "SE-02",
+   "issuer": "Starbucks",
+   "period": "october 3 2021",
+   "source": "SE-02",
+   "source_sha": "603aa3e0cde33239",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net earnings | — | — | — | 3,281.6 | — | 3,281.6 | 1.8 | 3,283.4",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net earnings (balances left as filed)"
+  },
+  {
+   "id": "Hb8574300",
+   "header": "Lucid Group, Inc. — Balance as of December 31, 2021 — Hb8574300",
+   "table": "Lucid Group, Inc. — Balance as of December 31, 2021",
+   "answer": "SE-01",
+   "issuer": "Lucid Motors",
+   "period": "december 31 2021",
+   "source": "SE-01",
+   "source_sha": "fffbf00b431eb758",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    10,
+    11
+   ],
+   "evidence_labels": [
+    "Stock-based compensation",
+    "Balance as of December 31, 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 10,
+     "src_row": null,
+     "column": "Additional Paid-In Capital",
+     "old": "423,500",
+     "new": "467,086"
+    },
+    {
+     "op": "set",
+     "row": 11,
+     "src_row": null,
+     "column": "Additional Paid-In Capital",
+     "old": "11,752,138",
+     "new": "11,795,724"
+    }
+   ],
+   "note": "'Stock-based compensation' / 'Additional Paid-In Capital' 423500 -> 467086, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H30c41648",
+   "header": "Visa Inc. — Balance at September 30, 2022 — H30c41648",
+   "table": "Visa Inc. — Balance at September 30, 2022",
+   "answer": "SE-01",
+   "issuer": "Visa",
+   "period": "september 30 2022",
+   "source": "SE-01",
+   "source_sha": "951157ecf830f86b",
+   "n_rows": 12,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    11,
+    12
+   ],
+   "evidence_labels": [
+    "Repurchase of class A common stock",
+    "Balance as of September 30, 2023"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 11,
+     "src_row": null,
+     "column": "Accumulated Income",
+     "old": "(11,598)",
+     "new": "(13,273)"
+    },
+    {
+     "op": "set",
+     "row": 12,
+     "src_row": null,
+     "column": "Accumulated Income",
+     "old": "18,040",
+     "new": "16,365"
+    }
+   ],
+   "note": "'Repurchase of class A common stock' / 'Accumulated Income' -11598 -> -13273, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "Hf1d1c80c",
+   "header": "Eli Lilly and Company — Balance at January 1, 2021 — Hf1d1c80c",
+   "table": "Eli Lilly and Company — Balance at January 1, 2021",
+   "answer": "SE-03",
+   "issuer": "Eli Lilly",
+   "period": "january 1 2021",
+   "source": "SE-03",
+   "source_sha": "68b8624b07ea1952",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive income, net of tax | — | — | — | — | — | 2,153.3 | — | — | — | 2,153.3",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income, net of tax (balances left as filed)"
+  },
+  {
+   "id": "H9b1faa8a",
+   "header": "Honeywell International Inc. — Years Ended December 31, 2023 — H9b1faa8a",
+   "table": "Honeywell International Inc. — Years Ended December 31, 2023",
+   "answer": "NONE",
+   "issuer": "Honeywell International",
+   "period": "years ended december 31 2023",
+   "source": "SE-00",
+   "source_sha": "e2d65ab3ee7ac7d9",
+   "n_rows": 15,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H3874ffd2",
+   "header": "Intel Corporation — Balance as of December 28, 2019 — H3874ffd2",
+   "table": "Intel Corporation — Balance as of December 28, 2019",
+   "answer": "NONE",
+   "issuer": "Intel",
+   "period": "december 28 2019",
+   "source": "SE-00",
+   "source_sha": "2f00f8373a5fd3b9",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H592d1499",
+   "header": "Block, Inc. — Balance at December 31, 2021 — H592d1499",
+   "table": "Block, Inc. — Balance at December 31, 2021",
+   "answer": "SE-02",
+   "issuer": "Block",
+   "period": "december 31 2021",
+   "source": "SE-02",
+   "source_sha": "a5b8d246a12420ce",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net loss | — | — | — | (540,747) | (12,258) | (553,005)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net loss (balances left as filed)"
+  },
+  {
+   "id": "Hf21e14f2",
+   "header": "Best Buy — Balances as of January 30, 2021 — Hf21e14f2",
+   "table": "Best Buy — Balances as of January 30, 2021",
+   "answer": "SE-01",
+   "issuer": "Best Buy",
+   "period": "january 30 2021",
+   "source": "SE-01",
+   "source_sha": "0e8f7f8a517cfe99",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    6,
+    8
+   ],
+   "evidence_labels": [
+    "Common stock dividends, $2.80 per share",
+    "Balances as of January 29, 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 6,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "(702)",
+     "new": "(761)"
+    },
+    {
+     "op": "set",
+     "row": 8,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "2,668",
+     "new": "2,609"
+    }
+   ],
+   "note": "'Common stock dividends, $2.80 per share' / 'Retained Earnings' -702 -> -761, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "Hc42e15e4",
+   "header": "Marriott International, Inc. — Balance at December 31, 2021 — Hc42e15e4",
+   "table": "Marriott International, Inc. — Balance at December 31, 2021",
+   "answer": "SE-03",
+   "issuer": "Marriott",
+   "period": "december 31 2021",
+   "source": "SE-03",
+   "source_sha": "5a1fa8b220a70d04",
+   "n_rows": 6,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive loss | — | (387) | — | — | — | — | (387)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive loss (balances left as filed)"
+  },
+  {
+   "id": "H6a5b8b27",
+   "header": "Microsoft Corporation — Year Ended June 30, 2022 — H6a5b8b27",
+   "table": "Microsoft Corporation — Year Ended June 30, 2022",
+   "answer": "SE-01",
+   "issuer": "Microsoft",
+   "period": "june 30 2022",
+   "source": "SE-01",
+   "source_sha": "b5b1d2dd49a81334",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    2,
+    9
+   ],
+   "evidence_labels": [
+    "Common stock issued",
+    "Balance, end of period (June 30, 2022)"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 2,
+     "src_row": null,
+     "column": "Common Stock and Paid-in Capital",
+     "old": "1,841",
+     "new": "1,919"
+    },
+    {
+     "op": "set",
+     "row": 9,
+     "src_row": null,
+     "column": "Common Stock and Paid-in Capital",
+     "old": "86,939",
+     "new": "87,017"
+    }
+   ],
+   "note": "'Common stock issued' / 'Common Stock and Paid-in Capit' 1841 -> 1919, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H4b562137",
+   "header": "PepsiCo, Inc. — Fiscal Year Ended December 31, 2022 — H4b562137",
+   "table": "PepsiCo, Inc. — Fiscal Year Ended December 31, 2022",
+   "answer": "SE-02",
+   "issuer": "PepsiCo",
+   "period": "december 31 2022",
+   "source": "SE-02",
+   "source_sha": "ce1c56448ce20e36",
+   "n_rows": 13,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 7,
+     "column": "",
+     "old": "Net income attributable to PepsiCo | — | — | — | 8,910 | — | — | — | — | 8,910",
+     "new": ""
+    },
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 11,
+     "column": "",
+     "old": "Net income attributable to noncontrolling interests | — | — | — | — | — | — | — | 68 | 68",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income attributable to PepsiCo; Net income attributable to noncontrolling interest (balances left as filed)"
+  },
+  {
+   "id": "Hca5a12df",
+   "header": "NVIDIA Corporation — Balances, January 26, 2020 — Hca5a12df",
+   "table": "NVIDIA Corporation — Balances, January 26, 2020",
+   "answer": "SE-02",
+   "issuer": "NVIDIA",
+   "period": "january 26 2020",
+   "source": "SE-02",
+   "source_sha": "c01fd1a9599217c0",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net income | — | — | — | — | — | 4,332 | 4,332",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "H0de9d37e",
+   "header": "International Business Machines Corporation — Equity, January 1, 2023 — H0de9d37e",
+   "table": "International Business Machines Corporation — Equity, January 1, 2023",
+   "answer": "NONE",
+   "issuer": "IBM",
+   "period": "equity january 1 2023",
+   "source": "SE-00",
+   "source_sha": "769bbc8096c76102",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "Hfe5eb0ca",
+   "header": "General Motors Company — Balance at December 31, 2021 — Hfe5eb0ca",
+   "table": "General Motors Company — Balance at December 31, 2021",
+   "answer": "SE-03",
+   "issuer": "General Motors",
+   "period": "december 31 2021",
+   "source": "SE-03",
+   "source_sha": "34fd378d12e0474f",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive income (loss) | — | — | — | 1,368 | (31) | 1,337",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (loss) (balances left as filed)"
+  },
+  {
+   "id": "H7a18b5ca",
+   "header": "Walgreens Boots Alliance, Inc. — Balance at August 31, 2022 — H7a18b5ca",
+   "table": "Walgreens Boots Alliance, Inc. — Balance at August 31, 2022",
+   "answer": "NONE",
+   "issuer": "Walgreens Boots Alliance",
+   "period": "august 31 2022",
+   "source": "SE-00",
+   "source_sha": "1af522d53d43ebaa",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "Ha5c8b8c0",
+   "header": "Block, Inc. — Balance at December 31, 2020 — Ha5c8b8c0",
+   "table": "Block, Inc. — Balance at December 31, 2020",
+   "answer": "NONE",
+   "issuer": "Block",
+   "period": "december 31 2020",
+   "source": "SE-00",
+   "source_sha": "03e03cd0a44c8c4f",
+   "n_rows": 12,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H44bf5b48",
+   "header": "FedEx Corporation — Balance at May 31, 2021 — H44bf5b48",
+   "table": "FedEx Corporation — Balance at May 31, 2021",
+   "answer": "SE-01",
+   "issuer": "FedEx",
+   "period": "may 31 2021",
+   "source": "SE-01",
+   "source_sha": "f65a3671968d95af",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    2,
+    7
+   ],
+   "evidence_labels": [
+    "Net income",
+    "Balance at May 31, 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 2,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "3,826",
+     "new": "3,570"
+    },
+    {
+     "op": "set",
+     "row": 7,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "32,782",
+     "new": "32,526"
+    }
+   ],
+   "note": "'Net income' / 'Retained Earnings' 3826 -> 3570, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H77e80794",
+   "header": "NXP Semiconductors N.V. — Balance as of December 31, 2021 — H77e80794",
+   "table": "NXP Semiconductors N.V. — Balance as of December 31, 2021",
+   "answer": "SE-02",
+   "issuer": "NXP Semiconductors",
+   "period": "december 31 2021",
+   "source": "SE-02",
+   "source_sha": "da03cd348f6a145e",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net income (loss) | — | — | — | — | — | 2,787 | 2,787 | 46 | 2,833",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (loss) (balances left as filed)"
+  },
+  {
+   "id": "Hc07c5948",
+   "header": "Etsy, Inc. — Balance as of December 31, 2021 — Hc07c5948",
+   "table": "Etsy, Inc. — Balance as of December 31, 2021",
+   "answer": "SE-02",
+   "issuer": "Etsy",
+   "period": "december 31 2021",
+   "source": "SE-02",
+   "source_sha": "45a6a86d030aae12",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 8,
+     "column": "",
+     "old": "Net loss | — | — | — | (694,288) | — | (694,288)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net loss (balances left as filed)"
+  },
+  {
+   "id": "Hf3162ca0",
+   "header": "Boston Scientific Corporation — Balance at Year Ended December 31, 2022 — Hf3162ca0",
+   "table": "Boston Scientific Corporation — Balance at Year Ended December 31, 2022",
+   "answer": "NONE",
+   "issuer": "Boston Scientific",
+   "period": "december 31 2022",
+   "source": "SE-00",
+   "source_sha": "ab99c03e248b9a4f",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H9073e56f",
+   "header": "AT&T — Balance at 2023 — H9073e56f",
+   "table": "AT&T — Balance at 2023",
+   "answer": "SE-03",
+   "issuer": "ATandT",
+   "period": "2023",
+   "source": "SE-03",
+   "source_sha": "ae4a14164e48a65b",
+   "n_rows": 13,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 9,
+     "column": "",
+     "old": "Other comprehensive income (loss) attributable to AT&T | — | — | — | — | (466) | — | (466)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (loss) attributable to  (balances left as filed)"
+  },
+  {
+   "id": "H328d0ca5",
+   "header": "PepsiCo, Inc. — Fiscal Year Ended December 30, 2023 — H328d0ca5",
+   "table": "PepsiCo, Inc. — Fiscal Year Ended December 30, 2023",
+   "answer": "SE-03",
+   "issuer": "PepsiCo",
+   "period": "december 30 2023",
+   "source": "SE-03",
+   "source_sha": "63cc201e30ed5d70",
+   "n_rows": 13,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 9,
+     "column": "",
+     "old": "Other comprehensive (loss)/income attributable to PepsiCo | — | — | — | — | (232) | — | — | — | (232)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive (loss)/income attributable to  (balances left as filed)"
+  },
+  {
+   "id": "H555f0396",
+   "header": "Berkshire Hathaway Inc. — Balance at December 31, 2021 — H555f0396",
+   "table": "Berkshire Hathaway Inc. — Balance at December 31, 2021",
+   "answer": "SE-03",
+   "issuer": "Berkshire Hathaway",
+   "period": "december 31 2021",
+   "source": "SE-03",
+   "source_sha": "e3cb552ee18d29cf",
+   "n_rows": 5,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive income, net | — | 3,071 | — | — | (61) | 3,010",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income, net (balances left as filed)"
+  },
+  {
+   "id": "Hf921ee0a",
+   "header": "Marriott International, Inc. — Balance at December 31, 2020 — Hf921ee0a",
+   "table": "Marriott International, Inc. — Balance at December 31, 2020",
+   "answer": "SE-02",
+   "issuer": "Marriott",
+   "period": "december 31 2020",
+   "source": "SE-02",
+   "source_sha": "0ae2ff767716ed6d",
+   "n_rows": 4,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net income | — | 1,099 | — | — | 1,099 | — | —",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "H55b9d1cf",
+   "header": "Lucid Group, Inc. — Balance as of December 31, 2022 — H55b9d1cf",
+   "table": "Lucid Group, Inc. — Balance as of December 31, 2022",
+   "answer": "SE-03",
+   "issuer": "Lucid Motors",
+   "period": "december 31 2022",
+   "source": "SE-03",
+   "source_sha": "24150ce4d4d00f20",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive income | — | — | — | — | 16,422 | — | 16,422",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (balances left as filed)"
+  },
+  {
+   "id": "H4fda673f",
+   "header": "Oracle Corporation — Balances as of May 31, 2020 — H4fda673f",
+   "table": "Oracle Corporation — Balances as of May 31, 2020",
+   "answer": "SE-01",
+   "issuer": "Oracle",
+   "period": "may 31 2020",
+   "source": "SE-01",
+   "source_sha": "2fec5c317608a28f",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    7,
+    11
+   ],
+   "evidence_labels": [
+    "Cash dividends declared ($1.04 per share)",
+    "Balances as of May 31, 2021"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 7,
+     "src_row": null,
+     "column": "Accumulated Deficit",
+     "old": "(3,063)",
+     "new": "(3,439)"
+    },
+    {
+     "op": "set",
+     "row": 11,
+     "src_row": null,
+     "column": "Accumulated Deficit",
+     "old": "(20,120)",
+     "new": "(20,496)"
+    }
+   ],
+   "note": "'Cash dividends declared ($1.04 per share' / 'Accumulated Deficit' -3063 -> -3439, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H13f24e12",
+   "header": "Palantir Technologies Inc. — Balance as of December 31, 2022 — H13f24e12",
+   "table": "Palantir Technologies Inc. — Balance as of December 31, 2022",
+   "answer": "SE-01",
+   "issuer": "Palantir",
+   "period": "december 31 2022",
+   "source": "SE-01",
+   "source_sha": "7bde27fcafdb4b6c",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    4,
+    8
+   ],
+   "evidence_labels": [
+    "Stock-based compensation",
+    "Balance as of December 31, 2023"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 4,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "476,038",
+     "new": "428,915"
+    },
+    {
+     "op": "set",
+     "row": 8,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "9,122,173",
+     "new": "9,075,050"
+    }
+   ],
+   "note": "'Stock-based compensation' / 'Additional Paid-in Capital' 476038 -> 428915, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H412b3aff",
+   "header": "Baxter International Inc. — Balance as of December 31, 2021 — H412b3aff",
+   "table": "Baxter International Inc. — Balance as of December 31, 2021",
+   "answer": "SE-01",
+   "issuer": "Baxter International",
+   "period": "december 31 2021",
+   "source": "SE-01",
+   "source_sha": "ffefb1d57bb04cca",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    6,
+    8
+   ],
+   "evidence_labels": [
+    "Dividends declared on common stock",
+    "Balance as of December 31, 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 6,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "(582)",
+     "new": "(541)"
+    },
+    {
+     "op": "set",
+     "row": 8,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "14,050",
+     "new": "14,091"
+    }
+   ],
+   "note": "'Dividends declared on common stock' / 'Retained Earnings' -582 -> -541, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "Hc9b3224e",
+   "header": "Microsoft Corporation — Year Ended June 30, 2024 — Hc9b3224e",
+   "table": "Microsoft Corporation — Year Ended June 30, 2024",
+   "answer": "SE-03",
+   "issuer": "Microsoft",
+   "period": "june 30 2024",
+   "source": "SE-03",
+   "source_sha": "16fe471bf0a5b86b",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 8,
+     "column": "",
+     "old": "Other comprehensive income (loss) | — | — | 753 | 753",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (loss) (balances left as filed)"
+  },
+  {
+   "id": "H9e844b08",
+   "header": "Alphabet Inc. — Balance as of December 31, 2021 — H9e844b08",
+   "table": "Alphabet Inc. — Balance as of December 31, 2021",
+   "answer": "SE-02",
+   "issuer": "Alphabet (Google)",
+   "period": "december 31 2021",
+   "source": "SE-02",
+   "source_sha": "316fc617df6d2fc4",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 7,
+     "column": "",
+     "old": "Net income | 0 | 0 | 0 | 59,972 | 59,972",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "Hfed7fac6",
+   "header": "Target Corporation — Balance at January 28, 2023 — Hfed7fac6",
+   "table": "Target Corporation — Balance at January 28, 2023",
+   "answer": "SE-02",
+   "issuer": "Target",
+   "period": "january 28 2023",
+   "source": "SE-02",
+   "source_sha": "75c039fe9685e86b",
+   "n_rows": 5,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net earnings | — | — | — | 4,138 | — | 4,138",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net earnings (balances left as filed)"
+  },
+  {
+   "id": "H800e400e",
+   "header": "Procter & Gamble Company — BALANCE JUNE 30, 2020 — H800e400e",
+   "table": "Procter & Gamble Company — BALANCE JUNE 30, 2020",
+   "answer": "SE-01",
+   "issuer": "Procter and Gamble",
+   "period": "june 30 2020",
+   "source": "SE-01",
+   "source_sha": "61a391a295cd3dd2",
+   "n_rows": 11,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    10,
+    11
+   ],
+   "evidence_labels": [
+    "Noncontrolling interest, net",
+    "BALANCE JUNE 30, 2021"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 10,
+     "src_row": null,
+     "column": "Noncontrolling Interest",
+     "old": "(131)",
+     "new": "(150)"
+    },
+    {
+     "op": "set",
+     "row": 11,
+     "src_row": null,
+     "column": "Noncontrolling Interest",
+     "old": "276",
+     "new": "257"
+    }
+   ],
+   "note": "'Noncontrolling interest, net' / 'Noncontrolling Interest' -131 -> -150, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "Hc476daa2",
+   "header": "Lockheed Martin Corporation — Balance at December 31, 2021 — Hc476daa2",
+   "table": "Lockheed Martin Corporation — Balance at December 31, 2021",
+   "answer": "SE-03",
+   "issuer": "Lockheed Martin",
+   "period": "december 31 2021",
+   "source": "SE-03",
+   "source_sha": "f856319f1154d337",
+   "n_rows": 6,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive income, net of tax | — | — | — | 2,983 | 2,983 | — | 2,983",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income, net of tax (balances left as filed)"
+  },
+  {
+   "id": "H5fc1abf0",
+   "header": "Netflix, Inc. — Balances as of December 31, 2022 — H5fc1abf0",
+   "table": "Netflix, Inc. — Balances as of December 31, 2022",
+   "answer": "SE-02",
+   "issuer": "Netflix",
+   "period": "december 31 2022",
+   "source": "SE-02",
+   "source_sha": "f37e6c2610d79b88",
+   "n_rows": 6,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net income | — | — | — | — | 5,407,990 | 5,407,990",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "Hff319cca",
+   "header": "Texas Instruments — Balance at December 31, 2020 — Hff319cca",
+   "table": "Texas Instruments — Balance at December 31, 2020",
+   "answer": "NONE",
+   "issuer": "Texas Instruments",
+   "period": "december 31 2020",
+   "source": "SE-00",
+   "source_sha": "075ac1009f6c73d1",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H03ced754",
+   "header": "Applied Materials, Inc. — Balance at October 25, 2020 — H03ced754",
+   "table": "Applied Materials, Inc. — Balance at October 25, 2020",
+   "answer": "SE-03",
+   "issuer": "Applied Materials",
+   "period": "october 25 2020",
+   "source": "SE-03",
+   "source_sha": "828601245dc9428a",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive income (loss), net of tax | — | — | — | — | — | — | 39 | 39",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (loss), net of tax (balances left as filed)"
+  },
+  {
+   "id": "Hb62bb344",
+   "header": "The Walt Disney Company — Balance at October 1, 2022 — Hb62bb344",
+   "table": "The Walt Disney Company — Balance at October 1, 2022",
+   "answer": "SE-01",
+   "issuer": "Disney",
+   "period": "october 1 2022",
+   "source": "SE-01",
+   "source_sha": "8be4730a0ecce1c1",
+   "n_rows": 6,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    2,
+    6
+   ],
+   "evidence_labels": [
+    "Comprehensive income",
+    "Balance at September 30, 2023"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 2,
+     "src_row": null,
+     "column": "Accumulated Other Comprehensive Income (Loss)",
+     "old": "827",
+     "new": "732"
+    },
+    {
+     "op": "set",
+     "row": 6,
+     "src_row": null,
+     "column": "Accumulated Other Comprehensive Income (Loss)",
+     "old": "(3,292)",
+     "new": "(3,387)"
+    }
+   ],
+   "note": "'Comprehensive income' / 'Accumulated Other Comprehensiv' 827 -> 732, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H860f52e1",
+   "header": "Qualcomm Incorporated — Year Ended September 25, 2022 — H860f52e1",
+   "table": "Qualcomm Incorporated — Year Ended September 25, 2022",
+   "answer": "SE-03",
+   "issuer": "Qualcomm",
+   "period": "september 25 2022",
+   "source": "SE-03",
+   "source_sha": "b9d1f1ac7024a9a8",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 8,
+     "column": "",
+     "old": "Other comprehensive income (loss) | — | — | (150) | (150)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (loss) (balances left as filed)"
+  },
+  {
+   "id": "Hbc259e41",
+   "header": "Nike, Inc. — Balance at May 31, 2021 — Hbc259e41",
+   "table": "Nike, Inc. — Balance at May 31, 2021",
+   "answer": "NONE",
+   "issuer": "Nike",
+   "period": "may 31 2021",
+   "source": "SE-00",
+   "source_sha": "318bd68c441c3724",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H8efa1af6",
+   "header": "Kellogg Company — Balance, January 2, 2021 — H8efa1af6",
+   "table": "Kellogg Company — Balance, January 2, 2021",
+   "answer": "SE-02",
+   "issuer": "Kellogg_s",
+   "period": "january 2 2021",
+   "source": "SE-02",
+   "source_sha": "7267184886336dab",
+   "n_rows": 4,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net income (loss) | — | — | 162 | — | — | — | 162",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (loss) (balances left as filed)"
+  },
+  {
+   "id": "Haabd3a55",
+   "header": "Box — Balance as of January 31, 2020 — Haabd3a55",
+   "table": "Box — Balance as of January 31, 2020",
+   "answer": "SE-03",
+   "issuer": "Box",
+   "period": "january 31 2020",
+   "source": "SE-03",
+   "source_sha": "bb8f2c235471f873",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 6,
+     "column": "",
+     "old": "Other comprehensive loss | — | — | — | (631) | — | (631)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive loss (balances left as filed)"
+  },
+  {
+   "id": "Hbe27b59b",
+   "header": "PepsiCo, Inc. — Fiscal Year Ended December 25, 2021 — Hbe27b59b",
+   "table": "PepsiCo, Inc. — Fiscal Year Ended December 25, 2021",
+   "answer": "SE-01",
+   "issuer": "PepsiCo",
+   "period": "december 25 2021",
+   "source": "SE-01",
+   "source_sha": "4b7c6e2eeeea9ac2",
+   "n_rows": 14,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    7,
+    14
+   ],
+   "evidence_labels": [
+    "Net income attributable to PepsiCo",
+    "Balance, end of fiscal 2021"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 7,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "7,618",
+     "new": "7,869"
+    },
+    {
+     "op": "set",
+     "row": 14,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "65,165",
+     "new": "65,416"
+    }
+   ],
+   "note": "'Net income attributable to PepsiCo' / 'Retained Earnings' 7618 -> 7869, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "Hdf16db01",
+   "header": "Oracle Corporation — Balances as of May 31, 2021 — Hdf16db01",
+   "table": "Oracle Corporation — Balances as of May 31, 2021",
+   "answer": "SE-02",
+   "issuer": "Oracle",
+   "period": "may 31 2021",
+   "source": "SE-02",
+   "source_sha": "124a9f95ed99a0c4",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 10,
+     "column": "",
+     "old": "Net income | — | — | 6,717 | — | 6,717 | 184 | 6,901",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "Hc6234cd7",
+   "header": "Apple Inc. — Balance at September 25, 2021 — Hc6234cd7",
+   "table": "Apple Inc. — Balance at September 25, 2021",
+   "answer": "SE-01",
+   "issuer": "Apple",
+   "period": "september 25 2021",
+   "source": "SE-01",
+   "source_sha": "0898a2b12916eeb1",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    8,
+    9
+   ],
+   "evidence_labels": [
+    "Other comprehensive income/(loss)",
+    "Ending balances, September 25, 2021"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 8,
+     "src_row": null,
+     "column": "Accumulated Other Comprehensive Income/(Loss)",
+     "old": "569",
+     "new": "491"
+    },
+    {
+     "op": "set",
+     "row": 9,
+     "src_row": null,
+     "column": "Accumulated Other Comprehensive Income/(Loss)",
+     "old": "163",
+     "new": "85"
+    }
+   ],
+   "note": "'Other comprehensive income/(loss)' / 'Accumulated Other Comprehensiv' 569 -> 491, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H71733c53",
+   "header": "Texas Instruments — Balance at December 31, 2021 — H71733c53",
+   "table": "Texas Instruments — Balance at December 31, 2021",
+   "answer": "SE-03",
+   "issuer": "Texas Instruments",
+   "period": "december 31 2021",
+   "source": "SE-03",
+   "source_sha": "f2a3f04070ab1af0",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 7,
+     "column": "",
+     "old": "Other comprehensive income (loss), net of taxes | — | — | — | — | (97) | (97)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (loss), net of taxes (balances left as filed)"
+  },
+  {
+   "id": "H5b8335d3",
+   "header": "Virgin Galactic Holdings, Inc. — Balance at December 31, 2022 — H5b8335d3",
+   "table": "Virgin Galactic Holdings, Inc. — Balance at December 31, 2022",
+   "answer": "SE-01",
+   "issuer": "Virgin Galactic",
+   "period": "december 31 2022",
+   "source": "SE-01",
+   "source_sha": "070b43e671fb0218",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    4,
+    8
+   ],
+   "evidence_labels": [
+    "Stock-based compensation",
+    "Balance at December 31, 2023"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 4,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "44,258",
+     "new": "42,183"
+    },
+    {
+     "op": "set",
+     "row": 8,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "2,631,197",
+     "new": "2,629,122"
+    }
+   ],
+   "note": "'Stock-based compensation' / 'Additional Paid-in Capital' 44258 -> 42183, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H68148b1f",
+   "header": "Adobe Inc. — Balance at December 2, 2022 — H68148b1f",
+   "table": "Adobe Inc. — Balance at December 2, 2022",
+   "answer": "SE-02",
+   "issuer": "Adobe",
+   "period": "december 2 2022",
+   "source": "SE-02",
+   "source_sha": "89003d35e38d43b0",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net income | — | — | — | 5,428 | — | — | — | 5,428",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "Ha6472e0d",
+   "header": "Visa Inc. — Balance at September 30, 2020 — Ha6472e0d",
+   "table": "Visa Inc. — Balance at September 30, 2020",
+   "answer": "SE-03",
+   "issuer": "Visa",
+   "period": "september 30 2020",
+   "source": "SE-03",
+   "source_sha": "9e71eb09484a8278",
+   "n_rows": 12,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive income (loss) | — | — | — | — | — | — | 82 | 82",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (loss) (balances left as filed)"
+  },
+  {
+   "id": "Hd8e5407e",
+   "header": "JPMorgan Chase & Co. — Year ended December 31, 2023 — Hd8e5407e",
+   "table": "JPMorgan Chase & Co. — Year ended December 31, 2023",
+   "answer": "SE-03",
+   "issuer": "JPMorgan Chase",
+   "period": "december 31 2023",
+   "source": "SE-03",
+   "source_sha": "467a8a8bb4c28b3c",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 7,
+     "column": "",
+     "old": "Other comprehensive income/(loss), after-tax | — | — | — | — | 6,898 | — | 6,898",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income/(loss), after-tax (balances left as filed)"
+  },
+  {
+   "id": "Ha24a904a",
+   "header": "Walgreens Boots Alliance, Inc. — Balance at August 31, 2020 — Ha24a904a",
+   "table": "Walgreens Boots Alliance, Inc. — Balance at August 31, 2020",
+   "answer": "SE-02",
+   "issuer": "Walgreens Boots Alliance",
+   "period": "august 31 2020",
+   "source": "SE-02",
+   "source_sha": "d7df25a1c0feac47",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net earnings (loss) | — | — | — | — | — | 2,542 | (31) | 2,512",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net earnings (loss) (balances left as filed)"
+  },
+  {
+   "id": "H27782f9e",
+   "header": "International Business Machines Corporation — Equity, January 1, 2022 — H27782f9e",
+   "table": "International Business Machines Corporation — Equity, January 1, 2022",
+   "answer": "SE-01",
+   "issuer": "IBM",
+   "period": "equity january 1 2022",
+   "source": "SE-01",
+   "source_sha": "cd2cc39c149d26d6",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    2,
+    9
+   ],
+   "evidence_labels": [
+    "Net income",
+    "Equity, December 31, 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 2,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "1,639",
+     "new": "1,756"
+    },
+    {
+     "op": "set",
+     "row": 9,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "149,825",
+     "new": "149,942"
+    }
+   ],
+   "note": "'Net income' / 'Retained Earnings' 1639 -> 1756, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H127c5590",
+   "header": "Whirlpool Corporation — Balance at December 31, 2021 — H127c5590",
+   "table": "Whirlpool Corporation — Balance at December 31, 2021",
+   "answer": "SE-03",
+   "issuer": "Whirlpool",
+   "period": "december 31 2021",
+   "source": "SE-03",
+   "source_sha": "945d7397c9b7069f",
+   "n_rows": 6,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive income (loss) | — | 267 | — | — | — | 267",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (loss) (balances left as filed)"
+  },
+  {
+   "id": "H18848ccd",
+   "header": "Procter & Gamble Company — BALANCE JUNE 30, 2023 — H18848ccd",
+   "table": "Procter & Gamble Company — BALANCE JUNE 30, 2023",
+   "answer": "SE-02",
+   "issuer": "Procter and Gamble",
+   "period": "june 30 2023",
+   "source": "SE-02",
+   "source_sha": "a46390d3b947eeae",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 2,
+     "column": "",
+     "old": "Net earnings | — | — | — | — | — | — | — | 14,653 | 85 | 14,738",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net earnings (balances left as filed)"
+  },
+  {
+   "id": "Heb7900fc",
+   "header": "Honda Motor Co., Ltd. — Balance at March 31, 2020 — Heb7900fc",
+   "table": "Honda Motor Co., Ltd. — Balance at March 31, 2020",
+   "answer": "SE-02",
+   "issuer": "Honda",
+   "period": "march 31 2020",
+   "source": "SE-02",
+   "source_sha": "b5da8ae018616101",
+   "n_rows": 5,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Net income | 2,033 | 1,912 | — | — | 121",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "H13c8f6d3",
+   "header": "Seagate Technology Holdings PLC — Balance at, July 1, 2022 — H13c8f6d3",
+   "table": "Seagate Technology Holdings PLC — Balance at, July 1, 2022",
+   "answer": "SE-03",
+   "issuer": "Seagate Technology",
+   "period": "july 1 2022",
+   "source": "SE-03",
+   "source_sha": "91d064e62b5814f8",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive income | — | — | — | 62 | — | 62",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (balances left as filed)"
+  },
+  {
+   "id": "H255b4233",
+   "header": "Tesla, Inc. — Balance at December 31, 2022 — H255b4233",
+   "table": "Tesla, Inc. — Balance at December 31, 2022",
+   "answer": "SE-02",
+   "issuer": "Tesla",
+   "period": "december 31 2022",
+   "source": "SE-02",
+   "source_sha": "e02cfe239b643f0b",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 6,
+     "column": "",
+     "old": "Net (loss) income | — | — | — | — | 14,997 | 14,997 | 73 | 15,070",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net (loss) income (balances left as filed)"
+  },
+  {
+   "id": "H784bdb2b",
+   "header": "Adobe Inc. — Balance at December 3, 2021 — H784bdb2b",
+   "table": "Adobe Inc. — Balance at December 3, 2021",
+   "answer": "SE-01",
+   "issuer": "Adobe",
+   "period": "december 3 2021",
+   "source": "SE-01",
+   "source_sha": "56c79b84c68b9232",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    2,
+    8
+   ],
+   "evidence_labels": [
+    "Net income",
+    "Balances at December 2, 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 2,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "4,756",
+     "new": "5,466"
+    },
+    {
+     "op": "set",
+     "row": 8,
+     "src_row": null,
+     "column": "Retained Earnings",
+     "old": "28,319",
+     "new": "29,029"
+    }
+   ],
+   "note": "'Net income' / 'Retained Earnings' 4756 -> 5466, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H75df8f2a",
+   "header": "Abbott Laboratories — Balance at 2022 — H75df8f2a",
+   "table": "Abbott Laboratories — Balance at 2022",
+   "answer": "SE-02",
+   "issuer": "Abbott Laboratories",
+   "period": "2022",
+   "source": "SE-02",
+   "source_sha": "c67a03112614067a",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 6,
+     "column": "",
+     "old": "Net earnings | — | — | 6,933 | — | — | 6,933",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net earnings (balances left as filed)"
+  },
+  {
+   "id": "Hd57ed746",
+   "header": "Intel Corporation — Opening balance as of December 27, 2020 — Hd57ed746",
+   "table": "Intel Corporation — Opening balance as of December 27, 2020",
+   "answer": "SE-02",
+   "issuer": "Intel",
+   "period": "opening december 27 2020",
+   "source": "SE-02",
+   "source_sha": "7bbeb224cf390c43",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Net income | — | — | — | 19,868 | — | 19,868",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (balances left as filed)"
+  },
+  {
+   "id": "H9ec57a3a",
+   "header": "MasterCard — Balance at December 31, 2022 — H9ec57a3a",
+   "table": "MasterCard — Balance at December 31, 2022",
+   "answer": "NONE",
+   "issuer": "MasterCard",
+   "period": "december 31 2022",
+   "source": "SE-00",
+   "source_sha": "a74152fc493ddfcf",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H524687b1",
+   "header": "ExxonMobil Corporation — Balance as of December 31, 2020 — H524687b1",
+   "table": "ExxonMobil Corporation — Balance as of December 31, 2020",
+   "answer": "SE-02",
+   "issuer": "ExxonMobil",
+   "period": "december 31 2020",
+   "source": "SE-02",
+   "source_sha": "de40ef4f553fe042",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 4,
+     "column": "",
+     "old": "Net income (loss) for the year | — | 23,040 | — | — | 23,040 | 558 | 23,598",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net income (loss) for the year (balances left as filed)"
+  },
+  {
+   "id": "Hd96376d5",
+   "header": "Boston Scientific Corporation — Balance at Year Ended December 31, 2021 — Hd96376d5",
+   "table": "Boston Scientific Corporation — Balance at Year Ended December 31, 2021",
+   "answer": "SE-03",
+   "issuer": "Boston Scientific",
+   "period": "december 31 2021",
+   "source": "SE-03",
+   "source_sha": "761b2e28148b4321",
+   "n_rows": 6,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 5,
+     "column": "",
+     "old": "Foreign currency translation adjustment | — | — | — | — | — | — | — | (125) | (125) | — | (125)",
+     "new": ""
+    },
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 7,
+     "column": "",
+     "old": "Defined benefit pensions and other items | — | — | — | — | — | — | — | 11 | 11 | — | 11",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Foreign currency translation adjustment; Defined benefit pensions and other items (balances left as filed)"
+  },
+  {
+   "id": "Hbd6717b4",
+   "header": "Honeywell International Inc. — Years Ended December 31, 2022 — Hbd6717b4",
+   "table": "Honeywell International Inc. — Years Ended December 31, 2022",
+   "answer": "SE-01",
+   "issuer": "Honeywell International",
+   "period": "years ended december 31 2022",
+   "source": "SE-01",
+   "source_sha": "9231250af4f1e652",
+   "n_rows": 13,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    3,
+    13
+   ],
+   "evidence_labels": [
+    "Stock compensation expense",
+    "Ending balance, December 31, 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 3,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "188",
+     "new": "195"
+    },
+    {
+     "op": "set",
+     "row": 13,
+     "src_row": null,
+     "column": "Additional Paid-in Capital",
+     "old": "8,564",
+     "new": "8,571"
+    }
+   ],
+   "note": "'Stock compensation expense' / 'Additional Paid-in Capital' 188 -> 195, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "Hcad46a3a",
+   "header": "Philip Morris International Inc. — Balances, December 31, 2022 — Hcad46a3a",
+   "table": "Philip Morris International Inc. — Balances, December 31, 2022",
+   "answer": "SE-01",
+   "issuer": "Philip Morris",
+   "period": "december 31 2022",
+   "source": "SE-01",
+   "source_sha": "a2fecfdb70e5a6b8",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    2,
+    8
+   ],
+   "evidence_labels": [
+    "Net earnings",
+    "Balances, December 31, 2023"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 2,
+     "src_row": null,
+     "column": "Noncontrolling Interests",
+     "old": "455",
+     "new": "397"
+    },
+    {
+     "op": "set",
+     "row": 8,
+     "src_row": null,
+     "column": "Noncontrolling Interests",
+     "old": "1,779",
+     "new": "1,721"
+    }
+   ],
+   "note": "'Net earnings' / 'Noncontrolling Interests' 455 -> 397, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H4d90d2fb",
+   "header": "Logitech International S.A. — March 31, 2020 — H4d90d2fb",
+   "table": "Logitech International S.A. — March 31, 2020",
+   "answer": "NONE",
+   "issuer": "Logitech",
+   "period": "march 31 2020",
+   "source": "SE-00",
+   "source_sha": "bb8b6a33b570a2b8",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "Ha0f5e101",
+   "header": "AbbVie — Balance at December 31, 2020 — Ha0f5e101",
+   "table": "AbbVie — Balance at December 31, 2020",
+   "answer": "SE-01",
+   "issuer": "AbbVie",
+   "period": "december 31 2020",
+   "source": "SE-01",
+   "source_sha": "4a3b087d8978c20e",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    5,
+    8
+   ],
+   "evidence_labels": [
+    "Purchases of treasury stock",
+    "Balance at December 31, 2021"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 5,
+     "src_row": null,
+     "column": "Treasury Stock",
+     "old": "(934)",
+     "new": "(906)"
+    },
+    {
+     "op": "set",
+     "row": 8,
+     "src_row": null,
+     "column": "Treasury Stock",
+     "old": "(3,143)",
+     "new": "(3,115)"
+    }
+   ],
+   "note": "'Purchases of treasury stock' / 'Treasury Stock' -934 -> -906, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H9cd767af",
+   "header": "Kellogg Company — Balance, December 31, 2022 — H9cd767af",
+   "table": "Kellogg Company — Balance, December 31, 2022",
+   "answer": "SE-01",
+   "issuer": "Kellogg_s",
+   "period": "december 31 2022",
+   "source": "SE-01",
+   "source_sha": "ef88bee78b4a2648",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    2,
+    10
+   ],
+   "evidence_labels": [
+    "Net income (loss)",
+    "Balance, December 30, 2023"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 2,
+     "src_row": null,
+     "column": "Net Parent Investment",
+     "old": "95",
+     "new": "102"
+    },
+    {
+     "op": "set",
+     "row": 10,
+     "src_row": null,
+     "column": "Net Parent Investment",
+     "old": "—",
+     "new": "7"
+    }
+   ],
+   "note": "'Net income (loss)' / 'Net Parent Investment' 95 -> 102, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "He92544cf",
+   "header": "Alphabet Inc. — Balance as of December 31, 2022 — He92544cf",
+   "table": "Alphabet Inc. — Balance as of December 31, 2022",
+   "answer": "NONE",
+   "issuer": "Alphabet (Google)",
+   "period": "december 31 2022",
+   "source": "SE-00",
+   "source_sha": "ff478a96e7a20050",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "Ha72cc6aa",
+   "header": "AbbVie — Balance at December 31, 2022 — Ha72cc6aa",
+   "table": "AbbVie — Balance at December 31, 2022",
+   "answer": "NONE",
+   "issuer": "AbbVie",
+   "period": "december 31 2022",
+   "source": "SE-00",
+   "source_sha": "291a81108b62f5a8",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "Hbd384e42",
+   "header": "The Goldman Sachs Group, Inc. — Year Ended December 2022 — Hbd384e42",
+   "table": "The Goldman Sachs Group, Inc. — Year Ended December 2022",
+   "answer": "NONE",
+   "issuer": "Goldman Sachs",
+   "period": "december 2022",
+   "source": "SE-00",
+   "source_sha": "e31f823ddebcb184",
+   "n_rows": 14,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "H49fa4eea",
+   "header": "Palantir Technologies Inc. — Balance as of December 31, 2020 — H49fa4eea",
+   "table": "Palantir Technologies Inc. — Balance as of December 31, 2020",
+   "answer": "SE-02",
+   "issuer": "Palantir",
+   "period": "december 31 2020",
+   "source": "SE-02",
+   "source_sha": "b70b609a4d33d58b",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 8,
+     "column": "",
+     "old": "Net loss | — | — | — | — | (520,379) | (520,379) | — | (520,379)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Net loss (balances left as filed)"
+  },
+  {
+   "id": "H6285cbb8",
+   "header": "Apple Inc. — Balance at September 30, 2023 — H6285cbb8",
+   "table": "Apple Inc. — Balance at September 30, 2023",
+   "answer": "SE-03",
+   "issuer": "Apple",
+   "period": "september 30 2023",
+   "source": "SE-03",
+   "source_sha": "6144c7e9c79b1784",
+   "n_rows": 8,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 8,
+     "column": "",
+     "old": "Other comprehensive income/(loss) | — | — | (343) | (343)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income/(loss) (balances left as filed)"
+  },
+  {
+   "id": "Hb939caef",
+   "header": "JD.com, Inc. — Balance as of December 31, 2020 — Hb939caef",
+   "table": "JD.com, Inc. — Balance as of December 31, 2020",
+   "answer": "NONE",
+   "issuer": "JD.com",
+   "period": "december 31 2020",
+   "source": "SE-00",
+   "source_sha": "f92ccbc0221f1b7e",
+   "n_rows": 16,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "Hdf33b115",
+   "header": "Dell Technologies Inc. — Balances as of January 31, 2020 — Hdf33b115",
+   "table": "Dell Technologies Inc. — Balances as of January 31, 2020",
+   "answer": "SE-03",
+   "issuer": "Dell",
+   "period": "january 31 2020",
+   "source": "SE-03",
+   "source_sha": "76b9e8437ed4e7aa",
+   "n_rows": 9,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 4,
+     "column": "",
+     "old": "Foreign currency translation adjustments | — | — | — | — | — | 528 | 528 | — | 528",
+     "new": ""
+    },
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 5,
+     "column": "",
+     "old": "Cash flow hedges, net change | — | — | — | — | — | (100) | (100) | — | (100)",
+     "new": ""
+    },
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 6,
+     "column": "",
+     "old": "Pension and other post-retirement | — | — | — | — | — | (33) | (33) | — | (33)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Foreign currency translation adjustments; Cash flow hedges, net change; Pension and other post-retirement (balances left as filed)"
+  },
+  {
+   "id": "H9e613eb9",
+   "header": "Dell Technologies Inc. — Balances as of January 29, 2021 — H9e613eb9",
+   "table": "Dell Technologies Inc. — Balances as of January 29, 2021",
+   "answer": "SE-01",
+   "issuer": "Dell",
+   "period": "january 29 2021",
+   "source": "SE-01",
+   "source_sha": "13dfbd1491d381a5",
+   "n_rows": 13,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    10,
+    13
+   ],
+   "evidence_labels": [
+    "Impact from equity transactions of non-controlling interests",
+    "Balances as of January 28, 2022"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 10,
+     "src_row": null,
+     "column": "Common Stock and Capital in Excess of Par Value (Amount)",
+     "old": "(60)",
+     "new": "(53)"
+    },
+    {
+     "op": "set",
+     "row": 13,
+     "src_row": null,
+     "column": "Common Stock and Capital in Excess of Par Value (Amount)",
+     "old": "7,898",
+     "new": "7,905"
+    }
+   ],
+   "note": "'Impact from equity transactions of non-c' / 'Common Stock and Capital in Ex' -60 -> -53, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H4c8de83a",
+   "header": "Starbucks Corporation — Balance at October 2, 2022 — H4c8de83a",
+   "table": "Starbucks Corporation — Balance at October 2, 2022",
+   "answer": "SE-01",
+   "issuer": "Starbucks",
+   "period": "october 2 2022",
+   "source": "SE-01",
+   "source_sha": "9e4768e77fd1307e",
+   "n_rows": 10,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    7,
+    10
+   ],
+   "evidence_labels": [
+    "Repurchase of common stock",
+    "Balance, October 1, 2023"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 7,
+     "src_row": null,
+     "column": "Retained Earnings/(Deficit)",
+     "old": "(455.9)",
+     "new": "(408.4)"
+    },
+    {
+     "op": "set",
+     "row": 10,
+     "src_row": null,
+     "column": "Retained Earnings/(Deficit)",
+     "old": "(7,255.8)",
+     "new": "(7,208.3)"
+    }
+   ],
+   "note": "'Repurchase of common stock' / 'Retained Earnings/(Deficit)' -455.9 -> -408.4, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H47778117",
+   "header": "3M Company — Balance at December 31, 2020 — H47778117",
+   "table": "3M Company — Balance at December 31, 2020",
+   "answer": "SE-03",
+   "issuer": "3M",
+   "period": "december 31 2020",
+   "source": "SE-03",
+   "source_sha": "d5d876a1d9df3524",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "omission",
+   "evidence_rows": [],
+   "evidence_labels": [],
+   "edits": [
+    {
+     "op": "delete",
+     "row": null,
+     "src_row": 3,
+     "column": "",
+     "old": "Other comprehensive income (loss), net of tax | 970 | — | — | — | 971 | (1)",
+     "new": ""
+    }
+   ],
+   "note": "deleted: Other comprehensive income (loss), net of tax (balances left as filed)"
+  },
+  {
+   "id": "H89a9bb49",
+   "header": "Morgan Stanley — Year 2021 — H89a9bb49",
+   "table": "Morgan Stanley — Year 2021",
+   "answer": "NONE",
+   "issuer": "Morgan Stanley",
+   "period": "year 2021",
+   "source": "SE-00",
+   "source_sha": "835133e0fcdf0fff",
+   "n_rows": 14,
+   "variant": "",
+   "in_hard": false
+  },
+  {
+   "id": "Hed9d65f3",
+   "header": "Ford Motor Company — Balance at December 31, 2022 — Hed9d65f3",
+   "table": "Ford Motor Company — Balance at December 31, 2022",
+   "answer": "SE-01",
+   "issuer": "Ford Motor",
+   "period": "december 31 2022",
+   "source": "SE-01",
+   "source_sha": "0e363de4e57fce39",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    2,
+    7
+   ],
+   "evidence_labels": [
+    "Net income/(loss)",
+    "Balance at December 31, 2023"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 2,
+     "src_row": null,
+     "column": "Retained Earnings/(Accumulated Deficit)",
+     "old": "4,347",
+     "new": "4,525"
+    },
+    {
+     "op": "set",
+     "row": 7,
+     "src_row": null,
+     "column": "Retained Earnings/(Accumulated Deficit)",
+     "old": "31,029",
+     "new": "31,207"
+    }
+   ],
+   "note": "'Net income/(loss)' / 'Retained Earnings/(Accumulated' 4347 -> 4525, carried to the closing balance; total column unchanged"
+  },
+  {
+   "id": "H236436fd",
+   "header": "Target Corporation — Balance at January 29, 2022 — H236436fd",
+   "table": "Target Corporation — Balance at January 29, 2022",
+   "answer": "SE-01",
+   "issuer": "Target",
+   "period": "january 29 2022",
+   "source": "SE-01",
+   "source_sha": "f49ae87920ea7e41",
+   "n_rows": 7,
+   "variant": "",
+   "in_hard": true,
+   "localization": "identity",
+   "evidence_rows": [
+    3,
+    7
+   ],
+   "evidence_labels": [
+    "Other comprehensive income",
+    "Balance, January 28, 2023"
+   ],
+   "edits": [
+    {
+     "op": "set",
+     "row": 3,
+     "src_row": null,
+     "column": "Accumulated Other Comprehensive Income/(Loss)",
+     "old": "134",
+     "new": "127"
+    },
+    {
+     "op": "set",
+     "row": 7,
+     "src_row": null,
+     "column": "Accumulated Other Comprehensive Income/(Loss)",
+     "old": "(419)",
+     "new": "(426)"
+    }
+   ],
+   "note": "'Other comprehensive income' / 'Accumulated Other Comprehensiv' 134 -> 127, carried to the closing balance; total column unchanged"
+  }
+ ]
+}

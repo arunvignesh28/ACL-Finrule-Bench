@@ -1,0 +1,22 @@
+# Items excluded from scoring: the injected edit does not create the violation that the gold answer states.
+# Each exclusion follows the rule given in the reason column and applies to every item built from the same edit.
+task	statement	item	table	reason
+easy	SI	H963f0055:SI-06	AMD — Year Ended December 25, 2021	SI-06 injection relabelled a line with no amount (no expense reported)
+easy	SI	Hdfe1cf89:SI-06	Abbott Laboratories — 2022	SI-06 injection relabelled a line that excludes goodwill amortization
+easy	SI	H8f87b49f:SI-02	Uber — Year Ended December 31, 2023	SI-02 injection moved a line that is not a depreciation line
+easy	SI	Ha7a93ebf:SI-02	Uber — Year Ended December 31, 2021	SI-02 injection moved a line that is not a depreciation line
+easy	SI	Hbfbb923b:SI-02	Uber — Year Ended December 31, 2022	SI-02 injection moved a line that is not a depreciation line
+medium	SI	Ha7a93ebf	Uber — Year Ended December 31, 2021	SI-02 injection moved a line that is not a depreciation line
+medium	SI	H1b3b68ed	Abbott Laboratories — 2021	SI-06 injection relabelled a line that excludes goodwill amortization
+medium	SI	Hbfbb923b	Uber — Year Ended December 31, 2022	SI-02 injection moved a line that is not a depreciation line
+medium	SI	H8f87b49f	Uber — Year Ended December 31, 2023	SI-02 injection moved a line that is not a depreciation line
+hard	SI	Ha0886c0e	Uber — Year Ended December 31, 2021	SI-02 injection moved a line that is not a depreciation line
+hard	SI	H953d80b1	AMD — Year Ended December 25, 2021	SI-06 injection relabelled a line with no amount (no expense reported)
+hard	SI	Ha1d0526b	Uber — Year Ended December 31, 2023	SI-02 injection moved a line that is not a depreciation line
+hard	SI	H5d39ee2c	Uber — Year Ended December 31, 2022	SI-02 injection moved a line that is not a depreciation line
+hard	SI	H8af3b857	Abbott Laboratories — 2022	SI-06 injection relabelled a line that excludes goodwill amortization
+easy	SI	Hfd1ccf92:SI-06	AMD — Year Ended December 25, 2021	minimal-pair partner (compliant version) of an excluded item
+easy	SI	H4aacfc7a:SI-06	Abbott Laboratories — 2022	minimal-pair partner (compliant version) of an excluded item
+easy	SI	H73e4d6c5:SI-02	Uber — Year Ended December 31, 2023	minimal-pair partner (compliant version) of an excluded item
+easy	SI	He5783f21:SI-02	Uber — Year Ended December 31, 2021	minimal-pair partner (compliant version) of an excluded item
+easy	SI	He8be8676:SI-02	Uber — Year Ended December 31, 2022	minimal-pair partner (compliant version) of an excluded item

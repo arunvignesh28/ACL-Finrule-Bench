@@ -1,0 +1,465 @@
+{
+ "_readme": [
+  "One entry per model configuration; 'runner' selects the runner script (run_openai, run_google, run_anthropic, run_open).",
+  "protocols: 'main' = zero_shot, few_shot, few_shot_cc; 'all' = main + cause only, counterfactual only, length control.",
+  "expect: regular expression the provider-reported model must match; otherwise the call is recorded as model_mismatch.",
+  "max_usd: budget per model over all runs, summed from recorded usage.",
+  "price: USD per 1M tokens, used to compute the cost of each call when the provider does not report it.",
+  "Reasoning effort is medium where offered (DeepSeek: high, its default). Llama uses temperature 0; reasoning models keep",
+  "the provider's sampling. Open-weight models receive the run number as seed and are pinned to one host and precision.",
+  "OpenRouter requests set provider.data_collection=deny.",
+  "est_output_tokens and est_token_factor are used only by --dry-run.",
+  "Entries named <model>@<effort> (ablation_of) are the reasoning-effort study and are disabled by default."
+ ],
+ "models": [
+  {
+   "name": "gpt-6.2-sol",
+   "runner": "openai",
+   "model": "gpt-6.2-sol",
+   "expect": "^gpt-6\\.2-sol",
+   "group": "strong",
+   "protocols": "main",
+   "concurrency": 8,
+   "max_output_tokens": 16000,
+   "est_output_tokens": 50,
+   "max_usd": 150,
+   "params": {
+    "reasoning_effort": "medium"
+   },
+   "price": {
+    "input": 2,
+    "cached_input": 0.1,
+    "output": 10,
+    "cache_write": 2.5
+   },
+   "price_source": "OpenAI model + pricing pages, 2026-12-03 (cache write 1.25x, 30 min; read 0.05x)",
+   "cache_breakpoint": true,
+   "_note": "knowledge cutoff 2026-06-01; no dated snapshot (every reply records the reported version)"
+  },
+  {
+   "name": "gemini-4-hydrogen",
+   "runner": "google",
+   "model": "gemini-4-hydrogen",
+   "expect": "^(models/)?gemini-4-hydrogen",
+   "group": "strong",
+   "protocols": "main",
+   "concurrency": 8,
+   "max_output_tokens": 16000,
+   "est_output_tokens": 860,
+   "max_usd": 200,
+   "params": {
+    "thinking_config": {
+     "thinking_level": "medium"
+    }
+   },
+   "price": {
+    "input": 1.5,
+    "cached_input": 0.075,
+    "output": 7.5
+   },
+   "price_source": "Google model page + pricing page, 2026-12-03 (Standard paid tier; implicit caching only, min 4,096 input tokens, no storage fee; no announced price change)",
+   "_note": "knowledge cutoff March 2026 (model card); the default thinking level is high, medium is used"
+  },
+  {
+   "name": "claude-haiku-5-5",
+   "runner": "anthropic",
+   "model": "claude-haiku-5-5",
+   "expect": "^claude-haiku-5-5",
+   "group": "lightweight",
+   "protocols": "all",
+   "concurrency": 8,
+   "max_output_tokens": 16000,
+   "est_output_tokens": 510,
+   "max_usd": 60,
+   "params": {
+    "thinking": {
+     "type": "adaptive",
+     "display": "summarized"
+    },
+    "output_config": {
+     "effort": "medium"
+    }
+   },
+   "price": {
+    "input": 0.1,
+    "cached_input": 0.01,
+    "output": 0.5,
+    "cache_write": 0.125
+   },
+   "price_source": "Anthropic pricing page, 2026-11-30 (prompts up to 100K tokens)",
+   "_note": "knowledge cutoff June 2026; adaptive thinking; prompts stay below the 100K-token price threshold",
+   "est_token_factor": 1.3
+  },
+  {
+   "runner": "open",
+   "base_url": "https://openrouter.ai/api/v1",
+   "api_key_env": "OPENROUTER_API_KEY",
+   "send_seed": true,
+   "name": "deepseek-v4.1-flash",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "expect": "deepseek-v4\\.1-flash",
+   "group": "open",
+   "protocols": "all",
+   "concurrency": 16,
+   "max_output_tokens": 16000,
+   "est_output_tokens": 2260,
+   "max_usd": 55,
+   "params": {
+    "extra_body": {
+     "provider": {
+      "only": [
+       "deepinfra/fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "data_collection": "deny"
+     },
+     "reasoning": {
+      "effort": "high"
+     }
+    }
+   },
+   "price": {
+    "input": 0.098,
+    "cached_input": 0.00294,
+    "output": 0.294
+   },
+   "price_source": "OpenRouter endpoints API, 2026-11-30",
+   "_note": "thinking levels low / high / max; high is the model default"
+  },
+  {
+   "runner": "open",
+   "base_url": "https://openrouter.ai/api/v1",
+   "api_key_env": "OPENROUTER_API_KEY",
+   "send_seed": true,
+   "name": "llama-3.3-70b",
+   "model": "meta-llama/llama-3.3-70b-instruct",
+   "expect": "llama-3\\.3-70b",
+   "group": "open",
+   "protocols": "all",
+   "concurrency": 16,
+   "max_output_tokens": 2048,
+   "est_output_tokens": 20,
+   "max_usd": 40,
+   "params": {
+    "temperature": 0.0,
+    "extra_body": {
+     "provider": {
+      "only": [
+       "parasail/fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "data_collection": "deny"
+     }
+    }
+   },
+   "price": {
+    "input": 0.22,
+    "cached_input": 0.11,
+    "output": 0.5
+   },
+   "price_source": "OpenRouter endpoints API, 2026-11-30",
+   "_note": "knowledge cutoff December 2023 (model card)"
+  },
+  {
+   "name": "gpt-6.2-sol@low",
+   "runner": "openai",
+   "model": "gpt-6.2-sol",
+   "expect": "^gpt-6\\.2-sol",
+   "group": "ablation: reasoning effort",
+   "protocols": [
+    "zero_shot",
+    "few_shot_cc"
+   ],
+   "concurrency": 8,
+   "max_output_tokens": 16000,
+   "est_output_tokens": 40,
+   "max_usd": 10,
+   "params": {
+    "reasoning_effort": "low"
+   },
+   "price": {
+    "input": 2,
+    "cached_input": 0.1,
+    "output": 10,
+    "cache_write": 2.5
+   },
+   "price_source": "OpenAI model + pricing pages, 2026-12-03 (cache write 1.25x, 30 min; read 0.05x)",
+   "cache_breakpoint": true,
+   "enabled": false,
+   "ablation_of": "gpt-6.2-sol",
+   "_note": "reasoning-effort study of gpt-6.2-sol (Hard, zero_shot and few_shot_cc, run 1); only the effort, the output limit and the budget differ"
+  },
+  {
+   "name": "gpt-6.2-sol@high",
+   "runner": "openai",
+   "model": "gpt-6.2-sol",
+   "expect": "^gpt-6\\.2-sol",
+   "group": "ablation: reasoning effort",
+   "protocols": [
+    "zero_shot",
+    "few_shot_cc"
+   ],
+   "concurrency": 8,
+   "max_output_tokens": 32000,
+   "est_output_tokens": 300,
+   "max_usd": 30,
+   "params": {
+    "reasoning_effort": "high"
+   },
+   "price": {
+    "input": 2,
+    "cached_input": 0.1,
+    "output": 10,
+    "cache_write": 2.5
+   },
+   "price_source": "OpenAI model + pricing pages, 2026-12-03 (cache write 1.25x, 30 min; read 0.05x)",
+   "cache_breakpoint": true,
+   "enabled": false,
+   "ablation_of": "gpt-6.2-sol",
+   "_note": "reasoning-effort study of gpt-6.2-sol (Hard, zero_shot and few_shot_cc, run 1); only the effort, the output limit and the budget differ"
+  },
+  {
+   "name": "gpt-6.2-sol@xhigh",
+   "runner": "openai",
+   "model": "gpt-6.2-sol",
+   "expect": "^gpt-6\\.2-sol",
+   "group": "ablation: reasoning effort",
+   "protocols": [
+    "zero_shot",
+    "few_shot_cc"
+   ],
+   "concurrency": 8,
+   "max_output_tokens": 32000,
+   "est_output_tokens": 1000,
+   "max_usd": 60,
+   "params": {
+    "reasoning_effort": "xhigh"
+   },
+   "price": {
+    "input": 2,
+    "cached_input": 0.1,
+    "output": 10,
+    "cache_write": 2.5
+   },
+   "price_source": "OpenAI model + pricing pages, 2026-12-03 (cache write 1.25x, 30 min; read 0.05x)",
+   "cache_breakpoint": true,
+   "enabled": false,
+   "ablation_of": "gpt-6.2-sol",
+   "_note": "reasoning-effort study of gpt-6.2-sol (Hard, zero_shot and few_shot_cc, run 1); only the effort, the output limit and the budget differ"
+  },
+  {
+   "name": "gemini-4-hydrogen@low",
+   "runner": "google",
+   "model": "gemini-4-hydrogen",
+   "expect": "^(models/)?gemini-4-hydrogen",
+   "group": "ablation: reasoning effort",
+   "protocols": [
+    "zero_shot",
+    "few_shot_cc"
+   ],
+   "concurrency": 8,
+   "max_output_tokens": 16000,
+   "est_output_tokens": 500,
+   "max_usd": 25,
+   "params": {
+    "thinking_config": {
+     "thinking_level": "low"
+    }
+   },
+   "price": {
+    "input": 1.5,
+    "cached_input": 0.075,
+    "output": 7.5
+   },
+   "price_source": "Google model page + pricing page, 2026-12-03 (Standard paid tier; implicit caching only, min 4,096 input tokens, no storage fee; no announced price change)",
+   "enabled": false,
+   "ablation_of": "gemini-4-hydrogen",
+   "_note": "reasoning-effort study of gemini-4-hydrogen (Hard, zero_shot and few_shot_cc, run 1); only the effort, the output limit and the budget differ"
+  },
+  {
+   "name": "gemini-4-hydrogen@high",
+   "runner": "google",
+   "model": "gemini-4-hydrogen",
+   "expect": "^(models/)?gemini-4-hydrogen",
+   "group": "ablation: reasoning effort",
+   "protocols": [
+    "zero_shot",
+    "few_shot_cc"
+   ],
+   "concurrency": 8,
+   "max_output_tokens": 32000,
+   "est_output_tokens": 2500,
+   "max_usd": 80,
+   "params": {
+    "thinking_config": {
+     "thinking_level": "high"
+    }
+   },
+   "price": {
+    "input": 1.5,
+    "cached_input": 0.075,
+    "output": 7.5
+   },
+   "price_source": "Google model page + pricing page, 2026-12-03 (Standard paid tier; implicit caching only, min 4,096 input tokens, no storage fee; no announced price change)",
+   "enabled": false,
+   "ablation_of": "gemini-4-hydrogen",
+   "_note": "reasoning-effort study of gemini-4-hydrogen (Hard, zero_shot and few_shot_cc, run 1); only the effort, the output limit and the budget differ"
+  },
+  {
+   "name": "claude-haiku-5-5@low",
+   "runner": "anthropic",
+   "model": "claude-haiku-5-5",
+   "expect": "^claude-haiku-5-5",
+   "group": "ablation: reasoning effort",
+   "protocols": [
+    "zero_shot",
+    "few_shot_cc"
+   ],
+   "concurrency": 8,
+   "max_output_tokens": 16000,
+   "est_output_tokens": 400,
+   "max_usd": 5,
+   "params": {
+    "thinking": {
+     "type": "adaptive",
+     "display": "summarized"
+    },
+    "output_config": {
+     "effort": "low"
+    }
+   },
+   "price": {
+    "input": 0.1,
+    "cached_input": 0.01,
+    "output": 0.5,
+    "cache_write": 0.125
+   },
+   "price_source": "Anthropic pricing page, 2026-11-30 (prompts up to 100K tokens)",
+   "est_token_factor": 1.3,
+   "enabled": false,
+   "ablation_of": "claude-haiku-5-5",
+   "_note": "reasoning-effort study of claude-haiku-5-5 (Hard, zero_shot and few_shot_cc, run 1); only the effort, the output limit and the budget differ"
+  },
+  {
+   "name": "claude-haiku-5-5@high",
+   "runner": "anthropic",
+   "model": "claude-haiku-5-5",
+   "expect": "^claude-haiku-5-5",
+   "group": "ablation: reasoning effort",
+   "protocols": [
+    "zero_shot",
+    "few_shot_cc"
+   ],
+   "concurrency": 8,
+   "max_output_tokens": 32000,
+   "est_output_tokens": 1500,
+   "max_usd": 10,
+   "params": {
+    "thinking": {
+     "type": "adaptive",
+     "display": "summarized"
+    },
+    "output_config": {
+     "effort": "high"
+    }
+   },
+   "price": {
+    "input": 0.1,
+    "cached_input": 0.01,
+    "output": 0.5,
+    "cache_write": 0.125
+   },
+   "price_source": "Anthropic pricing page, 2026-11-30 (prompts up to 100K tokens)",
+   "est_token_factor": 1.3,
+   "enabled": false,
+   "ablation_of": "claude-haiku-5-5",
+   "_note": "reasoning-effort study of claude-haiku-5-5 (Hard, zero_shot and few_shot_cc, run 1); only the effort, the output limit and the budget differ"
+  },
+  {
+   "runner": "open",
+   "base_url": "https://openrouter.ai/api/v1",
+   "api_key_env": "OPENROUTER_API_KEY",
+   "send_seed": true,
+   "name": "deepseek-v4.1-flash@low",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "expect": "deepseek-v4\\.1-flash",
+   "group": "ablation: reasoning effort",
+   "protocols": [
+    "zero_shot",
+    "few_shot_cc"
+   ],
+   "concurrency": 16,
+   "max_output_tokens": 16000,
+   "est_output_tokens": 800,
+   "max_usd": 5,
+   "params": {
+    "extra_body": {
+     "provider": {
+      "only": [
+       "deepinfra/fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "data_collection": "deny"
+     },
+     "reasoning": {
+      "effort": "low"
+     }
+    }
+   },
+   "price": {
+    "input": 0.098,
+    "cached_input": 0.00294,
+    "output": 0.294
+   },
+   "price_source": "OpenRouter endpoints API, 2026-11-30",
+   "enabled": false,
+   "ablation_of": "deepseek-v4.1-flash",
+   "_note": "reasoning-effort study of deepseek-v4.1-flash (Hard, zero_shot and few_shot_cc, run 1); only the effort, the output limit and the budget differ"
+  },
+  {
+   "runner": "open",
+   "base_url": "https://openrouter.ai/api/v1",
+   "api_key_env": "OPENROUTER_API_KEY",
+   "send_seed": true,
+   "name": "deepseek-v4.1-flash@max",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "expect": "deepseek-v4\\.1-flash",
+   "group": "ablation: reasoning effort",
+   "protocols": [
+    "zero_shot",
+    "few_shot_cc"
+   ],
+   "concurrency": 16,
+   "max_output_tokens": 32000,
+   "est_output_tokens": 5000,
+   "max_usd": 20,
+   "params": {
+    "extra_body": {
+     "provider": {
+      "only": [
+       "deepinfra/fp8"
+      ],
+      "allow_fallbacks": false,
+      "require_parameters": true,
+      "data_collection": "deny"
+     },
+     "reasoning": {
+      "effort": "max"
+     }
+    }
+   },
+   "price": {
+    "input": 0.098,
+    "cached_input": 0.00294,
+    "output": 0.294
+   },
+   "price_source": "OpenRouter endpoints API, 2026-11-30",
+   "enabled": false,
+   "ablation_of": "deepseek-v4.1-flash",
+   "_note": "reasoning-effort study of deepseek-v4.1-flash (Hard, zero_shot and few_shot_cc, run 1); only the effort, the output limit and the budget differ; the top level is sent as the model's own 'max'"
+  }
+ ]
+}

@@ -1,0 +1,2268 @@
+{
+ "metadata": {
+  "version": "v2",
+  "seed": "finrule-v2-prompts",
+  "heldout_issuers": [
+   "Costco",
+   "Delta Air Lines",
+   "General Electric",
+   "Luckin Coffee"
+  ],
+  "protocols": [
+   "zero_shot",
+   "few_shot",
+   "few_shot_cc",
+   "few_shot_cause",
+   "few_shot_counterfactual",
+   "few_shot_length_control"
+  ],
+  "main_protocols": [
+   "zero_shot",
+   "few_shot",
+   "few_shot_cc"
+  ],
+  "tokenizer": "o200k_base",
+  "counterfactual": "exact difference to a benchmark table that differs in that one rule only; re-applied and validator-checked"
+ },
+ "exemplars": [
+  {
+   "task": "easy",
+   "statement": "BS",
+   "rule": "BS-01",
+   "header": "Costco — August 28, 2022 — H7b08aefa",
+   "table": "Costco — August 28, 2022",
+   "issuer": "Costco",
+   "violated": [],
+   "source": "BS-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: BS-01 is satisfied because the balance-sheet identity holds across R10 'TOTAL ASSETS' (64166), R21 'TOTAL LIABILITIES' (43519), R29 'TOTAL EQUITY' (20647) and R30 'TOTAL LIABILITIES AND EQUITY' (64166)."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R9 'Other long-term assets' had Value 4610 instead of 4050 and R10 'TOTAL ASSETS' had Value 64726 instead of 64166, the table would violate BS-01."
+   ],
+   "note": "NOTE: The table has 30 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash and cash equivalents', R2 'Short-term investments', R3 'Receivables, net', R4 'Merchandise inventories', R5 'Other current assets', R6 'Total current assets', R7 'Property and equipment, net', R8 'Operating lease right-of-use assets', R9 'Other long-term assets', R10 'TOTAL ASSETS', R11 'Accounts payable', R12 'Accrued salaries and benefits'.",
+   "tokens": {
+    "table": 704,
+    "cc": 115,
+    "note": 120
+   },
+   "key": "BS-01"
+  },
+  {
+   "task": "easy",
+   "statement": "BS",
+   "rule": "BS-01",
+   "header": "Costco — August 28, 2022 — H11c4b56c",
+   "table": "Costco — August 28, 2022",
+   "issuer": "Costco",
+   "violated": [
+    "BS-01"
+   ],
+   "source": "BS-01",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: BS-01 is violated because the balance-sheet identity does not hold across R10 'TOTAL ASSETS' (64726), R21 'TOTAL LIABILITIES' (43519), R29 'TOTAL EQUITY' (20647) and R30 'TOTAL LIABILITIES AND EQUITY' (64166)."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R9 'Other long-term assets' had Value 4050 instead of 4610 and R10 'TOTAL ASSETS' had Value 64166 instead of 64726, the table would comply with BS-01."
+   ],
+   "note": "NOTE: The table has 30 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash and cash equivalents', R2 'Short-term investments', R3 'Receivables, net', R4 'Merchandise inventories', R5 'Other current assets', R6 'Total current assets', R7 'Property and equipment, net', R8 'Operating lease right-of-use assets', R9 'Other long-term assets', R10 'TOTAL ASSETS', R11 'Accounts payable', R12 'Accrued salaries and benefits'.",
+   "tokens": {
+    "table": 705,
+    "cc": 118,
+    "note": 120
+   },
+   "key": "BS-01"
+  },
+  {
+   "task": "easy",
+   "statement": "BS",
+   "rule": "BS-02",
+   "header": "Costco — August 28, 2022 — H7b08aefa",
+   "table": "Costco — August 28, 2022",
+   "issuer": "Costco",
+   "violated": [],
+   "source": "BS-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: BS-02 is satisfied because assets and liabilities are classified into current and non-current categories (e.g. R1 'Cash and cash equivalents', R2 'Short-term investments' and R3 'Receivables, net')."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R1-R5 had Subsection blank instead of 'Current_Assets', R6 'Total current assets' were not reported and R7 'Property and equipment, net', R8 'Operating lease right-of-use assets' and R9 'Other long-term assets' had Subsection blank instead of 'Non_Current_Assets', the table would violate BS-02."
+   ],
+   "note": "NOTE: The table has 30 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash and cash equivalents', R2 'Short-term investments', R3 'Receivables, net', R4 'Merchandise inventories', R5 'Other current assets', R6 'Total current assets', R7 'Property and equipment, net', R8 'Operating lease right-of-use assets', R9 'Other long-term assets', R10 'TOTAL ASSETS', R11 'Accounts payable', R12 'Accrued salaries and benefits', R13 'Accrued member rewards'.",
+   "tokens": {
+    "table": 704,
+    "cc": 128,
+    "note": 129
+   },
+   "key": "BS-02"
+  },
+  {
+   "task": "easy",
+   "statement": "BS",
+   "rule": "BS-02",
+   "header": "Costco — August 28, 2022 — Ha1bf4c61",
+   "table": "Costco — August 28, 2022",
+   "issuer": "Costco",
+   "violated": [
+    "BS-02"
+   ],
+   "source": "BS-02",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: BS-02 is violated because R1-R8 are not classified into current and non-current categories."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Assets | Current_Assets | Total current assets | 32696' were reported after R5, R1-R5 had Subsection 'Current_Assets' instead of blank and R6 'Property and equipment, net', R7 'Operating lease right-of-use assets' and R8 'Other long-term assets' had Subsection 'Non_Current_Assets' instead of blank, the table would comply with BS-02."
+   ],
+   "note": "NOTE: The table has 29 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash and cash equivalents', R2 'Short-term investments', R3 'Receivables, net', R4 'Merchandise inventories', R5 'Other current assets', R6 'Property and equipment, net', R7 'Operating lease right-of-use assets', R8 'Other long-term assets', R9 'TOTAL ASSETS', R10 'Accounts payable', R11 'Accrued salaries and benefits'.",
+   "tokens": {
+    "table": 667,
+    "cc": 117,
+    "note": 113
+   },
+   "key": "BS-02"
+  },
+  {
+   "task": "easy",
+   "statement": "BS",
+   "rule": "BS-03",
+   "header": "Costco — August 28, 2022 — Hb2fc4781",
+   "table": "Costco — August 28, 2022",
+   "issuer": "Costco",
+   "violated": [
+    "BS-03"
+   ],
+   "source": "BS-03",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: BS-03 is violated because R1 'Liquid funds and equivalents' describes cash with an ambiguous term."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R1 'Liquid funds and equivalents' read 'Cash and cash equivalents' instead of 'Liquid funds and equivalents', the table would comply with BS-03."
+   ],
+   "note": "NOTE: The table has 30 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Liquid funds and equivalents', R2 'Short-term investments', R3 'Receivables, net', R4 'Merchandise inventories', R5 'Other current assets'.",
+   "tokens": {
+    "table": 703,
+    "cc": 61,
+    "note": 63
+   },
+   "key": "BS-03"
+  },
+  {
+   "task": "easy",
+   "statement": "BS",
+   "rule": "BS-03",
+   "header": "Costco — August 28, 2022 — H7b08aefa",
+   "table": "Costco — August 28, 2022",
+   "issuer": "Costco",
+   "violated": [],
+   "source": "BS-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: BS-03 is satisfied because R1 'Cash and cash equivalents' describes cash with a precise term."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R1 'Cash and cash equivalents' read 'Liquid funds and equivalents' instead of 'Cash and cash equivalents', the table would violate BS-03."
+   ],
+   "note": "NOTE: The table has 30 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash and cash equivalents', R2 'Short-term investments', R3 'Receivables, net', R4 'Merchandise inventories', R5 'Other current assets'.",
+   "tokens": {
+    "table": 704,
+    "cc": 60,
+    "note": 63
+   },
+   "key": "BS-03"
+  },
+  {
+   "task": "easy",
+   "statement": "BS",
+   "rule": "BS-04",
+   "header": "Costco — August 28, 2022 — H7b08aefa",
+   "table": "Costco — August 28, 2022",
+   "issuer": "Costco",
+   "violated": [],
+   "source": "BS-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: BS-04 is satisfied because R26 'Retained earnings' presents retained earnings as a separately captioned component of equity."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R24 'Additional paid-in capital' had Value 22469 instead of 6884 and R26 'Retained earnings' were not reported, the table would violate BS-04."
+   ],
+   "note": "NOTE: The table has 30 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash and cash equivalents', R2 'Short-term investments', R3 'Receivables, net', R4 'Merchandise inventories', R5 'Other current assets', R6 'Total current assets'.",
+   "tokens": {
+    "table": 704,
+    "cc": 71,
+    "note": 70
+   },
+   "key": "BS-04"
+  },
+  {
+   "task": "easy",
+   "statement": "BS",
+   "rule": "BS-04",
+   "header": "Costco — August 28, 2022 — H884cff2b",
+   "table": "Costco — August 28, 2022",
+   "issuer": "Costco",
+   "violated": [
+    "BS-04"
+   ],
+   "source": "BS-04",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: BS-04 is violated because no line in equity is captioned as retained earnings or accumulated deficit (see R24 'Additional paid-in capital' (22469))."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Equity | Stockholders_Equity | Retained earnings | 15585' were reported after R25 and R24 'Additional paid-in capital' had Value 6884 instead of 22469, the table would comply with BS-04."
+   ],
+   "note": "NOTE: The table has 29 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash and cash equivalents', R2 'Short-term investments', R3 'Receivables, net', R4 'Merchandise inventories', R5 'Other current assets', R6 'Total current assets', R7 'Property and equipment, net', R8 'Operating lease right-of-use assets', R9 'Other long-term assets'.",
+   "tokens": {
+    "table": 683,
+    "cc": 95,
+    "note": 97
+   },
+   "key": "BS-04"
+  },
+  {
+   "task": "easy",
+   "statement": "BS",
+   "rule": "BS-05",
+   "header": "Delta Air Lines — December 31, 2023 — H5f0516aa",
+   "table": "Delta Air Lines — December 31, 2023",
+   "issuer": "Delta Air Lines",
+   "violated": [],
+   "source": "BS-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: BS-05 is satisfied because treasury stock R35 'Treasury stock, at cost, 11,224,246 and 10,535,033 shares' (-341) is deducted within stockholders' equity."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R35 'Treasury stock, at cost, 11,224,246 and 10,535,033 shares' were reported as 'Assets | Non_Current_Assets | Treasury stock, at cost, 11,224,246 and 10,535,033 shares | 341' after R12 instead, R13 'Total noncurrent assets' had Value 63716 instead of 63375, R14 'Total assets' and R37 'Total liabilities and stockholders' equity' had Value 73985 instead of 73644 and R36 'Total stockholders' equity' had Value 11446 instead of 11105, the table would violate BS-05."
+   ],
+   "note": "NOTE: The table has 37 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash and cash equivalents', R2 'Short-term investments', R3 'Accounts receivable, net of an allowance for uncollectible accounts of $17 and $23', R4 'Fuel, expendable parts and supplies inventories, net of an allowance for obsolescence of $123 and $136', R5 'Prepaid expenses and other', R6 'Total current assets', R7 'Property and equipment, net of accumulated depreciation and amortization of $21,707 and $20,370', R8 'Operating lease right-of-use assets', R9 'Goodwill', R10 'Identifiable intangibles, net of accumulated amortization of $911 and $902', R11 'Equity investments', R12 'Other noncurrent assets', R13 'Total noncurrent assets', R14 'Total assets'.",
+   "tokens": {
+    "table": 919,
+    "cc": 193,
+    "note": 196
+   },
+   "key": "BS-05"
+  },
+  {
+   "task": "easy",
+   "statement": "BS",
+   "rule": "BS-05",
+   "header": "Delta Air Lines — December 31, 2023 — H501d3251",
+   "table": "Delta Air Lines — December 31, 2023",
+   "issuer": "Delta Air Lines",
+   "violated": [
+    "BS-05"
+   ],
+   "source": "BS-05",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: BS-05 is violated because treasury stock R13 'Treasury stock, at cost, 11,224,246 and 10,535,033 shares' (341) is reported among assets instead of as a deduction within equity."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R13 'Treasury stock, at cost, 11,224,246 and 10,535,033 shares' were reported as 'Equity | Stockholders_Equity | Treasury stock, at cost, 11,224,246 and 10,535,033 shares | -341' after R35 instead, R14 'Total noncurrent assets' had Value 63375 instead of 63716, R15 'Total assets' and R37 'Total liabilities and stockholders' equity' had Value 73644 instead of 73985 and R36 'Total stockholders' equity' had Value 11105 instead of 11446, the table would comply with BS-05."
+   ],
+   "note": "NOTE: The table has 37 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash and cash equivalents', R2 'Short-term investments', R3 'Accounts receivable, net of an allowance for uncollectible accounts of $17 and $23', R4 'Fuel, expendable parts and supplies inventories, net of an allowance for obsolescence of $123 and $136', R5 'Prepaid expenses and other', R6 'Total current assets', R7 'Property and equipment, net of accumulated depreciation and amortization of $21,707 and $20,370', R8 'Operating lease right-of-use assets', R9 'Goodwill', R10 'Identifiable intangibles, net of accumulated amortization of $911 and $902', R11 'Equity investments', R12 'Other noncurrent assets', R13 'Treasury stock, at cost, 11,224,246 and 10,535,033 shares'.",
+   "tokens": {
+    "table": 917,
+    "cc": 200,
+    "note": 207
+   },
+   "key": "BS-05"
+  },
+  {
+   "task": "medium",
+   "statement": "BS",
+   "rule": null,
+   "header": "General Electric — 2023 — H8ba57342",
+   "table": "General Electric — 2023",
+   "issuer": "General Electric",
+   "violated": [
+    "BS-02"
+   ],
+   "source": "BS-02",
+   "answer": {
+    "violated_rule": "BS-02"
+   },
+   "cause": [
+    "CAUSE: BS-02 is violated because R18-R29 are not classified into current and non-current categories."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R18-R23 had Subsection 'Current_Liabilities' instead of blank and R24-R29 had Subsection 'Non_Current_Liabilities' instead of blank, BS-02 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 40 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash, cash equivalents and restricted cash', R2 'Investment securities (Note 3)', R3 'Current receivables (Note 4)', R4 'Inventories, including deferred inventory costs (Note 5)'.",
+   "tokens": {
+    "table": 954,
+    "cc": 76,
+    "note": 73
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "BS",
+   "rule": null,
+   "header": "Costco — September 3, 2023 — Ha64ae35d",
+   "table": "Costco — September 3, 2023",
+   "issuer": "Costco",
+   "violated": [
+    "BS-04"
+   ],
+   "source": "BS-04",
+   "answer": {
+    "violated_rule": "BS-04"
+   },
+   "cause": [
+    "CAUSE: BS-04 is violated because no line in equity is captioned as retained earnings or accumulated deficit (see R24 'Additional paid-in capital' (26861))."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Equity | Stockholders_Equity | Retained earnings | 19521' were reported after R25 and R24 'Additional paid-in capital' had Value 7340 instead of 26861, BS-04 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 29 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash and cash equivalents', R2 'Short-term investments', R3 'Receivables, net', R4 'Merchandise inventories', R5 'Other current assets', R6 'Total current assets', R7 'Property and equipment, net', R8 'Operating lease right-of-use assets', R9 'Other long-term assets'.",
+   "tokens": {
+    "table": 684,
+    "cc": 99,
+    "note": 97
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "BS",
+   "rule": null,
+   "header": "Delta Air Lines — December 31, 2022 — H7842bc7c",
+   "table": "Delta Air Lines — December 31, 2022",
+   "issuer": "Delta Air Lines",
+   "violated": [],
+   "source": "BS-00",
+   "answer": {
+    "violated_rule": "NONE"
+   },
+   "cause": [
+    "CAUSE: BS-01 is satisfied because the balance-sheet identity holds across R14 'Total assets' (72288), R36 'Total stockholders' equity' (6582) and R37 'Total liabilities and stockholders' equity' (72288).",
+    "CAUSE: BS-02 is satisfied because assets and liabilities are classified into current and non-current categories (e.g. R1 'Cash and cash equivalents', R2 'Short-term investments' and R3 'Accounts receivable, net of an allowance for uncollectible accounts of $17 and $23').",
+    "CAUSE: BS-03 is satisfied because R1 'Cash and cash equivalents' describes cash with a precise term.",
+    "CAUSE: BS-04 is satisfied because R33 'Retained earnings' presents retained earnings as a separately captioned component of equity.",
+    "CAUSE: BS-05 is satisfied because treasury stock R35 'Treasury stock, at cost, 11,224,246 and 10,535,033 shares' (-313) is deducted within stockholders' equity."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R1 'Cash and cash equivalents' read 'Funds and equivalents' instead of 'Cash and cash equivalents', the table would violate BS-03 and the answer would be BS-03."
+   ],
+   "note": "NOTE: The table has 37 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash and cash equivalents', R2 'Short-term investments', R3 'Accounts receivable, net of an allowance for uncollectible accounts of $17 and $23', R4 'Fuel, expendable parts and supplies inventories, net of an allowance for obsolescence of $123 and $136', R5 'Prepaid expenses and other', R6 'Total current assets', R7 'Property and equipment, net of accumulated depreciation and amortization of $21,707 and $20,370', R8 'Operating lease right-of-use assets', R9 'Goodwill', R10 'Identifiable intangibles, net of accumulated amortization of $911 and $902', R11 'Equity investments', R12 'Other noncurrent assets', R13 'Total noncurrent assets', R14 'Total assets', R15 'Current maturities of debt and finance leases', R16 'Current maturities of operating leases', R17 'Air traffic liability', R18 'Accounts payable', R19 'Accrued salaries and related benefits', R20 'Loyalty program deferred revenue'.",
+   "tokens": {
+    "table": 919,
+    "cc": 255,
+    "note": 252
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "BS",
+   "rule": null,
+   "header": "Delta Air Lines — December 31, 2023 — H501d3251",
+   "table": "Delta Air Lines — December 31, 2023",
+   "issuer": "Delta Air Lines",
+   "violated": [
+    "BS-05"
+   ],
+   "source": "BS-05",
+   "answer": {
+    "violated_rule": "BS-05"
+   },
+   "cause": [
+    "CAUSE: BS-05 is violated because treasury stock R13 'Treasury stock, at cost, 11,224,246 and 10,535,033 shares' (341) is reported among assets instead of as a deduction within equity."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R13 'Treasury stock, at cost, 11,224,246 and 10,535,033 shares' were reported as 'Equity | Stockholders_Equity | Treasury stock, at cost, 11,224,246 and 10,535,033 shares | -341' after R35 instead, R14 'Total noncurrent assets' had Value 63375 instead of 63716, R15 'Total assets' and R37 'Total liabilities and stockholders' equity' had Value 73644 instead of 73985 and R36 'Total stockholders' equity' had Value 11105 instead of 11446, BS-05 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 37 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash and cash equivalents', R2 'Short-term investments', R3 'Accounts receivable, net of an allowance for uncollectible accounts of $17 and $23', R4 'Fuel, expendable parts and supplies inventories, net of an allowance for obsolescence of $123 and $136', R5 'Prepaid expenses and other', R6 'Total current assets', R7 'Property and equipment, net of accumulated depreciation and amortization of $21,707 and $20,370', R8 'Operating lease right-of-use assets', R9 'Goodwill', R10 'Identifiable intangibles, net of accumulated amortization of $911 and $902', R11 'Equity investments', R12 'Other noncurrent assets', R13 'Treasury stock, at cost, 11,224,246 and 10,535,033 shares'.",
+   "tokens": {
+    "table": 917,
+    "cc": 204,
+    "note": 207
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "BS",
+   "rule": null,
+   "header": "Luckin Coffee — 2023 US$ — Hf9a13f74",
+   "table": "Luckin Coffee — 2023 US$",
+   "issuer": "Luckin Coffee",
+   "violated": [
+    "BS-03"
+   ],
+   "source": "BS-03",
+   "answer": {
+    "violated_rule": "BS-03"
+   },
+   "cause": [
+    "CAUSE: BS-03 is violated because R1 'Liquid funds and equivalents' describes cash with an ambiguous term."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R1 'Liquid funds and equivalents' read 'Cash and cash equivalents' instead of 'Liquid funds and equivalents', BS-03 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 36 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Liquid funds and equivalents', R2 'Restricted cash', R3 'Short-term investments, net', R4 'Accounts receivable, net', R5 'Receivables from online payment platforms'.",
+   "tokens": {
+    "table": 1019,
+    "cc": 65,
+    "note": 67
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "BS",
+   "rule": null,
+   "header": "Costco — August 28, 2022 — H11c4b56c",
+   "table": "Costco — August 28, 2022",
+   "issuer": "Costco",
+   "violated": [
+    "BS-01"
+   ],
+   "source": "BS-01",
+   "answer": {
+    "violated_rule": "BS-01"
+   },
+   "cause": [
+    "CAUSE: BS-01 is violated because the balance-sheet identity does not hold across R10 'TOTAL ASSETS' (64726), R21 'TOTAL LIABILITIES' (43519), R29 'TOTAL EQUITY' (20647) and R30 'TOTAL LIABILITIES AND EQUITY' (64166)."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R9 'Other long-term assets' had Value 4050 instead of 4610 and R10 'TOTAL ASSETS' had Value 64166 instead of 64726, BS-01 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 30 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash and cash equivalents', R2 'Short-term investments', R3 'Receivables, net', R4 'Merchandise inventories', R5 'Other current assets', R6 'Total current assets', R7 'Property and equipment, net', R8 'Operating lease right-of-use assets', R9 'Other long-term assets', R10 'TOTAL ASSETS', R11 'Accounts payable', R12 'Accrued salaries and benefits'.",
+   "tokens": {
+    "table": 705,
+    "cc": 122,
+    "note": 120
+   },
+   "key": "all"
+  },
+  {
+   "task": "hard",
+   "statement": "BS",
+   "rule": null,
+   "header": "Costco — August 28, 2022 — H7b08aefa",
+   "table": "Costco — August 28, 2022",
+   "issuer": "Costco",
+   "violated": [],
+   "source": "BS-00",
+   "answer": {
+    "violation": "NO",
+    "violated_rules": {}
+   },
+   "cause": [
+    "CAUSE: BS-01 is satisfied because the balance-sheet identity holds across R10 'TOTAL ASSETS' (64166), R21 'TOTAL LIABILITIES' (43519), R29 'TOTAL EQUITY' (20647) and R30 'TOTAL LIABILITIES AND EQUITY' (64166).",
+    "CAUSE: BS-02 is satisfied because assets and liabilities are classified into current and non-current categories (e.g. R1 'Cash and cash equivalents', R2 'Short-term investments' and R3 'Receivables, net').",
+    "CAUSE: BS-03 is satisfied because R1 'Cash and cash equivalents' describes cash with a precise term.",
+    "CAUSE: BS-04 is satisfied because R26 'Retained earnings' presents retained earnings as a separately captioned component of equity.",
+    "CAUSE: BS-05 does not apply because the table reports no treasury stock."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R1 'Cash and cash equivalents' read 'Liquid funds and equivalents' instead of 'Cash and cash equivalents', the table would violate BS-03 (Step 1: YES)."
+   ],
+   "note": "NOTE: The table has 30 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash and cash equivalents', R2 'Short-term investments', R3 'Receivables, net', R4 'Merchandise inventories', R5 'Other current assets', R6 'Total current assets', R7 'Property and equipment, net', R8 'Operating lease right-of-use assets', R9 'Other long-term assets', R10 'TOTAL ASSETS', R11 'Accounts payable', R12 'Accrued salaries and benefits', R13 'Accrued member rewards', R14 'Deferred membership fees', R15 'Current portion of long-term debt', R16 'Other current liabilities', R17 'Total current liabilities', R18 'Long-term debt, excluding current portion', R19 'Long-term operating lease liabilities', R20 'Other long-term liabilities', R21 'TOTAL LIABILITIES', R22 'Preferred stock $0.005 par value; 100,000,000 shares authorized; no shares issued and outstanding'.",
+   "tokens": {
+    "table": 704,
+    "cc": 221,
+    "note": 223
+   },
+   "key": "all"
+  },
+  {
+   "task": "hard",
+   "statement": "BS",
+   "rule": null,
+   "header": "Delta Air Lines — December 31, 2022 — Hefba5078",
+   "table": "Delta Air Lines — December 31, 2022",
+   "issuer": "Delta Air Lines",
+   "violated": [
+    "BS-02"
+   ],
+   "source": "BS-02",
+   "answer": {
+    "violation": "YES",
+    "violated_rules": {
+     "BS-02": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "R10",
+      "R11"
+     ]
+    }
+   },
+   "cause": [
+    "CAUSE: BS-02 is violated because R1-R11 are not classified into current and non-current categories."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Assets | Current_Assets | Total current assets | 13011' were reported after R5, the line 'Assets | Non_Current_Assets | Total noncurrent assets | 59277' were reported after R11, R1-R5 had Subsection 'Current_Assets' instead of blank and R6-R11 had Subsection 'Non_Current_Assets' instead of blank, BS-02 would be satisfied and the table would comply with all rules (Step 1: NO)."
+   ],
+   "note": "NOTE: The table has 35 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash and cash equivalents', R2 'Short-term investments', R3 'Accounts receivable, net of an allowance for uncollectible accounts of $17 and $23', R4 'Fuel, expendable parts and supplies inventories, net of an allowance for obsolescence of $123 and $136', R5 'Prepaid expenses and other', R6 'Property and equipment, net of accumulated depreciation and amortization of $21,707 and $20,370', R7 'Operating lease right-of-use assets'.",
+   "tokens": {
+    "table": 851,
+    "cc": 130,
+    "note": 133
+   },
+   "key": "all"
+  },
+  {
+   "task": "hard",
+   "statement": "BS",
+   "rule": null,
+   "header": "Luckin Coffee — 2023 US$ — H26ee3334",
+   "table": "Luckin Coffee — 2023 US$",
+   "issuer": "Luckin Coffee",
+   "violated": [
+    "BS-01",
+    "BS-02",
+    "BS-04"
+   ],
+   "source": "BS-MULTI:H26ee3334",
+   "answer": {
+    "violation": "YES",
+    "violated_rules": {
+     "BS-01": [
+      "R17",
+      "R24",
+      "R33"
+     ],
+     "BS-02": [
+      "R18",
+      "R19",
+      "R20",
+      "R21",
+      "R22",
+      "R23"
+     ],
+     "BS-04": [
+      "R29"
+     ]
+    }
+   },
+   "cause": [
+    "CAUSE: BS-01 is violated because the balance-sheet identity does not hold across R17 'Total assets' (2552104), R24 'Total liabilities' (1208121) and R33 'Total liabilities, mezzanine equity and shareholders’ equity' (2576370).",
+    "CAUSE: BS-02 is violated because R18-R23 are not classified into current and non-current categories.",
+    "CAUSE: BS-04 is violated because no line in equity is captioned as retained earnings or accumulated deficit (see R29 'Additional paid-in capital' (1066385))."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R10 'Property and equipment, net' had Value 587211 instead of 562945, R16 'Total non-current assets' had Value 1505996 instead of 1481730 and R17 'Total assets' had Value 2576370 instead of 2552104, BS-01 would be satisfied and BS-02 and BS-04 would remain violated.",
+    "COUNTERFACTUAL: If the line 'Liabilities | Current_Liabilities | Total current liabilities | 769403' were reported after R22, the line 'Liabilities | Non_Current_Liabilities | Total non-current liabilities | 438718' were reported after R23, R18-R22 had Subsection 'Current_Liabilities' instead of blank and R23 'Operating lease liabilities' had Subsection 'Non_Current_Liabilities' instead of blank, BS-02 would be satisfied and BS-01 and BS-04 would remain violated.",
+    "COUNTERFACTUAL: If the line 'Equity | Stockholders_Equity | Accumulated deficits | -1226181' were reported after R30 and R29 'Additional paid-in capital' had Value 2292566 instead of 1066385, BS-04 would be satisfied and BS-01 and BS-02 would remain violated."
+   ],
+   "note": "NOTE: The table has 33 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Cash and cash equivalents', R2 'Restricted cash', R3 'Short-term investments, net', R4 'Accounts receivable, net', R5 'Receivables from online payment platforms', R6 'Inventories', R7 'Prepaid expenses and other current assets, net', R8 'Term deposit-current', R9 'Total current assets', R10 'Property and equipment, net', R11 'Restricted cash', R12 'Other non-current assets, net', R13 'Deferred tax assets, net', R14 'Operating lease right-of-use assets', R15 'Term deposit-non current', R16 'Total non-current assets', R17 'Total assets', R18 'Accounts payable', R19 'Accrued expenses and other current liabilities', R20 'Deferred revenues', R21 'Payable for equity litigants settlement', R22 'Operating lease liabilities', R23 'Operating lease liabilities', R24 'Total liabilities', R25 'Convertible senior preferred shares (US$0.000002 par value; 307,692,307 and 307,692,307 shares authorized as of December 31, 2022 and 2023, respectively; 307,692,307 and 307,692,307 issued and outstanding as of December 31, 2022 and 2023, respectively)', R26 'Total Mezzanine equity', R27 'Class A ordinary shares (US$0.000002 par value; 19,692,307,693 and 19,692,307,693 shares authorized as of December 31, 2022 and 2023, respectively, 2,079,801,956 and 2,093,280,340 issued and outstanding as of December 31, 2022 and 2023, respectively)'.",
+   "tokens": {
+    "table": 934,
+    "cc": 387,
+    "note": 400
+   },
+   "key": "all"
+  },
+  {
+   "task": "hard",
+   "statement": "BS",
+   "rule": null,
+   "header": "General Electric — 2022 — H1f95d147",
+   "table": "General Electric — 2022",
+   "issuer": "General Electric",
+   "violated": [
+    "BS-03",
+    "BS-05"
+   ],
+   "source": "BS-MULTI:H1f95d147",
+   "answer": {
+    "violation": "YES",
+    "violated_rules": {
+     "BS-03": [
+      "R1"
+     ],
+     "BS-05": [
+      "R17"
+     ]
+    }
+   },
+   "cause": [
+    "CAUSE: BS-03 is violated because R1 'Funds, equivalents and restricted funds' describes cash with an ambiguous term.",
+    "CAUSE: BS-05 is violated because treasury stock R17 'Less common stock held in treasury' (81209) is reported among assets instead of as a deduction within equity."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R1 'Funds, equivalents and restricted funds' read 'Cash, cash equivalents and restricted cash' instead of 'Funds, equivalents and restricted funds', BS-03 would be satisfied and BS-05 would remain violated.",
+    "COUNTERFACTUAL: If R17 'Less common stock held in treasury' were reported as 'Equity | Stockholders_Equity | Less common stock held in treasury | -81209' after R36 instead, R18 'Total assets' and R40 'Total liabilities and equity' had Value 188851 instead of 270060, R37 'Total GE shareholders’ equity' had Value 33696 instead of 114905 and R39 'Total equity' had Value 34912 instead of 116121, BS-05 would be satisfied and BS-03 would remain violated."
+   ],
+   "note": "NOTE: The table has 40 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Funds, equivalents and restricted funds', R2 'Investment securities (Note 3)', R3 'Current receivables (Note 4)', R4 'Inventories, including deferred inventory costs (Note 5)', R5 'Current contract assets (Note 8)', R6 'All other current assets (Note 9)', R7 'Assets of businesses held for sale (Note 2)', R8 'Current assets', R9 'Investment securities (Note 3)', R10 'Property, plant and equipment – net (Note 6)', R11 'Goodwill (Note 7)', R12 'Other intangible assets – net (Note 7)', R13 'Contract and other deferred assets (Note 8)', R14 'All other assets (Note 9)', R15 'Deferred income taxes (Note 15)', R16 'Assets of discontinued operations (Note 2)', R17 'Less common stock held in treasury', R18 'Total assets', R19 'Short-term borrowings (Note 10)'.",
+   "tokens": {
+    "table": 996,
+    "cc": 233,
+    "note": 238
+   },
+   "key": "all"
+  },
+  {
+   "task": "easy",
+   "statement": "CF",
+   "rule": "CF-01",
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — Hf30919d2",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [
+    "CF-01"
+   ],
+   "source": "CF-01",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: CF-01 is violated because net cash from operating, investing and financing activities plus the exchange-rate effect does not equal the net change in cash: R9 'Net cash provided by operating activities' (11,068), R14 'Net cash used in investing activities' (-4,972), R25 'Net cash used in financing activities' (-2,725), R26 'Effect of exchange rate changes on cash and cash equivalents' (15) and R27 'Net change in cash and cash equivalents' (3,497)."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R16 'Proceeds from short-term borrowings' had Value 917 instead of 806 and R25 'Net cash used in financing activities' had Value -2,614 instead of -2,725, the table would comply with CF-01."
+   ],
+   "note": "NOTE: The table has 33 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income including noncontrolling interests', R2 'Depreciation and amortization', R3 'Non-cash lease expense', R4 'Stock-based compensation', R5 'Impairment of assets and other non-cash operating activities, net', R6 'Merchandise inventories', R7 'Accounts payable', R8 'Other operating assets and liabilities, net', R9 'Net cash provided by operating activities', R10 'Purchases of short-term investments', R11 'Maturities and sales of short-term investments', R12 'Additions to property and equipment', R13 'Other investing activities, net', R14 'Net cash used in investing activities'.",
+   "tokens": {
+    "table": 740,
+    "cc": 168,
+    "note": 166
+   },
+   "key": "CF-01"
+  },
+  {
+   "task": "easy",
+   "statement": "CF",
+   "rule": "CF-01",
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — H2e5d4132",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [],
+   "source": "CF-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: CF-01 is satisfied because net cash from operating, investing and financing activities plus the exchange-rate effect equals the net change in cash: R9 'Net cash provided by operating activities' (11,068), R14 'Net cash used in investing activities' (-4,972), R25 'Net cash used in financing activities' (-2,614), R26 'Effect of exchange rate changes on cash and cash equivalents' (15) and R27 'Net change in cash and cash equivalents' (3,497)."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R16 'Proceeds from short-term borrowings' had Value 806 instead of 917 and R25 'Net cash used in financing activities' had Value -2,725 instead of -2,614, the table would violate CF-01."
+   ],
+   "note": "NOTE: The table has 33 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income including noncontrolling interests', R2 'Depreciation and amortization', R3 'Non-cash lease expense', R4 'Stock-based compensation', R5 'Impairment of assets and other non-cash operating activities, net', R6 'Merchandise inventories', R7 'Accounts payable', R8 'Other operating assets and liabilities, net', R9 'Net cash provided by operating activities', R10 'Purchases of short-term investments', R11 'Maturities and sales of short-term investments', R12 'Additions to property and equipment', R13 'Other investing activities, net', R14 'Net cash used in investing activities'.",
+   "tokens": {
+    "table": 741,
+    "cc": 165,
+    "note": 166
+   },
+   "key": "CF-01"
+  },
+  {
+   "task": "easy",
+   "statement": "CF",
+   "rule": "CF-02",
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — H2e5d4132",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [],
+   "source": "CF-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: CF-02 is satisfied because no line reports an amount of cash flow per share."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Supplemental Information |  | Cash flow from operations per share | 24.90' were reported after R29, the table would violate CF-02."
+   ],
+   "note": "NOTE: The table has 33 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income including noncontrolling interests', R2 'Depreciation and amortization', R3 'Non-cash lease expense', R4 'Stock-based compensation'.",
+   "tokens": {
+    "table": 741,
+    "cc": 60,
+    "note": 61
+   },
+   "key": "CF-02"
+  },
+  {
+   "task": "easy",
+   "statement": "CF",
+   "rule": "CF-02",
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — H088f1179",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [
+    "CF-02"
+   ],
+   "source": "CF-02",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: CF-02 is violated because R30 'Cash flow from operations per share' reports an amount of cash flow per share."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R30 'Cash flow from operations per share' were not reported, the table would comply with CF-02."
+   ],
+   "note": "NOTE: The table has 34 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income including noncontrolling interests', R2 'Depreciation and amortization', R3 'Non-cash lease expense'.",
+   "tokens": {
+    "table": 760,
+    "cc": 56,
+    "note": 54
+   },
+   "key": "CF-02"
+  },
+  {
+   "task": "easy",
+   "statement": "CF",
+   "rule": "CF-03",
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — Ha24b6e2b",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [
+    "CF-03"
+   ],
+   "source": "CF-03",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: CF-03 is violated because R27 'Net change in funds' describes cash with an ambiguous term."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R27 'Net change in funds' read 'Net change in cash and cash equivalents' instead of 'Net change in funds', the table would comply with CF-03."
+   ],
+   "note": "NOTE: The table has 33 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income including noncontrolling interests', R2 'Depreciation and amortization', R3 'Non-cash lease expense', R4 'Stock-based compensation'.",
+   "tokens": {
+    "table": 738,
+    "cc": 64,
+    "note": 61
+   },
+   "key": "CF-03"
+  },
+  {
+   "task": "easy",
+   "statement": "CF",
+   "rule": "CF-03",
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — H2e5d4132",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [],
+   "source": "CF-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: CF-03 is satisfied because R27 'Net change in cash and cash equivalents' describes cash with a precise term."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R27 'Net change in cash and cash equivalents' read 'Net change in funds' instead of 'Net change in cash and cash equivalents', the table would violate CF-03."
+   ],
+   "note": "NOTE: The table has 33 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income including noncontrolling interests', R2 'Depreciation and amortization', R3 'Non-cash lease expense', R4 'Stock-based compensation'.",
+   "tokens": {
+    "table": 741,
+    "cc": 69,
+    "note": 61
+   },
+   "key": "CF-03"
+  },
+  {
+   "task": "easy",
+   "statement": "CF",
+   "rule": "CF-04",
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — H2e5d4132",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [],
+   "source": "CF-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: CF-04 is satisfied because R12 'Additions to property and equipment' is classified under 'Investing Activities'."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R12 'Additions to property and equipment' were reported as 'Financing Activities |  | Additions to property and equipment | -4,323' after R24 instead, R14 'Net cash used in investing activities' had Value -649 instead of -4,972 and R25 'Net cash used in financing activities' had Value -6,937 instead of -2,614, the table would violate CF-04."
+   ],
+   "note": "NOTE: The table has 33 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income including noncontrolling interests', R2 'Depreciation and amortization', R3 'Non-cash lease expense', R4 'Stock-based compensation', R5 'Impairment of assets and other non-cash operating activities, net', R6 'Merchandise inventories', R7 'Accounts payable', R8 'Other operating assets and liabilities, net', R9 'Net cash provided by operating activities', R10 'Purchases of short-term investments'.",
+   "tokens": {
+    "table": 741,
+    "cc": 121,
+    "note": 124
+   },
+   "key": "CF-04"
+  },
+  {
+   "task": "easy",
+   "statement": "CF",
+   "rule": "CF-04",
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — H2f21ac25",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [
+    "CF-04"
+   ],
+   "source": "CF-04",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: CF-04 is violated because R24 'Additions to property and equipment' is classified under 'Financing Activities' although it belongs to investing activities."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R24 'Additions to property and equipment' were reported as 'Investing Activities |  | Additions to property and equipment | -4,323' after R11 instead, R13 'Net cash used in investing activities' had Value -4,972 instead of -649 and R25 'Net cash used in financing activities' had Value -2,614 instead of -6,937, the table would comply with CF-04."
+   ],
+   "note": "NOTE: The table has 33 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income including noncontrolling interests', R2 'Depreciation and amortization', R3 'Non-cash lease expense', R4 'Stock-based compensation', R5 'Impairment of assets and other non-cash operating activities, net', R6 'Merchandise inventories', R7 'Accounts payable', R8 'Other operating assets and liabilities, net', R9 'Net cash provided by operating activities', R10 'Purchases of short-term investments'.",
+   "tokens": {
+    "table": 738,
+    "cc": 129,
+    "note": 124
+   },
+   "key": "CF-04"
+  },
+  {
+   "task": "easy",
+   "statement": "CF",
+   "rule": "CF-05",
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — H2e5d4132",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [],
+   "source": "CF-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: CF-05 is satisfied because R2 'Depreciation and amortization' (2,077) is added back to net income."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R2 'Depreciation and amortization' had Value -2,077 instead of 2,077, the table would violate CF-05."
+   ],
+   "note": "NOTE: The table has 33 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income including noncontrolling interests', R2 'Depreciation and amortization', R3 'Non-cash lease expense', R4 'Stock-based compensation'.",
+   "tokens": {
+    "table": 741,
+    "cc": 67,
+    "note": 61
+   },
+   "key": "CF-05"
+  },
+  {
+   "task": "easy",
+   "statement": "CF",
+   "rule": "CF-05",
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — Hccdb9e04",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [
+    "CF-05"
+   ],
+   "source": "CF-05",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: CF-05 is violated because R2 'Depreciation and amortization' (-2,077) is deducted from net income instead of being added back."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R2 'Depreciation and amortization' had Value 2,077 instead of -2,077, the table would comply with CF-05."
+   ],
+   "note": "NOTE: The table has 33 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income including noncontrolling interests', R2 'Depreciation and amortization', R3 'Non-cash lease expense', R4 'Stock-based compensation', R5 'Impairment of assets and other non-cash operating activities, net'.",
+   "tokens": {
+    "table": 740,
+    "cc": 72,
+    "note": 79
+   },
+   "key": "CF-05"
+  },
+  {
+   "task": "medium",
+   "statement": "CF",
+   "rule": null,
+   "header": "Costco — 52 Weeks Ended August 29, 2021 — H6724bbcc",
+   "table": "Costco — 52 Weeks Ended August 29, 2021",
+   "issuer": "Costco",
+   "violated": [
+    "CF-04"
+   ],
+   "source": "CF-04",
+   "answer": {
+    "violated_rule": "CF-04"
+   },
+   "cause": [
+    "CAUSE: CF-04 is violated because R9 'Repayments of long-term debt' is classified under 'Operating Activities' although it belongs to financing activities."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R9 'Repayments of long-term debt' were reported as 'Financing Activities |  | Repayments of long-term debt | -94' after R17 instead, R10 'Net cash provided by operating activities' had Value 8,958 instead of 8,864 and R25 'Net cash used in financing activities' had Value -6,488 instead of -6,394, CF-04 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 33 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income including noncontrolling interests', R2 'Depreciation and amortization', R3 'Non-cash lease expense', R4 'Stock-based compensation', R5 'Impairment of assets and other non-cash operating activities, net', R6 'Merchandise inventories', R7 'Accounts payable', R8 'Other operating assets and liabilities, net', R9 'Repayments of long-term debt', R10 'Net cash provided by operating activities', R11 'Purchases of short-term investments'.",
+   "tokens": {
+    "table": 744,
+    "cc": 135,
+    "note": 135
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "CF",
+   "rule": null,
+   "header": "Delta Air Lines — Year Ended December 31, 2022 — H4e6984f8",
+   "table": "Delta Air Lines — Year Ended December 31, 2022",
+   "issuer": "Delta Air Lines",
+   "violated": [],
+   "source": "CF-00",
+   "answer": {
+    "violated_rule": "NONE"
+   },
+   "cause": [
+    "CAUSE: CF-01 is satisfied because net cash from operating, investing and financing activities plus the exchange-rate effect equals the net change in cash: R15 'Net cash provided by operating activities' (6,363), R22 'Net cash used in investing activities' (-6,924), R27 'Net cash used in financing activities' (-4,535) and R28 'Net Decrease in Cash, Cash Equivalents and Restricted Cash' (-5,096).",
+    "CAUSE: CF-02 is satisfied because no line reports an amount of cash flow per share.",
+    "CAUSE: CF-03 is satisfied because R28 'Net Decrease in Cash, Cash Equivalents and Restricted Cash' describes cash with a precise term.",
+    "CAUSE: CF-04 is satisfied because R24 'Payments on debt and finance lease obligations' is classified under 'Financing Activities'.",
+    "CAUSE: CF-05 is satisfied because R2 'Depreciation and amortization' (2,107) is added back to net income."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Supplemental Information |  | Cash flow from operations per share | 9.95' were reported after R30, the table would violate CF-02 and the answer would be CF-02."
+   ],
+   "note": "NOTE: The table has 35 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income', R2 'Depreciation and amortization', R3 'Deferred income taxes', R4 '(Gain)/loss on fair value investments', R5 'Pension, postretirement and postemployment payments greater than expense', R6 'Receivables', R7 'Fuel inventory', R8 'Prepaids and other current assets', R9 'Air traffic liability', R10 'Loyalty program deferred revenue', R11 'Profit sharing', R12 'Other payables, deferred revenue and accrued liabilities', R13 'Noncurrent liabilities', R14 'Other, net', R15 'Net cash provided by operating activities', R16 'Flight equipment, including advance payments', R17 'Ground property and equipment, including technology', R18 'Purchase of equity investments', R19 'Purchase of short-term investments', R20 'Redemption of short-term investments', R21 'Other, net', R22 'Net cash used in investing activities', R23 'Proceeds from long-term obligations', R24 'Payments on debt and finance lease obligations', R25 'Cash dividends'.",
+   "tokens": {
+    "table": 798,
+    "cc": 254,
+    "note": 251
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "CF",
+   "rule": null,
+   "header": "General Electric — 2023 — H53831e50",
+   "table": "General Electric — 2023",
+   "issuer": "General Electric",
+   "violated": [
+    "CF-03"
+   ],
+   "source": "CF-03",
+   "answer": {
+    "violated_rule": "CF-03"
+   },
+   "cause": [
+    "CAUSE: CF-03 is violated because R46 'Increase (decrease) in funds' describes cash with an ambiguous term."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R46 'Increase (decrease) in funds' read 'Increase (decrease) in cash, cash equivalents and restricted cash' instead of 'Increase (decrease) in funds', CF-03 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 51 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net earnings (loss)', R2 '(Earnings) loss from discontinued operations activities', R3 'Depreciation and amortization of property, plant and equipment', R4 'Amortization of intangible assets (Note 7)'.",
+   "tokens": {
+    "table": 1296,
+    "cc": 83,
+    "note": 75
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "CF",
+   "rule": null,
+   "header": "Delta Air Lines — Year Ended December 31, 2023 — H661a501b",
+   "table": "Delta Air Lines — Year Ended December 31, 2023",
+   "issuer": "Delta Air Lines",
+   "violated": [
+    "CF-02"
+   ],
+   "source": "CF-02",
+   "answer": {
+    "violated_rule": "CF-02"
+   },
+   "cause": [
+    "CAUSE: CF-02 is violated because R31 'Cash flow from operations per share' reports an amount of cash flow per share."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R31 'Cash flow from operations per share' were not reported, CF-02 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 36 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income', R2 'Depreciation and amortization', R3 'Deferred income taxes', R4 '(Gain)/loss on fair value investments'.",
+   "tokens": {
+    "table": 816,
+    "cc": 60,
+    "note": 58
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "CF",
+   "rule": null,
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — Hccdb9e04",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [
+    "CF-05"
+   ],
+   "source": "CF-05",
+   "answer": {
+    "violated_rule": "CF-05"
+   },
+   "cause": [
+    "CAUSE: CF-05 is violated because R2 'Depreciation and amortization' (-2,077) is deducted from net income instead of being added back."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R2 'Depreciation and amortization' had Value 2,077 instead of -2,077, CF-05 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 33 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income including noncontrolling interests', R2 'Depreciation and amortization', R3 'Non-cash lease expense', R4 'Stock-based compensation', R5 'Impairment of assets and other non-cash operating activities, net'.",
+   "tokens": {
+    "table": 740,
+    "cc": 76,
+    "note": 79
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "CF",
+   "rule": null,
+   "header": "Luckin Coffee — 2023 US$ — He27538c1",
+   "table": "Luckin Coffee — 2023 US$",
+   "issuer": "Luckin Coffee",
+   "violated": [
+    "CF-01"
+   ],
+   "source": "CF-01",
+   "answer": {
+    "violated_rule": "CF-01"
+   },
+   "cause": [
+    "CAUSE: CF-01 is violated because net cash from operating, investing and financing activities plus the exchange-rate effect does not equal the net change in cash: R40 'Effect of foreign exchange rate changes on cash and cash equivalents and restricted cash' (1,042) and R41 'Net (decrease)/ increase in cash and cash equivalents and restricted cash' (-75,956)."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R34 'Proceeds received from maturity of term deposit' had Value 6,000 instead of 5,652 and R35 'Net cash (used in)/provided by investing activities' had Value -485,514 instead of -485,862, CF-01 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 53 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income', R2 'Foreign exchange gain, net', R3 'Loss on disposal of property and equipment', R4 'Depreciation and amortization', R5 'Amortization of operating lease right-of-use assets', R6 'Change in the fair value of derivative asset bifurcated from Series B Senior Secured Notes', R7 'Impairment of long-lived assets', R8 'Gain from extinguishment of Series B Senior Secured Notes', R9 'Allowance for prepayments and accounts receivable', R10 'Deferred income tax', R11 'Interest expenses of convertible senior notes'.",
+   "tokens": {
+    "table": 1302,
+    "cc": 149,
+    "note": 152
+   },
+   "key": "all"
+  },
+  {
+   "task": "hard",
+   "statement": "CF",
+   "rule": null,
+   "header": "General Electric — 2023 — H4d4e039d",
+   "table": "General Electric — 2023",
+   "issuer": "General Electric",
+   "violated": [
+    "CF-03",
+    "CF-05"
+   ],
+   "source": "CF-MULTI:H4d4e039d",
+   "answer": {
+    "violation": "YES",
+    "violated_rules": {
+     "CF-03": [
+      "R46"
+     ],
+     "CF-05": [
+      "R3"
+     ]
+    }
+   },
+   "cause": [
+    "CAUSE: CF-03 is violated because R46 'Increase (decrease) in funds' describes cash with an ambiguous term.",
+    "CAUSE: CF-05 is violated because R3 'Depreciation and amortization of property, plant and equipment' (-1,473) is deducted from net income instead of being added back."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R46 'Increase (decrease) in funds' read 'Increase (decrease) in cash, cash equivalents and restricted cash' instead of 'Increase (decrease) in funds', CF-03 would be satisfied and CF-05 would remain violated.",
+    "COUNTERFACTUAL: If R3 'Depreciation and amortization of property, plant and equipment' had Value 1,473 instead of -1,473, CF-05 would be satisfied and CF-03 would remain violated."
+   ],
+   "note": "NOTE: The table has 51 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net earnings (loss)', R2 '(Earnings) loss from discontinued operations activities', R3 'Depreciation and amortization of property, plant and equipment', R4 'Amortization of intangible assets (Note 7)', R5 '(Gains) losses on purchases and sales of business interests (Note 19)', R6 '(Gains) losses on retained and sold ownership interests and other equity securities', R7 'Debt extinguishment costs', R8 'Principal pension plans cost (Note 13)', R9 'Principal pension plans employer contributions', R10 'Other postretirement benefit plans (net)', R11 'Provision (benefit) for income taxes', R12 'Cash recovered (paid) during the year for income taxes'.",
+   "tokens": {
+    "table": 1298,
+    "cc": 173,
+    "note": 179
+   },
+   "key": "all"
+  },
+  {
+   "task": "hard",
+   "statement": "CF",
+   "rule": null,
+   "header": "Delta Air Lines — Year Ended December 31, 2023 — H7bf58ea2",
+   "table": "Delta Air Lines — Year Ended December 31, 2023",
+   "issuer": "Delta Air Lines",
+   "violated": [
+    "CF-02",
+    "CF-03",
+    "CF-04"
+   ],
+   "source": "CF-MULTI:H7bf58ea2",
+   "answer": {
+    "violation": "YES",
+    "violated_rules": {
+     "CF-02": [
+      "R31"
+     ],
+     "CF-03": [
+      "R28"
+     ],
+     "CF-04": [
+      "R22"
+     ]
+    }
+   },
+   "cause": [
+    "CAUSE: CF-02 is violated because R31 'Cash flow from operations per share' reports an amount of cash flow per share.",
+    "CAUSE: CF-03 is violated because R28 'Net Decrease in Funds' describes cash with an ambiguous term.",
+    "CAUSE: CF-04 is violated because R22 'Payments on debt and finance lease obligations' is classified under 'Investing Activities' although it belongs to financing activities."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R31 'Cash flow from operations per share' were not reported, CF-02 would be satisfied and CF-03 and CF-04 would remain violated.",
+    "COUNTERFACTUAL: If R28 'Net Decrease in Funds' read 'Net Decrease in Cash, Cash Equivalents and Restricted Cash' instead of 'Net Decrease in Funds', CF-03 would be satisfied and CF-02 and CF-04 would remain violated.",
+    "COUNTERFACTUAL: If R22 'Payments on debt and finance lease obligations' were reported as 'Financing Activities |  | Payments on debt and finance lease obligations | -4,071' after R24 instead, R23 'Net cash used in investing activities' had Value -3,148 instead of -7,219 and R27 'Net cash used in financing activities' had Value -3,394 instead of 677, CF-04 would be satisfied and CF-02 and CF-03 would remain violated."
+   ],
+   "note": "NOTE: The table has 36 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income', R2 'Depreciation and amortization', R3 'Deferred income taxes', R4 '(Gain)/loss on fair value investments', R5 'Pension, postretirement and postemployment payments greater than expense', R6 'Receivables', R7 'Fuel inventory', R8 'Prepaids and other current assets', R9 'Air traffic liability', R10 'Loyalty program deferred revenue', R11 'Profit sharing', R12 'Other payables, deferred revenue and accrued liabilities', R13 'Noncurrent liabilities', R14 'Other, net', R15 'Net cash provided by operating activities', R16 'Flight equipment, including advance payments', R17 'Ground property and equipment, including technology', R18 'Purchase of equity investments', R19 'Purchase of short-term investments', R20 'Redemption of short-term investments', R21 'Other, net', R22 'Payments on debt and finance lease obligations', R23 'Net cash used in investing activities', R24 'Proceeds from long-term obligations', R25 'Cash dividends', R26 'Other, net', R27 'Net cash used in financing activities', R28 'Net Decrease in Funds', R29 'Cash, cash equivalents and restricted cash at beginning of period'.",
+   "tokens": {
+    "table": 807,
+    "cc": 288,
+    "note": 292
+   },
+   "key": "all"
+  },
+  {
+   "task": "hard",
+   "statement": "CF",
+   "rule": null,
+   "header": "Luckin Coffee — 2021 RMB — H2833848f",
+   "table": "Luckin Coffee — 2021 RMB",
+   "issuer": "Luckin Coffee",
+   "violated": [],
+   "source": "CF-00",
+   "answer": {
+    "violation": "NO",
+    "violated_rules": {}
+   },
+   "cause": [
+    "CAUSE: CF-01 is satisfied because net cash from operating, investing and financing activities plus the exchange-rate effect equals the net change in cash: R25 'Net cash provided by operating activities' (123,447), R35 'Net cash (used in)/provided by investing activities' (337), R39 'Net cash provided by/(used in) financing activities' (1,514,660), R40 'Effect of foreign exchange rate changes on cash and cash equivalents and restricted cash' (-22,215) and R41 'Net (decrease)/ increase in cash and cash equivalents and restricted cash' (1,616,229).",
+    "CAUSE: CF-02 is satisfied because no line reports an amount of cash flow per share.",
+    "CAUSE: CF-03 is satisfied because R41 'Net (decrease)/ increase in cash and cash equivalents and restricted cash' describes cash with a precise term.",
+    "CAUSE: CF-04 is satisfied because R26 'Purchases of property and equipment' is classified under 'Investing Activities'.",
+    "CAUSE: CF-05 is satisfied because R4 'Depreciation and amortization' (465,384) is added back to net income."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Supplemental Information |  | Operating cash flow per share — diluted | 0.06' were reported after R43, the table would violate CF-02 (Step 1: YES)."
+   ],
+   "note": "NOTE: The table has 53 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income', R2 'Foreign exchange gain, net', R3 'Loss on disposal of property and equipment', R4 'Depreciation and amortization', R5 'Amortization of operating lease right-of-use assets', R6 'Change in the fair value of derivative asset bifurcated from Series B Senior Secured Notes', R7 'Impairment of long-lived assets', R8 'Gain from extinguishment of Series B Senior Secured Notes', R9 'Allowance for prepayments and accounts receivable', R10 'Deferred income tax', R11 'Interest expenses of convertible senior notes', R12 'Share-based compensation expenses', R13 'Reversal for SEC settlement', R14 'Donation of inventory', R15 'Accounts receivable', R16 'Inventories', R17 'Receivables from online payment platforms', R18 'Prepaid expenses and other current assets', R19 'Other non-current assets', R20 'Accounts payable', R21 'Accrued expenses and other liabilities', R22 'Deferred revenues', R23 'Operating lease liabilities', R24 'Payable for equity litigants settlement', R25 'Net cash provided by operating activities', R26 'Purchases of property and equipment', R27 'Payment for land use right'.",
+   "tokens": {
+    "table": 1328,
+    "cc": 287,
+    "note": 289
+   },
+   "key": "all"
+  },
+  {
+   "task": "hard",
+   "statement": "CF",
+   "rule": null,
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — Hf30919d2",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [
+    "CF-01"
+   ],
+   "source": "CF-01",
+   "answer": {
+    "violation": "YES",
+    "violated_rules": {
+     "CF-01": [
+      "R9",
+      "R14",
+      "R25",
+      "R26",
+      "R27"
+     ]
+    }
+   },
+   "cause": [
+    "CAUSE: CF-01 is violated because net cash from operating, investing and financing activities plus the exchange-rate effect does not equal the net change in cash: R9 'Net cash provided by operating activities' (11,068), R14 'Net cash used in investing activities' (-4,972), R25 'Net cash used in financing activities' (-2,725), R26 'Effect of exchange rate changes on cash and cash equivalents' (15) and R27 'Net change in cash and cash equivalents' (3,497)."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R16 'Proceeds from short-term borrowings' had Value 917 instead of 806 and R25 'Net cash used in financing activities' had Value -2,614 instead of -2,725, CF-01 would be satisfied and the table would comply with all rules (Step 1: NO)."
+   ],
+   "note": "NOTE: The table has 33 rows and the columns Section, Subsection, Item and Value. Rows in order: R1 'Net income including noncontrolling interests', R2 'Depreciation and amortization', R3 'Non-cash lease expense', R4 'Stock-based compensation', R5 'Impairment of assets and other non-cash operating activities, net', R6 'Merchandise inventories', R7 'Accounts payable', R8 'Other operating assets and liabilities, net', R9 'Net cash provided by operating activities', R10 'Purchases of short-term investments', R11 'Maturities and sales of short-term investments', R12 'Additions to property and equipment', R13 'Other investing activities, net', R14 'Net cash used in investing activities', R15 'Repayments of short-term borrowings'.",
+   "tokens": {
+    "table": 740,
+    "cc": 180,
+    "note": 178
+   },
+   "key": "all"
+  },
+  {
+   "task": "easy",
+   "statement": "SE",
+   "rule": "SE-01",
+   "header": "Delta Air Lines, Inc. — Balance at December 31, 2021 — H27783020",
+   "table": "Delta Air Lines, Inc. — Balance at December 31, 2021",
+   "issuer": "Delta Air Lines",
+   "violated": [],
+   "source": "SE-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: SE-01 is satisfied because every row's component columns add up to its total column (e.g. R4 'Common stock issued for employee equity awards' and R5 'Balance at December 31, 2022')."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R4 'Common stock issued for employee equity awards' had Treasury Stock (Amount) (35) instead of (31) and R5 'Balance at December 31, 2022' had Treasury Stock (Amount) (317) instead of (313), the table would violate SE-01."
+   ],
+   "note": "NOTE: The table has 5 rows and the columns Transaction, Common Stock (Shares), Common Stock (Amount), Additional Paid-In Capital, Retained Earnings / (Accumulated Deficit), Accumulated Other Comprehensive Loss, Treasury Stock (Shares), Treasury Stock (Amount) and Total. Rows in order: R1 'Balance at December 31, 2021', R2 'Net income', R3 'Other comprehensive income', R4 'Common stock issued for employee equity awards', R5 'Balance at December 31, 2022'.",
+   "tokens": {
+    "table": 284,
+    "cc": 115,
+    "note": 112
+   },
+   "key": "SE-01"
+  },
+  {
+   "task": "easy",
+   "statement": "SE",
+   "rule": "SE-01",
+   "header": "Delta Air Lines, Inc. — Balance at December 31, 2021 — Hd1376d96",
+   "table": "Delta Air Lines, Inc. — Balance at December 31, 2021",
+   "issuer": "Delta Air Lines",
+   "violated": [
+    "SE-01"
+   ],
+   "source": "SE-01",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: SE-01 is violated because in R4 'Common stock issued for employee equity awards' and R5 'Balance at December 31, 2022' the component columns do not add up to the total column."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R4 'Common stock issued for employee equity awards' had Treasury Stock (Amount) (31) instead of (35) and R5 'Balance at December 31, 2022' had Treasury Stock (Amount) (313) instead of (317), the table would comply with SE-01."
+   ],
+   "note": "NOTE: The table has 5 rows and the columns Transaction, Common Stock (Shares), Common Stock (Amount), Additional Paid-In Capital, Retained Earnings / (Accumulated Deficit), Accumulated Other Comprehensive Loss, Treasury Stock (Shares), Treasury Stock (Amount) and Total. Rows in order: R1 'Balance at December 31, 2021', R2 'Net income', R3 'Other comprehensive income', R4 'Common stock issued for employee equity awards', R5 'Balance at December 31, 2022'.",
+   "tokens": {
+    "table": 285,
+    "cc": 114,
+    "note": 112
+   },
+   "key": "SE-01"
+  },
+  {
+   "task": "easy",
+   "statement": "SE",
+   "rule": "SE-02",
+   "header": "Delta Air Lines, Inc. — Balance at December 31, 2021 — He9c7a3c6",
+   "table": "Delta Air Lines, Inc. — Balance at December 31, 2021",
+   "issuer": "Delta Air Lines",
+   "violated": [
+    "SE-02"
+   ],
+   "source": "SE-02",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: SE-02 is violated because no row shows net income (loss) for the period as a change to retained earnings."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Net income | — | — | — | 1,318 | — | — | — | 1,318' were reported after R1, the table would comply with SE-02."
+   ],
+   "note": "NOTE: The table has 4 rows and the columns Transaction, Common Stock (Shares), Common Stock (Amount), Additional Paid-In Capital, Retained Earnings / (Accumulated Deficit), Accumulated Other Comprehensive Loss, Treasury Stock (Shares), Treasury Stock (Amount) and Total. Rows in order: R1 'Balance at December 31, 2021'.",
+   "tokens": {
+    "table": 259,
+    "cc": 75,
+    "note": 75
+   },
+   "key": "SE-02"
+  },
+  {
+   "task": "easy",
+   "statement": "SE",
+   "rule": "SE-02",
+   "header": "Delta Air Lines, Inc. — Balance at December 31, 2021 — H27783020",
+   "table": "Delta Air Lines, Inc. — Balance at December 31, 2021",
+   "issuer": "Delta Air Lines",
+   "violated": [],
+   "source": "SE-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: SE-02 is satisfied because R2 'Net income' shows net income (loss) for the period as a change to retained earnings."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R2 'Net income' were not reported, the table would violate SE-02."
+   ],
+   "note": "NOTE: The table has 5 rows and the columns Transaction, Common Stock (Shares), Common Stock (Amount), Additional Paid-In Capital, Retained Earnings / (Accumulated Deficit), Accumulated Other Comprehensive Loss, Treasury Stock (Shares), Treasury Stock (Amount) and Total. Rows in order:.",
+   "tokens": {
+    "table": 284,
+    "cc": 54,
+    "note": 62
+   },
+   "key": "SE-02"
+  },
+  {
+   "task": "easy",
+   "statement": "SE",
+   "rule": "SE-03",
+   "header": "Delta Air Lines, Inc. — Balance at December 31, 2021 — H27783020",
+   "table": "Delta Air Lines, Inc. — Balance at December 31, 2021",
+   "issuer": "Delta Air Lines",
+   "violated": [],
+   "source": "SE-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: SE-03 is satisfied because R3 'Other comprehensive income' shows other comprehensive income (loss) as a change to AOCI."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R3 'Other comprehensive income' were not reported, the table would violate SE-03."
+   ],
+   "note": "NOTE: The table has 5 rows and the columns Transaction, Common Stock (Shares), Common Stock (Amount), Additional Paid-In Capital, Retained Earnings / (Accumulated Deficit), Accumulated Other Comprehensive Loss, Treasury Stock (Shares), Treasury Stock (Amount) and Total. Rows in order:.",
+   "tokens": {
+    "table": 284,
+    "cc": 54,
+    "note": 62
+   },
+   "key": "SE-03"
+  },
+  {
+   "task": "easy",
+   "statement": "SE",
+   "rule": "SE-03",
+   "header": "Delta Air Lines, Inc. — Balance at December 31, 2021 — H9aff8a05",
+   "table": "Delta Air Lines, Inc. — Balance at December 31, 2021",
+   "issuer": "Delta Air Lines",
+   "violated": [
+    "SE-03"
+   ],
+   "source": "SE-03",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: SE-03 is violated because the AOCI balance changes during the period, but no row shows other comprehensive income (loss)."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Other comprehensive income | — | — | — | — | 1,329 | — | — | 1,329' were reported after R2, the table would comply with SE-03."
+   ],
+   "note": "NOTE: The table has 4 rows and the columns Transaction, Common Stock (Shares), Common Stock (Amount), Additional Paid-In Capital, Retained Earnings / (Accumulated Deficit), Accumulated Other Comprehensive Loss, Treasury Stock (Shares), Treasury Stock (Amount) and Total. Rows in order: R1 'Balance at December 31, 2021'.",
+   "tokens": {
+    "table": 256,
+    "cc": 77,
+    "note": 75
+   },
+   "key": "SE-03"
+  },
+  {
+   "task": "medium",
+   "statement": "SE",
+   "rule": null,
+   "header": "General Electric Company — For the year ended December 31, 2022 — H2eff6798",
+   "table": "General Electric Company — For the year ended December 31, 2022",
+   "issuer": "General Electric",
+   "violated": [
+    "SE-03"
+   ],
+   "source": "SE-03",
+   "answer": {
+    "violated_rule": "SE-03"
+   },
+   "cause": [
+    "CAUSE: SE-03 is violated because the AOCI balance changes during the period, but no row shows other comprehensive income (loss)."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Currency translation adjustments | — | — | (1,324) | — | — | — | (1,324)' were reported after R1, the line 'Benefit plans | — | — | 2,886 | — | — | — | 2,886' were reported after R1 and the line 'Investment securities and cash flow hedges | — | — | (7,099) | — | — | — | (7,099)' were reported after R1, SE-03 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 10 rows and the columns Transaction, Preferred Stock Issued, Common Stock Issued, Accumulated Other Comprehensive Income (Loss), Other Capital, Retained Earnings, Common Stock Held in Treasury and GE Shareholders' Equity. Rows in order: R1 'Balance at December 31, 2021', R2 'Long-duration insurance contracts', R3 'Gains (losses) on treasury stock dispositions', R4 'Stock-based compensation', R5 'Other changes(a)', R6 'Net earnings (loss) attributable to the Company', R7 'Dividends and other transactions with shareholders(b)', R8 'Purchases of common stock held in treasury', R9 'Dispositions of common stock held in treasury'.",
+   "tokens": {
+    "table": 419,
+    "cc": 150,
+    "note": 154
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "SE",
+   "rule": null,
+   "header": "Delta Air Lines, Inc. — Balance at December 31, 2021 — Hd1376d96",
+   "table": "Delta Air Lines, Inc. — Balance at December 31, 2021",
+   "issuer": "Delta Air Lines",
+   "violated": [
+    "SE-01"
+   ],
+   "source": "SE-01",
+   "answer": {
+    "violated_rule": "SE-01"
+   },
+   "cause": [
+    "CAUSE: SE-01 is violated because in R4 'Common stock issued for employee equity awards' and R5 'Balance at December 31, 2022' the component columns do not add up to the total column."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R4 'Common stock issued for employee equity awards' had Treasury Stock (Amount) (31) instead of (35) and R5 'Balance at December 31, 2022' had Treasury Stock (Amount) (313) instead of (317), SE-01 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 5 rows and the columns Transaction, Common Stock (Shares), Common Stock (Amount), Additional Paid-In Capital, Retained Earnings / (Accumulated Deficit), Accumulated Other Comprehensive Loss, Treasury Stock (Shares), Treasury Stock (Amount) and Total. Rows in order: R1 'Balance at December 31, 2021', R2 'Net income', R3 'Other comprehensive income', R4 'Common stock issued for employee equity awards', R5 'Balance at December 31, 2022', R1 value 3,887.",
+   "tokens": {
+    "table": 285,
+    "cc": 118,
+    "note": 120
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "SE",
+   "rule": null,
+   "header": "Luckin Coffee Inc. — Balance as of December 31, 2022 — H6716596b",
+   "table": "Luckin Coffee Inc. — Balance as of December 31, 2022",
+   "issuer": "Luckin Coffee",
+   "violated": [],
+   "source": "SE-00",
+   "answer": {
+    "violated_rule": "NONE"
+   },
+   "cause": [
+    "CAUSE: SE-01 is satisfied because every row's component columns add up to its total column (e.g. R2 'Net income' and R7 'Balance as of December 31, 2023').",
+    "CAUSE: SE-02 is satisfied because R2 'Net income' shows net income (loss) for the period as a change to retained earnings.",
+    "CAUSE: SE-03 is satisfied because R3 'Foreign currency translation difference' shows other comprehensive income (loss) as a change to AOCI."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R2 'Net income' were not reported, the table would violate SE-02 and the answer would be SE-02."
+   ],
+   "note": "NOTE: The table has 7 rows and the columns Transaction, Class A Ordinary Shares (Shares), Class A Ordinary Shares (Amount), Class B Ordinary Shares (Shares), Class B Ordinary Shares (Amount), Additional Paid-in Capital, Accumulated Other Comprehensive Income, Statutory Reserves, Accumulated Deficits, Total Company's Ordinary Shareholders' Equity, Non-controlling Interests and Total Shareholders Equity. Rows in order: R1 'Balance as of December 31, 2022', R2 'Net income', R3 'Foreign currency translation difference', R4 'Issuance of Class A ordinary shares', R5 'Appropriation to statutory reserves'.",
+   "tokens": {
+    "table": 489,
+    "cc": 136,
+    "note": 137
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "SE",
+   "rule": null,
+   "header": "Costco Wholesale Corporation — BALANCE AT AUGUST 28, 2022 — H405c7ce6",
+   "table": "Costco Wholesale Corporation — BALANCE AT AUGUST 28, 2022",
+   "issuer": "Costco",
+   "violated": [
+    "SE-02"
+   ],
+   "source": "SE-02",
+   "answer": {
+    "violated_rule": "SE-02"
+   },
+   "cause": [
+    "CAUSE: SE-02 is violated because no row shows net income (loss) for the period as a change to retained earnings."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Net income | — | — | — | — | 6,292 | 6,292 | — | 6,292' were reported after R1, SE-02 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 7 rows and the columns Transaction, Common Stock (Shares) (000's), Common Stock (Amount), Additional Paid-in Capital, Accumulated Other Comprehensive Income (Loss), Retained Earnings, Total Costco Stockholders' Equity, Noncontrolling Interests and Total Equity. Rows in order: R1 'BALANCE AT AUGUST 28, 2022'.",
+   "tokens": {
+    "table": 383,
+    "cc": 82,
+    "note": 79
+   },
+   "key": "all"
+  },
+  {
+   "task": "hard",
+   "statement": "SE",
+   "rule": null,
+   "header": "General Electric Company — For the year ended December 31, 2022 — H2eff6798",
+   "table": "General Electric Company — For the year ended December 31, 2022",
+   "issuer": "General Electric",
+   "violated": [
+    "SE-03"
+   ],
+   "source": "SE-03",
+   "answer": {
+    "violation": "YES",
+    "violated_rules": {
+     "SE-03": []
+    }
+   },
+   "cause": [
+    "CAUSE: SE-03 is violated because the AOCI balance changes during the period, but no row shows other comprehensive income (loss)."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Currency translation adjustments | — | — | (1,324) | — | — | — | (1,324)' were reported after R1, the line 'Benefit plans | — | — | 2,886 | — | — | — | 2,886' were reported after R1 and the line 'Investment securities and cash flow hedges | — | — | (7,099) | — | — | — | (7,099)' were reported after R1, SE-03 would be satisfied and the table would comply with all rules (Step 1: NO)."
+   ],
+   "note": "NOTE: The table has 10 rows and the columns Transaction, Preferred Stock Issued, Common Stock Issued, Accumulated Other Comprehensive Income (Loss), Other Capital, Retained Earnings, Common Stock Held in Treasury and GE Shareholders' Equity. Rows in order: R1 'Balance at December 31, 2021', R2 'Long-duration insurance contracts', R3 'Gains (losses) on treasury stock dispositions', R4 'Stock-based compensation', R5 'Other changes(a)', R6 'Net earnings (loss) attributable to the Company', R7 'Dividends and other transactions with shareholders(b)', R8 'Purchases of common stock held in treasury', R9 'Dispositions of common stock held in treasury'.",
+   "tokens": {
+    "table": 419,
+    "cc": 158,
+    "note": 154
+   },
+   "key": "all"
+  },
+  {
+   "task": "hard",
+   "statement": "SE",
+   "rule": null,
+   "header": "Costco Wholesale Corporation — BALANCE AT AUGUST 28, 2022 — Hddd6bedd",
+   "table": "Costco Wholesale Corporation — BALANCE AT AUGUST 28, 2022",
+   "issuer": "Costco",
+   "violated": [
+    "SE-01",
+    "SE-02"
+   ],
+   "source": "SE-MULTI:Hddd6bedd",
+   "answer": {
+    "violation": "YES",
+    "violated_rules": {
+     "SE-01": [
+      "R4",
+      "R7"
+     ],
+     "SE-02": []
+    }
+   },
+   "cause": [
+    "CAUSE: SE-01 is violated because in R4 'Release of vested RSUs, including tax effects' and R7 'BALANCE AT SEPTEMBER 3, 2023' the component columns do not add up to the total column.",
+    "CAUSE: SE-02 is violated because no row shows net income (loss) for the period as a change to retained earnings."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R4 'Release of vested RSUs, including tax effects' had Additional Paid-in Capital (303) instead of (324) and R7 'BALANCE AT SEPTEMBER 3, 2023' had Additional Paid-in Capital 7,340 instead of 7,319, SE-01 would be satisfied and SE-02 would remain violated.",
+    "COUNTERFACTUAL: If the line 'Net income | — | — | — | — | 6,292 | 6,292 | — | 6,292' were reported after R1, SE-02 would be satisfied and SE-01 would remain violated."
+   ],
+   "note": "NOTE: The table has 7 rows and the columns Transaction, Common Stock (Shares) (000's), Common Stock (Amount), Additional Paid-in Capital, Accumulated Other Comprehensive Income (Loss), Retained Earnings, Total Costco Stockholders' Equity, Noncontrolling Interests and Total Equity. Rows in order: R1 'BALANCE AT AUGUST 28, 2022', R2 'Foreign-currency translation adjustment and other, net', R3 'Stock-based compensation', R4 'Release of vested RSUs, including tax effects', R5 'Repurchases of common stock', R6 'Cash dividends declared and other', R7 'BALANCE AT SEPTEMBER 3, 2023', R1 value 20,647, R2 value 24, R3 value 778, R4 value (303), R5 value (677), R6 value (1,703), R7 value 25,058, R1 'BALANCE AT AUGUST 28, 2022'.",
+   "tokens": {
+    "table": 382,
+    "cc": 211,
+    "note": 208
+   },
+   "key": "all"
+  },
+  {
+   "task": "hard",
+   "statement": "SE",
+   "rule": null,
+   "header": "Delta Air Lines, Inc. — Balance at December 31, 2021 — H27783020",
+   "table": "Delta Air Lines, Inc. — Balance at December 31, 2021",
+   "issuer": "Delta Air Lines",
+   "violated": [],
+   "source": "SE-00",
+   "answer": {
+    "violation": "NO",
+    "violated_rules": {}
+   },
+   "cause": [
+    "CAUSE: SE-01 is satisfied because every row's component columns add up to its total column (e.g. R4 'Common stock issued for employee equity awards' and R5 'Balance at December 31, 2022').",
+    "CAUSE: SE-02 is satisfied because R2 'Net income' shows net income (loss) for the period as a change to retained earnings.",
+    "CAUSE: SE-03 is satisfied because R3 'Other comprehensive income' shows other comprehensive income (loss) as a change to AOCI."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R2 'Net income' were not reported, the table would violate SE-02 (Step 1: YES)."
+   ],
+   "note": "NOTE: The table has 5 rows and the columns Transaction, Common Stock (Shares), Common Stock (Amount), Additional Paid-In Capital, Retained Earnings / (Accumulated Deficit), Accumulated Other Comprehensive Loss, Treasury Stock (Shares), Treasury Stock (Amount) and Total. Rows in order: R1 'Balance at December 31, 2021', R2 'Net income', R3 'Other comprehensive income', R4 'Common stock issued for employee equity awards', R5 'Balance at December 31, 2022', R1 value 3,887, R2 value 1,318, R3 value 1,329.",
+   "tokens": {
+    "table": 284,
+    "cc": 137,
+    "note": 136
+   },
+   "key": "all"
+  },
+  {
+   "task": "easy",
+   "statement": "SI",
+   "rule": "SI-01",
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — H2e5d4132",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [],
+   "source": "SI-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: SI-01 is satisfied because R8 'Interest income and other, net' is reported outside operating expenses, under 'Non-Operating Income (Expense)'."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R8 'Interest income and other, net' were reported as 'Operating Expenses | Interest income and other, net | -533' after R5 instead and R6 'Operating income' had Value 8647 instead of 8114, the table would violate SI-01."
+   ],
+   "note": "NOTE: The table has 17 rows and the columns Group, Line Item and Value. Rows in order: R1 'Net sales', R2 'Membership fees', R3 'Total revenue', R4 'Merchandise costs', R5 'Selling, general and administrative', R6 'Operating income', R7 'Interest expense', R8 'Interest income and other, net', R9 'Income before income taxes', R10 'Provision for income taxes'.",
+   "tokens": {
+    "table": 357,
+    "cc": 97,
+    "note": 95
+   },
+   "key": "SI-01"
+  },
+  {
+   "task": "easy",
+   "statement": "SI",
+   "rule": "SI-01",
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — H440355cb",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [
+    "SI-01"
+   ],
+   "source": "SI-01",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: SI-01 is violated because R6 'Interest income and other, net' is a non-operating item included in operating expenses."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R6 'Interest income and other, net' were reported as 'Non-Operating Income (Expense) | Interest income and other, net | 533' after R8 instead and R7 'Operating income' had Value 8114 instead of 8647, the table would comply with SI-01."
+   ],
+   "note": "NOTE: The table has 17 rows and the columns Group, Line Item and Value. Rows in order: R1 'Net sales', R2 'Membership fees', R3 'Total revenue', R4 'Merchandise costs', R5 'Selling, general and administrative', R6 'Interest income and other, net', R7 'Operating income', R8 'Interest expense', R9 'Income before income taxes', R10 'Provision for income taxes'.",
+   "tokens": {
+    "table": 349,
+    "cc": 98,
+    "note": 95
+   },
+   "key": "SI-01"
+  },
+  {
+   "task": "easy",
+   "statement": "SI",
+   "rule": "SI-02",
+   "header": "Delta Air Lines — Year Ended December 31, 2021 — Hd0eef332",
+   "table": "Delta Air Lines — Year Ended December 31, 2021",
+   "issuer": "Delta Air Lines",
+   "violated": [],
+   "source": "SI-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: SI-02 is satisfied because depreciation (R11 'Depreciation and amortization') is included in 'Operating Expenses'."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R11 'Depreciation and amortization' were reported as 'Non-Operating Income (Expense) | Depreciation and amortization | -1998' after R21 instead, R20 'Total operating expense' had Value 26015 instead of 28013, R21 'Operating Income' had Value 3884 instead of 1886 and R27 'Total non-operating income/(expense), net' had Value -3486 instead of -1488, the table would violate SI-02."
+   ],
+   "note": "NOTE: The table has 32 rows and the columns Group, Line Item and Value. Rows in order: R1 'Passenger', R2 'Cargo', R3 'Other', R4 'Total operating revenue', R5 'Salaries and related costs', R6 'Aircraft fuel and related taxes', R7 'Ancillary businesses and refinery', R8 'Contracted services', R9 'Landing fees and other rents', R10 'Aircraft maintenance materials and outside repairs', R11 'Depreciation and amortization', R12 'Passenger commissions and other selling expenses', R13 'Regional carrier expense', R14 'Passenger service', R15 'Profit sharing'.",
+   "tokens": {
+    "table": 570,
+    "cc": 138,
+    "note": 137
+   },
+   "key": "SI-02"
+  },
+  {
+   "task": "easy",
+   "statement": "SI",
+   "rule": "SI-02",
+   "header": "Delta Air Lines — Year Ended December 31, 2021 — H74137c0b",
+   "table": "Delta Air Lines — Year Ended December 31, 2021",
+   "issuer": "Delta Air Lines",
+   "violated": [
+    "SI-02"
+   ],
+   "source": "SI-02",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: SI-02 is violated because depreciation (R21 'Depreciation and amortization') is presented as a non-operating item."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R21 'Depreciation and amortization' were reported as 'Operating Expenses | Depreciation and amortization | 1998' after R10 instead, R19 'Total operating expense' had Value 28013 instead of 26015, R20 'Operating Income' had Value 1886 instead of 3884 and R27 'Total non-operating income/(expense), net' had Value -1488 instead of -3486, the table would comply with SI-02."
+   ],
+   "note": "NOTE: The table has 32 rows and the columns Group, Line Item and Value. Rows in order: R1 'Passenger', R2 'Cargo', R3 'Other', R4 'Total operating revenue', R5 'Salaries and related costs', R6 'Aircraft fuel and related taxes', R7 'Ancillary businesses and refinery', R8 'Contracted services', R9 'Landing fees and other rents', R10 'Aircraft maintenance materials and outside repairs', R11 'Passenger commissions and other selling expenses', R12 'Regional carrier expense', R13 'Passenger service', R14 'Profit sharing', R15 'Pilot agreement and related expenses'.",
+   "tokens": {
+    "table": 577,
+    "cc": 136,
+    "note": 136
+   },
+   "key": "SI-02"
+  },
+  {
+   "task": "easy",
+   "statement": "SI",
+   "rule": "SI-03",
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — Hc32de00d",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [
+    "SI-03"
+   ],
+   "source": "SI-03",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: SI-03 is violated because basic EPS is presented (R14 'Net income per common share attributable to Costco — Basic' and R15 'Shares used in calculation (000's) — Basic') but diluted EPS is not."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Earnings Per Share | Net income per common share attributable to Costco — Diluted | 14.16' were reported after R14 and the line 'Earnings Per Share | Shares used in calculation (000's) — Diluted | 444452' were reported after R15, the table would comply with SI-03."
+   ],
+   "note": "NOTE: The table has 15 rows and the columns Group, Line Item and Value. Rows in order: R1 'Net sales', R2 'Membership fees', R3 'Total revenue', R4 'Merchandise costs', R5 'Selling, general and administrative', R6 'Operating income', R7 'Interest expense', R8 'Interest income and other, net', R9 'Income before income taxes', R10 'Provision for income taxes', R11 'Net income including noncontrolling interests', R12 'Net income attributable to noncontrolling interests', R13 'Net income attributable to Costco'.",
+   "tokens": {
+    "table": 307,
+    "cc": 124,
+    "note": 127
+   },
+   "key": "SI-03"
+  },
+  {
+   "task": "easy",
+   "statement": "SI",
+   "rule": "SI-03",
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — H2e5d4132",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [],
+   "source": "SI-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: SI-03 is satisfied because basic and diluted EPS are presented (R14 'Net income per common share attributable to Costco — Basic', R15 'Net income per common share attributable to Costco — Diluted', R16 'Shares used in calculation (000's) — Basic' and R17 'Shares used in calculation (000's) — Diluted')."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R15 'Net income per common share attributable to Costco — Diluted' and R17 'Shares used in calculation (000's) — Diluted' were not reported, the table would violate SI-03."
+   ],
+   "note": "NOTE: The table has 17 rows and the columns Group, Line Item and Value. Rows in order: R1 'Net sales', R2 'Membership fees', R3 'Total revenue', R4 'Merchandise costs', R5 'Selling, general and administrative', R6 'Operating income', R7 'Interest expense', R8 'Interest income and other, net', R9 'Income before income taxes', R10 'Provision for income taxes', R11 'Net income including noncontrolling interests', R12 'Net income attributable to noncontrolling interests', R13 'Net income attributable to Costco'.",
+   "tokens": {
+    "table": 357,
+    "cc": 123,
+    "note": 127
+   },
+   "key": "SI-03"
+  },
+  {
+   "task": "easy",
+   "statement": "SI",
+   "rule": "SI-04",
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — H2e5d4132",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [],
+   "source": "SI-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: SI-04 is satisfied because other income is stated in descriptively labelled line items (e.g. R8 'Interest income and other, net')."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R8 'Interest income and other, net' read 'Miscellaneous income' instead of 'Interest income and other, net', the table would violate SI-04."
+   ],
+   "note": "NOTE: The table has 17 rows and the columns Group, Line Item and Value. Rows in order: R1 'Net sales', R2 'Membership fees', R3 'Total revenue', R4 'Merchandise costs', R5 'Selling, general and administrative', R6 'Operating income', R7 'Interest expense'.",
+   "tokens": {
+    "table": 357,
+    "cc": 72,
+    "note": 69
+   },
+   "key": "SI-04"
+  },
+  {
+   "task": "easy",
+   "statement": "SI",
+   "rule": "SI-04",
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — Hddee90e7",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [
+    "SI-04"
+   ],
+   "source": "SI-04",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: SI-04 is violated because R8 'Miscellaneous income' reports income under a miscellaneous caption instead of a descriptive line item."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R8 'Miscellaneous income' read 'Interest income and other, net' instead of 'Miscellaneous income', the table would comply with SI-04."
+   ],
+   "note": "NOTE: The table has 17 rows and the columns Group, Line Item and Value. Rows in order: R1 'Net sales', R2 'Membership fees', R3 'Total revenue', R4 'Merchandise costs', R5 'Selling, general and administrative', R6 'Operating income', R7 'Interest expense'.",
+   "tokens": {
+    "table": 352,
+    "cc": 66,
+    "note": 69
+   },
+   "key": "SI-04"
+  },
+  {
+   "task": "easy",
+   "statement": "SI",
+   "rule": "SI-05",
+   "header": "Delta Air Lines — Year Ended December 31, 2021 — H3d3bdd62",
+   "table": "Delta Air Lines — Year Ended December 31, 2021",
+   "issuer": "Delta Air Lines",
+   "violated": [
+    "SI-05"
+   ],
+   "source": "SI-05",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: SI-05 is violated because R29 'Loss on extinguishment of debt, net of tax' is presented net of income taxes within income from continuing operations."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Non-Operating Income (Expense) | Loss on extinguishment of debt | -319' were reported after R23, R26 'Total non-operating income/(expense), net' had Value -1488 instead of -1169, R27 'Income Before Income Taxes' had Value 398 instead of 717, R28 'Income Tax Provision' had Value -118 instead of -213 and R29 'Loss on extinguishment of debt, net of tax' were not reported, the table would comply with SI-05."
+   ],
+   "note": "NOTE: The table has 32 rows and the columns Group, Line Item and Value. Rows in order: R1 'Passenger', R2 'Cargo', R3 'Other', R4 'Total operating revenue', R5 'Salaries and related costs', R6 'Aircraft fuel and related taxes', R7 'Ancillary businesses and refinery', R8 'Contracted services', R9 'Landing fees and other rents', R10 'Aircraft maintenance materials and outside repairs', R11 'Depreciation and amortization', R12 'Passenger commissions and other selling expenses', R13 'Regional carrier expense', R14 'Passenger service', R15 'Profit sharing', R16 'Pilot agreement and related expenses', R17 'Aircraft rent'.",
+   "tokens": {
+    "table": 570,
+    "cc": 151,
+    "note": 152
+   },
+   "key": "SI-05"
+  },
+  {
+   "task": "easy",
+   "statement": "SI",
+   "rule": "SI-05",
+   "header": "Delta Air Lines — Year Ended December 31, 2021 — Hd0eef332",
+   "table": "Delta Air Lines — Year Ended December 31, 2021",
+   "issuer": "Delta Air Lines",
+   "violated": [],
+   "source": "SI-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: SI-05 is satisfied because R24 'Loss on extinguishment of debt' is reported as a separate component before income taxes."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Other | Loss on extinguishment of debt, net of tax | -224' were reported after R29, R24 'Loss on extinguishment of debt' were not reported, R27 'Total non-operating income/(expense), net' had Value -1169 instead of -1488, R28 'Income Before Income Taxes' had Value 717 instead of 398 and R29 'Income Tax Provision' had Value -213 instead of -118, the table would violate SI-05."
+   ],
+   "note": "NOTE: The table has 32 rows and the columns Group, Line Item and Value. Rows in order: R1 'Passenger', R2 'Cargo', R3 'Other', R4 'Total operating revenue', R5 'Salaries and related costs', R6 'Aircraft fuel and related taxes', R7 'Ancillary businesses and refinery', R8 'Contracted services', R9 'Landing fees and other rents', R10 'Aircraft maintenance materials and outside repairs', R11 'Depreciation and amortization', R12 'Passenger commissions and other selling expenses', R13 'Regional carrier expense', R14 'Passenger service', R15 'Profit sharing'.",
+   "tokens": {
+    "table": 570,
+    "cc": 138,
+    "note": 137
+   },
+   "key": "SI-05"
+  },
+  {
+   "task": "easy",
+   "statement": "SI",
+   "rule": "SI-06",
+   "header": "Delta Air Lines — Year Ended December 31, 2021 — H9371ded9",
+   "table": "Delta Air Lines — Year Ended December 31, 2021",
+   "issuer": "Delta Air Lines",
+   "violated": [
+    "SI-06"
+   ],
+   "source": "SI-06",
+   "answer": {
+    "label": "VIOLATED"
+   },
+   "cause": [
+    "CAUSE: SI-06 is violated because R6 'Amortization of goodwill' reports goodwill amortization."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R5 'Salaries and related costs' had Value 9728 instead of 9484 and R6 'Amortization of goodwill' were not reported, the table would comply with SI-06."
+   ],
+   "note": "NOTE: The table has 33 rows and the columns Group, Line Item and Value. Rows in order: R1 'Passenger', R2 'Cargo', R3 'Other', R4 'Total operating revenue', R5 'Salaries and related costs', R6 'Amortization of goodwill', R7 'Aircraft fuel and related taxes'.",
+   "tokens": {
+    "table": 587,
+    "cc": 71,
+    "note": 72
+   },
+   "key": "SI-06"
+  },
+  {
+   "task": "easy",
+   "statement": "SI",
+   "rule": "SI-06",
+   "header": "Delta Air Lines — Year Ended December 31, 2021 — Hd0eef332",
+   "table": "Delta Air Lines — Year Ended December 31, 2021",
+   "issuer": "Delta Air Lines",
+   "violated": [],
+   "source": "SI-00",
+   "answer": {
+    "label": "COMPLIANT"
+   },
+   "cause": [
+    "CAUSE: SI-06 is satisfied because no goodwill amortization expense is reported."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Operating Expenses | Amortization of goodwill | 244' were reported after R5 and R5 'Salaries and related costs' had Value 9484 instead of 9728, the table would violate SI-06."
+   ],
+   "note": "NOTE: The table has 32 rows and the columns Group, Line Item and Value. Rows in order: R1 'Passenger', R2 'Cargo', R3 'Other', R4 'Total operating revenue', R5 'Salaries and related costs', R6 'Aircraft fuel and related taxes', R7 'Ancillary businesses and refinery'.",
+   "tokens": {
+    "table": 570,
+    "cc": 72,
+    "note": 72
+   },
+   "key": "SI-06"
+  },
+  {
+   "task": "medium",
+   "statement": "SI",
+   "rule": null,
+   "header": "Delta Air Lines — Year Ended December 31, 2022 — H0a6c288e",
+   "table": "Delta Air Lines — Year Ended December 31, 2022",
+   "issuer": "Delta Air Lines",
+   "violated": [
+    "SI-03"
+   ],
+   "source": "SI-03",
+   "answer": {
+    "violated_rule": "SI-03"
+   },
+   "cause": [
+    "CAUSE: SI-03 is violated because basic EPS is presented (R31 'Basic Earnings Per Share') but diluted EPS is not."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Earnings Per Share | Diluted Earnings Per Share | 2.06' were reported after R31, SI-03 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 31 rows and the columns Group, Line Item and Value. Rows in order: R1 'Passenger', R2 'Cargo', R3 'Other', R4 'Total operating revenue', R5 'Salaries and related costs', R6 'Aircraft fuel and related taxes', R7 'Ancillary businesses and refinery'.",
+   "tokens": {
+    "table": 556,
+    "cc": 71,
+    "note": 72
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "SI",
+   "rule": null,
+   "header": "General Electric — 2022 — H5f085361",
+   "table": "General Electric — 2022",
+   "issuer": "General Electric",
+   "violated": [
+    "SI-06"
+   ],
+   "source": "SI-06",
+   "answer": {
+    "violated_rule": "SI-06"
+   },
+   "cause": [
+    "CAUSE: SI-06 is violated because R6 'Amortization of goodwill' reports goodwill amortization."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R5 'Cost of equipment sold' had Value 23743 instead of 23418 and R6 'Amortization of goodwill' were not reported, SI-06 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 36 rows and the columns Group, Line Item and Value. Rows in order: R1 'Sales of equipment', R2 'Sales of services', R3 'Insurance revenues (Note 12)', R4 'Total revenues', R5 'Cost of equipment sold', R6 'Amortization of goodwill', R7 'Cost of services sold'.",
+   "tokens": {
+    "table": 876,
+    "cc": 73,
+    "note": 77
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "SI",
+   "rule": null,
+   "header": "Delta Air Lines — Year Ended December 31, 2021 — H3d3bdd62",
+   "table": "Delta Air Lines — Year Ended December 31, 2021",
+   "issuer": "Delta Air Lines",
+   "violated": [
+    "SI-05"
+   ],
+   "source": "SI-05",
+   "answer": {
+    "violated_rule": "SI-05"
+   },
+   "cause": [
+    "CAUSE: SI-05 is violated because R29 'Loss on extinguishment of debt, net of tax' is presented net of income taxes within income from continuing operations."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Non-Operating Income (Expense) | Loss on extinguishment of debt | -319' were reported after R23, R26 'Total non-operating income/(expense), net' had Value -1488 instead of -1169, R27 'Income Before Income Taxes' had Value 398 instead of 717, R28 'Income Tax Provision' had Value -118 instead of -213 and R29 'Loss on extinguishment of debt, net of tax' were not reported, SI-05 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 32 rows and the columns Group, Line Item and Value. Rows in order: R1 'Passenger', R2 'Cargo', R3 'Other', R4 'Total operating revenue', R5 'Salaries and related costs', R6 'Aircraft fuel and related taxes', R7 'Ancillary businesses and refinery', R8 'Contracted services', R9 'Landing fees and other rents', R10 'Aircraft maintenance materials and outside repairs', R11 'Depreciation and amortization', R12 'Passenger commissions and other selling expenses', R13 'Regional carrier expense', R14 'Passenger service', R15 'Profit sharing', R16 'Pilot agreement and related expenses', R17 'Aircraft rent'.",
+   "tokens": {
+    "table": 570,
+    "cc": 155,
+    "note": 152
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "SI",
+   "rule": null,
+   "header": "Luckin Coffee — 2021 RMB — H2833848f",
+   "table": "Luckin Coffee — 2021 RMB",
+   "issuer": "Luckin Coffee",
+   "violated": [],
+   "source": "SI-00",
+   "answer": {
+    "violated_rule": "NONE"
+   },
+   "cause": [
+    "CAUSE: SI-01 is satisfied because R15 'Interest and investment income' is reported outside operating expenses, under 'Non-Operating Income (Expense)'.",
+    "CAUSE: SI-02 is satisfied because depreciation (R6 'Depreciation and amortization expenses') is included in 'Operating Expenses'.",
+    "CAUSE: SI-03 is satisfied because basic and diluted EPS are presented (R28 'Net income per share — Basic', R29 'Net income per share — Diluted', R30 'Weighted average shares outstanding used in calculating basic and diluted income per share — Basic' and R31 'Weighted average shares outstanding used in calculating basic and diluted income per share — Diluted').",
+    "CAUSE: SI-04 is satisfied because other income is stated in descriptively labelled line items (e.g. R15 'Interest and investment income').",
+    "CAUSE: SI-05 is satisfied because R12 'Losses and expenses related to Fabricated Transactions and Restructuring' is reported as a separate component before income taxes.",
+    "CAUSE: SI-06 is satisfied because no goodwill amortization expense is reported."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R15 'Interest and investment income' read 'Miscellaneous income' instead of 'Interest and investment income', the table would violate SI-04 and the answer would be SI-04."
+   ],
+   "note": "NOTE: The table has 31 rows and the columns Group, Line Item and Value. Rows in order: R1 'Revenues from product sales', R2 'Revenues from partnership stores', R3 'Total net revenues', R4 'Cost of materials', R5 'Store rental and other operating costs', R6 'Depreciation and amortization expenses', R7 'Delivery expenses', R8 'Sales and marketing expenses', R9 'General and administrative expenses', R10 'Store preopening and other expenses', R11 'Impairment loss of long-lived assets', R12 'Losses and expenses related to Fabricated Transactions and Restructuring', R13 'Total operating expenses', R14 'Operating (loss)/income', R15 'Interest and investment income', R16 'Interest and financing expenses', R17 'Foreign exchange gain, net', R18 'Other (expenses)/income, net', R19 'Fair value changes of derivative asset bifurcated from Series B Senior Secured Notes', R20 'Reversal for SEC settlement', R21 'Provision for equity litigants settlement', R22 'Gain from extinguishment of Series B Senior Secured Notes', R23 'Income before income taxes', R24 'Income tax (expense)/benefits'.",
+   "tokens": {
+    "table": 674,
+    "cc": 261,
+    "note": 262
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "SI",
+   "rule": null,
+   "header": "Costco — 52 Weeks Ended August 28, 2022 — H59225371",
+   "table": "Costco — 52 Weeks Ended August 28, 2022",
+   "issuer": "Costco",
+   "violated": [
+    "SI-01"
+   ],
+   "source": "SI-01",
+   "answer": {
+    "violated_rule": "SI-01"
+   },
+   "cause": [
+    "CAUSE: SI-01 is violated because R6 'Interest income and other, net' is a non-operating item included in operating expenses."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R6 'Interest income and other, net' were reported as 'Non-Operating Income (Expense) | Interest income and other, net | 205' after R8 instead and R7 'Operating income' had Value 7793 instead of 7998, SI-01 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 17 rows and the columns Group, Line Item and Value. Rows in order: R1 'Net sales', R2 'Membership fees', R3 'Total revenue', R4 'Merchandise costs', R5 'Selling, general and administrative', R6 'Interest income and other, net', R7 'Operating income', R8 'Interest expense', R9 'Income before income taxes', R10 'Provision for income taxes', R11 'Net income including noncontrolling interests'.",
+   "tokens": {
+    "table": 350,
+    "cc": 102,
+    "note": 106
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "SI",
+   "rule": null,
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — Hddee90e7",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [
+    "SI-04"
+   ],
+   "source": "SI-04",
+   "answer": {
+    "violated_rule": "SI-04"
+   },
+   "cause": [
+    "CAUSE: SI-04 is violated because R8 'Miscellaneous income' reports income under a miscellaneous caption instead of a descriptive line item."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R8 'Miscellaneous income' read 'Interest income and other, net' instead of 'Miscellaneous income', SI-04 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 17 rows and the columns Group, Line Item and Value. Rows in order: R1 'Net sales', R2 'Membership fees', R3 'Total revenue', R4 'Merchandise costs', R5 'Selling, general and administrative', R6 'Operating income', R7 'Interest expense'.",
+   "tokens": {
+    "table": 352,
+    "cc": 70,
+    "note": 69
+   },
+   "key": "all"
+  },
+  {
+   "task": "medium",
+   "statement": "SI",
+   "rule": null,
+   "header": "Luckin Coffee — 2023 US$ — H85cb7446",
+   "table": "Luckin Coffee — 2023 US$",
+   "issuer": "Luckin Coffee",
+   "violated": [
+    "SI-02"
+   ],
+   "source": "SI-02",
+   "answer": {
+    "violated_rule": "SI-02"
+   },
+   "cause": [
+    "CAUSE: SI-02 is violated because depreciation (R14 'Depreciation and amortization expenses') is presented as a non-operating item."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R14 'Depreciation and amortization expenses' were reported as 'Operating Expenses | Depreciation and amortization expenses | -85153' after R5 instead, R12 'Total operating expenses' had Value -3081388 instead of -2996235 and R13 'Operating (loss)/income' had Value 426149 instead of 511302, SI-02 would be satisfied and the answer would be NONE."
+   ],
+   "note": "NOTE: The table has 31 rows and the columns Group, Line Item and Value. Rows in order: R1 'Revenues from product sales', R2 'Revenues from partnership stores', R3 'Total net revenues', R4 'Cost of materials', R5 'Store rental and other operating costs', R6 'Delivery expenses', R7 'Sales and marketing expenses', R8 'General and administrative expenses', R9 'Store preopening and other expenses', R10 'Impairment loss of long-lived assets', R11 'Losses and expenses related to Fabricated Transactions and Restructuring'.",
+   "tokens": {
+    "table": 669,
+    "cc": 124,
+    "note": 125
+   },
+   "key": "all"
+  },
+  {
+   "task": "hard",
+   "statement": "SI",
+   "rule": null,
+   "header": "General Electric — 2022 — H309136a9",
+   "table": "General Electric — 2022",
+   "issuer": "General Electric",
+   "violated": [
+    "SI-03",
+    "SI-06"
+   ],
+   "source": "SI-MULTI:H309136a9",
+   "answer": {
+    "violation": "YES",
+    "violated_rules": {
+     "SI-03": [],
+     "SI-06": [
+      "R6"
+     ]
+    }
+   },
+   "cause": [
+    "CAUSE: SI-03 is violated because basic EPS is presented (R33 'Earnings (loss) per share from continuing operations — Basic earnings (loss) per share' and R34 'Net earnings (loss) per share — Basic earnings (loss) per share') but diluted EPS is not.",
+    "CAUSE: SI-06 is violated because R6 'Amortization of goodwill' reports goodwill amortization."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If the line 'Earnings Per Share | Earnings (loss) per share from continuing operations — Diluted earnings (loss) per share | -1.00' were reported after R32 and the line 'Earnings Per Share | Net earnings (loss) per share — Diluted earnings (loss) per share | 0.05' were reported after R33, SI-03 would be satisfied and SI-06 would remain violated.",
+    "COUNTERFACTUAL: If R5 'Cost of equipment sold' had Value 23743 instead of 23418 and R6 'Amortization of goodwill' were not reported, SI-06 would be satisfied and SI-03 would remain violated."
+   ],
+   "note": "NOTE: The table has 34 rows and the columns Group, Line Item and Value. Rows in order: R1 'Sales of equipment', R2 'Sales of services', R3 'Insurance revenues (Note 12)', R4 'Total revenues', R5 'Cost of equipment sold', R6 'Amortization of goodwill', R7 'Cost of services sold', R8 'Selling, general and administrative expenses', R9 'Separation costs (Note 20)', R10 'Research and development', R11 'Interest and other financial charges', R12 'Debt extinguishment costs', R13 'Insurance losses, annuity benefits and other costs (Note 12)', R14 'Non-operating benefit cost (income)', R15 'Total costs and expenses', R16 'Other income (loss) (Note 19)', R17 'Earnings (loss) from continuing operations before income taxes', R18 'Benefit (provision) for income taxes (Note 15)', R19 'Earnings (loss) from continuing operations', R20 'Earnings (loss) from discontinued operations, net of taxes (Note 2)'.",
+   "tokens": {
+    "table": 814,
+    "cc": 229,
+    "note": 235
+   },
+   "key": "all"
+  },
+  {
+   "task": "hard",
+   "statement": "SI",
+   "rule": null,
+   "header": "Luckin Coffee — 2023 US$ — Hc5dcc13e",
+   "table": "Luckin Coffee — 2023 US$",
+   "issuer": "Luckin Coffee",
+   "violated": [],
+   "source": "SI-00",
+   "answer": {
+    "violation": "NO",
+    "violated_rules": {}
+   },
+   "cause": [
+    "CAUSE: SI-01 is satisfied because R15 'Interest and investment income' is reported outside operating expenses, under 'Non-Operating Income (Expense)'.",
+    "CAUSE: SI-02 is satisfied because depreciation (R6 'Depreciation and amortization expenses') is included in 'Operating Expenses'.",
+    "CAUSE: SI-03 is satisfied because basic and diluted EPS are presented (R28 'Net income per share — Basic', R29 'Net income per share — Diluted', R30 'Weighted average shares outstanding used in calculating basic and diluted income per share — Basic' and R31 'Weighted average shares outstanding used in calculating basic and diluted income per share — Diluted').",
+    "CAUSE: SI-04 is satisfied because other income is stated in descriptively labelled line items (e.g. R15 'Interest and investment income').",
+    "CAUSE: SI-05 is satisfied because no item is presented net of income taxes.",
+    "CAUSE: SI-06 is satisfied because no goodwill amortization expense is reported."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R15 'Interest and investment income' read 'Miscellaneous income' instead of 'Interest and investment income', the table would violate SI-04 (Step 1: YES)."
+   ],
+   "note": "NOTE: The table has 31 rows and the columns Group, Line Item and Value. Rows in order: R1 'Revenues from product sales', R2 'Revenues from partnership stores', R3 'Total net revenues', R4 'Cost of materials', R5 'Store rental and other operating costs', R6 'Depreciation and amortization expenses', R7 'Delivery expenses', R8 'Sales and marketing expenses', R9 'General and administrative expenses', R10 'Store preopening and other expenses', R11 'Impairment loss of long-lived assets', R12 'Losses and expenses related to Fabricated Transactions and Restructuring', R13 'Total operating expenses', R14 'Operating (loss)/income', R15 'Interest and investment income', R16 'Interest and financing expenses', R17 'Foreign exchange gain, net', R18 'Other (expenses)/income, net', R19 'Fair value changes of derivative asset bifurcated from Series B Senior Secured Notes', R20 'Reversal for SEC settlement', R21 'Provision for equity litigants settlement', R22 'Gain from extinguishment of Series B Senior Secured Notes'.",
+   "tokens": {
+    "table": 665,
+    "cc": 241,
+    "note": 243
+   },
+   "key": "all"
+  },
+  {
+   "task": "hard",
+   "statement": "SI",
+   "rule": null,
+   "header": "Costco — 53 Weeks Ended September 3, 2023 — Hddee90e7",
+   "table": "Costco — 53 Weeks Ended September 3, 2023",
+   "issuer": "Costco",
+   "violated": [
+    "SI-04"
+   ],
+   "source": "SI-04",
+   "answer": {
+    "violation": "YES",
+    "violated_rules": {
+     "SI-04": [
+      "R8"
+     ]
+    }
+   },
+   "cause": [
+    "CAUSE: SI-04 is violated because R8 'Miscellaneous income' reports income under a miscellaneous caption instead of a descriptive line item."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R8 'Miscellaneous income' read 'Interest income and other, net' instead of 'Miscellaneous income', SI-04 would be satisfied and the table would comply with all rules (Step 1: NO)."
+   ],
+   "note": "NOTE: The table has 17 rows and the columns Group, Line Item and Value. Rows in order: R1 'Net sales', R2 'Membership fees', R3 'Total revenue', R4 'Merchandise costs', R5 'Selling, general and administrative', R6 'Operating income', R7 'Interest expense', R8 'Miscellaneous income'.",
+   "tokens": {
+    "table": 352,
+    "cc": 78,
+    "note": 76
+   },
+   "key": "all"
+  },
+  {
+   "task": "hard",
+   "statement": "SI",
+   "rule": null,
+   "header": "Delta Air Lines — Year Ended December 31, 2021 — H43ce6be3",
+   "table": "Delta Air Lines — Year Ended December 31, 2021",
+   "issuer": "Delta Air Lines",
+   "violated": [
+    "SI-01",
+    "SI-02",
+    "SI-05"
+   ],
+   "source": "SI-MULTI:H43ce6be3",
+   "answer": {
+    "violation": "YES",
+    "violated_rules": {
+     "SI-01": [
+      "R19"
+     ],
+     "SI-02": [
+      "R22"
+     ],
+     "SI-05": [
+      "R29"
+     ]
+    }
+   },
+   "cause": [
+    "CAUSE: SI-01 is violated because R19 'Gain/(loss) on investments, net' is a non-operating item included in operating expenses.",
+    "CAUSE: SI-02 is violated because depreciation (R22 'Depreciation and amortization') is presented as a non-operating item.",
+    "CAUSE: SI-05 is violated because R29 'Loss on extinguishment of debt, net of tax' is presented net of income taxes within income from continuing operations."
+   ],
+   "counterfactual": [
+    "COUNTERFACTUAL: If R19 'Gain/(loss) on investments, net' were reported as 'Non-Operating Income (Expense) | Gain/(loss) on investments, net | 56' after R23 instead, R20 'Total operating expense' had Value 26015 instead of 25959, R21 'Operating Income' had Value 3884 instead of 3940 and R26 'Total non-operating income/(expense), net' had Value -3167 instead of -3223, SI-01 would be satisfied and SI-02 and SI-05 would remain violated.",
+    "COUNTERFACTUAL: If R22 'Depreciation and amortization' were reported as 'Operating Expenses | Depreciation and amortization | 1998' after R10 instead, R20 'Total operating expense' had Value 27957 instead of 25959, R21 'Operating Income' had Value 1942 instead of 3940 and R26 'Total non-operating income/(expense), net' had Value -1225 instead of -3223, SI-02 would be satisfied and SI-01 and SI-05 would remain violated.",
+    "COUNTERFACTUAL: If the line 'Non-Operating Income (Expense) | Loss on extinguishment of debt | -319' were reported after R23, R26 'Total non-operating income/(expense), net' had Value -3542 instead of -3223, R27 'Income Before Income Taxes' had Value 398 instead of 717, R28 'Income Tax Provision' had Value -118 instead of -213 and R29 'Loss on extinguishment of debt, net of tax' were not reported, SI-05 would be satisfied and SI-01 and SI-02 would remain violated."
+   ],
+   "note": "NOTE: The table has 32 rows and the columns Group, Line Item and Value. Rows in order: R1 'Passenger', R2 'Cargo', R3 'Other', R4 'Total operating revenue', R5 'Salaries and related costs', R6 'Aircraft fuel and related taxes', R7 'Ancillary businesses and refinery', R8 'Contracted services', R9 'Landing fees and other rents', R10 'Aircraft maintenance materials and outside repairs', R11 'Passenger commissions and other selling expenses', R12 'Regional carrier expense', R13 'Passenger service', R14 'Profit sharing', R15 'Pilot agreement and related expenses', R16 'Aircraft rent', R17 'Government grant recognition', R18 'Other', R19 'Gain/(loss) on investments, net', R20 'Total operating expense', R21 'Operating Income', R22 'Depreciation and amortization', R23 'Interest expense, net', R24 'Pension and related (expense)/benefit', R25 'Miscellaneous, net', R26 'Total non-operating income/(expense), net', R27 'Income Before Income Taxes', R28 'Income Tax Provision', R29 'Loss on extinguishment of debt, net of tax', R30 'Net Income', R31 'Basic Earnings Per Share', R32 'Diluted Earnings Per Share', R1 value 22519, R2 value 1032, R3 value 6348, R4 value 29899, R5 value 9728, R6 value 5633, R7 value 3957, R8 value 2420, R9 value 2019, R10 value 1401, R11 value 953, R12 value 1736, R13 value 756, R14 value 108, R15 value —, R16 value 430, R17 value -4512, R18 value 1386, R19 value -56, R20 value 25959, R21 value 3940, R22 value -1998, R23 value -1279, R24 value 451, R25 value -397, R26 value -3223, R27 value 717.",
+   "tokens": {
+    "table": 570,
+    "cc": 460,
+    "note": 462
+   },
+   "key": "all"
+  }
+ ]
+}

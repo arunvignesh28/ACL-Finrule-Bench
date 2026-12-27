@@ -1,0 +1,1447 @@
+{
+ "metadata": {
+  "task": "hard_joint_diagnosis_nearmiss",
+  "statement": "SI",
+  "version": "v2-nearmiss",
+  "n_instances": 32,
+  "seed": "finrule-v2-nearmiss",
+  "decoys": [
+   "SI-03",
+   "SI-05",
+   "SI-06"
+  ],
+  "gold": "every table is compliant (no violation); decoy rows carry a rule's surface cue",
+  "prompt": "identical to the Hard task (data/prompts/hard/<S>.templates.json)",
+  "pairing": "base_id = the unedited compliant table in the main Hard set"
+ },
+ "instances": [
+  {
+   "id": "H893fca85",
+   "header": "Boeing — 2021 — H893fca85",
+   "table": "Boeing — 2021",
+   "issuer": "Boeing",
+   "company_folder": "Boeing",
+   "period": "2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-03",
+   "source_sha": "a84a42ceff5ed18c",
+   "n_rows": 20,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-03",
+    "mimics": "SI-03",
+    "rows": [
+     20
+    ],
+    "labels": [
+     "Basic And Diluted loss per share"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 20,
+      "column": "Line Item",
+      "old": "Basic loss per share",
+      "new": "Basic And Diluted loss per share"
+     },
+     {
+      "op": "delete",
+      "row": null,
+      "column": "",
+      "old": "Earnings Per Share | Diluted loss per share | -7.15",
+      "new": ""
+     }
+    ],
+    "note": "merged 1 equal basic/diluted EPS pair(s)"
+   },
+   "base_id": "Hf367edb8",
+   "base_header": "Boeing — 2021 — Hf367edb8"
+  },
+  {
+   "id": "Hb1219c46",
+   "header": "Morgan Stanley — 2021 — Hb1219c46",
+   "table": "Morgan Stanley — 2021",
+   "issuer": "Morgan Stanley",
+   "company_folder": "Morgan Stanley",
+   "period": "2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "fa02c55adaadaf16",
+   "n_rows": 32,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     20
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 19,
+      "column": "Value",
+      "old": "3694",
+      "new": "2861"
+     },
+     {
+      "op": "insert",
+      "row": 20,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 833"
+     }
+    ],
+    "note": "'Goodwill impairment' 833 (= 5.0% of goodwill 16652) carved out of 'Other'"
+   },
+   "base_id": "Hc570600f",
+   "base_header": "Morgan Stanley — 2021 — Hc570600f"
+  },
+  {
+   "id": "H430dc2f9",
+   "header": "Block — 2023 — H430dc2f9",
+   "table": "Block — 2023",
+   "issuer": "Block",
+   "company_folder": "Block",
+   "period": "2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-03",
+   "source_sha": "db0a2fc23883bb93",
+   "n_rows": 30,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-03",
+    "mimics": "SI-03",
+    "rows": [
+     28
+    ],
+    "labels": [
+     "Net income (loss) per share attributable to common stockholders — Basic And Diluted"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 28,
+      "column": "Line Item",
+      "old": "Net income (loss) per share attributable to common stockholders — Basic",
+      "new": "Net income (loss) per share attributable to common stockholders — Basic And Diluted"
+     },
+     {
+      "op": "delete",
+      "row": null,
+      "column": "",
+      "old": "Earnings Per Share | Net income (loss) per share attributable to common stockholders — Diluted | 0.02",
+      "new": ""
+     }
+    ],
+    "note": "merged 1 equal basic/diluted EPS pair(s)"
+   },
+   "base_id": "H2e19a252",
+   "base_header": "Block — 2023 — H2e19a252"
+  },
+  {
+   "id": "H0f505fe7",
+   "header": "NXP Semiconductors — For the year ended December 31, 2021 — H0f505fe7",
+   "table": "NXP Semiconductors — For the year ended December 31, 2021",
+   "issuer": "NXP Semiconductors",
+   "company_folder": "NXP Semiconductors",
+   "period": "december 31 2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-05",
+   "source_sha": "d6733ac243ed9a3d",
+   "n_rows": 21,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-05",
+    "mimics": "SI-05",
+    "rows": [
+     14
+    ],
+    "labels": [
+     "Results relating to equity-accounted investees, net of tax"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 14,
+      "column": "Line Item",
+      "old": "Results relating to equity-accounted investees",
+      "new": "Results relating to equity-accounted investees, net of tax"
+     }
+    ],
+    "note": "'Results relating to equity-accounted investees' -> 'Results relating to equity-accounted investees, net of tax'"
+   },
+   "base_id": "H4307552c",
+   "base_header": "NXP Semiconductors — For the year ended December 31, 2021 — H4307552c"
+  },
+  {
+   "id": "Hce5af1b1",
+   "header": "Boeing — 2021 — Hce5af1b1",
+   "table": "Boeing — 2021",
+   "issuer": "Boeing",
+   "company_folder": "Boeing",
+   "period": "2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "a84a42ceff5ed18c",
+   "n_rows": 22,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     10
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 9,
+      "column": "Value",
+      "old": "-4157",
+      "new": "-3975"
+     },
+     {
+      "op": "insert",
+      "row": 10,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | -182"
+     }
+    ],
+    "note": "'Goodwill impairment' 182 (= 2.3% of goodwill 8057) carved out of 'General and administrative expense'"
+   },
+   "base_id": "Hf367edb8",
+   "base_header": "Boeing — 2021 — Hf367edb8"
+  },
+  {
+   "id": "Hba7720e7",
+   "header": "Walgreens Boots Alliance — 2023 — Hba7720e7",
+   "table": "Walgreens Boots Alliance — 2023",
+   "issuer": "Walgreens Boots Alliance",
+   "company_folder": "Walgreens Boots Alliance",
+   "period": "2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-03",
+   "source_sha": "f79e6ed59ed6003d",
+   "n_rows": 27,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-03",
+    "mimics": "SI-03",
+    "rows": [
+     22,
+     24
+    ],
+    "labels": [
+     "Basic And Diluted net (loss) earnings per common share — Continuing operations",
+     "Basic And Diluted net (loss) earnings per common share — Total"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 22,
+      "column": "Line Item",
+      "old": "Basic net (loss) earnings per common share — Continuing operations",
+      "new": "Basic And Diluted net (loss) earnings per common share — Continuing operations"
+     },
+     {
+      "op": "delete",
+      "row": null,
+      "column": "",
+      "old": "Earnings Per Share | Diluted net (loss) earnings per common share — Continuing operations | -3.57",
+      "new": ""
+     },
+     {
+      "op": "relabel",
+      "row": 24,
+      "column": "Line Item",
+      "old": "Basic net (loss) earnings per common share — Total",
+      "new": "Basic And Diluted net (loss) earnings per common share — Total"
+     },
+     {
+      "op": "delete",
+      "row": null,
+      "column": "",
+      "old": "Earnings Per Share | Diluted net (loss) earnings per common share — Total | -3.57",
+      "new": ""
+     }
+    ],
+    "note": "merged 2 equal basic/diluted EPS pair(s)"
+   },
+   "base_id": "Hc6f5e524",
+   "base_header": "Walgreens Boots Alliance — 2023 — Hc6f5e524"
+  },
+  {
+   "id": "H0fb68a96",
+   "header": "Nike — 2021 — H0fb68a96",
+   "table": "Nike — 2021",
+   "issuer": "Nike",
+   "company_folder": "Nike",
+   "period": "2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "f47d4b8f5d17ef0a",
+   "n_rows": 16,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     6
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 5,
+      "column": "Value",
+      "old": "9911",
+      "new": "9894"
+     },
+     {
+      "op": "insert",
+      "row": 6,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 17"
+     }
+    ],
+    "note": "'Goodwill impairment' 17 (= 6.0% of goodwill 284) carved out of 'Operating overhead expense'"
+   },
+   "base_id": "H29d5baaa",
+   "base_header": "Nike — 2021 — H29d5baaa"
+  },
+  {
+   "id": "Hf9c2e2a3",
+   "header": "Robinhood — Year Ended December 31, 2021 — Hf9c2e2a3",
+   "table": "Robinhood — Year Ended December 31, 2021",
+   "issuer": "Robinhood",
+   "company_folder": "Robinhood",
+   "period": "december 31 2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "79d587be85a213e3",
+   "n_rows": 22,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     10
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 9,
+      "column": "Value",
+      "old": "1371",
+      "new": "1365"
+     },
+     {
+      "op": "insert",
+      "row": 10,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 6"
+     }
+    ],
+    "note": "'Goodwill impairment' 6 (= 6.0% of goodwill 100) carved out of 'General and administrative'"
+   },
+   "base_id": "H7d9a603e",
+   "base_header": "Robinhood — Year Ended December 31, 2021 — H7d9a603e"
+  },
+  {
+   "id": "Ha5a156eb",
+   "header": "Walgreens Boots Alliance — 2023 — Ha5a156eb",
+   "table": "Walgreens Boots Alliance — 2023",
+   "issuer": "Walgreens Boots Alliance",
+   "company_folder": "Walgreens Boots Alliance",
+   "period": "2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "f79e6ed59ed6003d",
+   "n_rows": 30,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     5
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 4,
+      "column": "Value",
+      "old": "34205",
+      "new": "33236"
+     },
+     {
+      "op": "insert",
+      "row": 5,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 969"
+     }
+    ],
+    "note": "'Goodwill impairment' 969 (= 3.4% of goodwill 28187) carved out of 'Selling, general and administrative expe'"
+   },
+   "base_id": "Hc6f5e524",
+   "base_header": "Walgreens Boots Alliance — 2023 — Hc6f5e524"
+  },
+  {
+   "id": "H059c5eb2",
+   "header": "AMD — Year Ended December 30, 2023 — H059c5eb2",
+   "table": "AMD — Year Ended December 30, 2023",
+   "issuer": "AMD",
+   "company_folder": "AMD",
+   "period": "december 30 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-05",
+   "source_sha": "6cbf9761a639c057",
+   "n_rows": 20,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-05",
+    "mimics": "SI-05",
+    "rows": [
+     15
+    ],
+    "labels": [
+     "Equity income in investee, net of tax"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 15,
+      "column": "Line Item",
+      "old": "Equity income in investee",
+      "new": "Equity income in investee, net of tax"
+     }
+    ],
+    "note": "'Equity income in investee' -> 'Equity income in investee, net of tax'"
+   },
+   "base_id": "H6c086c58",
+   "base_header": "AMD — Year Ended December 30, 2023 — H6c086c58"
+  },
+  {
+   "id": "H8ae4eb03",
+   "header": "Robinhood — Year Ended December 31, 2022 — H8ae4eb03",
+   "table": "Robinhood — Year Ended December 31, 2022",
+   "issuer": "Robinhood",
+   "company_folder": "Robinhood",
+   "period": "december 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-03",
+   "source_sha": "19f9c01801721913",
+   "n_rows": 19,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-03",
+    "mimics": "SI-03",
+    "rows": [
+     18,
+     19
+    ],
+    "labels": [
+     "Net loss per share attributable to common stockholders — Basic And Diluted",
+     "Weighted-average shares used to compute net loss per share attributable to common stockholders — Basic And Diluted"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 18,
+      "column": "Line Item",
+      "old": "Net loss per share attributable to common stockholders — Basic",
+      "new": "Net loss per share attributable to common stockholders — Basic And Diluted"
+     },
+     {
+      "op": "delete",
+      "row": null,
+      "column": "",
+      "old": "Earnings Per Share | Net loss per share attributable to common stockholders — Diluted | -1.17",
+      "new": ""
+     },
+     {
+      "op": "relabel",
+      "row": 19,
+      "column": "Line Item",
+      "old": "Weighted-average shares used to compute net loss per share attributable to common stockholders — Basic",
+      "new": "Weighted-average shares used to compute net loss per share attributable to common stockholders — Basic And Diluted"
+     },
+     {
+      "op": "delete",
+      "row": null,
+      "column": "",
+      "old": "Earnings Per Share | Weighted-average shares used to compute net loss per share attributable to common stockholders — Diluted | 878630024",
+      "new": ""
+     }
+    ],
+    "note": "merged 2 equal basic/diluted EPS pair(s)"
+   },
+   "base_id": "He98af04b",
+   "base_header": "Robinhood — Year Ended December 31, 2022 — He98af04b"
+  },
+  {
+   "id": "H28f62998",
+   "header": "Chevron — Year ended December 31, 2023 — H28f62998",
+   "table": "Chevron — Year ended December 31, 2023",
+   "issuer": "Chevron",
+   "company_folder": "Chevron",
+   "period": "december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "bf224cfe36665c94",
+   "n_rows": 21,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     7
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 6,
+      "column": "Value",
+      "old": "24887",
+      "new": "24749"
+     },
+     {
+      "op": "insert",
+      "row": 7,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 138"
+     }
+    ],
+    "note": "'Goodwill impairment' 138 (= 2.9% of goodwill 4722) carved out of 'Operating expenses'"
+   },
+   "base_id": "H26c6f249",
+   "base_header": "Chevron — Year ended December 31, 2023 — H26c6f249"
+  },
+  {
+   "id": "H37e9a17d",
+   "header": "Disney — 2023 — H37e9a17d",
+   "table": "Disney — 2023",
+   "issuer": "Disney",
+   "company_folder": "Disney",
+   "period": "2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-03",
+   "source_sha": "31c2d324760d761a",
+   "n_rows": 25,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-03",
+    "mimics": "SI-03",
+    "rows": [
+     21,
+     23
+    ],
+    "labels": [
+     "Earnings per share attributable to Disney — Basic And Diluted — Continuing operations",
+     "Earnings per share attributable to Disney — Basic And Diluted"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 21,
+      "column": "Line Item",
+      "old": "Earnings per share attributable to Disney — Basic — Continuing operations",
+      "new": "Earnings per share attributable to Disney — Basic And Diluted — Continuing operations"
+     },
+     {
+      "op": "delete",
+      "row": null,
+      "column": "",
+      "old": "Earnings Per Share | Earnings per share attributable to Disney — Diluted — Continuing operations | 1.29",
+      "new": ""
+     },
+     {
+      "op": "relabel",
+      "row": 23,
+      "column": "Line Item",
+      "old": "Earnings per share attributable to Disney — Basic",
+      "new": "Earnings per share attributable to Disney — Basic And Diluted"
+     },
+     {
+      "op": "delete",
+      "row": null,
+      "column": "",
+      "old": "Earnings Per Share | Earnings per share attributable to Disney — Diluted | 1.29",
+      "new": ""
+     }
+    ],
+    "note": "merged 2 equal basic/diluted EPS pair(s)"
+   },
+   "base_id": "Ha8bb06dc",
+   "base_header": "Disney — 2023 — Ha8bb06dc"
+  },
+  {
+   "id": "Hb45ffab4",
+   "header": "Abbott Laboratories — 2021 — Hb45ffab4",
+   "table": "Abbott Laboratories — 2021",
+   "issuer": "Abbott Laboratories",
+   "company_folder": "Abbott Laboratories",
+   "period": "2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "9f636d8250b1c740",
+   "n_rows": 21,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     6
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 5,
+      "column": "Value",
+      "old": "11324",
+      "new": "10022"
+     },
+     {
+      "op": "insert",
+      "row": 6,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 1302"
+     }
+    ],
+    "note": "'Goodwill impairment' 1302 (= 5.7% of goodwill 22799) carved out of 'Selling, general and administrative'"
+   },
+   "base_id": "Hccc11d94",
+   "base_header": "Abbott Laboratories — 2021 — Hccc11d94"
+  },
+  {
+   "id": "H09df84f8",
+   "header": "Zoom Video Communications — Year Ended January 31, 2023 — H09df84f8",
+   "table": "Zoom Video Communications — Year Ended January 31, 2023",
+   "issuer": "Zoom Video Communications",
+   "company_folder": "Zoom Video Communications",
+   "period": "january 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "f5d6a3bc2f70c00d",
+   "n_rows": 20,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     7
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 6,
+      "column": "Value",
+      "old": "576431",
+      "new": "568122"
+     },
+     {
+      "op": "insert",
+      "row": 7,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 8309"
+     }
+    ],
+    "note": "'Goodwill impairment' 8309 (= 6.8% of goodwill 122641) carved out of 'General and administrative'"
+   },
+   "base_id": "Ha6377da8",
+   "base_header": "Zoom Video Communications — Year Ended January 31, 2023 — Ha6377da8"
+  },
+  {
+   "id": "Haee7ba02",
+   "header": "Ford Motor — 2022 — Haee7ba02",
+   "table": "Ford Motor — 2022",
+   "issuer": "Ford Motor",
+   "company_folder": "Ford Motor",
+   "period": "2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-03",
+   "source_sha": "1ad83245cb06f934",
+   "n_rows": 18,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-03",
+    "mimics": "SI-03",
+    "rows": [
+     17,
+     18
+    ],
+    "labels": [
+     "Earnings/(loss) per share attributable to Ford Motor Company common and Class B stock — Basic And Diluted income/(loss)",
+     "Weighted-average shares used in computation of earnings/(loss) per share — Basic And Diluted shares"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 17,
+      "column": "Line Item",
+      "old": "Earnings/(loss) per share attributable to Ford Motor Company common and Class B stock — Basic income/(loss)",
+      "new": "Earnings/(loss) per share attributable to Ford Motor Company common and Class B stock — Basic And Diluted income/(loss)"
+     },
+     {
+      "op": "delete",
+      "row": null,
+      "column": "",
+      "old": "Earnings Per Share | Earnings/(loss) per share attributable to Ford Motor Company common and Class B stock — Diluted income/(loss) | -0.49",
+      "new": ""
+     },
+     {
+      "op": "relabel",
+      "row": 18,
+      "column": "Line Item",
+      "old": "Weighted-average shares used in computation of earnings/(loss) per share — Basic shares",
+      "new": "Weighted-average shares used in computation of earnings/(loss) per share — Basic And Diluted shares"
+     },
+     {
+      "op": "delete",
+      "row": null,
+      "column": "",
+      "old": "Earnings Per Share | Weighted-average shares used in computation of earnings/(loss) per share — Diluted shares | 4014",
+      "new": ""
+     }
+    ],
+    "note": "merged 2 equal basic/diluted EPS pair(s)"
+   },
+   "base_id": "H0eb77978",
+   "base_header": "Ford Motor — 2022 — H0eb77978"
+  },
+  {
+   "id": "H4bfd5d3d",
+   "header": "Qualcomm — Year Ended September 24, 2023 — H4bfd5d3d",
+   "table": "Qualcomm — Year Ended September 24, 2023",
+   "issuer": "Qualcomm",
+   "company_folder": "Qualcomm",
+   "period": "september 24 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-03",
+   "source_sha": "66f886140f89ce8f",
+   "n_rows": 23,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-03",
+    "mimics": "SI-03",
+    "rows": [
+     18
+    ],
+    "labels": [
+     "Basic And Diluted earnings (loss) per share — Discontinued operations"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 18,
+      "column": "Line Item",
+      "old": "Basic earnings (loss) per share — Discontinued operations",
+      "new": "Basic And Diluted earnings (loss) per share — Discontinued operations"
+     },
+     {
+      "op": "delete",
+      "row": null,
+      "column": "",
+      "old": "Earnings Per Share | Diluted earnings (loss) per share — Discontinued operations | -0.10",
+      "new": ""
+     }
+    ],
+    "note": "merged 1 equal basic/diluted EPS pair(s)"
+   },
+   "base_id": "Had2983ee",
+   "base_header": "Qualcomm — Year Ended September 24, 2023 — Had2983ee"
+  },
+  {
+   "id": "H24a0a770",
+   "header": "Morgan Stanley — 2022 — H24a0a770",
+   "table": "Morgan Stanley — 2022",
+   "issuer": "Morgan Stanley",
+   "company_folder": "Morgan Stanley",
+   "period": "2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "8a82639ddb824666",
+   "n_rows": 32,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     20
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 19,
+      "column": "Value",
+      "old": "3591",
+      "new": "2965"
+     },
+     {
+      "op": "insert",
+      "row": 20,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 626"
+     }
+    ],
+    "note": "'Goodwill impairment' 626 (= 3.8% of goodwill 16652) carved out of 'Other'"
+   },
+   "base_id": "H7c67cc05",
+   "base_header": "Morgan Stanley — 2022 — H7c67cc05"
+  },
+  {
+   "id": "Hfff0c1f1",
+   "header": "Qualcomm — Year Ended September 24, 2023 — Hfff0c1f1",
+   "table": "Qualcomm — Year Ended September 24, 2023",
+   "issuer": "Qualcomm",
+   "company_folder": "Qualcomm",
+   "period": "september 24 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "66f886140f89ce8f",
+   "n_rows": 25,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     7
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 6,
+      "column": "Value",
+      "old": "2483",
+      "new": "2005"
+     },
+     {
+      "op": "insert",
+      "row": 7,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 478"
+     }
+    ],
+    "note": "'Goodwill impairment' 478 (= 4.5% of goodwill 10642) carved out of 'Selling, general and administrative'"
+   },
+   "base_id": "Had2983ee",
+   "base_header": "Qualcomm — Year Ended September 24, 2023 — Had2983ee"
+  },
+  {
+   "id": "H0757b3d0",
+   "header": "Alphabet (Google) — 2023 — H0757b3d0",
+   "table": "Alphabet (Google) — 2023",
+   "issuer": "Alphabet (Google)",
+   "company_folder": "Alphabet (Google)",
+   "period": "2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "8e4ac1aaac1d72ef",
+   "n_rows": 14,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     6
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 5,
+      "column": "Value",
+      "old": "16425",
+      "new": "14627"
+     },
+     {
+      "op": "insert",
+      "row": 6,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 1798"
+     }
+    ],
+    "note": "'Goodwill impairment' 1798 (= 6.2% of goodwill 29198) carved out of 'General and administrative'"
+   },
+   "base_id": "H3765619f",
+   "base_header": "Alphabet (Google) — 2023 — H3765619f"
+  },
+  {
+   "id": "H45087d10",
+   "header": "IBM — 2022 — H45087d10",
+   "table": "IBM — 2022",
+   "issuer": "IBM",
+   "company_folder": "IBM",
+   "period": "2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "ad31a5bff66a8233",
+   "n_rows": 29,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     11
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 10,
+      "column": "Value",
+      "old": "18609",
+      "new": "16621"
+     },
+     {
+      "op": "insert",
+      "row": 11,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 1988"
+     }
+    ],
+    "note": "'Goodwill impairment' 1988 (= 3.6% of goodwill 55949) carved out of 'Selling, general and administrative'"
+   },
+   "base_id": "H9d39d62c",
+   "base_header": "IBM — 2022 — H9d39d62c"
+  },
+  {
+   "id": "H4b43838e",
+   "header": "AMD — Year Ended December 30, 2023 — H4b43838e",
+   "table": "AMD — Year Ended December 30, 2023",
+   "issuer": "AMD",
+   "company_folder": "AMD",
+   "period": "december 30 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-03",
+   "source_sha": "6cbf9761a639c057",
+   "n_rows": 19,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-03",
+    "mimics": "SI-03",
+    "rows": [
+     17
+    ],
+    "labels": [
+     "Earnings per share — Basic And Diluted"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 17,
+      "column": "Line Item",
+      "old": "Earnings per share — Basic",
+      "new": "Earnings per share — Basic And Diluted"
+     },
+     {
+      "op": "delete",
+      "row": null,
+      "column": "",
+      "old": "Earnings Per Share | Earnings per share — Diluted | 0.53",
+      "new": ""
+     }
+    ],
+    "note": "merged 1 equal basic/diluted EPS pair(s)"
+   },
+   "base_id": "H6c086c58",
+   "base_header": "AMD — Year Ended December 30, 2023 — H6c086c58"
+  },
+  {
+   "id": "H763be281",
+   "header": "Walmart — Fiscal Year Ended January 31, 2021 — H763be281",
+   "table": "Walmart — Fiscal Year Ended January 31, 2021",
+   "issuer": "Walmart",
+   "company_folder": "Walmart",
+   "period": "january 31 2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "aa707472490d002c",
+   "n_rows": 22,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     6
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 5,
+      "column": "Value",
+      "old": "116288",
+      "new": "115619"
+     },
+     {
+      "op": "insert",
+      "row": 6,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 669"
+     }
+    ],
+    "note": "'Goodwill impairment' 669 (= 2.3% of goodwill 29014) carved out of 'Operating, selling, general and administ'"
+   },
+   "base_id": "Hbe8de56b",
+   "base_header": "Walmart — Fiscal Year Ended January 31, 2021 — Hbe8de56b"
+  },
+  {
+   "id": "H1160bd8a",
+   "header": "Robinhood — Year Ended December 31, 2022 — H1160bd8a",
+   "table": "Robinhood — Year Ended December 31, 2022",
+   "issuer": "Robinhood",
+   "company_folder": "Robinhood",
+   "period": "december 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "19f9c01801721913",
+   "n_rows": 22,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     10
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 9,
+      "column": "Value",
+      "old": "924",
+      "new": "918"
+     },
+     {
+      "op": "insert",
+      "row": 10,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 6"
+     }
+    ],
+    "note": "'Goodwill impairment' 6 (= 6.0% of goodwill 100) carved out of 'General and administrative'"
+   },
+   "base_id": "He98af04b",
+   "base_header": "Robinhood — Year Ended December 31, 2022 — He98af04b"
+  },
+  {
+   "id": "Hb25f51ff",
+   "header": "NXP Semiconductors — For the year ended December 31, 2023 — Hb25f51ff",
+   "table": "NXP Semiconductors — For the year ended December 31, 2023",
+   "issuer": "NXP Semiconductors",
+   "company_folder": "NXP Semiconductors",
+   "period": "december 31 2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-05",
+   "source_sha": "7cc40614821dcea9",
+   "n_rows": 21,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-05",
+    "mimics": "SI-05",
+    "rows": [
+     14
+    ],
+    "labels": [
+     "Results relating to equity-accounted investees, net of tax"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 14,
+      "column": "Line Item",
+      "old": "Results relating to equity-accounted investees",
+      "new": "Results relating to equity-accounted investees, net of tax"
+     }
+    ],
+    "note": "'Results relating to equity-accounted investees' -> 'Results relating to equity-accounted investees, net of tax'"
+   },
+   "base_id": "Hb26ff988",
+   "base_header": "NXP Semiconductors — For the year ended December 31, 2023 — Hb26ff988"
+  },
+  {
+   "id": "H12101687",
+   "header": "Caterpillar — 2023 — H12101687",
+   "table": "Caterpillar — 2023",
+   "issuer": "Caterpillar",
+   "company_folder": "Caterpillar",
+   "period": "2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-05",
+   "source_sha": "49b0069fb11a1706",
+   "n_rows": 24,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-05",
+    "mimics": "SI-05",
+    "rows": [
+     17
+    ],
+    "labels": [
+     "Equity in profit (loss) of unconsolidated affiliated companies, net of tax"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 17,
+      "column": "Line Item",
+      "old": "Equity in profit (loss) of unconsolidated affiliated companies",
+      "new": "Equity in profit (loss) of unconsolidated affiliated companies, net of tax"
+     }
+    ],
+    "note": "'Equity in profit (loss) of unconsolidated affiliated companies' -> 'Equity in profit (loss) of unconsolidated affiliated companies, net of tax'"
+   },
+   "base_id": "Hcd2d5c03",
+   "base_header": "Caterpillar — 2023 — Hcd2d5c03"
+  },
+  {
+   "id": "H9b4c3261",
+   "header": "Chevron — Year ended December 31, 2022 — H9b4c3261",
+   "table": "Chevron — Year ended December 31, 2022",
+   "issuer": "Chevron",
+   "company_folder": "Chevron",
+   "period": "december 31 2022",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "77709026da4da1db",
+   "n_rows": 21,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     7
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 6,
+      "column": "Value",
+      "old": "24714",
+      "new": "24593"
+     },
+     {
+      "op": "insert",
+      "row": 7,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 121"
+     }
+    ],
+    "note": "'Goodwill impairment' 121 (= 2.6% of goodwill 4722) carved out of 'Operating expenses'"
+   },
+   "base_id": "H43767e54",
+   "base_header": "Chevron — Year ended December 31, 2022 — H43767e54"
+  },
+  {
+   "id": "H0a514ed5",
+   "header": "JPMorgan Chase — 2021 — H0a514ed5",
+   "table": "JPMorgan Chase — 2021",
+   "issuer": "JPMorgan Chase",
+   "company_folder": "JPMorgan Chase",
+   "period": "2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "ab7b482843a8ec9f",
+   "n_rows": 31,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     22
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 21,
+      "column": "Value",
+      "old": "5469",
+      "new": "4196"
+     },
+     {
+      "op": "insert",
+      "row": 22,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 1273"
+     }
+    ],
+    "note": "'Goodwill impairment' 1273 (= 2.1% of goodwill 60859) carved out of 'Other expense'"
+   },
+   "base_id": "H464ee336",
+   "base_header": "JPMorgan Chase — 2021 — H464ee336"
+  },
+  {
+   "id": "Hf4f759fb",
+   "header": "Box — 2021 — Hf4f759fb",
+   "table": "Box — 2021",
+   "issuer": "Box",
+   "company_folder": "Box",
+   "period": "2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "feb5d874ac871a2c",
+   "n_rows": 17,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     7
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 6,
+      "column": "Value",
+      "old": "106670",
+      "new": "103060"
+     },
+     {
+      "op": "insert",
+      "row": 7,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 3610"
+     }
+    ],
+    "note": "'Goodwill impairment' 3610 (= 4.8% of goodwill 74466) carved out of 'General and administrative'"
+   },
+   "base_id": "H56e68e2b",
+   "base_header": "Box — 2021 — H56e68e2b"
+  },
+  {
+   "id": "H7bdf349a",
+   "header": "Chevron — Year ended December 31, 2021 — H7bdf349a",
+   "table": "Chevron — Year ended December 31, 2021",
+   "issuer": "Chevron",
+   "company_folder": "Chevron",
+   "period": "december 31 2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "188bfb8fd0ff9517",
+   "n_rows": 21,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     7
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 6,
+      "column": "Value",
+      "old": "20726",
+      "new": "20463"
+     },
+     {
+      "op": "insert",
+      "row": 7,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 263"
+     }
+    ],
+    "note": "'Goodwill impairment' 263 (= 5.6% of goodwill 4722) carved out of 'Operating expenses'"
+   },
+   "base_id": "H31eb6bb2",
+   "base_header": "Chevron — Year ended December 31, 2021 — H31eb6bb2"
+  },
+  {
+   "id": "H484301ae",
+   "header": "Robinhood — Year Ended December 31, 2021 — H484301ae",
+   "table": "Robinhood — Year Ended December 31, 2021",
+   "issuer": "Robinhood",
+   "company_folder": "Robinhood",
+   "period": "december 31 2021",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-03",
+   "source_sha": "79d587be85a213e3",
+   "n_rows": 19,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-03",
+    "mimics": "SI-03",
+    "rows": [
+     18,
+     19
+    ],
+    "labels": [
+     "Net loss per share attributable to common stockholders — Basic And Diluted",
+     "Weighted-average shares used to compute net loss per share attributable to common stockholders — Basic And Diluted"
+    ],
+    "edits": [
+     {
+      "op": "relabel",
+      "row": 18,
+      "column": "Line Item",
+      "old": "Net loss per share attributable to common stockholders — Basic",
+      "new": "Net loss per share attributable to common stockholders — Basic And Diluted"
+     },
+     {
+      "op": "delete",
+      "row": null,
+      "column": "",
+      "old": "Earnings Per Share | Net loss per share attributable to common stockholders — Diluted | -7.49",
+      "new": ""
+     },
+     {
+      "op": "relabel",
+      "row": 19,
+      "column": "Line Item",
+      "old": "Weighted-average shares used to compute net loss per share attributable to common stockholders — Basic",
+      "new": "Weighted-average shares used to compute net loss per share attributable to common stockholders — Basic And Diluted"
+     },
+     {
+      "op": "delete",
+      "row": null,
+      "column": "",
+      "old": "Earnings Per Share | Weighted-average shares used to compute net loss per share attributable to common stockholders — Diluted | 492381190",
+      "new": ""
+     }
+    ],
+    "note": "merged 2 equal basic/diluted EPS pair(s)"
+   },
+   "base_id": "H7d9a603e",
+   "base_header": "Robinhood — Year Ended December 31, 2021 — H7d9a603e"
+  },
+  {
+   "id": "H507605a2",
+   "header": "Nike — 2023 — H507605a2",
+   "table": "Nike — 2023",
+   "issuer": "Nike",
+   "company_folder": "Nike",
+   "period": "2023",
+   "n_violations": 0,
+   "rules": [],
+   "source": "SI-NEARMISS:SI-06",
+   "source_sha": "e7b03bec41a21ef8",
+   "n_rows": 16,
+   "per_rule": {},
+   "decoy": {
+    "type": "SI-06",
+    "mimics": "SI-06",
+    "rows": [
+     6
+    ],
+    "labels": [
+     "Goodwill impairment"
+    ],
+    "edits": [
+     {
+      "op": "set",
+      "row": 5,
+      "column": "Value",
+      "old": "12317",
+      "new": "12305"
+     },
+     {
+      "op": "insert",
+      "row": 6,
+      "column": "",
+      "old": "",
+      "new": "Operating Expenses | Goodwill impairment | 12"
+     }
+    ],
+    "note": "'Goodwill impairment' 12 (= 4.3% of goodwill 281) carved out of 'Operating overhead expense'"
+   },
+   "base_id": "H24165aaf",
+   "base_header": "Nike — 2023 — H24165aaf"
+  }
+ ]
+}

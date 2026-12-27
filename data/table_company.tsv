@@ -1,0 +1,1074 @@
+statement	table	company
+BS	3M — 2022	3M
+BS	3M — 2023	3M
+BS	AMD — December 30, 2023	AMD
+BS	AMD — December 31, 2022	AMD
+BS	ATandT — December 31, 2022	ATandT
+BS	ATandT — December 31, 2023	ATandT
+BS	AbbVie — 2022	AbbVie
+BS	AbbVie — 2023	AbbVie
+BS	Abbott Laboratories — December 31, 2022	Abbott Laboratories
+BS	Abbott Laboratories — December 31, 2023	Abbott Laboratories
+BS	Adobe — December 1, 2023	Adobe
+BS	Adobe — December 2, 2022	Adobe
+BS	Allstate — December 31, 2022	Allstate
+BS	Allstate — December 31, 2023	Allstate
+BS	Alphabet (Google) — As of December 31, 2022	Alphabet (Google)
+BS	Alphabet (Google) — As of December 31, 2023	Alphabet (Google)
+BS	Amazon — December 31, 2022	Amazon
+BS	Amazon — December 31, 2023	Amazon
+BS	American Express — December 31, 2022	American Express
+BS	American Express — December 31, 2023	American Express
+BS	Apple — September 24, 2022	Apple
+BS	Apple — September 30, 2023	Apple
+BS	Applied Materials — October 29, 2023	Applied Materials
+BS	Applied Materials — October 30, 2022	Applied Materials
+BS	Asana — As of January 31, 2022	Asana
+BS	Asana — As of January 31, 2023	Asana
+BS	Bank of America — December 31, 2022	Bank of America
+BS	Bank of America — December 31, 2023	Bank of America
+BS	Baxter International — 2022	Baxter International
+BS	Baxter International — 2023	Baxter International
+BS	Berkshire Hathaway — December 31, 2022	Berkshire Hathaway
+BS	Berkshire Hathaway — December 31, 2023	Berkshire Hathaway
+BS	Best Buy — February 3, 2024	Best Buy
+BS	Best Buy — January 28, 2023	Best Buy
+BS	Block — December 31, 2022	Block
+BS	Block — December 31, 2023	Block
+BS	Boeing — December 31, 2022	Boeing
+BS	Boeing — December 31, 2023	Boeing
+BS	Boston Scientific — As of December 31, 2022	Boston Scientific
+BS	Boston Scientific — As of December 31, 2023	Boston Scientific
+BS	Box — January 31, 2022	Box
+BS	Box — January 31, 2023	Box
+BS	Broadcom — October 29, 2023	Broadcom
+BS	Broadcom — October 30, 2022	Broadcom
+BS	Caterpillar — 2022	Caterpillar
+BS	Caterpillar — 2023	Caterpillar
+BS	Chevron — 2022	Chevron
+BS	Chevron — 2023	Chevron
+BS	Cisco Systems — July 29, 2023	Cisco Systems
+BS	Cisco Systems — July 30, 2022	Cisco Systems
+BS	Coca-Cola — 2021	Coca-Cola
+BS	Coca-Cola — 2022	Coca-Cola
+BS	Corsair Gaming — December 31, 2022	Corsair Gaming
+BS	Corsair Gaming — December 31, 2023	Corsair Gaming
+BS	Costco — August 28, 2022	Costco
+BS	Costco — September 3, 2023	Costco
+BS	Dell Technologies — February 3, 2023	Dell Technologies
+BS	Dell Technologies — January 28, 2022	Dell Technologies
+BS	Dell — February 2, 2024	Dell
+BS	Dell — February 3, 2023	Dell
+BS	Delta Air Lines — December 31, 2022	Delta Air Lines
+BS	Delta Air Lines — December 31, 2023	Delta Air Lines
+BS	Disney — October 1, 2022	Disney
+BS	Disney — September 30, 2023	Disney
+BS	DraftKings — December 31, 2022	DraftKings
+BS	DraftKings — December 31, 2023	DraftKings
+BS	DuPont — December 31, 2022	DuPont
+BS	DuPont — December 31, 2023	DuPont
+BS	Electronic Arts — March 31, 2022	Electronic Arts
+BS	Electronic Arts — March 31, 2023	Electronic Arts
+BS	Eli Lilly — December 31, 2022	Eli Lilly
+BS	Eli Lilly — December 31, 2023	Eli Lilly
+BS	Etsy — 2022	Etsy
+BS	Etsy — 2023	Etsy
+BS	ExxonMobil — December 31, 2022	ExxonMobil
+BS	ExxonMobil — December 31, 2023	ExxonMobil
+BS	FedEx — May 31, 2022	FedEx
+BS	FedEx — May 31, 2023	FedEx
+BS	Ford Motor — December 31, 2022	Ford Motor
+BS	Ford Motor — December 31, 2023	Ford Motor
+BS	General Electric — 2022	General Electric
+BS	General Electric — 2023	General Electric
+BS	General Motors — December 31, 2022	General Motors
+BS	General Motors — December 31, 2023	General Motors
+BS	Goldman Sachs — As of December 2022	Goldman Sachs
+BS	Goldman Sachs — As of December 2023	Goldman Sachs
+BS	HP — As of October 31, 2022	HP
+BS	HP — As of October 31, 2023	HP
+BS	Home Depot — January 28, 2024	Home Depot
+BS	Home Depot — January 29, 2023	Home Depot
+BS	Honda — March 31, 2022	Honda
+BS	Honda — March 31, 2023	Honda
+BS	Honeywell International — December 31, 2022	Honeywell International
+BS	Honeywell International — December 31, 2023	Honeywell International
+BS	IBM — At December 31, 2022	IBM
+BS	IBM — At December 31, 2023	IBM
+BS	Intel — Dec 25, 2021	Intel
+BS	Intel — Dec 31, 2022	Intel
+BS	JPMorgan Chase — 2022	JPMorgan Chase
+BS	JPMorgan Chase — 2023	JPMorgan Chase
+BS	Johnson and Johnson — 2022	Johnson and Johnson
+BS	Johnson and Johnson — 2023	Johnson and Johnson
+BS	Kellogg_s — 2022	Kellogg_s
+BS	Kellogg_s — 2023	Kellogg_s
+BS	Li Auto — As of December 31, 2022 RMB	Li Auto
+BS	Li Auto — As of December 31, 2023 RMB	Li Auto
+BS	Li Auto — As of December 31, 2023 US$ Note 2(e)	Li Auto
+BS	Lockheed Martin — December 31, 2022	Lockheed Martin
+BS	Lockheed Martin — December 31, 2023	Lockheed Martin
+BS	Logitech — March 31, 2022	Logitech
+BS	Logitech — March 31, 2023	Logitech
+BS	Lucid Motors — December 31, 2022	Lucid Motors
+BS	Lucid Motors — December 31, 2023	Lucid Motors
+BS	Luckin Coffee — 2022 RMB	Luckin Coffee
+BS	Luckin Coffee — 2023 RMB	Luckin Coffee
+BS	Luckin Coffee — 2023 US$	Luckin Coffee
+BS	Lyft — December 31, 2022	Lyft
+BS	Lyft — December 31, 2023	Lyft
+BS	Marriott — December 31, 2022	Marriott
+BS	Marriott — December 31, 2023	Marriott
+BS	MasterCard — December 31, 2022	MasterCard
+BS	MasterCard — December 31, 2023	MasterCard
+BS	McDonald_s — 2021	McDonald_s
+BS	McDonald_s — December 31, 2022	McDonald_s
+BS	Merck — 2022	Merck
+BS	Merck — 2023	Merck
+BS	Meta Platforms — December 31, 2022	Meta Platforms
+BS	Meta Platforms — December 31, 2023	Meta Platforms
+BS	Microchip Technology — March 31, 2022	Microchip Technology
+BS	Microchip Technology — March 31, 2023	Microchip Technology
+BS	Microsoft — June 30, 2023	Microsoft
+BS	Microsoft — June 30, 2024	Microsoft
+BS	Morgan Stanley — At December 31, 2022	Morgan Stanley
+BS	Morgan Stanley — At December 31, 2023	Morgan Stanley
+BS	NIO — As of December 31, 2022 RMB	NIO
+BS	NIO — As of December 31, 2023 RMB	NIO
+BS	NIO — As of December 31, 2023 USD Note 2(e)	NIO
+BS	NVIDIA — January 29, 2023	NVIDIA
+BS	NVIDIA — January 30, 2022	NVIDIA
+BS	NXP Semiconductors — As of December 31, 2022	NXP Semiconductors
+BS	NXP Semiconductors — As of December 31, 2023	NXP Semiconductors
+BS	Netflix — As of December 31, 2022	Netflix
+BS	Netflix — As of December 31, 2023	Netflix
+BS	Nike — May 31, 2022	Nike
+BS	Nike — May 31, 2023	Nike
+BS	ON Semiconductor — December 31, 2022	ON Semiconductor
+BS	ON Semiconductor — December 31, 2023	ON Semiconductor
+BS	Oracle — May 31, 2022	Oracle
+BS	Oracle — May 31, 2023	Oracle
+BS	Palantir — As of December 31, 2022	Palantir
+BS	Palantir — As of December 31, 2023	Palantir
+BS	Peloton — June 30, 2023	Peloton
+BS	Peloton — June 30, 2024	Peloton
+BS	PepsiCo — 2022	PepsiCo
+BS	PepsiCo — 2023	PepsiCo
+BS	Pfizer — As of December 31, 2022	Pfizer
+BS	Pfizer — As of December 31, 2023	Pfizer
+BS	Philip Morris — 2022	Philip Morris
+BS	Philip Morris — 2023	Philip Morris
+BS	Pinduoduo — 2022 RMB	Pinduoduo
+BS	Pinduoduo — 2023 RMB	Pinduoduo
+BS	Pinduoduo — 2023 US$	Pinduoduo
+BS	Procter and Gamble — 2022	Procter and Gamble
+BS	Procter and Gamble — 2023	Procter and Gamble
+BS	Qualcomm — September 24, 2023	Qualcomm
+BS	Qualcomm — September 25, 2022	Qualcomm
+BS	Robinhood — December 31, 2022	Robinhood
+BS	Robinhood — December 31, 2023	Robinhood
+BS	Roku — As of December 31, 2022	Roku
+BS	Roku — As of December 31, 2023	Roku
+BS	Salesforce — January 31, 2022	Salesforce
+BS	Salesforce — January 31, 2023	Salesforce
+BS	Seagate Technology — July 1, 2022	Seagate Technology
+BS	Seagate Technology — June 30, 2023	Seagate Technology
+BS	Snap — December 31, 2022	Snap
+BS	Snap — December 31, 2023	Snap
+BS	Starbucks — Oct 1, 2023	Starbucks
+BS	Starbucks — Oct 2, 2022	Starbucks
+BS	Take-Two Interactive — March 31, 2022	Take-Two Interactive
+BS	Take-Two Interactive — March 31, 2023	Take-Two Interactive
+BS	Target — February 3, 2024	Target
+BS	Target — January 28, 2023	Target
+BS	Tesla — December 31, 2022	Tesla
+BS	Tesla — December 31, 2023	Tesla
+BS	Texas Instruments — December 31, 2022	Texas Instruments
+BS	Texas Instruments — December 31, 2023	Texas Instruments
+BS	Toyota — March 31, 2022	Toyota
+BS	Toyota — March 31, 2023	Toyota
+BS	Uber — As of December 31, 2022	Uber
+BS	Uber — As of December 31, 2023	Uber
+BS	UnitedHealth Group — December 31, 2022	UnitedHealth Group
+BS	UnitedHealth Group — December 31, 2023	UnitedHealth Group
+BS	Virgin Galactic — December 31, 2022	Virgin Galactic
+BS	Virgin Galactic — December 31, 2023	Virgin Galactic
+BS	Visa — September 30, 2022	Visa
+BS	Visa — September 30, 2023	Visa
+BS	Walgreens Boots Alliance — 2022	Walgreens Boots Alliance
+BS	Walgreens Boots Alliance — 2023	Walgreens Boots Alliance
+BS	Walmart — As of January 31, 2022	Walmart
+BS	Walmart — As of January 31, 2023	Walmart
+BS	Whirlpool — 2022	Whirlpool
+BS	Whirlpool — 2023	Whirlpool
+BS	Zoom Video Communications — As of January 31, 2022	Zoom Video Communications
+BS	Zoom Video Communications — As of January 31, 2023	Zoom Video Communications
+CF	3M — 2021	3M
+CF	3M — 2022	3M
+CF	3M — 2023	3M
+CF	AMD — December 25, 2021	AMD
+CF	AMD — December 30, 2023	AMD
+CF	AMD — December 31, 2022	AMD
+CF	ATandT — 2021	ATandT
+CF	ATandT — 2022	ATandT
+CF	ATandT — 2023	ATandT
+CF	AbbVie — 2021	AbbVie
+CF	AbbVie — 2022	AbbVie
+CF	AbbVie — 2023	AbbVie
+CF	Abbott Laboratories — 2021	Abbott Laboratories
+CF	Abbott Laboratories — 2022	Abbott Laboratories
+CF	Abbott Laboratories — 2023	Abbott Laboratories
+CF	Adobe — December 1, 2023	Adobe
+CF	Adobe — December 2, 2022	Adobe
+CF	Adobe — December 3, 2021	Adobe
+CF	Allstate — Years Ended December 31, 2021	Allstate
+CF	Allstate — Years Ended December 31, 2022	Allstate
+CF	Allstate — Years Ended December 31, 2023	Allstate
+CF	Alphabet (Google) — 2021	Alphabet (Google)
+CF	Alphabet (Google) — 2022	Alphabet (Google)
+CF	Alphabet (Google) — 2023	Alphabet (Google)
+CF	Amazon — 2021	Amazon
+CF	Amazon — 2022	Amazon
+CF	Amazon — 2023	Amazon
+CF	American Express — 2021	American Express
+CF	American Express — 2022	American Express
+CF	American Express — 2023	American Express
+CF	Apple — September 24, 2022	Apple
+CF	Apple — September 25, 2021	Apple
+CF	Apple — September 30, 2023	Apple
+CF	Applied Materials — 2021	Applied Materials
+CF	Applied Materials — 2022	Applied Materials
+CF	Applied Materials — 2023	Applied Materials
+CF	Asana — Year Ended January 31, 2021	Asana
+CF	Asana — Year Ended January 31, 2022	Asana
+CF	Asana — Year Ended January 31, 2023	Asana
+CF	Bank of America — 2021	Bank of America
+CF	Bank of America — 2022	Bank of America
+CF	Bank of America — 2023	Bank of America
+CF	Baxter International — 2021	Baxter International
+CF	Baxter International — 2022	Baxter International
+CF	Baxter International — 2023	Baxter International
+CF	Berkshire Hathaway — Year Ended December 31, 2021	Berkshire Hathaway
+CF	Berkshire Hathaway — Year Ended December 31, 2022	Berkshire Hathaway
+CF	Berkshire Hathaway — Year Ended December 31, 2023	Berkshire Hathaway
+CF	Best Buy — February 3, 2024	Best Buy
+CF	Best Buy — January 28, 2023	Best Buy
+CF	Best Buy — January 29, 2022	Best Buy
+CF	Block — Year Ended December 31, 2021	Block
+CF	Block — Year Ended December 31, 2022	Block
+CF	Block — Year Ended December 31, 2023	Block
+CF	Boeing — 2021	Boeing
+CF	Boeing — 2022	Boeing
+CF	Boeing — 2023	Boeing
+CF	Boston Scientific — Year Ended December 31, 2021	Boston Scientific
+CF	Boston Scientific — Year Ended December 31, 2022	Boston Scientific
+CF	Boston Scientific — Year Ended December 31, 2023	Boston Scientific
+CF	Box — Year Ended January 31, 2021	Box
+CF	Box — Year Ended January 31, 2022	Box
+CF	Box — Year Ended January 31, 2023	Box
+CF	Broadcom — October 29, 2023	Broadcom
+CF	Broadcom — October 30, 2022	Broadcom
+CF	Broadcom — October 31, 2021	Broadcom
+CF	Caterpillar — 2021	Caterpillar
+CF	Caterpillar — 2022	Caterpillar
+CF	Caterpillar — 2023	Caterpillar
+CF	Chevron — Year ended December 31, 2021	Chevron
+CF	Chevron — Year ended December 31, 2022	Chevron
+CF	Chevron — Year ended December 31, 2023	Chevron
+CF	Cisco Systems — July 29, 2023	Cisco Systems
+CF	Cisco Systems — July 30, 2022	Cisco Systems
+CF	Cisco Systems — July 31, 2021	Cisco Systems
+CF	Coca-Cola — 2020	Coca-Cola
+CF	Coca-Cola — 2021	Coca-Cola
+CF	Coca-Cola — 2022	Coca-Cola
+CF	Corsair Gaming — 2021	Corsair Gaming
+CF	Corsair Gaming — 2022	Corsair Gaming
+CF	Corsair Gaming — 2023	Corsair Gaming
+CF	Costco — 52 Weeks Ended August 28, 2022	Costco
+CF	Costco — 52 Weeks Ended August 29, 2021	Costco
+CF	Costco — 53 Weeks Ended September 3, 2023	Costco
+CF	Dell Technologies — February 3, 2023	Dell Technologies
+CF	Dell Technologies — January 28, 2022	Dell Technologies
+CF	Dell Technologies — January 29, 2021	Dell Technologies
+CF	Dell — February 2, 2024	Dell
+CF	Dell — February 3, 2023	Dell
+CF	Dell — January 28, 2022	Dell
+CF	Delta Air Lines — Year Ended December 31, 2021	Delta Air Lines
+CF	Delta Air Lines — Year Ended December 31, 2022	Delta Air Lines
+CF	Delta Air Lines — Year Ended December 31, 2023	Delta Air Lines
+CF	Disney — 2021	Disney
+CF	Disney — 2022	Disney
+CF	Disney — 2023	Disney
+CF	DraftKings — Year ended December 31, 2021	DraftKings
+CF	DraftKings — Year ended December 31, 2022	DraftKings
+CF	DraftKings — Year ended December 31, 2023	DraftKings
+CF	DuPont — 2021	DuPont
+CF	DuPont — 2022	DuPont
+CF	DuPont — 2023	DuPont
+CF	Electronic Arts — Year Ended March 31, 2021	Electronic Arts
+CF	Electronic Arts — Year Ended March 31, 2022	Electronic Arts
+CF	Electronic Arts — Year Ended March 31, 2023	Electronic Arts
+CF	Eli Lilly — 2021	Eli Lilly
+CF	Eli Lilly — 2022	Eli Lilly
+CF	Eli Lilly — 2023	Eli Lilly
+CF	Etsy — 2021	Etsy
+CF	Etsy — 2022	Etsy
+CF	Etsy — 2023	Etsy
+CF	ExxonMobil — 2021	ExxonMobil
+CF	ExxonMobil — 2022	ExxonMobil
+CF	ExxonMobil — 2023	ExxonMobil
+CF	FedEx — 2021	FedEx
+CF	FedEx — 2022	FedEx
+CF	FedEx — 2023	FedEx
+CF	Ford Motor — 2021	Ford Motor
+CF	Ford Motor — 2022	Ford Motor
+CF	Ford Motor — 2023	Ford Motor
+CF	General Electric — 2021	General Electric
+CF	General Electric — 2022	General Electric
+CF	General Electric — 2023	General Electric
+CF	General Motors — 2021	General Motors
+CF	General Motors — 2022	General Motors
+CF	General Motors — 2023	General Motors
+CF	Goldman Sachs — Year Ended December 2021	Goldman Sachs
+CF	Goldman Sachs — Year Ended December 2022	Goldman Sachs
+CF	Goldman Sachs — Year Ended December 2023	Goldman Sachs
+CF	HP — 2021	HP
+CF	HP — 2022	HP
+CF	HP — 2023	HP
+CF	Home Depot — Fiscal 2021	Home Depot
+CF	Home Depot — Fiscal 2022	Home Depot
+CF	Home Depot — Fiscal 2023	Home Depot
+CF	Honda — 2021	Honda
+CF	Honda — 2022	Honda
+CF	Honda — 2023	Honda
+CF	Honeywell International — 2021	Honeywell International
+CF	Honeywell International — 2022	Honeywell International
+CF	Honeywell International — 2023	Honeywell International
+CF	IBM — 2021	IBM
+CF	IBM — 2022	IBM
+CF	IBM — 2023	IBM
+CF	Intel — Dec 25, 2021	Intel
+CF	Intel — Dec 26, 2020	Intel
+CF	Intel — Dec 31, 2022	Intel
+CF	JPMorgan Chase — Year ended December 31, 2021	JPMorgan Chase
+CF	JPMorgan Chase — Year ended December 31, 2022	JPMorgan Chase
+CF	JPMorgan Chase — Year ended December 31, 2023	JPMorgan Chase
+CF	Kellogg_s — 2021	Kellogg_s
+CF	Kellogg_s — 2022	Kellogg_s
+CF	Kellogg_s — 2023	Kellogg_s
+CF	Li Auto — 2021 RMB	Li Auto
+CF	Li Auto — 2022 RMB	Li Auto
+CF	Li Auto — 2023 RMB	Li Auto
+CF	Li Auto — 2023 US$ Note 2(e)	Li Auto
+CF	Lockheed Martin — 2021	Lockheed Martin
+CF	Lockheed Martin — 2022	Lockheed Martin
+CF	Lockheed Martin — 2023	Lockheed Martin
+CF	Logitech — 2021	Logitech
+CF	Logitech — 2022	Logitech
+CF	Logitech — 2023	Logitech
+CF	Luckin Coffee — 2021 RMB	Luckin Coffee
+CF	Luckin Coffee — 2022 RMB	Luckin Coffee
+CF	Luckin Coffee — 2023 RMB	Luckin Coffee
+CF	Luckin Coffee — 2023 US$	Luckin Coffee
+CF	Lyft — 2021	Lyft
+CF	Lyft — 2022	Lyft
+CF	Lyft — 2023	Lyft
+CF	Marriott — 2021	Marriott
+CF	Marriott — 2022	Marriott
+CF	Marriott — 2023	Marriott
+CF	MasterCard — For the Years Ended December 31, 2021	MasterCard
+CF	MasterCard — For the Years Ended December 31, 2022	MasterCard
+CF	MasterCard — For the Years Ended December 31, 2023	MasterCard
+CF	McDonald_s — 2020	McDonald_s
+CF	McDonald_s — 2021	McDonald_s
+CF	McDonald_s — 2022	McDonald_s
+CF	Merck — 2021	Merck
+CF	Merck — 2022	Merck
+CF	Merck — 2023	Merck
+CF	Meta Platforms — 2021	Meta Platforms
+CF	Meta Platforms — 2022	Meta Platforms
+CF	Meta Platforms — 2023	Meta Platforms
+CF	Microchip Technology — 2021	Microchip Technology
+CF	Microchip Technology — 2022	Microchip Technology
+CF	Microchip Technology — 2023	Microchip Technology
+CF	Microsoft — 2022	Microsoft
+CF	Microsoft — 2023	Microsoft
+CF	Microsoft — 2024	Microsoft
+CF	Morgan Stanley — 2021	Morgan Stanley
+CF	Morgan Stanley — 2022	Morgan Stanley
+CF	Morgan Stanley — 2023	Morgan Stanley
+CF	NIO — 2021 RMB	NIO
+CF	NIO — 2022 RMB	NIO
+CF	NIO — 2023 RMB	NIO
+CF	NIO — 2023 USD	NIO
+CF	NVIDIA — January 29, 2023	NVIDIA
+CF	NVIDIA — January 30, 2022	NVIDIA
+CF	NVIDIA — January 31, 2021	NVIDIA
+CF	NXP Semiconductors — 2021	NXP Semiconductors
+CF	NXP Semiconductors — 2022	NXP Semiconductors
+CF	NXP Semiconductors — 2023	NXP Semiconductors
+CF	Netflix — 2021	Netflix
+CF	Netflix — 2022	Netflix
+CF	Netflix — 2023	Netflix
+CF	Nike — 2021	Nike
+CF	Nike — 2022	Nike
+CF	Nike — 2023	Nike
+CF	ON Semiconductor — 2021	ON Semiconductor
+CF	ON Semiconductor — 2022	ON Semiconductor
+CF	ON Semiconductor — 2023	ON Semiconductor
+CF	Oracle — 2021	Oracle
+CF	Oracle — 2022	Oracle
+CF	Oracle — 2023	Oracle
+CF	Palantir — Years Ended December 31, 2021	Palantir
+CF	Palantir — Years Ended December 31, 2022	Palantir
+CF	Palantir — Years Ended December 31, 2023	Palantir
+CF	Peloton — 2022	Peloton
+CF	Peloton — 2023	Peloton
+CF	Peloton — 2024	Peloton
+CF	PepsiCo — 2021	PepsiCo
+CF	PepsiCo — 2022	PepsiCo
+CF	PepsiCo — 2023	PepsiCo
+CF	Pfizer — Year Ended December 31, 2021	Pfizer
+CF	Pfizer — Year Ended December 31, 2022	Pfizer
+CF	Pfizer — Year Ended December 31, 2023	Pfizer
+CF	Philip Morris — 2021	Philip Morris
+CF	Philip Morris — 2022	Philip Morris
+CF	Philip Morris — 2023	Philip Morris
+CF	Pinduoduo — 2021 RMB	Pinduoduo
+CF	Pinduoduo — 2022 RMB	Pinduoduo
+CF	Pinduoduo — 2023 RMB	Pinduoduo
+CF	Pinduoduo — 2023 US$	Pinduoduo
+CF	Procter and Gamble — 2021	Procter and Gamble
+CF	Procter and Gamble — 2022	Procter and Gamble
+CF	Procter and Gamble — 2023	Procter and Gamble
+CF	Qualcomm — September 24, 2023	Qualcomm
+CF	Qualcomm — September 25, 2022	Qualcomm
+CF	Qualcomm — September 26, 2021	Qualcomm
+CF	Robinhood — 2021	Robinhood
+CF	Robinhood — 2022	Robinhood
+CF	Robinhood — 2023	Robinhood
+CF	Roku — 2021	Roku
+CF	Roku — 2022	Roku
+CF	Roku — 2023	Roku
+CF	Salesforce — Fiscal Year Ended January 31, 2021	Salesforce
+CF	Salesforce — Fiscal Year Ended January 31, 2022	Salesforce
+CF	Salesforce — Fiscal Year Ended January 31, 2023	Salesforce
+CF	Seagate Technology — July 1, 2022	Seagate Technology
+CF	Seagate Technology — July 2, 2021	Seagate Technology
+CF	Seagate Technology — June 30, 2023	Seagate Technology
+CF	Snap — 2021	Snap
+CF	Snap — 2022	Snap
+CF	Snap — 2023	Snap
+CF	Starbucks — Oct 1, 2023	Starbucks
+CF	Starbucks — Oct 2, 2022	Starbucks
+CF	Starbucks — Oct 3, 2021	Starbucks
+CF	Take-Two Interactive — 2021	Take-Two Interactive
+CF	Take-Two Interactive — 2022	Take-Two Interactive
+CF	Take-Two Interactive — 2023	Take-Two Interactive
+CF	Target — 2021	Target
+CF	Target — 2022	Target
+CF	Target — 2023	Target
+CF	Tesla — Year Ended December 31, 2021	Tesla
+CF	Tesla — Year Ended December 31, 2022	Tesla
+CF	Tesla — Year Ended December 31, 2023	Tesla
+CF	Texas Instruments — 2021	Texas Instruments
+CF	Texas Instruments — 2022	Texas Instruments
+CF	Texas Instruments — 2023	Texas Instruments
+CF	Toyota — For the year ended March 31, 2021	Toyota
+CF	Toyota — For the year ended March 31, 2022	Toyota
+CF	Toyota — For the year ended March 31, 2023	Toyota
+CF	Uber — Year Ended December 31, 2021	Uber
+CF	Uber — Year Ended December 31, 2022	Uber
+CF	Uber — Year Ended December 31, 2023	Uber
+CF	UnitedHealth Group — 2021	UnitedHealth Group
+CF	UnitedHealth Group — 2022	UnitedHealth Group
+CF	UnitedHealth Group — 2023	UnitedHealth Group
+CF	Virgin Galactic — 2021	Virgin Galactic
+CF	Virgin Galactic — 2022	Virgin Galactic
+CF	Virgin Galactic — 2023	Virgin Galactic
+CF	Visa — 2021	Visa
+CF	Visa — 2022	Visa
+CF	Visa — 2023	Visa
+CF	Walgreens Boots Alliance — 2021	Walgreens Boots Alliance
+CF	Walgreens Boots Alliance — 2022	Walgreens Boots Alliance
+CF	Walgreens Boots Alliance — 2023	Walgreens Boots Alliance
+CF	Walmart — Fiscal Year Ended January 31, 2021	Walmart
+CF	Walmart — Fiscal Year Ended January 31, 2022	Walmart
+CF	Walmart — Fiscal Year Ended January 31, 2023	Walmart
+CF	Whirlpool — 2021	Whirlpool
+CF	Whirlpool — 2022	Whirlpool
+CF	Whirlpool — 2023	Whirlpool
+CF	Zoom Video Communications — Year Ended January 31, 2021	Zoom Video Communications
+CF	Zoom Video Communications — Year Ended January 31, 2022	Zoom Video Communications
+CF	Zoom Video Communications — Year Ended January 31, 2023	Zoom Video Communications
+SE	3M Company — Balance at December 31, 2020	3M
+SE	3M Company — Balance at December 31, 2021	3M
+SE	3M Company — Balance at December 31, 2022	3M
+SE	AMD — Balance at December 25, 2021	AMD
+SE	AMD — Balance at December 30, 2023	AMD
+SE	AMD — Balance at December 31, 2022	AMD
+SE	AT&T — Balance at 2021	ATandT
+SE	AT&T — Balance at 2022	ATandT
+SE	AT&T — Balance at 2023	ATandT
+SE	AbbVie — Balance at December 31, 2020	AbbVie
+SE	AbbVie — Balance at December 31, 2021	AbbVie
+SE	AbbVie — Balance at December 31, 2022	AbbVie
+SE	Abbott Laboratories — Balance at 2021	Abbott Laboratories
+SE	Abbott Laboratories — Balance at 2022	Abbott Laboratories
+SE	Abbott Laboratories — Balance at 2023	Abbott Laboratories
+SE	Adobe Inc. — Balance at December 2, 2022	Adobe
+SE	Adobe Inc. — Balance at December 3, 2021	Adobe
+SE	Adobe Inc. — Balance at November 27, 2020	Adobe
+SE	Alphabet Inc. — Balance as of December 31, 2020	Alphabet (Google)
+SE	Alphabet Inc. — Balance as of December 31, 2021	Alphabet (Google)
+SE	Alphabet Inc. — Balance as of December 31, 2022	Alphabet (Google)
+SE	Amazon.com, Inc. — Balance as of December 31, 2021	Amazon
+SE	Amazon.com, Inc. — Balance as of December 31, 2022	Amazon
+SE	Amazon.com, Inc. — Balance as of January 1, 2021	Amazon
+SE	Apple Inc. — Balance at September 24, 2022	Apple
+SE	Apple Inc. — Balance at September 25, 2021	Apple
+SE	Apple Inc. — Balance at September 30, 2023	Apple
+SE	Applied Materials, Inc. — Balance at October 25, 2020	Applied Materials
+SE	Applied Materials, Inc. — Balance at October 30, 2022	Applied Materials
+SE	Applied Materials, Inc. — Balance at October 31, 2021	Applied Materials
+SE	Asana, Inc. — Balance at January 31, 2021	Asana
+SE	Asana, Inc. — Balance at January 31, 2022	Asana
+SE	Bank of America Corporation — Balance at December 31, 2020	Bank of America
+SE	Bank of America Corporation — Balance at December 31, 2021	Bank of America
+SE	Bank of America Corporation — Balance at December 31, 2022	Bank of America
+SE	Baxter International Inc. — Balance as of December 31, 2021	Baxter International
+SE	Baxter International Inc. — Balance as of December 31, 2022	Baxter International
+SE	Baxter International Inc. — Balance as of January 1, 2021	Baxter International
+SE	Berkshire Hathaway Inc. — Balance at December 31, 2020	Berkshire Hathaway
+SE	Berkshire Hathaway Inc. — Balance at December 31, 2021	Berkshire Hathaway
+SE	Berkshire Hathaway Inc. — Balance at December 31, 2022	Berkshire Hathaway
+SE	Best Buy — Balances as of January 28, 2023	Best Buy
+SE	Best Buy — Balances as of January 29, 2022	Best Buy
+SE	Best Buy — Balances as of January 30, 2021	Best Buy
+SE	Bilibili Inc. — Balance at December 31, 2020	Bilibili
+SE	Block, Inc. — Balance at December 31, 2020	Block
+SE	Block, Inc. — Balance at December 31, 2021	Block
+SE	Block, Inc. — Balance at December 31, 2022	Block
+SE	Boston Scientific Corporation — Balance at Year Ended December 31, 2021	Boston Scientific
+SE	Boston Scientific Corporation — Balance at Year Ended December 31, 2022	Boston Scientific
+SE	Boston Scientific Corporation — Balance at Year Ended December 31, 2023	Boston Scientific
+SE	Box — Balance as of January 31, 2020	Box
+SE	Box — Balance as of January 31, 2021	Box
+SE	Box — Balance as of January 31, 2022	Box
+SE	Broadcom Inc. — Balance as of November 1, 2020	Broadcom
+SE	Broadcom Inc. — Balance as of October 30, 2022	Broadcom
+SE	Broadcom Inc. — Balance as of October 31, 2021	Broadcom
+SE	Caterpillar Inc. — Balance at December 31, 2020	Caterpillar
+SE	Caterpillar Inc. — Balance at December 31, 2021	Caterpillar
+SE	Caterpillar Inc. — Balance at December 31, 2022	Caterpillar
+SE	Chevron Corporation — Balance at December 31, 2020	Chevron
+SE	Chevron Corporation — Balance at December 31, 2021	Chevron
+SE	Chevron Corporation — Balance at December 31, 2022	Chevron
+SE	Cisco Systems, Inc. — BALANCE AT JULY 25, 2020	Cisco Systems
+SE	Cisco Systems, Inc. — BALANCE AT JULY 30, 2022	Cisco Systems
+SE	Cisco Systems, Inc. — BALANCE AT JULY 31, 2021	Cisco Systems
+SE	Corsair Gaming, Inc. — Balance as of December 31, 2020	Corsair Gaming
+SE	Corsair Gaming, Inc. — Balance as of December 31, 2021	Corsair Gaming
+SE	Corsair Gaming, Inc. — Balance as of December 31, 2022	Corsair Gaming
+SE	Costco Wholesale Corporation — BALANCE AT AUGUST 28, 2022	Costco
+SE	Costco Wholesale Corporation — BALANCE AT AUGUST 29, 2021	Costco
+SE	Costco Wholesale Corporation — BALANCE AT AUGUST 30, 2020	Costco
+SE	Dell Technologies Inc. — Balances as of January 28, 2022	Dell Technologies
+SE	Dell Technologies Inc. — Balances as of January 29, 2021	Dell Technologies
+SE	Dell Technologies Inc. — Balances as of January 31, 2020	Dell Technologies
+SE	Delta Air Lines, Inc. — Balance at December 31, 2021	Delta Air Lines
+SE	Delta Air Lines, Inc. — Balance at December 31, 2022	Delta Air Lines
+SE	Delta Air Lines, Inc. — Balance at January 1, 2021	Delta Air Lines
+SE	DraftKings Inc. — Balances at December 31, 2022	DraftKings
+SE	DuPont de Nemours, Inc. — Balance at December 31, 2021	DuPont
+SE	DuPont de Nemours, Inc. — Balance at December 31, 2022	DuPont
+SE	DuPont de Nemours, Inc. — Balance at January 1, 2021	DuPont
+SE	Electronic Arts Inc. — Balances as of March 31, 2020	Electronic Arts
+SE	Electronic Arts Inc. — Balances as of March 31, 2021	Electronic Arts
+SE	Electronic Arts Inc. — Balances as of March 31, 2022	Electronic Arts
+SE	Eli Lilly and Company — Balance at December 31, 2021	Eli Lilly
+SE	Eli Lilly and Company — Balance at December 31, 2022	Eli Lilly
+SE	Eli Lilly and Company — Balance at January 1, 2021	Eli Lilly
+SE	Etsy, Inc. — Balance as of December 31, 2020	Etsy
+SE	Etsy, Inc. — Balance as of December 31, 2021	Etsy
+SE	Etsy, Inc. — Balance as of December 31, 2022	Etsy
+SE	ExxonMobil Corporation — Balance as of December 31, 2020	ExxonMobil
+SE	ExxonMobil Corporation — Balance as of December 31, 2021	ExxonMobil
+SE	ExxonMobil Corporation — Balance as of December 31, 2022	ExxonMobil
+SE	FedEx Corporation — Balance at May 31, 2020	FedEx
+SE	FedEx Corporation — Balance at May 31, 2021	FedEx
+SE	FedEx Corporation — Balance at May 31, 2022	FedEx
+SE	Ford Motor Company — Balance at December 31, 2020	Ford Motor
+SE	Ford Motor Company — Balance at December 31, 2021	Ford Motor
+SE	Ford Motor Company — Balance at December 31, 2022	Ford Motor
+SE	General Electric Company — For the year ended December 31, 2021	General Electric
+SE	General Electric Company — For the year ended December 31, 2022	General Electric
+SE	General Electric Company — For the year ended December 31, 2023	General Electric
+SE	General Motors Company — Balance at December 31, 2021	General Motors
+SE	General Motors Company — Balance at December 31, 2022	General Motors
+SE	General Motors Company — Balance at January 1, 2021	General Motors
+SE	HP Inc. — Balance October 31, 2020	HP
+SE	HP Inc. — Balance October 31, 2021	HP
+SE	HP Inc. — Balance October 31, 2022	HP
+SE	Honda Motor Co., Ltd. — Balance at March 31, 2020	Honda
+SE	Honda Motor Co., Ltd. — Balance at March 31, 2021	Honda
+SE	Honda Motor Co., Ltd. — Balance at March 31, 2022	Honda
+SE	Honeywell International Inc. — Years Ended December 31, 2021	Honeywell International
+SE	Honeywell International Inc. — Years Ended December 31, 2022	Honeywell International
+SE	Honeywell International Inc. — Years Ended December 31, 2023	Honeywell International
+SE	Intel Corporation — Balance as of December 25, 2021	Intel
+SE	Intel Corporation — Balance as of December 28, 2019	Intel
+SE	Intel Corporation — Opening balance as of December 27, 2020	Intel
+SE	International Business Machines Corporation — Equity, January 1, 2021	IBM
+SE	International Business Machines Corporation — Equity, January 1, 2022	IBM
+SE	International Business Machines Corporation — Equity, January 1, 2023	IBM
+SE	JD.com, Inc. — Balance as of December 31, 2020	JD.com
+SE	JD.com, Inc. — Balance as of December 31, 2021	JD.com
+SE	JD.com, Inc. — Balance as of December 31, 2022	JD.com
+SE	JPMorgan Chase & Co. — Year ended December 31, 2021	JPMorgan Chase
+SE	JPMorgan Chase & Co. — Year ended December 31, 2022	JPMorgan Chase
+SE	JPMorgan Chase & Co. — Year ended December 31, 2023	JPMorgan Chase
+SE	Johnson & Johnson — Balance, January 1, 2023	Johnson and Johnson
+SE	Johnson & Johnson — Balance, January 2, 2022	Johnson and Johnson
+SE	Johnson & Johnson — Balance, January 3, 2021	Johnson and Johnson
+SE	Kellogg Company — Balance, December 31, 2022	Kellogg_s
+SE	Kellogg Company — Balance, January 1, 2022	Kellogg_s
+SE	Kellogg Company — Balance, January 2, 2021	Kellogg_s
+SE	Li Auto Inc. — Balance as of January 1, 2023	Li Auto
+SE	Lockheed Martin Corporation — Balance at December 31, 2020	Lockheed Martin
+SE	Lockheed Martin Corporation — Balance at December 31, 2021	Lockheed Martin
+SE	Lockheed Martin Corporation — Balance at December 31, 2022	Lockheed Martin
+SE	Logitech International S.A. — March 31, 2020	Logitech
+SE	Logitech International S.A. — March 31, 2021	Logitech
+SE	Logitech International S.A. — March 31, 2022	Logitech
+SE	Lucid Group, Inc. — Balance as of December 31, 2021	Lucid Motors
+SE	Lucid Group, Inc. — Balance as of December 31, 2022	Lucid Motors
+SE	Lucid Group, Inc. — Balance as of January 1, 2021	Lucid Motors
+SE	Luckin Coffee Inc. — Balance as of December 31, 2020	Luckin Coffee
+SE	Luckin Coffee Inc. — Balance as of December 31, 2021	Luckin Coffee
+SE	Luckin Coffee Inc. — Balance as of December 31, 2022	Luckin Coffee
+SE	Lyft, Inc. — Balance as of December 31, 2020	Lyft
+SE	Lyft, Inc. — Balance as of December 31, 2021	Lyft
+SE	Marriott International, Inc. — Balance at December 31, 2020	Marriott
+SE	Marriott International, Inc. — Balance at December 31, 2021	Marriott
+SE	Marriott International, Inc. — Balance at December 31, 2022	Marriott
+SE	MasterCard — Balance at December 31, 2020	MasterCard
+SE	MasterCard — Balance at December 31, 2021	MasterCard
+SE	MasterCard — Balance at December 31, 2022	MasterCard
+SE	McDonald's Corporation — Balance at December 31, 2019	McDonald_s
+SE	McDonald's Corporation — Balance at December 31, 2020	McDonald_s
+SE	McDonald's Corporation — Balance at December 31, 2021	McDonald_s
+SE	Merck & Co., Inc. — Balance December 31, 2021	Merck
+SE	Merck & Co., Inc. — Balance December 31, 2022	Merck
+SE	Merck & Co., Inc. — Balance January 1, 2021	Merck
+SE	Meta Platforms, Inc. — Balances at December 31, 2020	Meta Platforms
+SE	Meta Platforms, Inc. — Balances at December 31, 2021	Meta Platforms
+SE	Meta Platforms, Inc. — Balances at December 31, 2022	Meta Platforms
+SE	Microchip Technology Incorporated — Balance at March 31, 2020	Microchip Technology
+SE	Microchip Technology Incorporated — Balance at March 31, 2021	Microchip Technology
+SE	Microchip Technology Incorporated — Balance at March 31, 2022	Microchip Technology
+SE	Microsoft Corporation — Year Ended June 30, 2022	Microsoft
+SE	Microsoft Corporation — Year Ended June 30, 2023	Microsoft
+SE	Microsoft Corporation — Year Ended June 30, 2024	Microsoft
+SE	Morgan Stanley — Year 2021	Morgan Stanley
+SE	Morgan Stanley — Year 2022	Morgan Stanley
+SE	Morgan Stanley — Year 2023	Morgan Stanley
+SE	NIO Inc. — Balance as of December 31, 2022	NIO
+SE	NVIDIA Corporation — Balances, January 26, 2020	NVIDIA
+SE	NVIDIA Corporation — Balances, January 30, 2022	NVIDIA
+SE	NVIDIA Corporation — Balances, January 31, 2021	NVIDIA
+SE	NXP Semiconductors N.V. — Balance as of December 31, 2021	NXP Semiconductors
+SE	NXP Semiconductors N.V. — Balance as of December 31, 2022	NXP Semiconductors
+SE	NXP Semiconductors N.V. — Balance as of January 1, 2021	NXP Semiconductors
+SE	Netflix, Inc. — Balances as of December 31, 2020	Netflix
+SE	Netflix, Inc. — Balances as of December 31, 2021	Netflix
+SE	Netflix, Inc. — Balances as of December 31, 2022	Netflix
+SE	Nike, Inc. — Balance at May 31, 2020	Nike
+SE	Nike, Inc. — Balance at May 31, 2021	Nike
+SE	Nike, Inc. — Balance at May 31, 2022	Nike
+SE	ON Semiconductor Corporation — Balance as of December 31, 2021	ON Semiconductor
+SE	ON Semiconductor Corporation — Balance at December 31, 2020	ON Semiconductor
+SE	Oracle Corporation — Balances as of May 31, 2020	Oracle
+SE	Oracle Corporation — Balances as of May 31, 2021	Oracle
+SE	Oracle Corporation — Balances as of May 31, 2022	Oracle
+SE	PDD Holdings Inc. — Balance as of January 1, 2023	Pinduoduo
+SE	Palantir Technologies Inc. — Balance as of December 31, 2020	Palantir
+SE	Palantir Technologies Inc. — Balance as of December 31, 2021	Palantir
+SE	Palantir Technologies Inc. — Balance as of December 31, 2022	Palantir
+SE	Peloton Interactive, Inc. — Balance - June 30, 2021	Peloton
+SE	Peloton Interactive, Inc. — Balance - June 30, 2022	Peloton
+SE	Peloton Interactive, Inc. — Balance - June 30, 2023	Peloton
+SE	PepsiCo, Inc. — Fiscal Year Ended December 25, 2021	PepsiCo
+SE	PepsiCo, Inc. — Fiscal Year Ended December 30, 2023	PepsiCo
+SE	PepsiCo, Inc. — Fiscal Year Ended December 31, 2022	PepsiCo
+SE	Pfizer Inc. — Balance, December 31, 2021	Pfizer
+SE	Pfizer Inc. — Balance, December 31, 2022	Pfizer
+SE	Pfizer Inc. — Balance, January 1, 2021	Pfizer
+SE	Philip Morris International Inc. — Balances, December 31, 2021	Philip Morris
+SE	Philip Morris International Inc. — Balances, December 31, 2022	Philip Morris
+SE	Philip Morris International Inc. — Balances, January 1, 2021	Philip Morris
+SE	Procter & Gamble Company — BALANCE JUNE 30, 2020	Procter and Gamble
+SE	Procter & Gamble Company — BALANCE JUNE 30, 2021	Procter and Gamble
+SE	Procter & Gamble Company — BALANCE JUNE 30, 2023	Procter and Gamble
+SE	Qualcomm Incorporated — Year Ended September 24, 2023	Qualcomm
+SE	Qualcomm Incorporated — Year Ended September 25, 2022	Qualcomm
+SE	Qualcomm Incorporated — Year Ended September 26, 2021	Qualcomm
+SE	Robinhood Markets, Inc. — Balance as of December 31, 2022	Robinhood
+SE	Roku, Inc. — Balance-December 31, 2020	Roku
+SE	Roku, Inc. — Balance-December 31, 2021	Roku
+SE	Roku, Inc. — Balance-December 31, 2022	Roku
+SE	Salesforce, Inc. — Balance at January 31, 2020	Salesforce
+SE	Salesforce, Inc. — Balance at January 31, 2021	Salesforce
+SE	Salesforce, Inc. — Balance at January 31, 2022	Salesforce
+SE	Seagate Technology Holdings PLC — Balance at, July 1, 2022	Seagate Technology
+SE	Seagate Technology Holdings PLC — Balance at, July 2, 2021	Seagate Technology
+SE	Seagate Technology Holdings PLC — Balance at, July 3, 2020	Seagate Technology
+SE	Snap Inc. — Balance at December 31, 2021	Snap
+SE	Snap Inc. — Balance at December 31, 2022	Snap
+SE	Snap Inc. — Balance at December 31, 2023	Snap
+SE	Starbucks Corporation — Balance at October 2, 2022	Starbucks
+SE	Starbucks Corporation — Balance at October 3, 2021	Starbucks
+SE	Starbucks Corporation — Balance at September 27, 2020	Starbucks
+SE	Take-Two Interactive Software, Inc. — Balance at March 31, 2020	Take-Two Interactive
+SE	Take-Two Interactive Software, Inc. — Balance at March 31, 2021	Take-Two Interactive
+SE	Take-Two Interactive Software, Inc. — Balance at March 31, 2022	Take-Two Interactive
+SE	Target Corporation — Balance at January 28, 2023	Target
+SE	Target Corporation — Balance at January 29, 2022	Target
+SE	Target Corporation — Balance at January 30, 2021	Target
+SE	Tesla, Inc. — Balance at December 31, 2020	Tesla
+SE	Tesla, Inc. — Balance at December 31, 2021	Tesla
+SE	Tesla, Inc. — Balance at December 31, 2022	Tesla
+SE	Texas Instruments — Balance at December 31, 2020	Texas Instruments
+SE	Texas Instruments — Balance at December 31, 2021	Texas Instruments
+SE	Texas Instruments — Balance at December 31, 2022	Texas Instruments
+SE	The Allstate Corporation — Balance at 2021	Allstate
+SE	The Allstate Corporation — Balance at 2022	Allstate
+SE	The Allstate Corporation — Balance at 2023	Allstate
+SE	The Boeing Company — Balance at December 31, 2021	Boeing
+SE	The Boeing Company — Balance at December 31, 2022	Boeing
+SE	The Boeing Company — Balance at January 1, 2021	Boeing
+SE	The Coca-Cola Company — Year Ended December 31, 2020	Coca-Cola
+SE	The Coca-Cola Company — Year Ended December 31, 2021	Coca-Cola
+SE	The Coca-Cola Company — Year Ended December 31, 2022	Coca-Cola
+SE	The Goldman Sachs Group, Inc. — Year Ended December 2021	Goldman Sachs
+SE	The Goldman Sachs Group, Inc. — Year Ended December 2022	Goldman Sachs
+SE	The Goldman Sachs Group, Inc. — Year Ended December 2023	Goldman Sachs
+SE	The Home Depot, Inc. — Fiscal 2021	Home Depot
+SE	The Home Depot, Inc. — Fiscal 2022	Home Depot
+SE	The Home Depot, Inc. — Fiscal 2023	Home Depot
+SE	The Walt Disney Company — Balance at October 1, 2022	Disney
+SE	The Walt Disney Company — Balance at October 2, 2021	Disney
+SE	The Walt Disney Company — Balance at October 3, 2020	Disney
+SE	Toyota Motor Corporation — Balance at April 1, 2022	Toyota
+SE	Uber Technologies, Inc. — Balance at December 31, 2022	Uber
+SE	UnitedHealth Group — Balance at December 31, 2021	UnitedHealth Group
+SE	UnitedHealth Group — Balance at December 31, 2022	UnitedHealth Group
+SE	UnitedHealth Group — Balance at January 1, 2021	UnitedHealth Group
+SE	Virgin Galactic Holdings, Inc. — Balance at December 31, 2020	Virgin Galactic
+SE	Virgin Galactic Holdings, Inc. — Balance at December 31, 2021	Virgin Galactic
+SE	Virgin Galactic Holdings, Inc. — Balance at December 31, 2022	Virgin Galactic
+SE	Visa Inc. — Balance at September 30, 2020	Visa
+SE	Visa Inc. — Balance at September 30, 2021	Visa
+SE	Visa Inc. — Balance at September 30, 2022	Visa
+SE	Walgreens Boots Alliance, Inc. — Balance at August 31, 2020	Walgreens Boots Alliance
+SE	Walgreens Boots Alliance, Inc. — Balance at August 31, 2021	Walgreens Boots Alliance
+SE	Walgreens Boots Alliance, Inc. — Balance at August 31, 2022	Walgreens Boots Alliance
+SE	Walmart Inc. — Balance at February 1, 2020	Walmart
+SE	Walmart Inc. — Balance at January 31, 2021	Walmart
+SE	Walmart Inc. — Balance at January 31, 2022	Walmart
+SE	Whirlpool Corporation — Balance at December 31, 2020	Whirlpool
+SE	Whirlpool Corporation — Balance at December 31, 2021	Whirlpool
+SE	Whirlpool Corporation — Balance at December 31, 2022	Whirlpool
+SE	Zoom Video Communications, Inc. — Balance at January 31, 2020	Zoom Video Communications
+SE	Zoom Video Communications, Inc. — Balance at January 31, 2021	Zoom Video Communications
+SE	Zoom Video Communications, Inc. — Balance at January 31, 2022	Zoom Video Communications
+SI	3M — 2021	3M
+SI	3M — 2022	3M
+SI	3M — 2023	3M
+SI	AMD — Year Ended December 25, 2021	AMD
+SI	AMD — Year Ended December 30, 2023	AMD
+SI	AMD — Year Ended December 31, 2022	AMD
+SI	AbbVie — 2021	AbbVie
+SI	AbbVie — 2022	AbbVie
+SI	AbbVie — 2023	AbbVie
+SI	Abbott Laboratories — 2021	Abbott Laboratories
+SI	Abbott Laboratories — 2022	Abbott Laboratories
+SI	Abbott Laboratories — 2023	Abbott Laboratories
+SI	Adobe — December 1, 2023	Adobe
+SI	Adobe — December 2, 2022	Adobe
+SI	Adobe — December 3, 2021	Adobe
+SI	Allstate — 2021	Allstate
+SI	Allstate — 2022	Allstate
+SI	Allstate — 2023	Allstate
+SI	Alphabet (Google) — 2021	Alphabet (Google)
+SI	Alphabet (Google) — 2022	Alphabet (Google)
+SI	Alphabet (Google) — 2023	Alphabet (Google)
+SI	Amazon — 2021	Amazon
+SI	Amazon — 2022	Amazon
+SI	Amazon — 2023	Amazon
+SI	American Express — Year Ended December 31, 2021	American Express
+SI	American Express — Year Ended December 31, 2022	American Express
+SI	American Express — Year Ended December 31, 2023	American Express
+SI	Apple — Years ended September 24, 2022	Apple
+SI	Apple — Years ended September 25, 2021	Apple
+SI	Apple — Years ended September 30, 2023	Apple
+SI	Applied Materials — 2021	Applied Materials
+SI	Applied Materials — 2022	Applied Materials
+SI	Applied Materials — 2023	Applied Materials
+SI	Asana — Year Ended January 31, 2021	Asana
+SI	Asana — Year Ended January 31, 2022	Asana
+SI	Asana — Year Ended January 31, 2023	Asana
+SI	Bank of America — 2021	Bank of America
+SI	Bank of America — 2022	Bank of America
+SI	Bank of America — 2023	Bank of America
+SI	Baxter International — 2021	Baxter International
+SI	Baxter International — 2022	Baxter International
+SI	Baxter International — 2023	Baxter International
+SI	Berkshire Hathaway — 2021	Berkshire Hathaway
+SI	Berkshire Hathaway — 2022	Berkshire Hathaway
+SI	Berkshire Hathaway — 2023	Berkshire Hathaway
+SI	Best Buy — February 3, 2024	Best Buy
+SI	Best Buy — January 28, 2023	Best Buy
+SI	Best Buy — January 29, 2022	Best Buy
+SI	Block — 2021	Block
+SI	Block — 2022	Block
+SI	Block — 2023	Block
+SI	Boeing — 2021	Boeing
+SI	Boeing — 2022	Boeing
+SI	Boeing — 2023	Boeing
+SI	Boston Scientific — Year Ended December 31, 2021	Boston Scientific
+SI	Boston Scientific — Year Ended December 31, 2022	Boston Scientific
+SI	Boston Scientific — Year Ended December 31, 2023	Boston Scientific
+SI	Box — 2021	Box
+SI	Box — 2022	Box
+SI	Box — 2023	Box
+SI	Broadcom — October 29, 2023	Broadcom
+SI	Broadcom — October 30, 2022	Broadcom
+SI	Broadcom — October 31, 2021	Broadcom
+SI	Caterpillar — 2021	Caterpillar
+SI	Caterpillar — 2022	Caterpillar
+SI	Caterpillar — 2023	Caterpillar
+SI	Chevron — Year ended December 31, 2021	Chevron
+SI	Chevron — Year ended December 31, 2022	Chevron
+SI	Chevron — Year ended December 31, 2023	Chevron
+SI	Cisco Systems — July 29, 2023	Cisco Systems
+SI	Cisco Systems — July 30, 2022	Cisco Systems
+SI	Cisco Systems — July 31, 2021	Cisco Systems
+SI	Coca-Cola — Year Ended December 31, 2020	Coca-Cola
+SI	Coca-Cola — Year Ended December 31, 2021	Coca-Cola
+SI	Coca-Cola — Year Ended December 31, 2022	Coca-Cola
+SI	Costco — 52 Weeks Ended August 28, 2022	Costco
+SI	Costco — 52 Weeks Ended August 29, 2021	Costco
+SI	Costco — 53 Weeks Ended September 3, 2023	Costco
+SI	Dell Technologies — February 3, 2023	Dell Technologies
+SI	Dell Technologies — January 28, 2022	Dell Technologies
+SI	Dell Technologies — January 29, 2021	Dell Technologies
+SI	Dell — February 2, 2024	Dell
+SI	Dell — February 3, 2023	Dell
+SI	Dell — January 28, 2022	Dell
+SI	Delta Air Lines — Year Ended December 31, 2021	Delta Air Lines
+SI	Delta Air Lines — Year Ended December 31, 2022	Delta Air Lines
+SI	Delta Air Lines — Year Ended December 31, 2023	Delta Air Lines
+SI	Disney — 2021	Disney
+SI	Disney — 2022	Disney
+SI	Disney — 2023	Disney
+SI	DraftKings — 2021	DraftKings
+SI	DraftKings — 2022	DraftKings
+SI	DraftKings — 2023	DraftKings
+SI	DuPont — 2021	DuPont
+SI	DuPont — 2022	DuPont
+SI	DuPont — 2023	DuPont
+SI	Electronic Arts — Year Ended March 31, 2021	Electronic Arts
+SI	Electronic Arts — Year Ended March 31, 2022	Electronic Arts
+SI	Electronic Arts — Year Ended March 31, 2023	Electronic Arts
+SI	Eli Lilly — 2021	Eli Lilly
+SI	Eli Lilly — 2022	Eli Lilly
+SI	Eli Lilly — 2023	Eli Lilly
+SI	Etsy — Year Ended December 31, 2021	Etsy
+SI	Etsy — Year Ended December 31, 2022	Etsy
+SI	Etsy — Year Ended December 31, 2023	Etsy
+SI	ExxonMobil — 2021	ExxonMobil
+SI	ExxonMobil — 2022	ExxonMobil
+SI	ExxonMobil — 2023	ExxonMobil
+SI	FedEx — 2021	FedEx
+SI	FedEx — 2022	FedEx
+SI	FedEx — 2023	FedEx
+SI	Ford Motor — 2021	Ford Motor
+SI	Ford Motor — 2022	Ford Motor
+SI	Ford Motor — 2023	Ford Motor
+SI	General Electric — 2021	General Electric
+SI	General Electric — 2022	General Electric
+SI	General Electric — 2023	General Electric
+SI	General Motors — 2021	General Motors
+SI	General Motors — 2022	General Motors
+SI	General Motors — 2023	General Motors
+SI	Goldman Sachs — Year Ended December 2021	Goldman Sachs
+SI	Goldman Sachs — Year Ended December 2022	Goldman Sachs
+SI	Goldman Sachs — Year Ended December 2023	Goldman Sachs
+SI	HP — 2021	HP
+SI	HP — 2022	HP
+SI	HP — 2023	HP
+SI	Home Depot — Fiscal 2021	Home Depot
+SI	Home Depot — Fiscal 2022	Home Depot
+SI	Home Depot — Fiscal 2023	Home Depot
+SI	Honda — Years ended March 31, 2021	Honda
+SI	Honda — Years ended March 31, 2022	Honda
+SI	Honda — Years ended March 31, 2023	Honda
+SI	Honeywell International — Years Ended December 31, 2021	Honeywell International
+SI	Honeywell International — Years Ended December 31, 2022	Honeywell International
+SI	Honeywell International — Years Ended December 31, 2023	Honeywell International
+SI	IBM — 2021	IBM
+SI	IBM — 2022	IBM
+SI	IBM — 2023	IBM
+SI	Intel — Dec 25, 2021	Intel
+SI	Intel — Dec 26, 2020	Intel
+SI	Intel — Dec 31, 2022	Intel
+SI	JPMorgan Chase — 2021	JPMorgan Chase
+SI	JPMorgan Chase — 2022	JPMorgan Chase
+SI	JPMorgan Chase — 2023	JPMorgan Chase
+SI	Johnson and Johnson — 2021	Johnson and Johnson
+SI	Johnson and Johnson — 2022	Johnson and Johnson
+SI	Johnson and Johnson — 2023	Johnson and Johnson
+SI	Kellogg_s — 2021	Kellogg_s
+SI	Kellogg_s — 2022	Kellogg_s
+SI	Kellogg_s — 2023	Kellogg_s
+SI	Lockheed Martin — 2021	Lockheed Martin
+SI	Lockheed Martin — 2022	Lockheed Martin
+SI	Lockheed Martin — 2023	Lockheed Martin
+SI	Logitech — 2021	Logitech
+SI	Logitech — 2022	Logitech
+SI	Logitech — 2023	Logitech
+SI	Lucid Motors — 2021	Lucid Motors
+SI	Lucid Motors — 2022	Lucid Motors
+SI	Lucid Motors — 2023	Lucid Motors
+SI	Luckin Coffee — 2021 RMB	Luckin Coffee
+SI	Luckin Coffee — 2022 RMB	Luckin Coffee
+SI	Luckin Coffee — 2023 RMB	Luckin Coffee
+SI	Luckin Coffee — 2023 US$	Luckin Coffee
+SI	Lyft — Year Ended December 31, 2021	Lyft
+SI	Lyft — Year Ended December 31, 2022	Lyft
+SI	Lyft — Year Ended December 31, 2023	Lyft
+SI	Marriott — 2021	Marriott
+SI	Marriott — 2022	Marriott
+SI	Marriott — 2023	Marriott
+SI	MasterCard — 2021	MasterCard
+SI	MasterCard — 2022	MasterCard
+SI	MasterCard — 2023	MasterCard
+SI	McDonald_s — 2020	McDonald_s
+SI	McDonald_s — 2021	McDonald_s
+SI	McDonald_s — Years ended December 31, 2022	McDonald_s
+SI	Merck — 2021	Merck
+SI	Merck — 2022	Merck
+SI	Merck — 2023	Merck
+SI	Meta Platforms — 2021	Meta Platforms
+SI	Meta Platforms — 2022	Meta Platforms
+SI	Meta Platforms — 2023	Meta Platforms
+SI	Microchip Technology — Fiscal Year Ended March 31, 2021	Microchip Technology
+SI	Microchip Technology — Fiscal Year Ended March 31, 2022	Microchip Technology
+SI	Microchip Technology — Fiscal Year Ended March 31, 2023	Microchip Technology
+SI	Microsoft — Year Ended June 30, 2021	Microsoft
+SI	Microsoft — Year Ended June 30, 2022	Microsoft
+SI	Microsoft — Year Ended June 30, 2023	Microsoft
+SI	Morgan Stanley — 2021	Morgan Stanley
+SI	Morgan Stanley — 2022	Morgan Stanley
+SI	Morgan Stanley — 2023	Morgan Stanley
+SI	NVIDIA — January 29, 2023	NVIDIA
+SI	NVIDIA — January 30, 2022	NVIDIA
+SI	NVIDIA — January 31, 2021	NVIDIA
+SI	NXP Semiconductors — For the year ended December 31, 2021	NXP Semiconductors
+SI	NXP Semiconductors — For the year ended December 31, 2022	NXP Semiconductors
+SI	NXP Semiconductors — For the year ended December 31, 2023	NXP Semiconductors
+SI	Netflix — 2021	Netflix
+SI	Netflix — 2022	Netflix
+SI	Netflix — 2023	Netflix
+SI	Nike — 2021	Nike
+SI	Nike — 2022	Nike
+SI	Nike — 2023	Nike
+SI	ON Semiconductor — 2021	ON Semiconductor
+SI	ON Semiconductor — 2022	ON Semiconductor
+SI	ON Semiconductor — 2023	ON Semiconductor
+SI	Oracle — 2021	Oracle
+SI	Oracle — 2022	Oracle
+SI	Oracle — 2023	Oracle
+SI	Palantir — 2021	Palantir
+SI	Palantir — 2022	Palantir
+SI	Palantir — 2023	Palantir
+SI	Peloton — Fiscal Year Ended June 30, 2022	Peloton
+SI	Peloton — Fiscal Year Ended June 30, 2023	Peloton
+SI	Peloton — Fiscal Year Ended June 30, 2024	Peloton
+SI	PepsiCo — 2021	PepsiCo
+SI	PepsiCo — 2022	PepsiCo
+SI	PepsiCo — 2023	PepsiCo
+SI	Pfizer — Year Ended December 31, 2021	Pfizer
+SI	Pfizer — Year Ended December 31, 2022	Pfizer
+SI	Pfizer — Year Ended December 31, 2023	Pfizer
+SI	Philip Morris — 2021	Philip Morris
+SI	Philip Morris — 2022	Philip Morris
+SI	Philip Morris — 2023	Philip Morris
+SI	Pinduoduo — 2021 RMB	Pinduoduo
+SI	Pinduoduo — 2022 RMB	Pinduoduo
+SI	Pinduoduo — 2023 RMB	Pinduoduo
+SI	Pinduoduo — 2023 US$	Pinduoduo
+SI	Procter and Gamble — 2021	Procter and Gamble
+SI	Procter and Gamble — 2022	Procter and Gamble
+SI	Procter and Gamble — 2023	Procter and Gamble
+SI	Qualcomm — Year Ended September 24, 2023	Qualcomm
+SI	Qualcomm — Year Ended September 25, 2022	Qualcomm
+SI	Qualcomm — Year Ended September 26, 2021	Qualcomm
+SI	Robinhood — Year Ended December 31, 2021	Robinhood
+SI	Robinhood — Year Ended December 31, 2022	Robinhood
+SI	Robinhood — Year Ended December 31, 2023	Robinhood
+SI	Roku — 2021	Roku
+SI	Roku — 2022	Roku
+SI	Roku — 2023	Roku
+SI	Salesforce — Fiscal Year Ended January 31, 2021	Salesforce
+SI	Salesforce — Fiscal Year Ended January 31, 2022	Salesforce
+SI	Salesforce — Fiscal Year Ended January 31, 2023	Salesforce
+SI	Seagate Technology — Fiscal Year Ended July 1, 2022	Seagate Technology
+SI	Seagate Technology — Fiscal Year Ended July 2, 2021	Seagate Technology
+SI	Seagate Technology — Fiscal Year Ended June 30, 2023	Seagate Technology
+SI	Snap — 2021	Snap
+SI	Snap — 2022	Snap
+SI	Snap — 2023	Snap
+SI	Starbucks — Oct 1, 2023	Starbucks
+SI	Starbucks — Oct 2, 2022	Starbucks
+SI	Starbucks — Oct 3, 2021	Starbucks
+SI	Take-Two Interactive — Fiscal Year Ended March 31, 2021	Take-Two Interactive
+SI	Take-Two Interactive — Fiscal Year Ended March 31, 2022	Take-Two Interactive
+SI	Take-Two Interactive — Fiscal Year Ended March 31, 2023	Take-Two Interactive
+SI	Target — 2021	Target
+SI	Target — 2022	Target
+SI	Target — 2023	Target
+SI	Tesla — 2021	Tesla
+SI	Tesla — 2022	Tesla
+SI	Tesla — 2023	Tesla
+SI	Texas Instruments — For Years Ended December 31, 2021	Texas Instruments
+SI	Texas Instruments — For Years Ended December 31, 2022	Texas Instruments
+SI	Texas Instruments — For Years Ended December 31, 2023	Texas Instruments
+SI	Toyota — For the year ended March 31, 2021	Toyota
+SI	Toyota — For the year ended March 31, 2022	Toyota
+SI	Toyota — For the year ended March 31, 2023	Toyota
+SI	Uber — Year Ended December 31, 2021	Uber
+SI	Uber — Year Ended December 31, 2022	Uber
+SI	Uber — Year Ended December 31, 2023	Uber
+SI	UnitedHealth Group — 2021	UnitedHealth Group
+SI	UnitedHealth Group — 2022	UnitedHealth Group
+SI	UnitedHealth Group — 2023	UnitedHealth Group
+SI	Virgin Galactic — Year Ended December 31, 2021	Virgin Galactic
+SI	Virgin Galactic — Year Ended December 31, 2022	Virgin Galactic
+SI	Virgin Galactic — Year Ended December 31, 2023	Virgin Galactic
+SI	Visa — 2021	Visa
+SI	Visa — 2022	Visa
+SI	Visa — 2023	Visa
+SI	Walgreens Boots Alliance — 2021	Walgreens Boots Alliance
+SI	Walgreens Boots Alliance — 2022	Walgreens Boots Alliance
+SI	Walgreens Boots Alliance — 2023	Walgreens Boots Alliance
+SI	Walmart — Fiscal Year Ended January 31, 2021	Walmart
+SI	Walmart — Fiscal Year Ended January 31, 2022	Walmart
+SI	Walmart — Fiscal Year Ended January 31, 2023	Walmart
+SI	Whirlpool — 2021	Whirlpool
+SI	Whirlpool — 2022	Whirlpool
+SI	Whirlpool — 2023	Whirlpool
+SI	Zoom Video Communications — Year Ended January 31, 2021	Zoom Video Communications
+SI	Zoom Video Communications — Year Ended January 31, 2022	Zoom Video Communications
+SI	Zoom Video Communications — Year Ended January 31, 2023	Zoom Video Communications

@@ -1,0 +1,45 @@
+# SI-01 both readings: base income statements with a broadly non-operating line inside 'Operating Expenses'.
+# Naming SI-01 on tables built from these statements is accepted (see score.task_answer). Generated.
+table	row	line_item
+Berkshire Hathaway — 2023	R18	Insurance and Other: Interest expense
+Berkshire Hathaway — 2023	R23	Railroad, Utilities and Energy: Interest expense
+Berkshire Hathaway — 2022	R18	Insurance and Other: Interest expense
+Berkshire Hathaway — 2022	R23	Railroad, Utilities and Energy: Interest expense
+Berkshire Hathaway — 2021	R18	Insurance and Other: Interest expense
+Berkshire Hathaway — 2021	R23	Railroad, Utilities and Energy: Interest expense
+Chevron — Year ended December 31, 2023	R11	Interest and debt expense
+Chevron — Year ended December 31, 2023	R12	Other components of net periodic benefit costs
+Chevron — Year ended December 31, 2022	R11	Interest and debt expense
+Chevron — Year ended December 31, 2022	R12	Other components of net periodic benefit costs
+Chevron — Year ended December 31, 2021	R11	Interest and debt expense
+Chevron — Year ended December 31, 2021	R12	Other components of net periodic benefit costs
+3M — 2023	R5	Gain on business divestitures
+3M — 2022	R5	Gain on business divestitures
+3M — 2021	R5	Gain on business divestitures
+Caterpillar — 2023	R7	Interest expense of Financial Products
+Caterpillar — 2022	R7	Interest expense of Financial Products
+Caterpillar — 2021	R7	Interest expense of Financial Products
+Allstate — 2023	R12	Pension and other postretirement remeasurement (gains) losses
+Allstate — 2023	R15	Interest expense
+Allstate — 2022	R12	Pension and other postretirement remeasurement (gains) losses
+Allstate — 2022	R15	Interest expense
+Allstate — 2021	R12	Pension and other postretirement remeasurement (gains) losses
+Allstate — 2021	R15	Interest expense
+ExxonMobil — 2023	R10	Non-service pension and postretirement benefit expense
+ExxonMobil — 2023	R11	Interest expense
+ExxonMobil — 2022	R10	Non-service pension and postretirement benefit expense
+ExxonMobil — 2022	R11	Interest expense
+ExxonMobil — 2021	R10	Non-service pension and postretirement benefit expense
+ExxonMobil — 2021	R11	Interest expense
+Boeing — 2023	R11	Gain on dispositions, net
+Boeing — 2022	R11	Gain on dispositions, net
+Boeing — 2021	R11	Gain on dispositions, net
+Honda — Years ended March 31, 2023	R13	(Gain)/Loss on derivative instruments
+Honda — Years ended March 31, 2023	R14	(Gain)/Loss on foreign currency revaluation of debt
+Honda — Years ended March 31, 2022	R13	(Gain)/Loss on derivative instruments
+Honda — Years ended March 31, 2022	R14	(Gain)/Loss on foreign currency revaluation of debt
+Honda — Years ended March 31, 2021	R13	(Gain)/Loss on derivative instruments
+Honda — Years ended March 31, 2021	R14	(Gain)/Loss on foreign currency revaluation of debt
+PepsiCo — 2023	R5	Gain associated with the Juice Transaction (see Note 13)
+PepsiCo — 2022	R5	Gain associated with the Juice Transaction (see Note 13)
+PepsiCo — 2021	R5	Gain associated with the Juice Transaction (see Note 13)

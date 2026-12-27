@@ -1,0 +1,5619 @@
+[
+ {
+  "table": "MasterCard — Balance at December 31, 2020",
+  "source_index": 1,
+  "source_sha": "c2598a4358032358",
+  "issuer": "MasterCard",
+  "company_folder": "MasterCard",
+  "period": "december 31 2020",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "MasterCard — Balance at December 31, 2021",
+  "source_index": 2,
+  "source_sha": "71d9a3470d16a662",
+  "issuer": "MasterCard",
+  "company_folder": "MasterCard",
+  "period": "december 31 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "MasterCard — Balance at December 31, 2022",
+  "source_index": 3,
+  "source_sha": "a74152fc493ddfcf",
+  "issuer": "MasterCard",
+  "company_folder": "MasterCard",
+  "period": "december 31 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "3M Company — Balance at December 31, 2020",
+  "source_index": 4,
+  "source_sha": "d5d876a1d9df3524",
+  "issuer": "3M",
+  "company_folder": "3M",
+  "period": "december 31 2020",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "3M Company — Balance at December 31, 2021",
+  "source_index": 5,
+  "source_sha": "076d5d10c4a20fc2",
+  "issuer": "3M",
+  "company_folder": "3M",
+  "period": "december 31 2021",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "3M Company — Balance at December 31, 2022",
+  "source_index": 6,
+  "source_sha": "9a68a11bd203f9f0",
+  "issuer": "3M",
+  "company_folder": "3M",
+  "period": "december 31 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "AMD — Balance at December 25, 2021",
+  "source_index": 7,
+  "source_sha": "89a6b5a491c0bdc5",
+  "issuer": "AMD",
+  "company_folder": "AMD",
+  "period": "december 25 2021",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "AMD — Balance at December 31, 2022",
+  "source_index": 8,
+  "source_sha": "6ca3b088cb046819",
+  "issuer": "AMD",
+  "company_folder": "AMD",
+  "period": "december 31 2022",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "AMD — Balance at December 30, 2023",
+  "source_index": 9,
+  "source_sha": "dad80f43fbd402bc",
+  "issuer": "AMD",
+  "company_folder": "AMD",
+  "period": "december 30 2023",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "AT&T — Balance at 2021",
+  "source_index": 10,
+  "source_sha": "09b4cc98ab264f0d",
+  "issuer": "ATandT",
+  "company_folder": "ATandT",
+  "period": "2021",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "AT&T — Balance at 2022",
+  "source_index": 11,
+  "source_sha": "a91ae8f8b6ace0e2",
+  "issuer": "ATandT",
+  "company_folder": "ATandT",
+  "period": "2022",
+  "n_rows": 16,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "AT&T — Balance at 2023",
+  "source_index": 12,
+  "source_sha": "ae4a14164e48a65b",
+  "issuer": "ATandT",
+  "company_folder": "ATandT",
+  "period": "2023",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "AbbVie — Balance at December 31, 2020",
+  "source_index": 13,
+  "source_sha": "4a3b087d8978c20e",
+  "issuer": "AbbVie",
+  "company_folder": "AbbVie",
+  "period": "december 31 2020",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "AbbVie — Balance at December 31, 2021",
+  "source_index": 14,
+  "source_sha": "2ef633a019a59c05",
+  "issuer": "AbbVie",
+  "company_folder": "AbbVie",
+  "period": "december 31 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "AbbVie — Balance at December 31, 2022",
+  "source_index": 15,
+  "source_sha": "291a81108b62f5a8",
+  "issuer": "AbbVie",
+  "company_folder": "AbbVie",
+  "period": "december 31 2022",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Apple Inc. — Balance at September 25, 2021",
+  "source_index": 16,
+  "source_sha": "0898a2b12916eeb1",
+  "issuer": "Apple",
+  "company_folder": "Apple",
+  "period": "september 25 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Apple Inc. — Balance at September 24, 2022",
+  "source_index": 17,
+  "source_sha": "11b569ddd9ae8acd",
+  "issuer": "Apple",
+  "company_folder": "Apple",
+  "period": "september 24 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Apple Inc. — Balance at September 30, 2023",
+  "source_index": 18,
+  "source_sha": "6144c7e9c79b1784",
+  "issuer": "Apple",
+  "company_folder": "Apple",
+  "period": "september 30 2023",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Amazon.com, Inc. — Balance as of January 1, 2021",
+  "source_index": 19,
+  "source_sha": "57231e053effd4d5",
+  "issuer": "Amazon",
+  "company_folder": "Amazon",
+  "period": "january 1 2021",
+  "n_rows": 5,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Amazon.com, Inc. — Balance as of December 31, 2021",
+  "source_index": 20,
+  "source_sha": "0b5aeacf4a07b7c1",
+  "issuer": "Amazon",
+  "company_folder": "Amazon",
+  "period": "december 31 2021",
+  "n_rows": 6,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Amazon.com, Inc. — Balance as of December 31, 2022",
+  "source_index": 21,
+  "source_sha": "b5b277a3a1bc342a",
+  "issuer": "Amazon",
+  "company_folder": "Amazon",
+  "period": "december 31 2022",
+  "n_rows": 5,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Alphabet Inc. — Balance as of December 31, 2020",
+  "source_index": 22,
+  "source_sha": "580b31916d1f9eb2",
+  "issuer": "Alphabet (Google)",
+  "company_folder": "Alphabet (Google)",
+  "period": "december 31 2020",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Alphabet Inc. — Balance as of December 31, 2021",
+  "source_index": 23,
+  "source_sha": "316fc617df6d2fc4",
+  "issuer": "Alphabet (Google)",
+  "company_folder": "Alphabet (Google)",
+  "period": "december 31 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Alphabet Inc. — Balance as of December 31, 2022",
+  "source_index": 24,
+  "source_sha": "ff478a96e7a20050",
+  "issuer": "Alphabet (Google)",
+  "company_folder": "Alphabet (Google)",
+  "period": "december 31 2022",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Allstate Corporation — Balance at 2021",
+  "source_index": 25,
+  "source_sha": "993c47f8dc223159",
+  "issuer": "Allstate",
+  "company_folder": "Allstate",
+  "period": "2021",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Allstate Corporation — Balance at 2022",
+  "source_index": 26,
+  "source_sha": "b5b7bb07febc87ff",
+  "issuer": "Allstate",
+  "company_folder": "Allstate",
+  "period": "2022",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Allstate Corporation — Balance at 2023",
+  "source_index": 27,
+  "source_sha": "54b347c838a6c213",
+  "issuer": "Allstate",
+  "company_folder": "Allstate",
+  "period": "2023",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Adobe Inc. — Balance at November 27, 2020",
+  "source_index": 28,
+  "source_sha": "9e6447695371f997",
+  "issuer": "Adobe",
+  "company_folder": "Adobe",
+  "period": "november 27 2020",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Adobe Inc. — Balance at December 3, 2021",
+  "source_index": 29,
+  "source_sha": "56c79b84c68b9232",
+  "issuer": "Adobe",
+  "company_folder": "Adobe",
+  "period": "december 3 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Adobe Inc. — Balance at December 2, 2022",
+  "source_index": 30,
+  "source_sha": "89003d35e38d43b0",
+  "issuer": "Adobe",
+  "company_folder": "Adobe",
+  "period": "december 2 2022",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Abbott Laboratories — Balance at 2021",
+  "source_index": 31,
+  "source_sha": "e2f1a5c8b0a04960",
+  "issuer": "Abbott Laboratories",
+  "company_folder": "Abbott Laboratories",
+  "period": "2021",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Abbott Laboratories — Balance at 2022",
+  "source_index": 32,
+  "source_sha": "c67a03112614067a",
+  "issuer": "Abbott Laboratories",
+  "company_folder": "Abbott Laboratories",
+  "period": "2022",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Abbott Laboratories — Balance at 2023",
+  "source_index": 33,
+  "source_sha": "804d6d6b9e074e54",
+  "issuer": "Abbott Laboratories",
+  "company_folder": "Abbott Laboratories",
+  "period": "2023",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Asana, Inc. — Balance at January 31, 2021",
+  "source_index": 34,
+  "source_sha": "933e1562f78957e9",
+  "issuer": "Asana",
+  "company_folder": "Asana",
+  "period": "january 31 2021",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Asana, Inc. — Balance at January 31, 2022",
+  "source_index": 35,
+  "source_sha": "4a43b1e52e6364d4",
+  "issuer": "Asana",
+  "company_folder": "Asana",
+  "period": "january 31 2022",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Applied Materials, Inc. — Balance at October 25, 2020",
+  "source_index": 36,
+  "source_sha": "828601245dc9428a",
+  "issuer": "Applied Materials",
+  "company_folder": "Applied Materials",
+  "period": "october 25 2020",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Applied Materials, Inc. — Balance at October 31, 2021",
+  "source_index": 37,
+  "source_sha": "f409f8c26ae56320",
+  "issuer": "Applied Materials",
+  "company_folder": "Applied Materials",
+  "period": "october 31 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Applied Materials, Inc. — Balance at October 30, 2022",
+  "source_index": 38,
+  "source_sha": "5e10c0c3ef0d0996",
+  "issuer": "Applied Materials",
+  "company_folder": "Applied Materials",
+  "period": "october 30 2022",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Berkshire Hathaway Inc. — Balance at December 31, 2020",
+  "source_index": 39,
+  "source_sha": "9aabc6d2c390a6c8",
+  "issuer": "Berkshire Hathaway",
+  "company_folder": "Berkshire Hathaway",
+  "period": "december 31 2020",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Berkshire Hathaway Inc. — Balance at December 31, 2021",
+  "source_index": 40,
+  "source_sha": "e3cb552ee18d29cf",
+  "issuer": "Berkshire Hathaway",
+  "company_folder": "Berkshire Hathaway",
+  "period": "december 31 2021",
+  "n_rows": 6,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Berkshire Hathaway Inc. — Balance at December 31, 2022",
+  "source_index": 41,
+  "source_sha": "29b327587dc1051c",
+  "issuer": "Berkshire Hathaway",
+  "company_folder": "Berkshire Hathaway",
+  "period": "december 31 2022",
+  "n_rows": 6,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Baxter International Inc. — Balance as of January 1, 2021",
+  "source_index": 42,
+  "source_sha": "196ceed13e8d7866",
+  "issuer": "Baxter International",
+  "company_folder": "Baxter International",
+  "period": "january 1 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Baxter International Inc. — Balance as of December 31, 2021",
+  "source_index": 43,
+  "source_sha": "ffefb1d57bb04cca",
+  "issuer": "Baxter International",
+  "company_folder": "Baxter International",
+  "period": "december 31 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Baxter International Inc. — Balance as of December 31, 2022",
+  "source_index": 44,
+  "source_sha": "da1dac2bb2366b7f",
+  "issuer": "Baxter International",
+  "company_folder": "Baxter International",
+  "period": "december 31 2022",
+  "n_rows": 6,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Bank of America Corporation — Balance at December 31, 2020",
+  "source_index": 45,
+  "source_sha": "b7c044263154f7ed",
+  "issuer": "Bank of America",
+  "company_folder": "Bank of America",
+  "period": "december 31 2020",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Bank of America Corporation — Balance at December 31, 2021",
+  "source_index": 46,
+  "source_sha": "c52ecb5846a9a2ef",
+  "issuer": "Bank of America",
+  "company_folder": "Bank of America",
+  "period": "december 31 2021",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Bank of America Corporation — Balance at December 31, 2022",
+  "source_index": 47,
+  "source_sha": "22eba1df4b32fcbe",
+  "issuer": "Bank of America",
+  "company_folder": "Bank of America",
+  "period": "december 31 2022",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Best Buy — Balances as of January 30, 2021",
+  "source_index": 48,
+  "source_sha": "0e8f7f8a517cfe99",
+  "issuer": "Best Buy",
+  "company_folder": "Best Buy",
+  "period": "january 30 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Best Buy — Balances as of January 29, 2022",
+  "source_index": 49,
+  "source_sha": "a7abc758c22e8fae",
+  "issuer": "Best Buy",
+  "company_folder": "Best Buy",
+  "period": "january 29 2022",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Best Buy — Balances as of January 28, 2023",
+  "source_index": 50,
+  "source_sha": "2039cf9e2975232e",
+  "issuer": "Best Buy",
+  "company_folder": "Best Buy",
+  "period": "january 28 2023",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Boeing Company — Balance at January 1, 2021",
+  "source_index": 51,
+  "source_sha": "83432ede0e74932d",
+  "issuer": "Boeing",
+  "company_folder": "Boeing",
+  "period": "january 1 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Boeing Company — Balance at December 31, 2021",
+  "source_index": 52,
+  "source_sha": "6d1e95143db32e45",
+  "issuer": "Boeing",
+  "company_folder": "Boeing",
+  "period": "december 31 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Boeing Company — Balance at December 31, 2022",
+  "source_index": 53,
+  "source_sha": "fd4c6fa56f530889",
+  "issuer": "Boeing",
+  "company_folder": "Boeing",
+  "period": "december 31 2022",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Block, Inc. — Balance at December 31, 2020",
+  "source_index": 54,
+  "source_sha": "03e03cd0a44c8c4f",
+  "issuer": "Block",
+  "company_folder": "Block",
+  "period": "december 31 2020",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Block, Inc. — Balance at December 31, 2021",
+  "source_index": 55,
+  "source_sha": "a5b8d246a12420ce",
+  "issuer": "Block",
+  "company_folder": "Block",
+  "period": "december 31 2021",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Block, Inc. — Balance at December 31, 2022",
+  "source_index": 56,
+  "source_sha": "47152a811b7560d6",
+  "issuer": "Block",
+  "company_folder": "Block",
+  "period": "december 31 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Bilibili Inc. — Balance at December 31, 2020",
+  "source_index": 57,
+  "source_sha": "7fc20418eee12c85",
+  "issuer": "Bilibili",
+  "company_folder": "Bilibili",
+  "period": "december 31 2020",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Boston Scientific Corporation — Balance at Year Ended December 31, 2021",
+  "source_index": 58,
+  "source_sha": "761b2e28148b4321",
+  "issuer": "Boston Scientific",
+  "company_folder": "Boston Scientific",
+  "period": "december 31 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Boston Scientific Corporation — Balance at Year Ended December 31, 2022",
+  "source_index": 59,
+  "source_sha": "ab99c03e248b9a4f",
+  "issuer": "Boston Scientific",
+  "company_folder": "Boston Scientific",
+  "period": "december 31 2022",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Boston Scientific Corporation — Balance at Year Ended December 31, 2023",
+  "source_index": 60,
+  "source_sha": "a163d0b234dfc3d6",
+  "issuer": "Boston Scientific",
+  "company_folder": "Boston Scientific",
+  "period": "december 31 2023",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Box — Balance as of January 31, 2020",
+  "source_index": 61,
+  "source_sha": "bb8f2c235471f873",
+  "issuer": "Box",
+  "company_folder": "Box",
+  "period": "january 31 2020",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Box — Balance as of January 31, 2021",
+  "source_index": 62,
+  "source_sha": "6d59c69f0bd2b7a7",
+  "issuer": "Box",
+  "company_folder": "Box",
+  "period": "january 31 2021",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Box — Balance as of January 31, 2022",
+  "source_index": 63,
+  "source_sha": "afc06804254c34f9",
+  "issuer": "Box",
+  "company_folder": "Box",
+  "period": "january 31 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Broadcom Inc. — Balance as of November 1, 2020",
+  "source_index": 64,
+  "source_sha": "ce011c565e713277",
+  "issuer": "Broadcom",
+  "company_folder": "Broadcom",
+  "period": "november 1 2020",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Broadcom Inc. — Balance as of October 31, 2021",
+  "source_index": 65,
+  "source_sha": "943da55c07ea713b",
+  "issuer": "Broadcom",
+  "company_folder": "Broadcom",
+  "period": "october 31 2021",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Broadcom Inc. — Balance as of October 30, 2022",
+  "source_index": 66,
+  "source_sha": "6dbd5e09c8abf93f",
+  "issuer": "Broadcom",
+  "company_folder": "Broadcom",
+  "period": "october 30 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Caterpillar Inc. — Balance at December 31, 2020",
+  "source_index": 67,
+  "source_sha": "478ee8d330e8f622",
+  "issuer": "Caterpillar",
+  "company_folder": "Caterpillar",
+  "period": "december 31 2020",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Caterpillar Inc. — Balance at December 31, 2021",
+  "source_index": 68,
+  "source_sha": "eea4bc5a0525124b",
+  "issuer": "Caterpillar",
+  "company_folder": "Caterpillar",
+  "period": "december 31 2021",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Caterpillar Inc. — Balance at December 31, 2022",
+  "source_index": 69,
+  "source_sha": "5c9b2663dc6eba90",
+  "issuer": "Caterpillar",
+  "company_folder": "Caterpillar",
+  "period": "december 31 2022",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Chevron Corporation — Balance at December 31, 2020",
+  "source_index": 70,
+  "source_sha": "1b2c04e58c9d80c4",
+  "issuer": "Chevron",
+  "company_folder": "Chevron",
+  "period": "december 31 2020",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Chevron Corporation — Balance at December 31, 2021",
+  "source_index": 71,
+  "source_sha": "33bf32085dd24966",
+  "issuer": "Chevron",
+  "company_folder": "Chevron",
+  "period": "december 31 2021",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Chevron Corporation — Balance at December 31, 2022",
+  "source_index": 72,
+  "source_sha": "70b5deefd65be1c6",
+  "issuer": "Chevron",
+  "company_folder": "Chevron",
+  "period": "december 31 2022",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Corsair Gaming, Inc. — Balance as of December 31, 2020",
+  "source_index": 73,
+  "source_sha": "34ce497399b89a60",
+  "issuer": "Corsair Gaming",
+  "company_folder": "Corsair Gaming",
+  "period": "december 31 2020",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Corsair Gaming, Inc. — Balance as of December 31, 2021",
+  "source_index": 74,
+  "source_sha": "a526dcca5b683032",
+  "issuer": "Corsair Gaming",
+  "company_folder": "Corsair Gaming",
+  "period": "december 31 2021",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Corsair Gaming, Inc. — Balance as of December 31, 2022",
+  "source_index": 75,
+  "source_sha": "cfeb7871796d92ed",
+  "issuer": "Corsair Gaming",
+  "company_folder": "Corsair Gaming",
+  "period": "december 31 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Coca-Cola Company — Year Ended December 31, 2020",
+  "source_index": 76,
+  "source_sha": "e01c620325d4dda0",
+  "issuer": "Coca-Cola",
+  "company_folder": "Coca-Cola",
+  "period": "december 31 2020",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Coca-Cola Company — Year Ended December 31, 2021",
+  "source_index": 77,
+  "source_sha": "0ff3f2259ccea658",
+  "issuer": "Coca-Cola",
+  "company_folder": "Coca-Cola",
+  "period": "december 31 2021",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Coca-Cola Company — Year Ended December 31, 2022",
+  "source_index": 78,
+  "source_sha": "fe7a5ebfc75f71f3",
+  "issuer": "Coca-Cola",
+  "company_folder": "Coca-Cola",
+  "period": "december 31 2022",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Cisco Systems, Inc. — BALANCE AT JULY 25, 2020",
+  "source_index": 79,
+  "source_sha": "00d3940434765da6",
+  "issuer": "Cisco Systems",
+  "company_folder": "Cisco Systems",
+  "period": "july 25 2020",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Cisco Systems, Inc. — BALANCE AT JULY 31, 2021",
+  "source_index": 80,
+  "source_sha": "d13f7680dc61f834",
+  "issuer": "Cisco Systems",
+  "company_folder": "Cisco Systems",
+  "period": "july 31 2021",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Cisco Systems, Inc. — BALANCE AT JULY 30, 2022",
+  "source_index": 81,
+  "source_sha": "01b9aa214da39a9d",
+  "issuer": "Cisco Systems",
+  "company_folder": "Cisco Systems",
+  "period": "july 30 2022",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Costco Wholesale Corporation — BALANCE AT AUGUST 30, 2020",
+  "source_index": 82,
+  "source_sha": "5172b4320d9e90c2",
+  "issuer": "Costco",
+  "company_folder": "Costco",
+  "period": "august 30 2020",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Costco Wholesale Corporation — BALANCE AT AUGUST 29, 2021",
+  "source_index": 83,
+  "source_sha": "f11d893a532beeca",
+  "issuer": "Costco",
+  "company_folder": "Costco",
+  "period": "august 29 2021",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Costco Wholesale Corporation — BALANCE AT AUGUST 28, 2022",
+  "source_index": 84,
+  "source_sha": "ae8c47fe9db6e7fe",
+  "issuer": "Costco",
+  "company_folder": "Costco",
+  "period": "august 28 2022",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Dell Technologies Inc. — Balances as of January 31, 2020",
+  "source_index": 85,
+  "source_sha": "76b9e8437ed4e7aa",
+  "issuer": "Dell",
+  "company_folder": "Dell Technologies",
+  "period": "january 31 2020",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Dell Technologies Inc. — Balances as of January 29, 2021",
+  "source_index": 86,
+  "source_sha": "13dfbd1491d381a5",
+  "issuer": "Dell",
+  "company_folder": "Dell Technologies",
+  "period": "january 29 2021",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Dell Technologies Inc. — Balances as of January 28, 2022",
+  "source_index": 87,
+  "source_sha": "19c2f0e9c30d0f32",
+  "issuer": "Dell",
+  "company_folder": "Dell Technologies",
+  "period": "january 28 2022",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "DuPont de Nemours, Inc. — Balance at January 1, 2021",
+  "source_index": 88,
+  "source_sha": "18f5ddb77ad1f2d5",
+  "issuer": "DuPont",
+  "company_folder": "DuPont",
+  "period": "january 1 2021",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "DuPont de Nemours, Inc. — Balance at December 31, 2021",
+  "source_index": 89,
+  "source_sha": "5ef43e6da4cfc4b7",
+  "issuer": "DuPont",
+  "company_folder": "DuPont",
+  "period": "december 31 2021",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "DuPont de Nemours, Inc. — Balance at December 31, 2022",
+  "source_index": 90,
+  "source_sha": "5c5baefb7b968bb0",
+  "issuer": "DuPont",
+  "company_folder": "DuPont",
+  "period": "december 31 2022",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "DraftKings Inc. — Balances at December 31, 2022",
+  "source_index": 91,
+  "source_sha": "da0edccd44e9fdcd",
+  "issuer": "DraftKings",
+  "company_folder": "DraftKings",
+  "period": "december 31 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "NA"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02"
+  ]
+ },
+ {
+  "table": "The Walt Disney Company — Balance at October 3, 2020",
+  "source_index": 92,
+  "source_sha": "9419e2cbdd9da8e8",
+  "issuer": "Disney",
+  "company_folder": "Disney",
+  "period": "october 3 2020",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Walt Disney Company — Balance at October 2, 2021",
+  "source_index": 93,
+  "source_sha": "1255089569692189",
+  "issuer": "Disney",
+  "company_folder": "Disney",
+  "period": "october 2 2021",
+  "n_rows": 6,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Walt Disney Company — Balance at October 1, 2022",
+  "source_index": 94,
+  "source_sha": "8be4730a0ecce1c1",
+  "issuer": "Disney",
+  "company_folder": "Disney",
+  "period": "october 1 2022",
+  "n_rows": 6,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Delta Air Lines, Inc. — Balance at January 1, 2021",
+  "source_index": 95,
+  "source_sha": "e5819e8a277b43b7",
+  "issuer": "Delta Air Lines",
+  "company_folder": "Delta Air Lines",
+  "period": "january 1 2021",
+  "n_rows": 6,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Eli Lilly and Company — Balance at January 1, 2021",
+  "source_index": 96,
+  "source_sha": "68b8624b07ea1952",
+  "issuer": "Eli Lilly",
+  "company_folder": "Eli Lilly",
+  "period": "january 1 2021",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Eli Lilly and Company — Balance at December 31, 2021",
+  "source_index": 97,
+  "source_sha": "3725584fb5024373",
+  "issuer": "Eli Lilly",
+  "company_folder": "Eli Lilly",
+  "period": "december 31 2021",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Eli Lilly and Company — Balance at December 31, 2022",
+  "source_index": 98,
+  "source_sha": "d4ad41088bade219",
+  "issuer": "Eli Lilly",
+  "company_folder": "Eli Lilly",
+  "period": "december 31 2022",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Electronic Arts Inc. — Balances as of March 31, 2020",
+  "source_index": 99,
+  "source_sha": "54475c6d791d330f",
+  "issuer": "Electronic Arts",
+  "company_folder": "Electronic Arts",
+  "period": "march 31 2020",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "NA"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02"
+  ]
+ },
+ {
+  "table": "Electronic Arts Inc. — Balances as of March 31, 2021",
+  "source_index": 100,
+  "source_sha": "99a6e27a74d38d2c",
+  "issuer": "Electronic Arts",
+  "company_folder": "Electronic Arts",
+  "period": "march 31 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Electronic Arts Inc. — Balances as of March 31, 2022",
+  "source_index": 101,
+  "source_sha": "95673535844b6c10",
+  "issuer": "Electronic Arts",
+  "company_folder": "Electronic Arts",
+  "period": "march 31 2022",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Etsy, Inc. — Balance as of December 31, 2020",
+  "source_index": 102,
+  "source_sha": "99667e49fb7a70f5",
+  "issuer": "Etsy",
+  "company_folder": "Etsy",
+  "period": "december 31 2020",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Etsy, Inc. — Balance as of December 31, 2021",
+  "source_index": 103,
+  "source_sha": "45a6a86d030aae12",
+  "issuer": "Etsy",
+  "company_folder": "Etsy",
+  "period": "december 31 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Etsy, Inc. — Balance as of December 31, 2022",
+  "source_index": 104,
+  "source_sha": "176e2454da8ee3a3",
+  "issuer": "Etsy",
+  "company_folder": "Etsy",
+  "period": "december 31 2022",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Ford Motor Company — Balance at December 31, 2020",
+  "source_index": 105,
+  "source_sha": "e550428a6891c12a",
+  "issuer": "Ford Motor",
+  "company_folder": "Ford Motor",
+  "period": "december 31 2020",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Ford Motor Company — Balance at December 31, 2021",
+  "source_index": 106,
+  "source_sha": "8b49bf8cca26a9df",
+  "issuer": "Ford Motor",
+  "company_folder": "Ford Motor",
+  "period": "december 31 2021",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Ford Motor Company — Balance at December 31, 2022",
+  "source_index": 107,
+  "source_sha": "0e363de4e57fce39",
+  "issuer": "Ford Motor",
+  "company_folder": "Ford Motor",
+  "period": "december 31 2022",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "FedEx Corporation — Balance at May 31, 2020",
+  "source_index": 108,
+  "source_sha": "72597f6522e1a01f",
+  "issuer": "FedEx",
+  "company_folder": "FedEx",
+  "period": "may 31 2020",
+  "n_rows": 6,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "FedEx Corporation — Balance at May 31, 2021",
+  "source_index": 109,
+  "source_sha": "f65a3671968d95af",
+  "issuer": "FedEx",
+  "company_folder": "FedEx",
+  "period": "may 31 2021",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "FedEx Corporation — Balance at May 31, 2022",
+  "source_index": 110,
+  "source_sha": "559b4444c26a7c33",
+  "issuer": "FedEx",
+  "company_folder": "FedEx",
+  "period": "may 31 2022",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "ExxonMobil Corporation — Balance as of December 31, 2020",
+  "source_index": 111,
+  "source_sha": "de40ef4f553fe042",
+  "issuer": "ExxonMobil",
+  "company_folder": "ExxonMobil",
+  "period": "december 31 2020",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "ExxonMobil Corporation — Balance as of December 31, 2021",
+  "source_index": 112,
+  "source_sha": "73873a95416a32ce",
+  "issuer": "ExxonMobil",
+  "company_folder": "ExxonMobil",
+  "period": "december 31 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "ExxonMobil Corporation — Balance as of December 31, 2022",
+  "source_index": 113,
+  "source_sha": "ee915d21687fb360",
+  "issuer": "ExxonMobil",
+  "company_folder": "ExxonMobil",
+  "period": "december 31 2022",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "General Electric Company — For the year ended December 31, 2021",
+  "source_index": 114,
+  "source_sha": "1ee001f3b068402f",
+  "issuer": "General Electric",
+  "company_folder": "General Electric",
+  "period": "december 31 2021",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "General Electric Company — For the year ended December 31, 2022",
+  "source_index": 115,
+  "source_sha": "7baab4a1931138e4",
+  "issuer": "General Electric",
+  "company_folder": "General Electric",
+  "period": "december 31 2022",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "General Electric Company — For the year ended December 31, 2023",
+  "source_index": 116,
+  "source_sha": "cdbad4b85a1e1078",
+  "issuer": "General Electric",
+  "company_folder": "General Electric",
+  "period": "december 31 2023",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Honeywell International Inc. — Years Ended December 31, 2021",
+  "source_index": 117,
+  "source_sha": "07880247e2c0cad5",
+  "issuer": "Honeywell International",
+  "company_folder": "Honeywell International",
+  "period": "years ended december 31 2021",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Honeywell International Inc. — Years Ended December 31, 2022",
+  "source_index": 118,
+  "source_sha": "9231250af4f1e652",
+  "issuer": "Honeywell International",
+  "company_folder": "Honeywell International",
+  "period": "years ended december 31 2022",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Honeywell International Inc. — Years Ended December 31, 2023",
+  "source_index": 119,
+  "source_sha": "e2d65ab3ee7ac7d9",
+  "issuer": "Honeywell International",
+  "company_folder": "Honeywell International",
+  "period": "years ended december 31 2023",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Home Depot, Inc. — Fiscal 2021",
+  "source_index": 120,
+  "source_sha": "f518f24b204ce288",
+  "issuer": "Home Depot",
+  "company_folder": "Home Depot",
+  "period": "fiscal 2021",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Home Depot, Inc. — Fiscal 2022",
+  "source_index": 121,
+  "source_sha": "a666609748f49202",
+  "issuer": "Home Depot",
+  "company_folder": "Home Depot",
+  "period": "fiscal 2022",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Home Depot, Inc. — Fiscal 2023",
+  "source_index": 122,
+  "source_sha": "5287456d5810db91",
+  "issuer": "Home Depot",
+  "company_folder": "Home Depot",
+  "period": "fiscal 2023",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "HP Inc. — Balance October 31, 2020",
+  "source_index": 123,
+  "source_sha": "b5248aa70f069904",
+  "issuer": "HP",
+  "company_folder": "HP",
+  "period": "october 31 2020",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "HP Inc. — Balance October 31, 2021",
+  "source_index": 124,
+  "source_sha": "3e12789319da7905",
+  "issuer": "HP",
+  "company_folder": "HP",
+  "period": "october 31 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "HP Inc. — Balance October 31, 2022",
+  "source_index": 125,
+  "source_sha": "86b1ed5b68051194",
+  "issuer": "HP",
+  "company_folder": "HP",
+  "period": "october 31 2022",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Goldman Sachs Group, Inc. — Year Ended December 2021",
+  "source_index": 126,
+  "source_sha": "4540a0fd564ff821",
+  "issuer": "Goldman Sachs",
+  "company_folder": "Goldman Sachs",
+  "period": "december 2021",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Goldman Sachs Group, Inc. — Year Ended December 2022",
+  "source_index": 127,
+  "source_sha": "e31f823ddebcb184",
+  "issuer": "Goldman Sachs",
+  "company_folder": "Goldman Sachs",
+  "period": "december 2022",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "The Goldman Sachs Group, Inc. — Year Ended December 2023",
+  "source_index": 128,
+  "source_sha": "4b0adb7ffbef0f65",
+  "issuer": "Goldman Sachs",
+  "company_folder": "Goldman Sachs",
+  "period": "december 2023",
+  "n_rows": 17,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "General Motors Company — Balance at January 1, 2021",
+  "source_index": 129,
+  "source_sha": "270bc38206ad19f1",
+  "issuer": "General Motors",
+  "company_folder": "General Motors",
+  "period": "january 1 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "General Motors Company — Balance at December 31, 2021",
+  "source_index": 130,
+  "source_sha": "34fd378d12e0474f",
+  "issuer": "General Motors",
+  "company_folder": "General Motors",
+  "period": "december 31 2021",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "General Motors Company — Balance at December 31, 2022",
+  "source_index": 131,
+  "source_sha": "db5cb66fca69b180",
+  "issuer": "General Motors",
+  "company_folder": "General Motors",
+  "period": "december 31 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Honda Motor Co., Ltd. — Balance at March 31, 2020",
+  "source_index": 132,
+  "source_sha": "b5da8ae018616101",
+  "issuer": "Honda",
+  "company_folder": "Honda",
+  "period": "march 31 2020",
+  "n_rows": 6,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Honda Motor Co., Ltd. — Balance at March 31, 2021",
+  "source_index": 133,
+  "source_sha": "41d6219a2c4b2971",
+  "issuer": "Honda",
+  "company_folder": "Honda",
+  "period": "march 31 2021",
+  "n_rows": 5,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Honda Motor Co., Ltd. — Balance at March 31, 2022",
+  "source_index": 134,
+  "source_sha": "e905595d5fe0743e",
+  "issuer": "Honda",
+  "company_folder": "Honda",
+  "period": "march 31 2022",
+  "n_rows": 5,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "International Business Machines Corporation — Equity, January 1, 2021",
+  "source_index": 135,
+  "source_sha": "706d26b6a97a1506",
+  "issuer": "IBM",
+  "company_folder": "IBM",
+  "period": "equity january 1 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "International Business Machines Corporation — Equity, January 1, 2022",
+  "source_index": 136,
+  "source_sha": "cd2cc39c149d26d6",
+  "issuer": "IBM",
+  "company_folder": "IBM",
+  "period": "equity january 1 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "International Business Machines Corporation — Equity, January 1, 2023",
+  "source_index": 137,
+  "source_sha": "769bbc8096c76102",
+  "issuer": "IBM",
+  "company_folder": "IBM",
+  "period": "equity january 1 2023",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Intel Corporation — Balance as of December 28, 2019",
+  "source_index": 138,
+  "source_sha": "2f00f8373a5fd3b9",
+  "issuer": "Intel",
+  "company_folder": "Intel",
+  "period": "december 28 2019",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Intel Corporation — Opening balance as of December 27, 2020",
+  "source_index": 139,
+  "source_sha": "7bbeb224cf390c43",
+  "issuer": "Intel",
+  "company_folder": "Intel",
+  "period": "opening december 27 2020",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Intel Corporation — Balance as of December 25, 2021",
+  "source_index": 140,
+  "source_sha": "66db7925c9a9e60f",
+  "issuer": "Intel",
+  "company_folder": "Intel",
+  "period": "december 25 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "JD.com, Inc. — Balance as of December 31, 2020",
+  "source_index": 141,
+  "source_sha": "f92ccbc0221f1b7e",
+  "issuer": "JD.com",
+  "company_folder": "JD.com",
+  "period": "december 31 2020",
+  "n_rows": 16,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "JD.com, Inc. — Balance as of December 31, 2021",
+  "source_index": 142,
+  "source_sha": "3dfbb64d5febff73",
+  "issuer": "JD.com",
+  "company_folder": "JD.com",
+  "period": "december 31 2021",
+  "n_rows": 16,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "JD.com, Inc. — Balance as of December 31, 2022",
+  "source_index": 143,
+  "source_sha": "3750cb235be868a2",
+  "issuer": "JD.com",
+  "company_folder": "JD.com",
+  "period": "december 31 2022",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Johnson & Johnson — Balance, January 3, 2021",
+  "source_index": 144,
+  "source_sha": "b5122d284f7db6ac",
+  "issuer": "Johnson and Johnson",
+  "company_folder": "Johnson and Johnson",
+  "period": "january 3 2021",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Johnson & Johnson — Balance, January 2, 2022",
+  "source_index": 145,
+  "source_sha": "64a7a3bd2ded4b4d",
+  "issuer": "Johnson and Johnson",
+  "company_folder": "Johnson and Johnson",
+  "period": "january 2 2022",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Johnson & Johnson — Balance, January 1, 2023",
+  "source_index": 146,
+  "source_sha": "b5e7b7f81422170b",
+  "issuer": "Johnson and Johnson",
+  "company_folder": "Johnson and Johnson",
+  "period": "january 1 2023",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "JPMorgan Chase & Co. — Year ended December 31, 2021",
+  "source_index": 147,
+  "source_sha": "a35d70a75c7b7703",
+  "issuer": "JPMorgan Chase",
+  "company_folder": "JPMorgan Chase",
+  "period": "december 31 2021",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "JPMorgan Chase & Co. — Year ended December 31, 2022",
+  "source_index": 148,
+  "source_sha": "ae8f9e0e3a367afd",
+  "issuer": "JPMorgan Chase",
+  "company_folder": "JPMorgan Chase",
+  "period": "december 31 2022",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "JPMorgan Chase & Co. — Year ended December 31, 2023",
+  "source_index": 149,
+  "source_sha": "467a8a8bb4c28b3c",
+  "issuer": "JPMorgan Chase",
+  "company_folder": "JPMorgan Chase",
+  "period": "december 31 2023",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Kellogg Company — Balance, January 2, 2021",
+  "source_index": 150,
+  "source_sha": "7267184886336dab",
+  "issuer": "Kellogg_s",
+  "company_folder": "Kellogg_s",
+  "period": "january 2 2021",
+  "n_rows": 5,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Kellogg Company — Balance, January 1, 2022",
+  "source_index": 151,
+  "source_sha": "0d77a34140689d39",
+  "issuer": "Kellogg_s",
+  "company_folder": "Kellogg_s",
+  "period": "january 1 2022",
+  "n_rows": 5,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Kellogg Company — Balance, December 31, 2022",
+  "source_index": 152,
+  "source_sha": "ef88bee78b4a2648",
+  "issuer": "Kellogg_s",
+  "company_folder": "Kellogg_s",
+  "period": "december 31 2022",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Lyft, Inc. — Balance as of December 31, 2020",
+  "source_index": 153,
+  "source_sha": "0decb642c1af60d8",
+  "issuer": "Lyft",
+  "company_folder": "Lyft",
+  "period": "december 31 2020",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Lyft, Inc. — Balance as of December 31, 2021",
+  "source_index": 154,
+  "source_sha": "d7e0996e4792fe5d",
+  "issuer": "Lyft",
+  "company_folder": "Lyft",
+  "period": "december 31 2021",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Luckin Coffee Inc. — Balance as of December 31, 2020",
+  "source_index": 155,
+  "source_sha": "544a750a1d907664",
+  "issuer": "Luckin Coffee",
+  "company_folder": "Luckin Coffee",
+  "period": "december 31 2020",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Luckin Coffee Inc. — Balance as of December 31, 2021",
+  "source_index": 156,
+  "source_sha": "b0618b9c31359134",
+  "issuer": "Luckin Coffee",
+  "company_folder": "Luckin Coffee",
+  "period": "december 31 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Luckin Coffee Inc. — Balance as of December 31, 2022",
+  "source_index": 157,
+  "source_sha": "9e8e895a5bbb12d5",
+  "issuer": "Luckin Coffee",
+  "company_folder": "Luckin Coffee",
+  "period": "december 31 2022",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Lucid Group, Inc. — Balance as of January 1, 2021",
+  "source_index": 158,
+  "source_sha": "d2bfb4ebba1da5cb",
+  "issuer": "Lucid Motors",
+  "company_folder": "Lucid Motors",
+  "period": "january 1 2021",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "NA"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02"
+  ]
+ },
+ {
+  "table": "Lucid Group, Inc. — Balance as of December 31, 2021",
+  "source_index": 159,
+  "source_sha": "fffbf00b431eb758",
+  "issuer": "Lucid Motors",
+  "company_folder": "Lucid Motors",
+  "period": "december 31 2021",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Lucid Group, Inc. — Balance as of December 31, 2022",
+  "source_index": 160,
+  "source_sha": "24150ce4d4d00f20",
+  "issuer": "Lucid Motors",
+  "company_folder": "Lucid Motors",
+  "period": "december 31 2022",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Logitech International S.A. — March 31, 2020",
+  "source_index": 161,
+  "source_sha": "bb8b6a33b570a2b8",
+  "issuer": "Logitech",
+  "company_folder": "Logitech",
+  "period": "march 31 2020",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Logitech International S.A. — March 31, 2021",
+  "source_index": 162,
+  "source_sha": "e740fd7854b66a22",
+  "issuer": "Logitech",
+  "company_folder": "Logitech",
+  "period": "march 31 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Logitech International S.A. — March 31, 2022",
+  "source_index": 163,
+  "source_sha": "1681b7ae2f1fa067",
+  "issuer": "Logitech",
+  "company_folder": "Logitech",
+  "period": "march 31 2022",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Lockheed Martin Corporation — Balance at December 31, 2020",
+  "source_index": 164,
+  "source_sha": "cd90cd2c56b83d1b",
+  "issuer": "Lockheed Martin",
+  "company_folder": "Lockheed Martin",
+  "period": "december 31 2020",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Lockheed Martin Corporation — Balance at December 31, 2021",
+  "source_index": 165,
+  "source_sha": "f856319f1154d337",
+  "issuer": "Lockheed Martin",
+  "company_folder": "Lockheed Martin",
+  "period": "december 31 2021",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Lockheed Martin Corporation — Balance at December 31, 2022",
+  "source_index": 166,
+  "source_sha": "f2a268ab45e51dad",
+  "issuer": "Lockheed Martin",
+  "company_folder": "Lockheed Martin",
+  "period": "december 31 2022",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Li Auto Inc. — Balance as of January 1, 2023",
+  "source_index": 167,
+  "source_sha": "456260987f0d6fcf",
+  "issuer": "Li Auto",
+  "company_folder": "Li Auto",
+  "period": "january 1 2023",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Morgan Stanley — Year 2021",
+  "source_index": 168,
+  "source_sha": "835133e0fcdf0fff",
+  "issuer": "Morgan Stanley",
+  "company_folder": "Morgan Stanley",
+  "period": "year 2021",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Morgan Stanley — Year 2022",
+  "source_index": 169,
+  "source_sha": "8ddaa6ae6e570bc4",
+  "issuer": "Morgan Stanley",
+  "company_folder": "Morgan Stanley",
+  "period": "year 2022",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Morgan Stanley — Year 2023",
+  "source_index": 170,
+  "source_sha": "7e3d8b19a59325dd",
+  "issuer": "Morgan Stanley",
+  "company_folder": "Morgan Stanley",
+  "period": "year 2023",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Microchip Technology Incorporated — Balance at March 31, 2020",
+  "source_index": 171,
+  "source_sha": "5529ddc289b02c28",
+  "issuer": "Microchip Technology",
+  "company_folder": "Microchip Technology",
+  "period": "march 31 2020",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Microchip Technology Incorporated — Balance at March 31, 2021",
+  "source_index": 172,
+  "source_sha": "967a2d7ab0e0ea8c",
+  "issuer": "Microchip Technology",
+  "company_folder": "Microchip Technology",
+  "period": "march 31 2021",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Microchip Technology Incorporated — Balance at March 31, 2022",
+  "source_index": 173,
+  "source_sha": "63d43bd2b1672a8b",
+  "issuer": "Microchip Technology",
+  "company_folder": "Microchip Technology",
+  "period": "march 31 2022",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Meta Platforms, Inc. — Balances at December 31, 2020",
+  "source_index": 174,
+  "source_sha": "fe0de2d738c7e6f0",
+  "issuer": "Meta Platforms",
+  "company_folder": "Meta Platforms",
+  "period": "december 31 2020",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Meta Platforms, Inc. — Balances at December 31, 2021",
+  "source_index": 175,
+  "source_sha": "e93a23e4cd632cff",
+  "issuer": "Meta Platforms",
+  "company_folder": "Meta Platforms",
+  "period": "december 31 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Meta Platforms, Inc. — Balances at December 31, 2022",
+  "source_index": 176,
+  "source_sha": "40ba862f1db56ede",
+  "issuer": "Meta Platforms",
+  "company_folder": "Meta Platforms",
+  "period": "december 31 2022",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Merck & Co., Inc. — Balance January 1, 2021",
+  "source_index": 177,
+  "source_sha": "77781d4c7efda63a",
+  "issuer": "Merck",
+  "company_folder": "Merck",
+  "period": "january 1 2021",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Merck & Co., Inc. — Balance December 31, 2021",
+  "source_index": 178,
+  "source_sha": "321e5b1f37eb3a83",
+  "issuer": "Merck",
+  "company_folder": "Merck",
+  "period": "december 31 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Merck & Co., Inc. — Balance December 31, 2022",
+  "source_index": 179,
+  "source_sha": "bb7bf7b6fa15d640",
+  "issuer": "Merck",
+  "company_folder": "Merck",
+  "period": "december 31 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Marriott International, Inc. — Balance at December 31, 2020",
+  "source_index": 180,
+  "source_sha": "0ae2ff767716ed6d",
+  "issuer": "Marriott",
+  "company_folder": "Marriott",
+  "period": "december 31 2020",
+  "n_rows": 5,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Marriott International, Inc. — Balance at December 31, 2021",
+  "source_index": 181,
+  "source_sha": "5a1fa8b220a70d04",
+  "issuer": "Marriott",
+  "company_folder": "Marriott",
+  "period": "december 31 2021",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Marriott International, Inc. — Balance at December 31, 2022",
+  "source_index": 182,
+  "source_sha": "cab1594844338f8a",
+  "issuer": "Marriott",
+  "company_folder": "Marriott",
+  "period": "december 31 2022",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "McDonald's Corporation — Balance at December 31, 2019",
+  "source_index": 183,
+  "source_sha": "ca462dd4b0222564",
+  "issuer": "McDonald_s",
+  "company_folder": "McDonald_s",
+  "period": "december 31 2019",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "McDonald's Corporation — Balance at December 31, 2020",
+  "source_index": 184,
+  "source_sha": "245afbf8dd2ab0f4",
+  "issuer": "McDonald_s",
+  "company_folder": "McDonald_s",
+  "period": "december 31 2020",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "McDonald's Corporation — Balance at December 31, 2021",
+  "source_index": 185,
+  "source_sha": "a5943b50141e7ba9",
+  "issuer": "McDonald_s",
+  "company_folder": "McDonald_s",
+  "period": "december 31 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Microsoft Corporation — Year Ended June 30, 2022",
+  "source_index": 186,
+  "source_sha": "b5b1d2dd49a81334",
+  "issuer": "Microsoft",
+  "company_folder": "Microsoft",
+  "period": "june 30 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Microsoft Corporation — Year Ended June 30, 2023",
+  "source_index": 187,
+  "source_sha": "a73643f8b573d983",
+  "issuer": "Microsoft",
+  "company_folder": "Microsoft",
+  "period": "june 30 2023",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Microsoft Corporation — Year Ended June 30, 2024",
+  "source_index": 188,
+  "source_sha": "16fe471bf0a5b86b",
+  "issuer": "Microsoft",
+  "company_folder": "Microsoft",
+  "period": "june 30 2024",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Nike, Inc. — Balance at May 31, 2020",
+  "source_index": 189,
+  "source_sha": "5872a6def13a3826",
+  "issuer": "Nike",
+  "company_folder": "Nike",
+  "period": "may 31 2020",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Nike, Inc. — Balance at May 31, 2021",
+  "source_index": 190,
+  "source_sha": "318bd68c441c3724",
+  "issuer": "Nike",
+  "company_folder": "Nike",
+  "period": "may 31 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Nike, Inc. — Balance at May 31, 2022",
+  "source_index": 191,
+  "source_sha": "c3da7cc1694cd31d",
+  "issuer": "Nike",
+  "company_folder": "Nike",
+  "period": "may 31 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Netflix, Inc. — Balances as of December 31, 2020",
+  "source_index": 192,
+  "source_sha": "45e597c2e82a4e55",
+  "issuer": "Netflix",
+  "company_folder": "Netflix",
+  "period": "december 31 2020",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Netflix, Inc. — Balances as of December 31, 2021",
+  "source_index": 193,
+  "source_sha": "07ea42240afeec64",
+  "issuer": "Netflix",
+  "company_folder": "Netflix",
+  "period": "december 31 2021",
+  "n_rows": 6,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Netflix, Inc. — Balances as of December 31, 2022",
+  "source_index": 194,
+  "source_sha": "f37e6c2610d79b88",
+  "issuer": "Netflix",
+  "company_folder": "Netflix",
+  "period": "december 31 2022",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "NXP Semiconductors N.V. — Balance as of January 1, 2021",
+  "source_index": 195,
+  "source_sha": "cd3e1ed8294728d8",
+  "issuer": "NXP Semiconductors",
+  "company_folder": "NXP Semiconductors",
+  "period": "january 1 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "NXP Semiconductors N.V. — Balance as of December 31, 2021",
+  "source_index": 196,
+  "source_sha": "da03cd348f6a145e",
+  "issuer": "NXP Semiconductors",
+  "company_folder": "NXP Semiconductors",
+  "period": "december 31 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "NXP Semiconductors N.V. — Balance as of December 31, 2022",
+  "source_index": 197,
+  "source_sha": "229cb76360a90661",
+  "issuer": "NXP Semiconductors",
+  "company_folder": "NXP Semiconductors",
+  "period": "december 31 2022",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "NVIDIA Corporation — Balances, January 26, 2020",
+  "source_index": 198,
+  "source_sha": "c01fd1a9599217c0",
+  "issuer": "NVIDIA",
+  "company_folder": "NVIDIA",
+  "period": "january 26 2020",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "NVIDIA Corporation — Balances, January 31, 2021",
+  "source_index": 199,
+  "source_sha": "35a4a001bc5c3990",
+  "issuer": "NVIDIA",
+  "company_folder": "NVIDIA",
+  "period": "january 31 2021",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "NVIDIA Corporation — Balances, January 30, 2022",
+  "source_index": 200,
+  "source_sha": "33e09e50588ed3c3",
+  "issuer": "NVIDIA",
+  "company_folder": "NVIDIA",
+  "period": "january 30 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "NIO Inc. — Balance as of December 31, 2022",
+  "source_index": 201,
+  "source_sha": "625ebed097eb419c",
+  "issuer": "NIO",
+  "company_folder": "NIO",
+  "period": "december 31 2022",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Pfizer Inc. — Balance, January 1, 2021",
+  "source_index": 202,
+  "source_sha": "4af9d073e77befc6",
+  "issuer": "Pfizer",
+  "company_folder": "Pfizer",
+  "period": "january 1 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Pfizer Inc. — Balance, December 31, 2021",
+  "source_index": 203,
+  "source_sha": "86bad33f318a13d2",
+  "issuer": "Pfizer",
+  "company_folder": "Pfizer",
+  "period": "december 31 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Pfizer Inc. — Balance, December 31, 2022",
+  "source_index": 204,
+  "source_sha": "f64e60c6f46f45ef",
+  "issuer": "Pfizer",
+  "company_folder": "Pfizer",
+  "period": "december 31 2022",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "PepsiCo, Inc. — Fiscal Year Ended December 25, 2021",
+  "source_index": 205,
+  "source_sha": "4b7c6e2eeeea9ac2",
+  "issuer": "PepsiCo",
+  "company_folder": "PepsiCo",
+  "period": "december 25 2021",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "PepsiCo, Inc. — Fiscal Year Ended December 31, 2022",
+  "source_index": 206,
+  "source_sha": "ce1c56448ce20e36",
+  "issuer": "PepsiCo",
+  "company_folder": "PepsiCo",
+  "period": "december 31 2022",
+  "n_rows": 15,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "PepsiCo, Inc. — Fiscal Year Ended December 30, 2023",
+  "source_index": 207,
+  "source_sha": "63cc201e30ed5d70",
+  "issuer": "PepsiCo",
+  "company_folder": "PepsiCo",
+  "period": "december 30 2023",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Peloton Interactive, Inc. — Balance - June 30, 2021",
+  "source_index": 208,
+  "source_sha": "bf9940c2d4c69db6",
+  "issuer": "Peloton",
+  "company_folder": "Peloton",
+  "period": "june 30 2021",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Peloton Interactive, Inc. — Balance - June 30, 2022",
+  "source_index": 209,
+  "source_sha": "b12a37b4f2753927",
+  "issuer": "Peloton",
+  "company_folder": "Peloton",
+  "period": "june 30 2022",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Peloton Interactive, Inc. — Balance - June 30, 2023",
+  "source_index": 210,
+  "source_sha": "6905b0052ee4822e",
+  "issuer": "Peloton",
+  "company_folder": "Peloton",
+  "period": "june 30 2023",
+  "n_rows": 6,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Palantir Technologies Inc. — Balance as of December 31, 2020",
+  "source_index": 211,
+  "source_sha": "b70b609a4d33d58b",
+  "issuer": "Palantir",
+  "company_folder": "Palantir",
+  "period": "december 31 2020",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Palantir Technologies Inc. — Balance as of December 31, 2021",
+  "source_index": 212,
+  "source_sha": "ae201f310bfb1d10",
+  "issuer": "Palantir",
+  "company_folder": "Palantir",
+  "period": "december 31 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Palantir Technologies Inc. — Balance as of December 31, 2022",
+  "source_index": 213,
+  "source_sha": "7bde27fcafdb4b6c",
+  "issuer": "Palantir",
+  "company_folder": "Palantir",
+  "period": "december 31 2022",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Oracle Corporation — Balances as of May 31, 2020",
+  "source_index": 214,
+  "source_sha": "2fec5c317608a28f",
+  "issuer": "Oracle",
+  "company_folder": "Oracle",
+  "period": "may 31 2020",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Oracle Corporation — Balances as of May 31, 2021",
+  "source_index": 215,
+  "source_sha": "124a9f95ed99a0c4",
+  "issuer": "Oracle",
+  "company_folder": "Oracle",
+  "period": "may 31 2021",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Oracle Corporation — Balances as of May 31, 2022",
+  "source_index": 216,
+  "source_sha": "378324ea43a6ad8b",
+  "issuer": "Oracle",
+  "company_folder": "Oracle",
+  "period": "may 31 2022",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "ON Semiconductor Corporation — Balance at December 31, 2020",
+  "source_index": 217,
+  "source_sha": "200c2e4e9a1d9427",
+  "issuer": "ON Semiconductor",
+  "company_folder": "ON Semiconductor",
+  "period": "december 31 2020",
+  "n_rows": 16,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "ON Semiconductor Corporation — Balance as of December 31, 2021",
+  "source_index": 218,
+  "source_sha": "5d9df7ffb98546d0",
+  "issuer": "ON Semiconductor",
+  "company_folder": "ON Semiconductor",
+  "period": "december 31 2021",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Qualcomm Incorporated — Year Ended September 26, 2021",
+  "source_index": 219,
+  "source_sha": "371bc2b0958074b4",
+  "issuer": "Qualcomm",
+  "company_folder": "Qualcomm",
+  "period": "september 26 2021",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Qualcomm Incorporated — Year Ended September 25, 2022",
+  "source_index": 220,
+  "source_sha": "b9d1f1ac7024a9a8",
+  "issuer": "Qualcomm",
+  "company_folder": "Qualcomm",
+  "period": "september 25 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Qualcomm Incorporated — Year Ended September 24, 2023",
+  "source_index": 221,
+  "source_sha": "b4110151e3cffeb1",
+  "issuer": "Qualcomm",
+  "company_folder": "Qualcomm",
+  "period": "september 24 2023",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Procter & Gamble Company — BALANCE JUNE 30, 2020",
+  "source_index": 222,
+  "source_sha": "61a391a295cd3dd2",
+  "issuer": "Procter and Gamble",
+  "company_folder": "Procter and Gamble",
+  "period": "june 30 2020",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Procter & Gamble Company — BALANCE JUNE 30, 2021",
+  "source_index": 223,
+  "source_sha": "94f857e17724eb0a",
+  "issuer": "Procter and Gamble",
+  "company_folder": "Procter and Gamble",
+  "period": "june 30 2021",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Procter & Gamble Company — BALANCE JUNE 30, 2023",
+  "source_index": 224,
+  "source_sha": "a46390d3b947eeae",
+  "issuer": "Procter and Gamble",
+  "company_folder": "Procter and Gamble",
+  "period": "june 30 2023",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "PDD Holdings Inc. — Balance as of January 1, 2023",
+  "source_index": 225,
+  "source_sha": "62a38f15f7fa2d4f",
+  "issuer": "Pinduoduo",
+  "company_folder": "Pinduoduo",
+  "period": "january 1 2023",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Philip Morris International Inc. — Balances, January 1, 2021",
+  "source_index": 226,
+  "source_sha": "f744085b2c9ebb78",
+  "issuer": "Philip Morris",
+  "company_folder": "Philip Morris",
+  "period": "january 1 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Philip Morris International Inc. — Balances, December 31, 2021",
+  "source_index": 227,
+  "source_sha": "6631d40eaec528fc",
+  "issuer": "Philip Morris",
+  "company_folder": "Philip Morris",
+  "period": "december 31 2021",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Philip Morris International Inc. — Balances, December 31, 2022",
+  "source_index": 228,
+  "source_sha": "a2fecfdb70e5a6b8",
+  "issuer": "Philip Morris",
+  "company_folder": "Philip Morris",
+  "period": "december 31 2022",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Seagate Technology Holdings PLC — Balance at, July 3, 2020",
+  "source_index": 229,
+  "source_sha": "0eb5a7e53843e2d4",
+  "issuer": "Seagate Technology",
+  "company_folder": "Seagate Technology",
+  "period": "july 3 2020",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Seagate Technology Holdings PLC — Balance at, July 2, 2021",
+  "source_index": 230,
+  "source_sha": "61d44f43316c82db",
+  "issuer": "Seagate Technology",
+  "company_folder": "Seagate Technology",
+  "period": "july 2 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Seagate Technology Holdings PLC — Balance at, July 1, 2022",
+  "source_index": 231,
+  "source_sha": "91d064e62b5814f8",
+  "issuer": "Seagate Technology",
+  "company_folder": "Seagate Technology",
+  "period": "july 1 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Salesforce, Inc. — Balance at January 31, 2020",
+  "source_index": 232,
+  "source_sha": "00ac391f42ab7742",
+  "issuer": "Salesforce",
+  "company_folder": "Salesforce",
+  "period": "january 31 2020",
+  "n_rows": 6,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Salesforce, Inc. — Balance at January 31, 2021",
+  "source_index": 233,
+  "source_sha": "344051c184789dff",
+  "issuer": "Salesforce",
+  "company_folder": "Salesforce",
+  "period": "january 31 2021",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Salesforce, Inc. — Balance at January 31, 2022",
+  "source_index": 234,
+  "source_sha": "2c08de36f196dceb",
+  "issuer": "Salesforce",
+  "company_folder": "Salesforce",
+  "period": "january 31 2022",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Roku, Inc. — Balance-December 31, 2020",
+  "source_index": 235,
+  "source_sha": "94181fd71166ea06",
+  "issuer": "Roku",
+  "company_folder": "Roku",
+  "period": "december 31 2020",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Roku, Inc. — Balance-December 31, 2021",
+  "source_index": 236,
+  "source_sha": "596eed7010ae81b2",
+  "issuer": "Roku",
+  "company_folder": "Roku",
+  "period": "december 31 2021",
+  "n_rows": 6,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Roku, Inc. — Balance-December 31, 2022",
+  "source_index": 237,
+  "source_sha": "05f05d1c8c23fbf8",
+  "issuer": "Roku",
+  "company_folder": "Roku",
+  "period": "december 31 2022",
+  "n_rows": 6,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Robinhood Markets, Inc. — Balance as of December 31, 2022",
+  "source_index": 238,
+  "source_sha": "1e7646d642f5fcfb",
+  "issuer": "Robinhood",
+  "company_folder": "Robinhood",
+  "period": "december 31 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Starbucks Corporation — Balance at September 27, 2020",
+  "source_index": 239,
+  "source_sha": "4e7d15b1d394ad7b",
+  "issuer": "Starbucks",
+  "company_folder": "Starbucks",
+  "period": "september 27 2020",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Starbucks Corporation — Balance at October 3, 2021",
+  "source_index": 240,
+  "source_sha": "603aa3e0cde33239",
+  "issuer": "Starbucks",
+  "company_folder": "Starbucks",
+  "period": "october 3 2021",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Starbucks Corporation — Balance at October 2, 2022",
+  "source_index": 241,
+  "source_sha": "9e4768e77fd1307e",
+  "issuer": "Starbucks",
+  "company_folder": "Starbucks",
+  "period": "october 2 2022",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Snap Inc. — Balance at December 31, 2021",
+  "source_index": 242,
+  "source_sha": "97dc50f95a1ca873",
+  "issuer": "Snap",
+  "company_folder": "Snap",
+  "period": "december 31 2021",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Snap Inc. — Balance at December 31, 2022",
+  "source_index": 243,
+  "source_sha": "9d918286e99ba06c",
+  "issuer": "Snap",
+  "company_folder": "Snap",
+  "period": "december 31 2022",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Snap Inc. — Balance at December 31, 2023",
+  "source_index": 244,
+  "source_sha": "3d72cfcefa934de0",
+  "issuer": "Snap",
+  "company_folder": "Snap",
+  "period": "december 31 2023",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Target Corporation — Balance at January 30, 2021",
+  "source_index": 245,
+  "source_sha": "caeb148966dbd2fe",
+  "issuer": "Target",
+  "company_folder": "Target",
+  "period": "january 30 2021",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Target Corporation — Balance at January 29, 2022",
+  "source_index": 246,
+  "source_sha": "f49ae87920ea7e41",
+  "issuer": "Target",
+  "company_folder": "Target",
+  "period": "january 29 2022",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Target Corporation — Balance at January 28, 2023",
+  "source_index": 247,
+  "source_sha": "75c039fe9685e86b",
+  "issuer": "Target",
+  "company_folder": "Target",
+  "period": "january 28 2023",
+  "n_rows": 6,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Tesla, Inc. — Balance at December 31, 2020",
+  "source_index": 248,
+  "source_sha": "cff25b163e98a3cd",
+  "issuer": "Tesla",
+  "company_folder": "Tesla",
+  "period": "december 31 2020",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Tesla, Inc. — Balance at December 31, 2021",
+  "source_index": 249,
+  "source_sha": "e999c1c5d298b022",
+  "issuer": "Tesla",
+  "company_folder": "Tesla",
+  "period": "december 31 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Tesla, Inc. — Balance at December 31, 2022",
+  "source_index": 250,
+  "source_sha": "e02cfe239b643f0b",
+  "issuer": "Tesla",
+  "company_folder": "Tesla",
+  "period": "december 31 2022",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Take-Two Interactive Software, Inc. — Balance at March 31, 2020",
+  "source_index": 251,
+  "source_sha": "19f1d419bb7080b8",
+  "issuer": "Take-Two Interactive",
+  "company_folder": "Take-Two Interactive",
+  "period": "march 31 2020",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Take-Two Interactive Software, Inc. — Balance at March 31, 2021",
+  "source_index": 252,
+  "source_sha": "a52e3dd1a94960fc",
+  "issuer": "Take-Two Interactive",
+  "company_folder": "Take-Two Interactive",
+  "period": "march 31 2021",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Take-Two Interactive Software, Inc. — Balance at March 31, 2022",
+  "source_index": 253,
+  "source_sha": "397ec68d8a552ff5",
+  "issuer": "Take-Two Interactive",
+  "company_folder": "Take-Two Interactive",
+  "period": "march 31 2022",
+  "n_rows": 14,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Texas Instruments — Balance at December 31, 2020",
+  "source_index": 254,
+  "source_sha": "075ac1009f6c73d1",
+  "issuer": "Texas Instruments",
+  "company_folder": "Texas Instruments",
+  "period": "december 31 2020",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Texas Instruments — Balance at December 31, 2021",
+  "source_index": 255,
+  "source_sha": "f2a3f04070ab1af0",
+  "issuer": "Texas Instruments",
+  "company_folder": "Texas Instruments",
+  "period": "december 31 2021",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Texas Instruments — Balance at December 31, 2022",
+  "source_index": 256,
+  "source_sha": "cda7cee1826443ae",
+  "issuer": "Texas Instruments",
+  "company_folder": "Texas Instruments",
+  "period": "december 31 2022",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Virgin Galactic Holdings, Inc. — Balance at December 31, 2020",
+  "source_index": 257,
+  "source_sha": "44638f0fda41390d",
+  "issuer": "Virgin Galactic",
+  "company_folder": "Virgin Galactic",
+  "period": "december 31 2020",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Virgin Galactic Holdings, Inc. — Balance at December 31, 2021",
+  "source_index": 258,
+  "source_sha": "dadab803432e065a",
+  "issuer": "Virgin Galactic",
+  "company_folder": "Virgin Galactic",
+  "period": "december 31 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Virgin Galactic Holdings, Inc. — Balance at December 31, 2022",
+  "source_index": 259,
+  "source_sha": "070b43e671fb0218",
+  "issuer": "Virgin Galactic",
+  "company_folder": "Virgin Galactic",
+  "period": "december 31 2022",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "UnitedHealth Group — Balance at January 1, 2021",
+  "source_index": 260,
+  "source_sha": "77ba0558a4a77278",
+  "issuer": "UnitedHealth Group",
+  "company_folder": "UnitedHealth Group",
+  "period": "january 1 2021",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "UnitedHealth Group — Balance at December 31, 2021",
+  "source_index": 261,
+  "source_sha": "30780a07afc71997",
+  "issuer": "UnitedHealth Group",
+  "company_folder": "UnitedHealth Group",
+  "period": "december 31 2021",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "UnitedHealth Group — Balance at December 31, 2022",
+  "source_index": 262,
+  "source_sha": "09926c6a440c9fa9",
+  "issuer": "UnitedHealth Group",
+  "company_folder": "UnitedHealth Group",
+  "period": "december 31 2022",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Uber Technologies, Inc. — Balance at December 31, 2022",
+  "source_index": 263,
+  "source_sha": "2d333b96e637ffc0",
+  "issuer": "Uber",
+  "company_folder": "Uber",
+  "period": "december 31 2022",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Toyota Motor Corporation — Balance at April 1, 2022",
+  "source_index": 264,
+  "source_sha": "dddead3a7457e304",
+  "issuer": "Toyota",
+  "company_folder": "Toyota",
+  "period": "april 1 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Visa Inc. — Balance at September 30, 2020",
+  "source_index": 265,
+  "source_sha": "9e71eb09484a8278",
+  "issuer": "Visa",
+  "company_folder": "Visa",
+  "period": "september 30 2020",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Visa Inc. — Balance at September 30, 2021",
+  "source_index": 266,
+  "source_sha": "7304703b3f0c58be",
+  "issuer": "Visa",
+  "company_folder": "Visa",
+  "period": "september 30 2021",
+  "n_rows": 13,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Visa Inc. — Balance at September 30, 2022",
+  "source_index": 267,
+  "source_sha": "951157ecf830f86b",
+  "issuer": "Visa",
+  "company_folder": "Visa",
+  "period": "september 30 2022",
+  "n_rows": 12,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Zoom Video Communications, Inc. — Balance at January 31, 2020",
+  "source_index": 268,
+  "source_sha": "8060f967970fbc87",
+  "issuer": "Zoom Video Communications",
+  "company_folder": "Zoom Video Communications",
+  "period": "january 31 2020",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Zoom Video Communications, Inc. — Balance at January 31, 2021",
+  "source_index": 269,
+  "source_sha": "57f559c8bf2f8011",
+  "issuer": "Zoom Video Communications",
+  "company_folder": "Zoom Video Communications",
+  "period": "january 31 2021",
+  "n_rows": 8,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Zoom Video Communications, Inc. — Balance at January 31, 2022",
+  "source_index": 270,
+  "source_sha": "00854f9946d8a1f5",
+  "issuer": "Zoom Video Communications",
+  "company_folder": "Zoom Video Communications",
+  "period": "january 31 2022",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Whirlpool Corporation — Balance at December 31, 2020",
+  "source_index": 271,
+  "source_sha": "31e35f5dc0cbd55e",
+  "issuer": "Whirlpool",
+  "company_folder": "Whirlpool",
+  "period": "december 31 2020",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Whirlpool Corporation — Balance at December 31, 2021",
+  "source_index": 272,
+  "source_sha": "945d7397c9b7069f",
+  "issuer": "Whirlpool",
+  "company_folder": "Whirlpool",
+  "period": "december 31 2021",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Whirlpool Corporation — Balance at December 31, 2022",
+  "source_index": 273,
+  "source_sha": "d96972d416106c11",
+  "issuer": "Whirlpool",
+  "company_folder": "Whirlpool",
+  "period": "december 31 2022",
+  "n_rows": 7,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Walmart Inc. — Balance at February 1, 2020",
+  "source_index": 274,
+  "source_sha": "d1294058cf162caf",
+  "issuer": "Walmart",
+  "company_folder": "Walmart",
+  "period": "february 1 2020",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Walmart Inc. — Balance at January 31, 2021",
+  "source_index": 275,
+  "source_sha": "341da7bd155e3a29",
+  "issuer": "Walmart",
+  "company_folder": "Walmart",
+  "period": "january 31 2021",
+  "n_rows": 9,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Walmart Inc. — Balance at January 31, 2022",
+  "source_index": 276,
+  "source_sha": "be092c31b26a28f0",
+  "issuer": "Walmart",
+  "company_folder": "Walmart",
+  "period": "january 31 2022",
+  "n_rows": 10,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Walgreens Boots Alliance, Inc. — Balance at August 31, 2020",
+  "source_index": 277,
+  "source_sha": "d7df25a1c0feac47",
+  "issuer": "Walgreens Boots Alliance",
+  "company_folder": "Walgreens Boots Alliance",
+  "period": "august 31 2020",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Walgreens Boots Alliance, Inc. — Balance at August 31, 2021",
+  "source_index": 278,
+  "source_sha": "91df3767752985d4",
+  "issuer": "Walgreens Boots Alliance",
+  "company_folder": "Walgreens Boots Alliance",
+  "period": "august 31 2021",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Walgreens Boots Alliance, Inc. — Balance at August 31, 2022",
+  "source_index": 279,
+  "source_sha": "1af522d53d43ebaa",
+  "issuer": "Walgreens Boots Alliance",
+  "company_folder": "Walgreens Boots Alliance",
+  "period": "august 31 2022",
+  "n_rows": 11,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Delta Air Lines, Inc. — Balance at December 31, 2021",
+  "source_index": 280,
+  "source_sha": "077e56835735b422",
+  "issuer": "Delta Air Lines",
+  "company_folder": "Delta Air Lines",
+  "period": "december 31 2021",
+  "n_rows": 5,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ },
+ {
+  "table": "Delta Air Lines, Inc. — Balance at December 31, 2022",
+  "source_index": 281,
+  "source_sha": "cc3df82e1290e9d2",
+  "issuer": "Delta Air Lines",
+  "company_folder": "Delta Air Lines",
+  "period": "december 31 2022",
+  "n_rows": 6,
+  "violated": [],
+  "status": {
+   "SE-01": "PASS",
+   "SE-02": "PASS",
+   "SE-03": "PASS"
+  },
+  "applicable": [
+   "SE-01",
+   "SE-02",
+   "SE-03"
+  ]
+ }
+]

@@ -1,0 +1,1078 @@
+kind	stmt	idx	title	sha
+FILE	BS			fb2391866085af0dbd98c921732830199d9c40c3a16c82aeae44a83c024701ff
+TABLE	BS	1	MasterCard — December 31, 2023	aceb6cd33a05b0a4
+TABLE	BS	2	MasterCard — December 31, 2022	591ba91ada6878bd
+TABLE	BS	3	FedEx — May 31, 2023	e5c779d2844d58b8
+TABLE	BS	4	FedEx — May 31, 2022	dcf2d6c46cda4a07
+TABLE	BS	5	Intel — Dec 31, 2022	fc4d71f9808fdd02
+TABLE	BS	6	Intel — Dec 25, 2021	13ddcd45a0c0da22
+TABLE	BS	7	Tesla — December 31, 2023	700c7250988b6ffa
+TABLE	BS	8	Tesla — December 31, 2022	3a0a856e71d7f829
+TABLE	BS	9	Berkshire Hathaway — December 31, 2023	03ddd40b465aaab9
+TABLE	BS	10	Berkshire Hathaway — December 31, 2022	a133c0f587866146
+TABLE	BS	11	Delta Air Lines — December 31, 2023	3df136841a11ec17
+TABLE	BS	12	Delta Air Lines — December 31, 2022	88b3e85fc9a47c5b
+TABLE	BS	13	Qualcomm — September 24, 2023	e4b5a73fce6e9975
+TABLE	BS	14	Qualcomm — September 25, 2022	9d75b0fe3f049c81
+TABLE	BS	15	Procter and Gamble — 2023	03437ada418ccde4
+TABLE	BS	16	Procter and Gamble — 2022	dda6b04758d0cc3d
+TABLE	BS	17	Zoom Video Communications — As of January 31, 2023	78cdd06e389b30fd
+TABLE	BS	18	Zoom Video Communications — As of January 31, 2022	472232d3762fc6b0
+TABLE	BS	19	Whirlpool — 2023	1de449fa99157d26
+TABLE	BS	20	Whirlpool — 2022	4443c698b5d30f1f
+TABLE	BS	21	Kellogg_s — 2023	c6d2384474e543bd
+TABLE	BS	22	Kellogg_s — 2022	6898fcce01b091d8
+TABLE	BS	23	NVIDIA — January 29, 2023	c5a2cc9459b9b4e8
+TABLE	BS	24	NVIDIA — January 30, 2022	b6fb6cebbaf08544
+TABLE	BS	25	General Motors — December 31, 2023	f5171307f5e29e00
+TABLE	BS	26	General Motors — December 31, 2022	6760e5e94f52718e
+TABLE	BS	27	HP — As of October 31, 2023	8ee9fc0794499005
+TABLE	BS	28	HP — As of October 31, 2022	81cf76559d22069d
+TABLE	BS	29	AbbVie — 2023	c7225c16baa4c830
+TABLE	BS	30	AbbVie — 2022	4cd587d8fa3f42bd
+TABLE	BS	31	Box — January 31, 2023	ebe0e667a007167e
+TABLE	BS	32	Box — January 31, 2022	2075ba1a4d97dd42
+TABLE	BS	33	Seagate Technology — June 30, 2023	e0a3f92cffb78c65
+TABLE	BS	34	Seagate Technology — July 1, 2022	7ed45f22c52abc2a
+TABLE	BS	35	Chevron — 2023	5162d99bd7202bdc
+TABLE	BS	36	Chevron — 2022	2c5eb765a0ddf551
+TABLE	BS	37	ATandT — December 31, 2023	1a774a298210ac30
+TABLE	BS	38	ATandT — December 31, 2022	4f661cc6fd437385
+TABLE	BS	39	NXP Semiconductors — As of December 31, 2023	f1884f218d72700f
+TABLE	BS	40	NXP Semiconductors — As of December 31, 2022	58fb34e5105460ee
+TABLE	BS	41	Microsoft — June 30, 2024	b72fc1d1f9c97deb
+TABLE	BS	42	Microsoft — June 30, 2023	7b3ecfa19ab002ba
+TABLE	BS	43	3M — 2023	b408db3d0c9e98bb
+TABLE	BS	44	3M — 2022	47936ae0ab74d14a
+TABLE	BS	45	DraftKings — December 31, 2023	e858a842fdf93c33
+TABLE	BS	46	DraftKings — December 31, 2022	72b84d23edbd7c58
+TABLE	BS	47	Etsy — 2023	8792e0f713ee88be
+TABLE	BS	48	Etsy — 2022	70d2357e0d5519ce
+TABLE	BS	49	Caterpillar — 2023	1c00d9b0a03a1620
+TABLE	BS	50	Caterpillar — 2022	9c9978e11cb5c926
+TABLE	BS	51	Costco — September 3, 2023	182ec5fd5ad3bb23
+TABLE	BS	52	Costco — August 28, 2022	147578847780bb86
+TABLE	BS	53	Luckin Coffee — 2022 RMB	17b1d9398f3b33ae
+TABLE	BS	54	Luckin Coffee — 2023 RMB	329d2cbca5a1c558
+TABLE	BS	55	Luckin Coffee — 2023 US$	5a231182d108bff6
+TABLE	BS	56	Broadcom — October 29, 2023	e407f7fc976285be
+TABLE	BS	57	Broadcom — October 30, 2022	cabae7eb2ae3d0de
+TABLE	BS	58	AMD — December 30, 2023	9c550cc644caf87d
+TABLE	BS	59	AMD — December 31, 2022	4f41ddabb55c6565
+TABLE	BS	60	Salesforce — January 31, 2023	23905e8d8ab0c290
+TABLE	BS	61	Salesforce — January 31, 2022	ba8beabafe92a7d5
+TABLE	BS	62	Texas Instruments — December 31, 2023	9fb9ad75d98fa3fd
+TABLE	BS	63	Texas Instruments — December 31, 2022	7b817c943459e037
+TABLE	BS	64	Block — December 31, 2023	d9f8388b47d159f5
+TABLE	BS	65	Block — December 31, 2022	0f3779c37c11d53f
+TABLE	BS	66	NIO — As of December 31, 2022 RMB	6e33368b23cda33f
+TABLE	BS	67	NIO — As of December 31, 2023 RMB	5346e102a4558580
+TABLE	BS	68	NIO — As of December 31, 2023 USD Note 2(e)	0d81700f4d49aca8
+TABLE	BS	69	Goldman Sachs — As of December 2023	65c48fc71dee2180
+TABLE	BS	70	Goldman Sachs — As of December 2022	ce5a22badc8fe895
+TABLE	BS	71	Allstate — December 31, 2023	1fe5083d6471ac08
+TABLE	BS	72	Allstate — December 31, 2022	3596a7a44fc46d82
+TABLE	BS	73	Johnson and Johnson — 2023	bf14274e6b64faf1
+TABLE	BS	74	Johnson and Johnson — 2022	61ae7d95243e81fe
+TABLE	BS	75	Coca-Cola — 2022	7ee24c2f1d35cd74
+TABLE	BS	76	Coca-Cola — 2021	c48f6a9eefe33ec8
+TABLE	BS	77	Merck — 2023	d7a2de835891003e
+TABLE	BS	78	Merck — 2022	eccd7aee7582ba3a
+TABLE	BS	79	Logitech — March 31, 2023	a636cf9538a075da
+TABLE	BS	80	Logitech — March 31, 2022	b57faffa554c0429
+TABLE	BS	81	Baxter International — 2023	821b537eba6a6624
+TABLE	BS	82	Baxter International — 2022	0b0941ffc34008b1
+TABLE	BS	83	Boston Scientific — As of December 31, 2023	c1090616b8421644
+TABLE	BS	84	Boston Scientific — As of December 31, 2022	0cfe246f2f1472af
+TABLE	BS	85	Home Depot — January 28, 2024	5231b7955c5770bd
+TABLE	BS	86	Home Depot — January 29, 2023	0a851e0344d4438e
+TABLE	BS	87	Visa — September 30, 2023	05b895edb6a0a5c5
+TABLE	BS	88	Visa — September 30, 2022	8996494823ee779b
+TABLE	BS	89	Alphabet (Google) — As of December 31, 2022	ea2e6eeafd3bc28d
+TABLE	BS	90	Alphabet (Google) — As of December 31, 2023	4d1a80f87cf0cf93
+TABLE	BS	91	Microchip Technology — March 31, 2023	cedc0db4949ae882
+TABLE	BS	92	Microchip Technology — March 31, 2022	62d35a6e19a61cee
+TABLE	BS	93	Netflix — As of December 31, 2023	f9730ec9db4f1142
+TABLE	BS	94	Netflix — As of December 31, 2022	ad6c2cc3d6d77027
+TABLE	BS	95	Robinhood — December 31, 2022	6b7f962a7b7b8cf9
+TABLE	BS	96	Robinhood — December 31, 2023	e4cf59c2b2642a22
+TABLE	BS	97	DuPont — December 31, 2023	51ac609101e796d9
+TABLE	BS	98	DuPont — December 31, 2022	49f7cc47522be9aa
+TABLE	BS	99	Walgreens Boots Alliance — 2023	f77fa3e09a2dbdcd
+TABLE	BS	100	Walgreens Boots Alliance — 2022	c9768d8f66f7f7f3
+TABLE	BS	101	Peloton — June 30, 2024	8facfe47fa2c74e5
+TABLE	BS	102	Peloton — June 30, 2023	98cecdc9729e63bc
+TABLE	BS	103	Palantir — As of December 31, 2023	4dce3992d0601e11
+TABLE	BS	104	Palantir — As of December 31, 2022	e2fb27d04d27e7fc
+TABLE	BS	105	ExxonMobil — December 31, 2023	898320ae61f54283
+TABLE	BS	106	ExxonMobil — December 31, 2022	2daf7c37cfd489ba
+TABLE	BS	107	Honeywell International — December 31, 2023	a6f97b84373daf39
+TABLE	BS	108	Honeywell International — December 31, 2022	6c5033a0c3204f20
+TABLE	BS	109	Boeing — December 31, 2023	cf9f81a475f502c0
+TABLE	BS	110	Boeing — December 31, 2022	24f85cab5f99b27b
+TABLE	BS	111	IBM — At December 31, 2023	92bdc9b562de79fe
+TABLE	BS	112	IBM — At December 31, 2022	bb005ff7db0bf5ad
+TABLE	BS	113	Ford Motor — December 31, 2022	aea6e35f5234e23e
+TABLE	BS	114	Ford Motor — December 31, 2023	cc2a738987c01b47
+TABLE	BS	115	Toyota — March 31, 2022	6132237fe081d28e
+TABLE	BS	116	Toyota — March 31, 2023	6d533fcbd4b2768d
+TABLE	BS	117	Walmart — As of January 31, 2023	7fbce15ca7dfcb4c
+TABLE	BS	118	Walmart — As of January 31, 2022	6c8172791cfc557e
+TABLE	BS	119	Amazon — December 31, 2022	56f8b36daf3c2b61
+TABLE	BS	120	Amazon — December 31, 2023	7455433be1ac3d92
+TABLE	BS	121	Lucid Motors — December 31, 2023	a425bf459519469e
+TABLE	BS	122	Lucid Motors — December 31, 2022	d90d970530732aaf
+TABLE	BS	123	Cisco Systems — July 29, 2023	6ce3244a63b9754c
+TABLE	BS	124	Cisco Systems — July 30, 2022	a7a241ed1c7f6626
+TABLE	BS	125	Best Buy — February 3, 2024	1f73a54405b91c8f
+TABLE	BS	126	Best Buy — January 28, 2023	09a81323049ac332
+TABLE	BS	127	Honda — March 31, 2023	73070b5211f46d25
+TABLE	BS	128	Honda — March 31, 2022	42785590465e8a1c
+TABLE	BS	129	Virgin Galactic — December 31, 2023	a378eb99ef503c31
+TABLE	BS	130	Virgin Galactic — December 31, 2022	4213e444dec35f7c
+TABLE	BS	131	Dell Technologies — February 3, 2023	26b961b0f0fb96db
+TABLE	BS	132	Dell Technologies — January 28, 2022	a67be575e1ea3074
+TABLE	BS	133	Roku — As of December 31, 2023	99d6a546e6ba1108
+TABLE	BS	134	Roku — As of December 31, 2022	1caa3c2db6e8b790
+TABLE	BS	135	Abbott Laboratories — December 31, 2023	01875ad0cd50b9fd
+TABLE	BS	136	Abbott Laboratories — December 31, 2022	1d9cc37bf2be88de
+TABLE	BS	137	UnitedHealth Group — December 31, 2023	fee8cc26dfd18e75
+TABLE	BS	138	UnitedHealth Group — December 31, 2022	14d4de53befd1fc8
+TABLE	BS	139	Corsair Gaming — December 31, 2023	aa99b23ad1f49923
+TABLE	BS	140	Corsair Gaming — December 31, 2022	963d837fc0aec946
+TABLE	BS	141	Snap — December 31, 2023	cece68e11ef68777
+TABLE	BS	142	Snap — December 31, 2022	8e9e257cb361d31d
+TABLE	BS	143	Uber — As of December 31, 2022	8c12793613d82309
+TABLE	BS	144	Uber — As of December 31, 2023	599b108b1ce59e58
+TABLE	BS	145	ON Semiconductor — December 31, 2023	12401bebe17da6ab
+TABLE	BS	146	ON Semiconductor — December 31, 2022	b768dba8bf05a314
+TABLE	BS	147	Morgan Stanley — At December 31, 2023	2cf7277301ee0d24
+TABLE	BS	148	Morgan Stanley — At December 31, 2022	10514f1d117f2bf5
+TABLE	BS	149	Pfizer — As of December 31, 2023	4b8181c958b178ee
+TABLE	BS	150	Pfizer — As of December 31, 2022	74282041d0782f2a
+TABLE	BS	151	Li Auto — As of December 31, 2022 RMB	d382d0b288b1bc50
+TABLE	BS	152	Li Auto — As of December 31, 2023 RMB	5390201d022aa1ea
+TABLE	BS	153	Li Auto — As of December 31, 2023 US$ Note 2(e)	9079588595459bd3
+TABLE	BS	154	JPMorgan Chase — 2023	3f472a95dec6c429
+TABLE	BS	155	JPMorgan Chase — 2022	04043becba05912c
+TABLE	BS	156	Oracle — May 31, 2023	95ea75bd94ba9664
+TABLE	BS	157	Oracle — May 31, 2022	b6b926bc2c415cb8
+TABLE	BS	158	Marriott — December 31, 2023	c4fce7dd3b2cc686
+TABLE	BS	159	Marriott — December 31, 2022	66861e3a3b39491d
+TABLE	BS	160	Dell — February 2, 2024	b3111a6a0329d46e
+TABLE	BS	161	Dell — February 3, 2023	67bbea011d40fae2
+TABLE	BS	162	Philip Morris — 2023	83bc15b7334f7f60
+TABLE	BS	163	Philip Morris — 2022	3d8d784ab9fb7602
+TABLE	BS	164	Lockheed Martin — December 31, 2023	216706171366eb13
+TABLE	BS	165	Lockheed Martin — December 31, 2022	efeacac0fafe6507
+TABLE	BS	166	Apple — September 30, 2023	5c34dc752242e9c4
+TABLE	BS	167	Apple — September 24, 2022	55f6ab336659e4d2
+TABLE	BS	168	Starbucks — Oct 1, 2023	eb0fc9235044e4ce
+TABLE	BS	169	Starbucks — Oct 2, 2022	5e8bb51dac8a0a10
+TABLE	BS	170	PepsiCo — 2023	d2ff218b385456c7
+TABLE	BS	171	PepsiCo — 2022	f0b4a3c098c82aa6
+TABLE	BS	172	Adobe — December 1, 2023	c9336b94196ea413
+TABLE	BS	173	Adobe — December 2, 2022	688e235d42aa1e56
+TABLE	BS	174	McDonald_s — December 31, 2022	51d2c55373e267de
+TABLE	BS	175	McDonald_s — 2021	a98f6636ba8920a9
+TABLE	BS	176	Pinduoduo — 2022 RMB	76e38beaed060622
+TABLE	BS	177	Pinduoduo — 2023 RMB	ef51fe30e7f19409
+TABLE	BS	178	Pinduoduo — 2023 US$	f6d4956cd748821e
+TABLE	BS	179	Applied Materials — October 29, 2023	9c3e5e7c27b3951c
+TABLE	BS	180	Applied Materials — October 30, 2022	79d4ad084caf02d0
+TABLE	BS	181	Meta Platforms — December 31, 2023	dcba7dd758ff4ee8
+TABLE	BS	182	Meta Platforms — December 31, 2022	c53480b478709ed5
+TABLE	BS	183	American Express — December 31, 2023	948c6a6c12be6da7
+TABLE	BS	184	American Express — December 31, 2022	5c809f50b6c4d48c
+TABLE	BS	185	Take-Two Interactive — March 31, 2023	6ad3cbed372f4527
+TABLE	BS	186	Take-Two Interactive — March 31, 2022	35abc6bcb8714267
+TABLE	BS	187	Target — February 3, 2024	1137dd01d9fcda09
+TABLE	BS	188	Target — January 28, 2023	9958771792a8ad74
+TABLE	BS	189	Bank of America — December 31, 2023	fdd0859e55c9fef5
+TABLE	BS	190	Bank of America — December 31, 2022	7550fc422fed9eed
+TABLE	BS	191	Eli Lilly — December 31, 2023	8914c43759783798
+TABLE	BS	192	Eli Lilly — December 31, 2022	171ed902ad77918a
+TABLE	BS	193	Disney — September 30, 2023	d9910e4d665346ff
+TABLE	BS	194	Disney — October 1, 2022	2b3643d1f87572bb
+TABLE	BS	195	General Electric — 2023	f00538e4dfd78634
+TABLE	BS	196	General Electric — 2022	11acc8e44b5ea72d
+TABLE	BS	197	Lyft — December 31, 2023	31b7cfbab3072801
+TABLE	BS	198	Lyft — December 31, 2022	b1d12cf01dc2cba6
+TABLE	BS	199	Electronic Arts — March 31, 2023	4d09373b95095752
+TABLE	BS	200	Electronic Arts — March 31, 2022	18f54d5963ea5ee6
+TABLE	BS	201	Nike — May 31, 2023	94069bf71d594aad
+TABLE	BS	202	Nike — May 31, 2022	2aa85b2df05a4393
+TABLE	BS	203	Asana — As of January 31, 2023	4189fffd739bf6c9
+TABLE	BS	204	Asana — As of January 31, 2022	7bc4d094b8e82815
+FILE	CF			e76681157b1d4085e0ae21bfe1f5e288488c6761020a8ff35e0b34307dc64bcb
+TABLE	CF	1	MasterCard — For the Years Ended December 31, 2023	6be748a11c12238e
+TABLE	CF	2	MasterCard — For the Years Ended December 31, 2022	97dd38afc15506b6
+TABLE	CF	3	MasterCard — For the Years Ended December 31, 2021	19a91c7bdc203bf5
+TABLE	CF	4	FedEx — 2023	8064366abfae2875
+TABLE	CF	5	FedEx — 2022	82bcb6f465d3069a
+TABLE	CF	6	FedEx — 2021	775bc2d9743b5e5c
+TABLE	CF	7	Intel — Dec 31, 2022	1e7f8208e39a0b1f
+TABLE	CF	8	Intel — Dec 25, 2021	58d773c042b78866
+TABLE	CF	9	Intel — Dec 26, 2020	27724e3e0c354a21
+TABLE	CF	10	Tesla — Year Ended December 31, 2023	895add6dc0680d4f
+TABLE	CF	11	Tesla — Year Ended December 31, 2022	62b4969da19125e0
+TABLE	CF	12	Tesla — Year Ended December 31, 2021	443d95fb8455eea2
+TABLE	CF	13	Berkshire Hathaway — Year Ended December 31, 2023	092b2f22b844f98e
+TABLE	CF	14	Berkshire Hathaway — Year Ended December 31, 2022	832683f55148cddd
+TABLE	CF	15	Berkshire Hathaway — Year Ended December 31, 2021	4982b371b42cf844
+TABLE	CF	16	Delta Air Lines — Year Ended December 31, 2023	d7a29355362e4ae8
+TABLE	CF	17	Delta Air Lines — Year Ended December 31, 2022	d4618cc238730f91
+TABLE	CF	18	Delta Air Lines — Year Ended December 31, 2021	ddefa66758e2d453
+TABLE	CF	19	Qualcomm — September 24, 2023	305bb08ad28f6029
+TABLE	CF	20	Qualcomm — September 25, 2022	9435cfcc1b9a6c0e
+TABLE	CF	21	Qualcomm — September 26, 2021	0df6eb84cc404fa2
+TABLE	CF	22	Procter and Gamble — 2023	4c3d5629462a781c
+TABLE	CF	23	Procter and Gamble — 2022	1a88765410df5460
+TABLE	CF	24	Procter and Gamble — 2021	3af389960bae6607
+TABLE	CF	25	Zoom Video Communications — Year Ended January 31, 2023	7135628090527bf3
+TABLE	CF	26	Zoom Video Communications — Year Ended January 31, 2022	957ce7db645b5ac1
+TABLE	CF	27	Zoom Video Communications — Year Ended January 31, 2021	7c1cda4638583d50
+TABLE	CF	28	Whirlpool — 2023	01701e7850a64fbf
+TABLE	CF	29	Whirlpool — 2022	438753fbbb293c16
+TABLE	CF	30	Whirlpool — 2021	18ee61abc18cd99a
+TABLE	CF	31	Kellogg_s — 2023	badfc64c1f3570a6
+TABLE	CF	32	Kellogg_s — 2022	5a69690b571538b4
+TABLE	CF	33	Kellogg_s — 2021	259c08d732fb9691
+TABLE	CF	34	NVIDIA — January 29, 2023	e1fb7082e7f7d3ab
+TABLE	CF	35	NVIDIA — January 30, 2022	fab3077f34518b58
+TABLE	CF	36	NVIDIA — January 31, 2021	305741ed04aa3ac8
+TABLE	CF	37	General Motors — 2023	5730dc1a201e1c06
+TABLE	CF	38	General Motors — 2022	7555360c24e2fc04
+TABLE	CF	39	General Motors — 2021	c034ac1cdc9f0272
+TABLE	CF	40	HP — 2023	2c57229c7bfd4b23
+TABLE	CF	41	HP — 2022	b767d057f3a28099
+TABLE	CF	42	HP — 2021	6bea802cd1ab7568
+TABLE	CF	43	AbbVie — 2023	6d429a3a1ec66ba4
+TABLE	CF	44	AbbVie — 2022	42551fdfce4cd099
+TABLE	CF	45	AbbVie — 2021	e43b62394e9d43ad
+TABLE	CF	46	Box — Year Ended January 31, 2023	84f931fd66daebaf
+TABLE	CF	47	Box — Year Ended January 31, 2022	6c29a31463c56392
+TABLE	CF	48	Box — Year Ended January 31, 2021	8f24c0afba9471ab
+TABLE	CF	49	Seagate Technology — June 30, 2023	c61a92f98676bd59
+TABLE	CF	50	Seagate Technology — July 1, 2022	5db97073835449c8
+TABLE	CF	51	Seagate Technology — July 2, 2021	966e5e4d8bce8b11
+TABLE	CF	52	Chevron — Year ended December 31, 2023	d37e1f0a33df7051
+TABLE	CF	53	Chevron — Year ended December 31, 2022	e45f49aaa15c6e00
+TABLE	CF	54	Chevron — Year ended December 31, 2021	adbf2fc0fdf80802
+TABLE	CF	55	ATandT — 2023	8e5f3ae6412a97e9
+TABLE	CF	56	ATandT — 2022	539649ba75f32a44
+TABLE	CF	57	ATandT — 2021	2ad6d49424339d2c
+TABLE	CF	58	NXP Semiconductors — 2023	18ee09133536ab4c
+TABLE	CF	59	NXP Semiconductors — 2022	83e7171c8cd891d5
+TABLE	CF	60	NXP Semiconductors — 2021	c355244912192983
+TABLE	CF	61	Microsoft — 2024	f0a98cea8469f648
+TABLE	CF	62	Microsoft — 2023	4c4bed1bc342766b
+TABLE	CF	63	Microsoft — 2022	3115f9e7c7abd1bf
+TABLE	CF	64	3M — 2023	60ab60bb8e79c698
+TABLE	CF	65	3M — 2022	9eef9dbe33d36f91
+TABLE	CF	66	3M — 2021	73b79f3e0f126370
+TABLE	CF	67	DraftKings — Year ended December 31, 2023	bdc669ec047bf902
+TABLE	CF	68	DraftKings — Year ended December 31, 2022	1cf7fda331ba8360
+TABLE	CF	69	DraftKings — Year ended December 31, 2021	60abbb268423c904
+TABLE	CF	70	Etsy — 2023	4ce4926bf494874c
+TABLE	CF	71	Etsy — 2022	f9d671477e5a2ec0
+TABLE	CF	72	Etsy — 2021	d747e51949c652f2
+TABLE	CF	73	Caterpillar — 2023	075cfd16c3008eeb
+TABLE	CF	74	Caterpillar — 2022	b53e2956a55a3235
+TABLE	CF	75	Caterpillar — 2021	adddceeb01c3feb7
+TABLE	CF	76	Costco — 53 Weeks Ended September 3, 2023	f74cef05c17c698f
+TABLE	CF	77	Costco — 52 Weeks Ended August 28, 2022	cb512d0ddd07cc54
+TABLE	CF	78	Costco — 52 Weeks Ended August 29, 2021	99941f74a9f99ccf
+TABLE	CF	79	Luckin Coffee — 2021 RMB	860d1c5066518789
+TABLE	CF	80	Luckin Coffee — 2022 RMB	56b79e9abce99127
+TABLE	CF	81	Luckin Coffee — 2023 RMB	2bb6d190c87388c7
+TABLE	CF	82	Luckin Coffee — 2023 US$	3c8376b36669f8ed
+TABLE	CF	83	Broadcom — October 29, 2023	81ec83d630d24419
+TABLE	CF	84	Broadcom — October 30, 2022	030b8791cad4b3b6
+TABLE	CF	85	Broadcom — October 31, 2021	1df7557d71053f52
+TABLE	CF	86	AMD — December 30, 2023	9d6e8f1cb1d3a257
+TABLE	CF	87	AMD — December 31, 2022	24cf3ea03a62c4ac
+TABLE	CF	88	AMD — December 25, 2021	ba3ba5eb3e01e22a
+TABLE	CF	89	Salesforce — Fiscal Year Ended January 31, 2023	7c427b55e66204a3
+TABLE	CF	90	Salesforce — Fiscal Year Ended January 31, 2022	fd43b17ef022a3de
+TABLE	CF	91	Salesforce — Fiscal Year Ended January 31, 2021	61c9a649715da939
+TABLE	CF	92	Texas Instruments — 2023	edfba9cfe6b87f27
+TABLE	CF	93	Texas Instruments — 2022	3911feca765e69d3
+TABLE	CF	94	Texas Instruments — 2021	205d2227d8e4fde1
+TABLE	CF	95	Block — Year Ended December 31, 2023	19a5fc85591516e4
+TABLE	CF	96	Block — Year Ended December 31, 2022	90bd4575eb030fae
+TABLE	CF	97	Block — Year Ended December 31, 2021	be66e4d8b61587d7
+TABLE	CF	98	NIO — 2021 RMB	8c2409900e04a893
+TABLE	CF	99	NIO — 2022 RMB	cdaea71ff563b3de
+TABLE	CF	100	NIO — 2023 RMB	015731971802b413
+TABLE	CF	101	NIO — 2023 USD	f2a8d88f4d8e7d61
+TABLE	CF	102	Goldman Sachs — Year Ended December 2023	ce3254323b8e7d36
+TABLE	CF	103	Goldman Sachs — Year Ended December 2022	b8787373b0b00ae6
+TABLE	CF	104	Goldman Sachs — Year Ended December 2021	5a8296af9266b541
+TABLE	CF	105	Allstate — Years Ended December 31, 2023	76fdb700b2f211c4
+TABLE	CF	106	Allstate — Years Ended December 31, 2022	156fb961f2aa9726
+TABLE	CF	107	Allstate — Years Ended December 31, 2021	1a893ed166af76b2
+TABLE	CF	108	Coca-Cola — 2022	526d54a57c3a2c02
+TABLE	CF	109	Coca-Cola — 2021	741375e7188243d2
+TABLE	CF	110	Coca-Cola — 2020	158c01b6c80db5f5
+TABLE	CF	111	Merck — 2023	c039d9170ad2efcd
+TABLE	CF	112	Merck — 2022	51ab7267028dbc16
+TABLE	CF	113	Merck — 2021	5f5004d874a5cd0a
+TABLE	CF	114	Logitech — 2023	f3dce3ebdf41fec8
+TABLE	CF	115	Logitech — 2022	4566e8ed91825952
+TABLE	CF	116	Logitech — 2021	52f0e8fd443e1605
+TABLE	CF	117	Baxter International — 2023	a06b093061ae0bec
+TABLE	CF	118	Baxter International — 2022	dcb36d2127a017c6
+TABLE	CF	119	Baxter International — 2021	0046a919508732d5
+TABLE	CF	120	Boston Scientific — Year Ended December 31, 2023	19dbc9027f6cbaee
+TABLE	CF	121	Boston Scientific — Year Ended December 31, 2022	1dd2282489fe7ba8
+TABLE	CF	122	Boston Scientific — Year Ended December 31, 2021	2e8111a6443f51f2
+TABLE	CF	123	Home Depot — Fiscal 2023	668c700cc1174542
+TABLE	CF	124	Home Depot — Fiscal 2022	cf2e51827d5fedfd
+TABLE	CF	125	Home Depot — Fiscal 2021	0b9d2cf63ccc1dc4
+TABLE	CF	126	Visa — 2023	ed3e943914f3ebb3
+TABLE	CF	127	Visa — 2022	87606fd361e90c9e
+TABLE	CF	128	Visa — 2021	c689fe28fdd8e91d
+TABLE	CF	129	Alphabet (Google) — 2021	d51b011652c9974c
+TABLE	CF	130	Alphabet (Google) — 2022	432cc146be0d6a34
+TABLE	CF	131	Alphabet (Google) — 2023	39451de05d270c4a
+TABLE	CF	132	Microchip Technology — 2023	4c495a7feb19b53b
+TABLE	CF	133	Microchip Technology — 2022	5b71e1c1284a8a29
+TABLE	CF	134	Microchip Technology — 2021	d0ade5f7e853259f
+TABLE	CF	135	Netflix — 2023	d4156682cdb1944d
+TABLE	CF	136	Netflix — 2022	9a9cf4f1532d054c
+TABLE	CF	137	Netflix — 2021	5908bd75c22075aa
+TABLE	CF	138	Robinhood — 2021	9da77b54f2d29ec6
+TABLE	CF	139	Robinhood — 2022	6ee8696f0fd62ec2
+TABLE	CF	140	Robinhood — 2023	a83bf01ec5144a10
+TABLE	CF	141	DuPont — 2023	211af95fede2288d
+TABLE	CF	142	DuPont — 2022	b3493bd98fd1b763
+TABLE	CF	143	DuPont — 2021	5fbac685a66ef752
+TABLE	CF	144	Walgreens Boots Alliance — 2023	28c07ee8ce10d0f1
+TABLE	CF	145	Walgreens Boots Alliance — 2022	c74294e0e7aa3cdc
+TABLE	CF	146	Walgreens Boots Alliance — 2021	a9657848957c1d03
+TABLE	CF	147	Peloton — 2024	816f0a29d877eb48
+TABLE	CF	148	Peloton — 2023	dd9ae7ba719e88fd
+TABLE	CF	149	Peloton — 2022	50988e666c156642
+TABLE	CF	150	Palantir — Years Ended December 31, 2023	f8e53cf2c65ba0d9
+TABLE	CF	151	Palantir — Years Ended December 31, 2022	853b7dd6cf16ea2c
+TABLE	CF	152	Palantir — Years Ended December 31, 2021	74c418e2e120cf38
+TABLE	CF	153	ExxonMobil — 2023	8f85f1a04a006696
+TABLE	CF	154	ExxonMobil — 2022	46fb5ee90c92f08e
+TABLE	CF	155	ExxonMobil — 2021	07363212d8fe3c15
+TABLE	CF	156	Honeywell International — 2023	557ff1e173494c66
+TABLE	CF	157	Honeywell International — 2022	4540c512a1a21d09
+TABLE	CF	158	Honeywell International — 2021	1b268abbc2ee0434
+TABLE	CF	159	Boeing — 2023	1f4e53e8b0698b31
+TABLE	CF	160	Boeing — 2022	cbe7ae0066369ac7
+TABLE	CF	161	Boeing — 2021	cbe2eed9bd4806da
+TABLE	CF	162	IBM — 2023	0e9680cee0c27732
+TABLE	CF	163	IBM — 2022	f53669cc283fcb61
+TABLE	CF	164	IBM — 2021	1e94ddd499127340
+TABLE	CF	165	Ford Motor — 2021	b9bf70c44c5b0b0e
+TABLE	CF	166	Ford Motor — 2022	aba4011896eefbc5
+TABLE	CF	167	Ford Motor — 2023	81ba6e5a8d4d1613
+TABLE	CF	168	Toyota — For the year ended March 31, 2021	2b3a6f1e06a6d563
+TABLE	CF	169	Toyota — For the year ended March 31, 2022	ea09f0e0511896c4
+TABLE	CF	170	Toyota — For the year ended March 31, 2023	3f3fe6002d35938d
+TABLE	CF	171	Walmart — Fiscal Year Ended January 31, 2023	54e49a8f2a478195
+TABLE	CF	172	Walmart — Fiscal Year Ended January 31, 2022	7546c717e6fa7a39
+TABLE	CF	173	Walmart — Fiscal Year Ended January 31, 2021	b15c2d8c5bdb7624
+TABLE	CF	174	Amazon — 2021	a271e703309c4f2f
+TABLE	CF	175	Amazon — 2022	2c8dd7644e6c0899
+TABLE	CF	176	Amazon — 2023	18d8ee2a6fc13187
+TABLE	CF	177	Cisco Systems — July 29, 2023	fe84e861ec5312ff
+TABLE	CF	178	Cisco Systems — July 30, 2022	2fb75099cd7b8313
+TABLE	CF	179	Cisco Systems — July 31, 2021	ceb79d879f801467
+TABLE	CF	180	Best Buy — February 3, 2024	2f2098b1a438a4f9
+TABLE	CF	181	Best Buy — January 28, 2023	b5c2684358d7af1e
+TABLE	CF	182	Best Buy — January 29, 2022	8e46b234e2d8b44d
+TABLE	CF	183	Honda — 2023	1080a4639189c5bd
+TABLE	CF	184	Honda — 2022	de4825a74235af5b
+TABLE	CF	185	Honda — 2021	ec728999babc6d6e
+TABLE	CF	186	Virgin Galactic — 2023	b7470b65f0db9b6d
+TABLE	CF	187	Virgin Galactic — 2022	6f785b09fde8c6e6
+TABLE	CF	188	Virgin Galactic — 2021	2292567ee2aa3c02
+TABLE	CF	189	Dell Technologies — February 3, 2023	9878046e0eb262b1
+TABLE	CF	190	Dell Technologies — January 28, 2022	4356f7902df7a84b
+TABLE	CF	191	Dell Technologies — January 29, 2021	d504d0400549778b
+TABLE	CF	192	Roku — 2023	01383fa08f7ed7f1
+TABLE	CF	193	Roku — 2022	0cd4ee482ed78223
+TABLE	CF	194	Roku — 2021	e691ea418a15eee0
+TABLE	CF	195	Abbott Laboratories — 2023	dfb6957832bf33c5
+TABLE	CF	196	Abbott Laboratories — 2022	06190a2afd6d9e53
+TABLE	CF	197	Abbott Laboratories — 2021	776a37bea0a9cd1b
+TABLE	CF	198	UnitedHealth Group — 2023	7ca5764dd79cff7e
+TABLE	CF	199	UnitedHealth Group — 2022	3abb23a15e3e9856
+TABLE	CF	200	UnitedHealth Group — 2021	b632b94570f2bdc8
+TABLE	CF	201	Corsair Gaming — 2023	d241315a1ca22c33
+TABLE	CF	202	Corsair Gaming — 2022	235bd8f36aa905ae
+TABLE	CF	203	Corsair Gaming — 2021	24eda7c7de12514f
+TABLE	CF	204	Snap — 2023	9182b04b818d2051
+TABLE	CF	205	Snap — 2022	01bef58986865ab2
+TABLE	CF	206	Snap — 2021	9d748fc23befcf83
+TABLE	CF	207	Uber — Year Ended December 31, 2021	3f608a2b1447049e
+TABLE	CF	208	Uber — Year Ended December 31, 2022	be29aa7c942f333b
+TABLE	CF	209	Uber — Year Ended December 31, 2023	7eb0fb3d03dd25fc
+TABLE	CF	210	ON Semiconductor — 2023	93c291d021fc069a
+TABLE	CF	211	ON Semiconductor — 2022	777e7ab61d855146
+TABLE	CF	212	ON Semiconductor — 2021	e770fbc85f60f8f3
+TABLE	CF	213	Morgan Stanley — 2023	507e93271626bcf3
+TABLE	CF	214	Morgan Stanley — 2022	a422f69abc26e801
+TABLE	CF	215	Morgan Stanley — 2021	f5a620b896d46bb4
+TABLE	CF	216	Pfizer — Year Ended December 31, 2023	0c251fc7cc7843c2
+TABLE	CF	217	Pfizer — Year Ended December 31, 2022	fbfa0561fca12bfb
+TABLE	CF	218	Pfizer — Year Ended December 31, 2021	7c157059a9802f60
+TABLE	CF	219	Li Auto — 2021 RMB	18bca191b6f9112f
+TABLE	CF	220	Li Auto — 2022 RMB	5ee36119d1d78839
+TABLE	CF	221	Li Auto — 2023 RMB	0b4b7156ad3c5761
+TABLE	CF	222	Li Auto — 2023 US$ Note 2(e)	d10536b0f90e4fc6
+TABLE	CF	223	JPMorgan Chase — Year ended December 31, 2023	272d647716c2f3a1
+TABLE	CF	224	JPMorgan Chase — Year ended December 31, 2022	2f40066696c15ba5
+TABLE	CF	225	JPMorgan Chase — Year ended December 31, 2021	f7efe2bc8d960bb2
+TABLE	CF	226	Oracle — 2023	b04e5e0e485646c1
+TABLE	CF	227	Oracle — 2022	b0dfc9cff20f0452
+TABLE	CF	228	Oracle — 2021	15ed95faaf34fbc4
+TABLE	CF	229	Marriott — 2023	a10dda9c1f7aab78
+TABLE	CF	230	Marriott — 2022	7a1f389e9a0984bd
+TABLE	CF	231	Marriott — 2021	746d2bb32f12c9e9
+TABLE	CF	232	Dell — February 2, 2024	deaea5e98722d2d9
+TABLE	CF	233	Dell — February 3, 2023	a2e2052512d41d07
+TABLE	CF	234	Dell — January 28, 2022	bb186a4702da2568
+TABLE	CF	235	Philip Morris — 2023	a861eba5363fb427
+TABLE	CF	236	Philip Morris — 2022	6b47bf113354605a
+TABLE	CF	237	Philip Morris — 2021	51d33aaef9bf2a72
+TABLE	CF	238	Lockheed Martin — 2023	34d34103892cdfbf
+TABLE	CF	239	Lockheed Martin — 2022	2087177ed12eb3fa
+TABLE	CF	240	Lockheed Martin — 2021	2ed303f2b7da6d49
+TABLE	CF	241	Apple — September 30, 2023	592cdf30614013d2
+TABLE	CF	242	Apple — September 24, 2022	64b81628bf733d24
+TABLE	CF	243	Apple — September 25, 2021	2dd5bc6fdee07754
+TABLE	CF	244	Starbucks — Oct 1, 2023	a5b344b65a592a9f
+TABLE	CF	245	Starbucks — Oct 2, 2022	9a54e93bd3b0f7fd
+TABLE	CF	246	Starbucks — Oct 3, 2021	e1e016b2420b0898
+TABLE	CF	247	PepsiCo — 2023	084ca9a9cd7ec3ea
+TABLE	CF	248	PepsiCo — 2022	edf3d575784a0db3
+TABLE	CF	249	PepsiCo — 2021	90ab555a0b56d2f5
+TABLE	CF	250	Adobe — December 1, 2023	485c2f4366192084
+TABLE	CF	251	Adobe — December 2, 2022	3286a7d0c6db4a39
+TABLE	CF	252	Adobe — December 3, 2021	428baac87c679bb3
+TABLE	CF	253	McDonald_s — 2022	27607a41f44f78a9
+TABLE	CF	254	McDonald_s — 2021	4caf81ccf99bfd6a
+TABLE	CF	255	McDonald_s — 2020	65dfaf206f045ccd
+TABLE	CF	256	Pinduoduo — 2021 RMB	bf5b340b38964ce5
+TABLE	CF	257	Pinduoduo — 2022 RMB	316c72ad7b2b03c1
+TABLE	CF	258	Pinduoduo — 2023 RMB	a821413c13b53f58
+TABLE	CF	259	Pinduoduo — 2023 US$	d0a9359ff1794908
+TABLE	CF	260	Applied Materials — 2023	5c108d2200cf12a7
+TABLE	CF	261	Applied Materials — 2022	bf223fafe4b47faa
+TABLE	CF	262	Applied Materials — 2021	5afea19bab3406fa
+TABLE	CF	263	Meta Platforms — 2023	4f21e7879830abaf
+TABLE	CF	264	Meta Platforms — 2022	c01eb358c0edab5d
+TABLE	CF	265	Meta Platforms — 2021	4cefb5e77f348dcc
+TABLE	CF	266	American Express — 2023	de33585486175117
+TABLE	CF	267	American Express — 2022	9c2f812e97bff2ae
+TABLE	CF	268	American Express — 2021	e5a2e5c24dabdf08
+TABLE	CF	269	Take-Two Interactive — 2023	1e6ed0a243f52206
+TABLE	CF	270	Take-Two Interactive — 2022	b75ec6a816caff2e
+TABLE	CF	271	Take-Two Interactive — 2021	9c7fbdad72102838
+TABLE	CF	272	Target — 2023	a704be6a51cae51a
+TABLE	CF	273	Target — 2022	b789a9a5343e0295
+TABLE	CF	274	Target — 2021	470aa4c4b40e50b8
+TABLE	CF	275	Bank of America — 2023	2e82ba367dc7e6c4
+TABLE	CF	276	Bank of America — 2022	66d26cbd3cafa9bb
+TABLE	CF	277	Bank of America — 2021	7029bd7d724a56bd
+TABLE	CF	278	Eli Lilly — 2023	c43817c6c367fa22
+TABLE	CF	279	Eli Lilly — 2022	43b14674cb9dcd94
+TABLE	CF	280	Eli Lilly — 2021	4f9cc813a33ed3e1
+TABLE	CF	281	Disney — 2023	5ce3af96ba497f52
+TABLE	CF	282	Disney — 2022	73d9e8523d86d261
+TABLE	CF	283	Disney — 2021	dd8ba7f704881522
+TABLE	CF	284	General Electric — 2023	d0b971be4e2922de
+TABLE	CF	285	General Electric — 2022	b12714d2545780f2
+TABLE	CF	286	General Electric — 2021	6c59b9f1caf18bef
+TABLE	CF	287	Lyft — 2023	4580cb1ebcac22e8
+TABLE	CF	288	Lyft — 2022	d3ffb5596eebe70a
+TABLE	CF	289	Lyft — 2021	5136a274458e24bf
+TABLE	CF	290	Electronic Arts — Year Ended March 31, 2023	539cc8a7cf38f0a4
+TABLE	CF	291	Electronic Arts — Year Ended March 31, 2022	b2d03e0e785bb0f0
+TABLE	CF	292	Electronic Arts — Year Ended March 31, 2021	e5a05f9dee3527d4
+TABLE	CF	293	Nike — 2023	80dfa456db72f152
+TABLE	CF	294	Nike — 2022	85d531f9ab53afab
+TABLE	CF	295	Nike — 2021	04d838afd0b8f684
+TABLE	CF	296	Asana — Year Ended January 31, 2023	d4950f29e136e4d5
+TABLE	CF	297	Asana — Year Ended January 31, 2022	7c5a62c7a83657c4
+TABLE	CF	298	Asana — Year Ended January 31, 2021	3d78e752e6cee886
+FILE	SE			91540b3af8f5fbf86b408ae936e6ecd075b929e34480f148096b28105a8dbefe
+TABLE	SE	1	MasterCard — Balance at December 31, 2020	c2598a4358032358
+TABLE	SE	2	MasterCard — Balance at December 31, 2021	71d9a3470d16a662
+TABLE	SE	3	MasterCard — Balance at December 31, 2022	a74152fc493ddfcf
+TABLE	SE	4	3M Company — Balance at December 31, 2020	d5d876a1d9df3524
+TABLE	SE	5	3M Company — Balance at December 31, 2021	076d5d10c4a20fc2
+TABLE	SE	6	3M Company — Balance at December 31, 2022	9a68a11bd203f9f0
+TABLE	SE	7	AMD — Balance at December 25, 2021	89a6b5a491c0bdc5
+TABLE	SE	8	AMD — Balance at December 31, 2022	6ca3b088cb046819
+TABLE	SE	9	AMD — Balance at December 30, 2023	dad80f43fbd402bc
+TABLE	SE	10	AT&T — Balance at 2021	09b4cc98ab264f0d
+TABLE	SE	11	AT&T — Balance at 2022	a91ae8f8b6ace0e2
+TABLE	SE	12	AT&T — Balance at 2023	ae4a14164e48a65b
+TABLE	SE	13	AbbVie — Balance at December 31, 2020	4a3b087d8978c20e
+TABLE	SE	14	AbbVie — Balance at December 31, 2021	2ef633a019a59c05
+TABLE	SE	15	AbbVie — Balance at December 31, 2022	291a81108b62f5a8
+TABLE	SE	16	Apple Inc. — Balance at September 25, 2021	0898a2b12916eeb1
+TABLE	SE	17	Apple Inc. — Balance at September 24, 2022	11b569ddd9ae8acd
+TABLE	SE	18	Apple Inc. — Balance at September 30, 2023	6144c7e9c79b1784
+TABLE	SE	19	Amazon.com, Inc. — Balance as of January 1, 2021	57231e053effd4d5
+TABLE	SE	20	Amazon.com, Inc. — Balance as of December 31, 2021	0b5aeacf4a07b7c1
+TABLE	SE	21	Amazon.com, Inc. — Balance as of December 31, 2022	b5b277a3a1bc342a
+TABLE	SE	22	Alphabet Inc. — Balance as of December 31, 2020	580b31916d1f9eb2
+TABLE	SE	23	Alphabet Inc. — Balance as of December 31, 2021	316fc617df6d2fc4
+TABLE	SE	24	Alphabet Inc. — Balance as of December 31, 2022	ff478a96e7a20050
+TABLE	SE	25	The Allstate Corporation — Balance at 2021	993c47f8dc223159
+TABLE	SE	26	The Allstate Corporation — Balance at 2022	b5b7bb07febc87ff
+TABLE	SE	27	The Allstate Corporation — Balance at 2023	54b347c838a6c213
+TABLE	SE	28	Adobe Inc. — Balance at November 27, 2020	9e6447695371f997
+TABLE	SE	29	Adobe Inc. — Balance at December 3, 2021	56c79b84c68b9232
+TABLE	SE	30	Adobe Inc. — Balance at December 2, 2022	89003d35e38d43b0
+TABLE	SE	31	Abbott Laboratories — Balance at 2021	e2f1a5c8b0a04960
+TABLE	SE	32	Abbott Laboratories — Balance at 2022	c67a03112614067a
+TABLE	SE	33	Abbott Laboratories — Balance at 2023	804d6d6b9e074e54
+TABLE	SE	34	Asana, Inc. — Balance at January 31, 2021	933e1562f78957e9
+TABLE	SE	35	Asana, Inc. — Balance at January 31, 2022	4a43b1e52e6364d4
+TABLE	SE	36	Applied Materials, Inc. — Balance at October 25, 2020	828601245dc9428a
+TABLE	SE	37	Applied Materials, Inc. — Balance at October 31, 2021	f409f8c26ae56320
+TABLE	SE	38	Applied Materials, Inc. — Balance at October 30, 2022	5e10c0c3ef0d0996
+TABLE	SE	39	Berkshire Hathaway Inc. — Balance at December 31, 2020	9aabc6d2c390a6c8
+TABLE	SE	40	Berkshire Hathaway Inc. — Balance at December 31, 2021	e3cb552ee18d29cf
+TABLE	SE	41	Berkshire Hathaway Inc. — Balance at December 31, 2022	29b327587dc1051c
+TABLE	SE	42	Baxter International Inc. — Balance as of January 1, 2021	196ceed13e8d7866
+TABLE	SE	43	Baxter International Inc. — Balance as of December 31, 2021	ffefb1d57bb04cca
+TABLE	SE	44	Baxter International Inc. — Balance as of December 31, 2022	da1dac2bb2366b7f
+TABLE	SE	45	Bank of America Corporation — Balance at December 31, 2020	b7c044263154f7ed
+TABLE	SE	46	Bank of America Corporation — Balance at December 31, 2021	c52ecb5846a9a2ef
+TABLE	SE	47	Bank of America Corporation — Balance at December 31, 2022	22eba1df4b32fcbe
+TABLE	SE	48	Best Buy — Balances as of January 30, 2021	0e8f7f8a517cfe99
+TABLE	SE	49	Best Buy — Balances as of January 29, 2022	a7abc758c22e8fae
+TABLE	SE	50	Best Buy — Balances as of January 28, 2023	2039cf9e2975232e
+TABLE	SE	51	The Boeing Company — Balance at January 1, 2021	83432ede0e74932d
+TABLE	SE	52	The Boeing Company — Balance at December 31, 2021	6d1e95143db32e45
+TABLE	SE	53	The Boeing Company — Balance at December 31, 2022	fd4c6fa56f530889
+TABLE	SE	54	Block, Inc. — Balance at December 31, 2020	03e03cd0a44c8c4f
+TABLE	SE	55	Block, Inc. — Balance at December 31, 2021	a5b8d246a12420ce
+TABLE	SE	56	Block, Inc. — Balance at December 31, 2022	47152a811b7560d6
+TABLE	SE	57	Bilibili Inc. — Balance at December 31, 2020	7fc20418eee12c85
+TABLE	SE	58	Boston Scientific Corporation — Balance at Year Ended December 31, 2021	761b2e28148b4321
+TABLE	SE	59	Boston Scientific Corporation — Balance at Year Ended December 31, 2022	ab99c03e248b9a4f
+TABLE	SE	60	Boston Scientific Corporation — Balance at Year Ended December 31, 2023	a163d0b234dfc3d6
+TABLE	SE	61	Box — Balance as of January 31, 2020	bb8f2c235471f873
+TABLE	SE	62	Box — Balance as of January 31, 2021	6d59c69f0bd2b7a7
+TABLE	SE	63	Box — Balance as of January 31, 2022	afc06804254c34f9
+TABLE	SE	64	Broadcom Inc. — Balance as of November 1, 2020	ce011c565e713277
+TABLE	SE	65	Broadcom Inc. — Balance as of October 31, 2021	943da55c07ea713b
+TABLE	SE	66	Broadcom Inc. — Balance as of October 30, 2022	6dbd5e09c8abf93f
+TABLE	SE	67	Caterpillar Inc. — Balance at December 31, 2020	478ee8d330e8f622
+TABLE	SE	68	Caterpillar Inc. — Balance at December 31, 2021	eea4bc5a0525124b
+TABLE	SE	69	Caterpillar Inc. — Balance at December 31, 2022	5c9b2663dc6eba90
+TABLE	SE	70	Chevron Corporation — Balance at December 31, 2020	1b2c04e58c9d80c4
+TABLE	SE	71	Chevron Corporation — Balance at December 31, 2021	33bf32085dd24966
+TABLE	SE	72	Chevron Corporation — Balance at December 31, 2022	70b5deefd65be1c6
+TABLE	SE	73	Corsair Gaming, Inc. — Balance as of December 31, 2020	34ce497399b89a60
+TABLE	SE	74	Corsair Gaming, Inc. — Balance as of December 31, 2021	a526dcca5b683032
+TABLE	SE	75	Corsair Gaming, Inc. — Balance as of December 31, 2022	cfeb7871796d92ed
+TABLE	SE	76	The Coca-Cola Company — Year Ended December 31, 2020	e01c620325d4dda0
+TABLE	SE	77	The Coca-Cola Company — Year Ended December 31, 2021	0ff3f2259ccea658
+TABLE	SE	78	The Coca-Cola Company — Year Ended December 31, 2022	fe7a5ebfc75f71f3
+TABLE	SE	79	Cisco Systems, Inc. — BALANCE AT JULY 25, 2020	00d3940434765da6
+TABLE	SE	80	Cisco Systems, Inc. — BALANCE AT JULY 31, 2021	d13f7680dc61f834
+TABLE	SE	81	Cisco Systems, Inc. — BALANCE AT JULY 30, 2022	01b9aa214da39a9d
+TABLE	SE	82	Costco Wholesale Corporation — BALANCE AT AUGUST 30, 2020	5172b4320d9e90c2
+TABLE	SE	83	Costco Wholesale Corporation — BALANCE AT AUGUST 29, 2021	f11d893a532beeca
+TABLE	SE	84	Costco Wholesale Corporation — BALANCE AT AUGUST 28, 2022	ae8c47fe9db6e7fe
+TABLE	SE	85	Dell Technologies Inc. — Balances as of January 31, 2020	76b9e8437ed4e7aa
+TABLE	SE	86	Dell Technologies Inc. — Balances as of January 29, 2021	13dfbd1491d381a5
+TABLE	SE	87	Dell Technologies Inc. — Balances as of January 28, 2022	19c2f0e9c30d0f32
+TABLE	SE	88	DuPont de Nemours, Inc. — Balance at January 1, 2021	18f5ddb77ad1f2d5
+TABLE	SE	89	DuPont de Nemours, Inc. — Balance at December 31, 2021	5ef43e6da4cfc4b7
+TABLE	SE	90	DuPont de Nemours, Inc. — Balance at December 31, 2022	5c5baefb7b968bb0
+TABLE	SE	91	DraftKings Inc. — Balances at December 31, 2022	da0edccd44e9fdcd
+TABLE	SE	92	The Walt Disney Company — Balance at October 3, 2020	9419e2cbdd9da8e8
+TABLE	SE	93	The Walt Disney Company — Balance at October 2, 2021	1255089569692189
+TABLE	SE	94	The Walt Disney Company — Balance at October 1, 2022	8be4730a0ecce1c1
+TABLE	SE	95	Delta Air Lines, Inc. — Balance at January 1, 2021	e5819e8a277b43b7
+TABLE	SE	96	Eli Lilly and Company — Balance at January 1, 2021	68b8624b07ea1952
+TABLE	SE	97	Eli Lilly and Company — Balance at December 31, 2021	3725584fb5024373
+TABLE	SE	98	Eli Lilly and Company — Balance at December 31, 2022	d4ad41088bade219
+TABLE	SE	99	Electronic Arts Inc. — Balances as of March 31, 2020	54475c6d791d330f
+TABLE	SE	100	Electronic Arts Inc. — Balances as of March 31, 2021	99a6e27a74d38d2c
+TABLE	SE	101	Electronic Arts Inc. — Balances as of March 31, 2022	95673535844b6c10
+TABLE	SE	102	Etsy, Inc. — Balance as of December 31, 2020	99667e49fb7a70f5
+TABLE	SE	103	Etsy, Inc. — Balance as of December 31, 2021	45a6a86d030aae12
+TABLE	SE	104	Etsy, Inc. — Balance as of December 31, 2022	176e2454da8ee3a3
+TABLE	SE	105	Ford Motor Company — Balance at December 31, 2020	e550428a6891c12a
+TABLE	SE	106	Ford Motor Company — Balance at December 31, 2021	8b49bf8cca26a9df
+TABLE	SE	107	Ford Motor Company — Balance at December 31, 2022	0e363de4e57fce39
+TABLE	SE	108	FedEx Corporation — Balance at May 31, 2020	72597f6522e1a01f
+TABLE	SE	109	FedEx Corporation — Balance at May 31, 2021	f65a3671968d95af
+TABLE	SE	110	FedEx Corporation — Balance at May 31, 2022	559b4444c26a7c33
+TABLE	SE	111	ExxonMobil Corporation — Balance as of December 31, 2020	de40ef4f553fe042
+TABLE	SE	112	ExxonMobil Corporation — Balance as of December 31, 2021	73873a95416a32ce
+TABLE	SE	113	ExxonMobil Corporation — Balance as of December 31, 2022	ee915d21687fb360
+TABLE	SE	114	General Electric Company — For the year ended December 31, 2021	1ee001f3b068402f
+TABLE	SE	115	General Electric Company — For the year ended December 31, 2022	7baab4a1931138e4
+TABLE	SE	116	General Electric Company — For the year ended December 31, 2023	cdbad4b85a1e1078
+TABLE	SE	117	Honeywell International Inc. — Years Ended December 31, 2021	07880247e2c0cad5
+TABLE	SE	118	Honeywell International Inc. — Years Ended December 31, 2022	9231250af4f1e652
+TABLE	SE	119	Honeywell International Inc. — Years Ended December 31, 2023	e2d65ab3ee7ac7d9
+TABLE	SE	120	The Home Depot, Inc. — Fiscal 2021	f518f24b204ce288
+TABLE	SE	121	The Home Depot, Inc. — Fiscal 2022	a666609748f49202
+TABLE	SE	122	The Home Depot, Inc. — Fiscal 2023	5287456d5810db91
+TABLE	SE	123	HP Inc. — Balance October 31, 2020	b5248aa70f069904
+TABLE	SE	124	HP Inc. — Balance October 31, 2021	3e12789319da7905
+TABLE	SE	125	HP Inc. — Balance October 31, 2022	86b1ed5b68051194
+TABLE	SE	126	The Goldman Sachs Group, Inc. — Year Ended December 2021	4540a0fd564ff821
+TABLE	SE	127	The Goldman Sachs Group, Inc. — Year Ended December 2022	e31f823ddebcb184
+TABLE	SE	128	The Goldman Sachs Group, Inc. — Year Ended December 2023	4b0adb7ffbef0f65
+TABLE	SE	129	General Motors Company — Balance at January 1, 2021	270bc38206ad19f1
+TABLE	SE	130	General Motors Company — Balance at December 31, 2021	34fd378d12e0474f
+TABLE	SE	131	General Motors Company — Balance at December 31, 2022	db5cb66fca69b180
+TABLE	SE	132	Honda Motor Co., Ltd. — Balance at March 31, 2020	b5da8ae018616101
+TABLE	SE	133	Honda Motor Co., Ltd. — Balance at March 31, 2021	41d6219a2c4b2971
+TABLE	SE	134	Honda Motor Co., Ltd. — Balance at March 31, 2022	e905595d5fe0743e
+TABLE	SE	135	International Business Machines Corporation — Equity, January 1, 2021	706d26b6a97a1506
+TABLE	SE	136	International Business Machines Corporation — Equity, January 1, 2022	cd2cc39c149d26d6
+TABLE	SE	137	International Business Machines Corporation — Equity, January 1, 2023	769bbc8096c76102
+TABLE	SE	138	Intel Corporation — Balance as of December 28, 2019	2f00f8373a5fd3b9
+TABLE	SE	139	Intel Corporation — Opening balance as of December 27, 2020	7bbeb224cf390c43
+TABLE	SE	140	Intel Corporation — Balance as of December 25, 2021	66db7925c9a9e60f
+TABLE	SE	141	JD.com, Inc. — Balance as of December 31, 2020	f92ccbc0221f1b7e
+TABLE	SE	142	JD.com, Inc. — Balance as of December 31, 2021	3dfbb64d5febff73
+TABLE	SE	143	JD.com, Inc. — Balance as of December 31, 2022	3750cb235be868a2
+TABLE	SE	144	Johnson & Johnson — Balance, January 3, 2021	b5122d284f7db6ac
+TABLE	SE	145	Johnson & Johnson — Balance, January 2, 2022	64a7a3bd2ded4b4d
+TABLE	SE	146	Johnson & Johnson — Balance, January 1, 2023	b5e7b7f81422170b
+TABLE	SE	147	JPMorgan Chase & Co. — Year ended December 31, 2021	a35d70a75c7b7703
+TABLE	SE	148	JPMorgan Chase & Co. — Year ended December 31, 2022	ae8f9e0e3a367afd
+TABLE	SE	149	JPMorgan Chase & Co. — Year ended December 31, 2023	467a8a8bb4c28b3c
+TABLE	SE	150	Kellogg Company — Balance, January 2, 2021	7267184886336dab
+TABLE	SE	151	Kellogg Company — Balance, January 1, 2022	0d77a34140689d39
+TABLE	SE	152	Kellogg Company — Balance, December 31, 2022	ef88bee78b4a2648
+TABLE	SE	153	Lyft, Inc. — Balance as of December 31, 2020	0decb642c1af60d8
+TABLE	SE	154	Lyft, Inc. — Balance as of December 31, 2021	d7e0996e4792fe5d
+TABLE	SE	155	Luckin Coffee Inc. — Balance as of December 31, 2020	544a750a1d907664
+TABLE	SE	156	Luckin Coffee Inc. — Balance as of December 31, 2021	b0618b9c31359134
+TABLE	SE	157	Luckin Coffee Inc. — Balance as of December 31, 2022	9e8e895a5bbb12d5
+TABLE	SE	158	Lucid Group, Inc. — Balance as of January 1, 2021	d2bfb4ebba1da5cb
+TABLE	SE	159	Lucid Group, Inc. — Balance as of December 31, 2021	fffbf00b431eb758
+TABLE	SE	160	Lucid Group, Inc. — Balance as of December 31, 2022	24150ce4d4d00f20
+TABLE	SE	161	Logitech International S.A. — March 31, 2020	bb8b6a33b570a2b8
+TABLE	SE	162	Logitech International S.A. — March 31, 2021	e740fd7854b66a22
+TABLE	SE	163	Logitech International S.A. — March 31, 2022	1681b7ae2f1fa067
+TABLE	SE	164	Lockheed Martin Corporation — Balance at December 31, 2020	cd90cd2c56b83d1b
+TABLE	SE	165	Lockheed Martin Corporation — Balance at December 31, 2021	f856319f1154d337
+TABLE	SE	166	Lockheed Martin Corporation — Balance at December 31, 2022	f2a268ab45e51dad
+TABLE	SE	167	Li Auto Inc. — Balance as of January 1, 2023	456260987f0d6fcf
+TABLE	SE	168	Morgan Stanley — Year 2021	835133e0fcdf0fff
+TABLE	SE	169	Morgan Stanley — Year 2022	8ddaa6ae6e570bc4
+TABLE	SE	170	Morgan Stanley — Year 2023	7e3d8b19a59325dd
+TABLE	SE	171	Microchip Technology Incorporated — Balance at March 31, 2020	5529ddc289b02c28
+TABLE	SE	172	Microchip Technology Incorporated — Balance at March 31, 2021	967a2d7ab0e0ea8c
+TABLE	SE	173	Microchip Technology Incorporated — Balance at March 31, 2022	63d43bd2b1672a8b
+TABLE	SE	174	Meta Platforms, Inc. — Balances at December 31, 2020	fe0de2d738c7e6f0
+TABLE	SE	175	Meta Platforms, Inc. — Balances at December 31, 2021	e93a23e4cd632cff
+TABLE	SE	176	Meta Platforms, Inc. — Balances at December 31, 2022	40ba862f1db56ede
+TABLE	SE	177	Merck & Co., Inc. — Balance January 1, 2021	77781d4c7efda63a
+TABLE	SE	178	Merck & Co., Inc. — Balance December 31, 2021	321e5b1f37eb3a83
+TABLE	SE	179	Merck & Co., Inc. — Balance December 31, 2022	bb7bf7b6fa15d640
+TABLE	SE	180	Marriott International, Inc. — Balance at December 31, 2020	0ae2ff767716ed6d
+TABLE	SE	181	Marriott International, Inc. — Balance at December 31, 2021	5a1fa8b220a70d04
+TABLE	SE	182	Marriott International, Inc. — Balance at December 31, 2022	cab1594844338f8a
+TABLE	SE	183	McDonald's Corporation — Balance at December 31, 2019	ca462dd4b0222564
+TABLE	SE	184	McDonald's Corporation — Balance at December 31, 2020	245afbf8dd2ab0f4
+TABLE	SE	185	McDonald's Corporation — Balance at December 31, 2021	a5943b50141e7ba9
+TABLE	SE	186	Microsoft Corporation — Year Ended June 30, 2022	b5b1d2dd49a81334
+TABLE	SE	187	Microsoft Corporation — Year Ended June 30, 2023	a73643f8b573d983
+TABLE	SE	188	Microsoft Corporation — Year Ended June 30, 2024	16fe471bf0a5b86b
+TABLE	SE	189	Nike, Inc. — Balance at May 31, 2020	5872a6def13a3826
+TABLE	SE	190	Nike, Inc. — Balance at May 31, 2021	318bd68c441c3724
+TABLE	SE	191	Nike, Inc. — Balance at May 31, 2022	c3da7cc1694cd31d
+TABLE	SE	192	Netflix, Inc. — Balances as of December 31, 2020	45e597c2e82a4e55
+TABLE	SE	193	Netflix, Inc. — Balances as of December 31, 2021	07ea42240afeec64
+TABLE	SE	194	Netflix, Inc. — Balances as of December 31, 2022	f37e6c2610d79b88
+TABLE	SE	195	NXP Semiconductors N.V. — Balance as of January 1, 2021	cd3e1ed8294728d8
+TABLE	SE	196	NXP Semiconductors N.V. — Balance as of December 31, 2021	da03cd348f6a145e
+TABLE	SE	197	NXP Semiconductors N.V. — Balance as of December 31, 2022	229cb76360a90661
+TABLE	SE	198	NVIDIA Corporation — Balances, January 26, 2020	c01fd1a9599217c0
+TABLE	SE	199	NVIDIA Corporation — Balances, January 31, 2021	35a4a001bc5c3990
+TABLE	SE	200	NVIDIA Corporation — Balances, January 30, 2022	33e09e50588ed3c3
+TABLE	SE	201	NIO Inc. — Balance as of December 31, 2022	625ebed097eb419c
+TABLE	SE	202	Pfizer Inc. — Balance, January 1, 2021	4af9d073e77befc6
+TABLE	SE	203	Pfizer Inc. — Balance, December 31, 2021	86bad33f318a13d2
+TABLE	SE	204	Pfizer Inc. — Balance, December 31, 2022	f64e60c6f46f45ef
+TABLE	SE	205	PepsiCo, Inc. — Fiscal Year Ended December 25, 2021	4b7c6e2eeeea9ac2
+TABLE	SE	206	PepsiCo, Inc. — Fiscal Year Ended December 31, 2022	ce1c56448ce20e36
+TABLE	SE	207	PepsiCo, Inc. — Fiscal Year Ended December 30, 2023	63cc201e30ed5d70
+TABLE	SE	208	Peloton Interactive, Inc. — Balance - June 30, 2021	bf9940c2d4c69db6
+TABLE	SE	209	Peloton Interactive, Inc. — Balance - June 30, 2022	b12a37b4f2753927
+TABLE	SE	210	Peloton Interactive, Inc. — Balance - June 30, 2023	6905b0052ee4822e
+TABLE	SE	211	Palantir Technologies Inc. — Balance as of December 31, 2020	b70b609a4d33d58b
+TABLE	SE	212	Palantir Technologies Inc. — Balance as of December 31, 2021	ae201f310bfb1d10
+TABLE	SE	213	Palantir Technologies Inc. — Balance as of December 31, 2022	7bde27fcafdb4b6c
+TABLE	SE	214	Oracle Corporation — Balances as of May 31, 2020	2fec5c317608a28f
+TABLE	SE	215	Oracle Corporation — Balances as of May 31, 2021	124a9f95ed99a0c4
+TABLE	SE	216	Oracle Corporation — Balances as of May 31, 2022	378324ea43a6ad8b
+TABLE	SE	217	ON Semiconductor Corporation — Balance at December 31, 2020	200c2e4e9a1d9427
+TABLE	SE	218	ON Semiconductor Corporation — Balance as of December 31, 2021	5d9df7ffb98546d0
+TABLE	SE	219	Qualcomm Incorporated — Year Ended September 26, 2021	371bc2b0958074b4
+TABLE	SE	220	Qualcomm Incorporated — Year Ended September 25, 2022	b9d1f1ac7024a9a8
+TABLE	SE	221	Qualcomm Incorporated — Year Ended September 24, 2023	b4110151e3cffeb1
+TABLE	SE	222	Procter & Gamble Company — BALANCE JUNE 30, 2020	61a391a295cd3dd2
+TABLE	SE	223	Procter & Gamble Company — BALANCE JUNE 30, 2021	94f857e17724eb0a
+TABLE	SE	224	Procter & Gamble Company — BALANCE JUNE 30, 2023	a46390d3b947eeae
+TABLE	SE	225	PDD Holdings Inc. — Balance as of January 1, 2023	62a38f15f7fa2d4f
+TABLE	SE	226	Philip Morris International Inc. — Balances, January 1, 2021	f744085b2c9ebb78
+TABLE	SE	227	Philip Morris International Inc. — Balances, December 31, 2021	6631d40eaec528fc
+TABLE	SE	228	Philip Morris International Inc. — Balances, December 31, 2022	a2fecfdb70e5a6b8
+TABLE	SE	229	Seagate Technology Holdings PLC — Balance at, July 3, 2020	0eb5a7e53843e2d4
+TABLE	SE	230	Seagate Technology Holdings PLC — Balance at, July 2, 2021	61d44f43316c82db
+TABLE	SE	231	Seagate Technology Holdings PLC — Balance at, July 1, 2022	91d064e62b5814f8
+TABLE	SE	232	Salesforce, Inc. — Balance at January 31, 2020	00ac391f42ab7742
+TABLE	SE	233	Salesforce, Inc. — Balance at January 31, 2021	344051c184789dff
+TABLE	SE	234	Salesforce, Inc. — Balance at January 31, 2022	2c08de36f196dceb
+TABLE	SE	235	Roku, Inc. — Balance-December 31, 2020	94181fd71166ea06
+TABLE	SE	236	Roku, Inc. — Balance-December 31, 2021	596eed7010ae81b2
+TABLE	SE	237	Roku, Inc. — Balance-December 31, 2022	05f05d1c8c23fbf8
+TABLE	SE	238	Robinhood Markets, Inc. — Balance as of December 31, 2022	1e7646d642f5fcfb
+TABLE	SE	239	Starbucks Corporation — Balance at September 27, 2020	4e7d15b1d394ad7b
+TABLE	SE	240	Starbucks Corporation — Balance at October 3, 2021	603aa3e0cde33239
+TABLE	SE	241	Starbucks Corporation — Balance at October 2, 2022	9e4768e77fd1307e
+TABLE	SE	242	Snap Inc. — Balance at December 31, 2021	97dc50f95a1ca873
+TABLE	SE	243	Snap Inc. — Balance at December 31, 2022	9d918286e99ba06c
+TABLE	SE	244	Snap Inc. — Balance at December 31, 2023	3d72cfcefa934de0
+TABLE	SE	245	Target Corporation — Balance at January 30, 2021	caeb148966dbd2fe
+TABLE	SE	246	Target Corporation — Balance at January 29, 2022	f49ae87920ea7e41
+TABLE	SE	247	Target Corporation — Balance at January 28, 2023	75c039fe9685e86b
+TABLE	SE	248	Tesla, Inc. — Balance at December 31, 2020	cff25b163e98a3cd
+TABLE	SE	249	Tesla, Inc. — Balance at December 31, 2021	e999c1c5d298b022
+TABLE	SE	250	Tesla, Inc. — Balance at December 31, 2022	e02cfe239b643f0b
+TABLE	SE	251	Take-Two Interactive Software, Inc. — Balance at March 31, 2020	19f1d419bb7080b8
+TABLE	SE	252	Take-Two Interactive Software, Inc. — Balance at March 31, 2021	a52e3dd1a94960fc
+TABLE	SE	253	Take-Two Interactive Software, Inc. — Balance at March 31, 2022	397ec68d8a552ff5
+TABLE	SE	254	Texas Instruments — Balance at December 31, 2020	075ac1009f6c73d1
+TABLE	SE	255	Texas Instruments — Balance at December 31, 2021	f2a3f04070ab1af0
+TABLE	SE	256	Texas Instruments — Balance at December 31, 2022	cda7cee1826443ae
+TABLE	SE	257	Virgin Galactic Holdings, Inc. — Balance at December 31, 2020	44638f0fda41390d
+TABLE	SE	258	Virgin Galactic Holdings, Inc. — Balance at December 31, 2021	dadab803432e065a
+TABLE	SE	259	Virgin Galactic Holdings, Inc. — Balance at December 31, 2022	070b43e671fb0218
+TABLE	SE	260	UnitedHealth Group — Balance at January 1, 2021	77ba0558a4a77278
+TABLE	SE	261	UnitedHealth Group — Balance at December 31, 2021	30780a07afc71997
+TABLE	SE	262	UnitedHealth Group — Balance at December 31, 2022	09926c6a440c9fa9
+TABLE	SE	263	Uber Technologies, Inc. — Balance at December 31, 2022	2d333b96e637ffc0
+TABLE	SE	264	Toyota Motor Corporation — Balance at April 1, 2022	dddead3a7457e304
+TABLE	SE	265	Visa Inc. — Balance at September 30, 2020	9e71eb09484a8278
+TABLE	SE	266	Visa Inc. — Balance at September 30, 2021	7304703b3f0c58be
+TABLE	SE	267	Visa Inc. — Balance at September 30, 2022	951157ecf830f86b
+TABLE	SE	268	Zoom Video Communications, Inc. — Balance at January 31, 2020	8060f967970fbc87
+TABLE	SE	269	Zoom Video Communications, Inc. — Balance at January 31, 2021	57f559c8bf2f8011
+TABLE	SE	270	Zoom Video Communications, Inc. — Balance at January 31, 2022	00854f9946d8a1f5
+TABLE	SE	271	Whirlpool Corporation — Balance at December 31, 2020	31e35f5dc0cbd55e
+TABLE	SE	272	Whirlpool Corporation — Balance at December 31, 2021	945d7397c9b7069f
+TABLE	SE	273	Whirlpool Corporation — Balance at December 31, 2022	d96972d416106c11
+TABLE	SE	274	Walmart Inc. — Balance at February 1, 2020	d1294058cf162caf
+TABLE	SE	275	Walmart Inc. — Balance at January 31, 2021	341da7bd155e3a29
+TABLE	SE	276	Walmart Inc. — Balance at January 31, 2022	be092c31b26a28f0
+TABLE	SE	277	Walgreens Boots Alliance, Inc. — Balance at August 31, 2020	d7df25a1c0feac47
+TABLE	SE	278	Walgreens Boots Alliance, Inc. — Balance at August 31, 2021	91df3767752985d4
+TABLE	SE	279	Walgreens Boots Alliance, Inc. — Balance at August 31, 2022	1af522d53d43ebaa
+TABLE	SE	280	Delta Air Lines, Inc. — Balance at December 31, 2021	077e56835735b422
+TABLE	SE	281	Delta Air Lines, Inc. — Balance at December 31, 2022	cc3df82e1290e9d2
+FILE	SI			74d316bb50c1a0800b4ad015af009a45bb37e140935d5c881bd192291c7a1a88
+TABLE	SI	1	MasterCard — 2023	463c8a2a32cc7cb9
+TABLE	SI	2	MasterCard — 2022	e0b9ba2969b8ae90
+TABLE	SI	3	MasterCard — 2021	c2a0e0b88744544f
+TABLE	SI	4	FedEx — 2023	5d160111e4f18d18
+TABLE	SI	5	FedEx — 2022	136d633a08204663
+TABLE	SI	6	FedEx — 2021	2dbf4c94d3643840
+TABLE	SI	7	Intel — Dec 31, 2022	4f437d7b7f16abd5
+TABLE	SI	8	Intel — Dec 25, 2021	a0486f998109f16e
+TABLE	SI	9	Intel — Dec 26, 2020	5709831b260aa53f
+TABLE	SI	10	Tesla — 2023	698193c3c9a24003
+TABLE	SI	11	Tesla — 2022	1e8b3520daf7c1c6
+TABLE	SI	12	Tesla — 2021	042731849c0dc61b
+TABLE	SI	13	Berkshire Hathaway — 2023	319d1b1f3c0ff261
+TABLE	SI	14	Berkshire Hathaway — 2022	d7522ea6e34f05e2
+TABLE	SI	15	Berkshire Hathaway — 2021	3a79d454abdda714
+TABLE	SI	16	Delta Air Lines — Year Ended December 31, 2023	beab711d7ebba915
+TABLE	SI	17	Delta Air Lines — Year Ended December 31, 2022	d02884c0fa0ea423
+TABLE	SI	18	Delta Air Lines — Year Ended December 31, 2021	1de4513ba0b6ea6f
+TABLE	SI	19	Qualcomm — Year Ended September 24, 2023	66f886140f89ce8f
+TABLE	SI	20	Qualcomm — Year Ended September 25, 2022	05da1e1be361225f
+TABLE	SI	21	Qualcomm — Year Ended September 26, 2021	710c6e3a2d5a1fe9
+TABLE	SI	22	Procter and Gamble — 2023	58ee248f070c5fe1
+TABLE	SI	23	Procter and Gamble — 2022	c16a974ad58cc07f
+TABLE	SI	24	Procter and Gamble — 2021	ca2fe7f3b78ce67d
+TABLE	SI	25	Zoom Video Communications — Year Ended January 31, 2023	f5d6a3bc2f70c00d
+TABLE	SI	26	Zoom Video Communications — Year Ended January 31, 2022	bc0f3aa0f7cc3d48
+TABLE	SI	27	Zoom Video Communications — Year Ended January 31, 2021	1f706db7a8c2e431
+TABLE	SI	28	Whirlpool — 2023	9f1ca1e0000e9394
+TABLE	SI	29	Whirlpool — 2022	6ca45d91095838b6
+TABLE	SI	30	Whirlpool — 2021	a9295f0faf8eddfd
+TABLE	SI	31	Kellogg_s — 2023	e869760050152afe
+TABLE	SI	32	Kellogg_s — 2022	548895d9821d8919
+TABLE	SI	33	Kellogg_s — 2021	a52639b42ef90ce0
+TABLE	SI	34	NVIDIA — January 29, 2023	c4a283c186e66b6e
+TABLE	SI	35	NVIDIA — January 30, 2022	e3b7e066a7d8cf1c
+TABLE	SI	36	NVIDIA — January 31, 2021	fcb25fc43b5686c7
+TABLE	SI	37	General Motors — 2023	93bee4871d9d97d8
+TABLE	SI	38	General Motors — 2022	18e651f5d632ef5f
+TABLE	SI	39	General Motors — 2021	0042d1d522166bd2
+TABLE	SI	40	HP — 2023	e253bd5fade045b3
+TABLE	SI	41	HP — 2022	400fffec8a79f3d0
+TABLE	SI	42	HP — 2021	82a4b1b8351b00d0
+TABLE	SI	43	AbbVie — 2023	c769572e5e865727
+TABLE	SI	44	AbbVie — 2022	7ac7d150d5e6c766
+TABLE	SI	45	AbbVie — 2021	78aecb3a78bfe59a
+TABLE	SI	46	Box — 2023	cfee7a276dd7d196
+TABLE	SI	47	Box — 2022	9a14ff7660da75da
+TABLE	SI	48	Box — 2021	feb5d874ac871a2c
+TABLE	SI	49	Seagate Technology — Fiscal Year Ended June 30, 2023	6c88425ba64bc609
+TABLE	SI	50	Seagate Technology — Fiscal Year Ended July 1, 2022	739d3a88c4e53bec
+TABLE	SI	51	Seagate Technology — Fiscal Year Ended July 2, 2021	d6f191875d5b6b6b
+TABLE	SI	52	Chevron — Year ended December 31, 2023	bf224cfe36665c94
+TABLE	SI	53	Chevron — Year ended December 31, 2022	77709026da4da1db
+TABLE	SI	54	Chevron — Year ended December 31, 2021	188bfb8fd0ff9517
+TABLE	SI	55	NXP Semiconductors — For the year ended December 31, 2023	7cc40614821dcea9
+TABLE	SI	56	NXP Semiconductors — For the year ended December 31, 2022	283122d04f37267c
+TABLE	SI	57	NXP Semiconductors — For the year ended December 31, 2021	d6733ac243ed9a3d
+TABLE	SI	58	Microsoft — Year Ended June 30, 2023	bac2264018d2fcb6
+TABLE	SI	59	Microsoft — Year Ended June 30, 2022	3d4df33b959d2ec8
+TABLE	SI	60	Microsoft — Year Ended June 30, 2021	e7219cd4c39d796c
+TABLE	SI	61	3M — 2023	08460a380aef146b
+TABLE	SI	62	3M — 2022	77499c78dd9fb2b9
+TABLE	SI	63	3M — 2021	334a7c0b727603d4
+TABLE	SI	64	DraftKings — 2023	380f5a386c9a9824
+TABLE	SI	65	DraftKings — 2022	7e3b947236403e3b
+TABLE	SI	66	DraftKings — 2021	b8f0d9c31ce24588
+TABLE	SI	67	Etsy — Year Ended December 31, 2023	77d40da87fc2337f
+TABLE	SI	68	Etsy — Year Ended December 31, 2022	0e0dafd52ea9effc
+TABLE	SI	69	Etsy — Year Ended December 31, 2021	faa884572464402f
+TABLE	SI	70	Caterpillar — 2023	49b0069fb11a1706
+TABLE	SI	71	Caterpillar — 2022	2de85f98da3f4818
+TABLE	SI	72	Caterpillar — 2021	b1d00a5d3d2b1edd
+TABLE	SI	73	Costco — 53 Weeks Ended September 3, 2023	986e30c8085e66e7
+TABLE	SI	74	Costco — 52 Weeks Ended August 28, 2022	2da39992200ab5e3
+TABLE	SI	75	Costco — 52 Weeks Ended August 29, 2021	9c92125661fc693f
+TABLE	SI	76	Luckin Coffee — 2021 RMB	91a077467acf33aa
+TABLE	SI	77	Luckin Coffee — 2022 RMB	55ef7b247d97a671
+TABLE	SI	78	Luckin Coffee — 2023 RMB	378a13cf5f6a7a40
+TABLE	SI	79	Luckin Coffee — 2023 US$	b2a6ad2d5e14e2aa
+TABLE	SI	80	Broadcom — October 29, 2023	0aec500de627616c
+TABLE	SI	81	Broadcom — October 30, 2022	8fbd3a01bcf32993
+TABLE	SI	82	Broadcom — October 31, 2021	b872bda53989f195
+TABLE	SI	83	AMD — Year Ended December 30, 2023	6cbf9761a639c057
+TABLE	SI	84	AMD — Year Ended December 31, 2022	636c43d10fdbf07b
+TABLE	SI	85	AMD — Year Ended December 25, 2021	24c974c9202f3286
+TABLE	SI	86	Salesforce — Fiscal Year Ended January 31, 2023	a77c2f3b070b759f
+TABLE	SI	87	Texas Instruments — For Years Ended December 31, 2023	938ae70636615e17
+TABLE	SI	88	Texas Instruments — For Years Ended December 31, 2022	9d428915d51be6bb
+TABLE	SI	89	Texas Instruments — For Years Ended December 31, 2021	dfc574e51f9bd950
+TABLE	SI	90	Block — 2023	db0a2fc23883bb93
+TABLE	SI	91	Block — 2022	5857b8c0fb3d82ba
+TABLE	SI	92	Block — 2021	f9b7018832ca33b9
+TABLE	SI	93	Goldman Sachs — Year Ended December 2023	54fead6b799d1719
+TABLE	SI	94	Goldman Sachs — Year Ended December 2022	2523475a945f0f47
+TABLE	SI	95	Goldman Sachs — Year Ended December 2021	5f15364cee3059a0
+TABLE	SI	96	Allstate — 2023	e0cceeae4c8d87ef
+TABLE	SI	97	Allstate — 2022	05404ba4127e579d
+TABLE	SI	98	Allstate — 2021	ae8b1ab784ad230a
+TABLE	SI	99	Johnson and Johnson — 2023	a6c47e5acd5cc37f
+TABLE	SI	100	Johnson and Johnson — 2022	cb34b628df348171
+TABLE	SI	101	Johnson and Johnson — 2021	016ee05ee3bf0499
+TABLE	SI	102	Coca-Cola — Year Ended December 31, 2022	d0f6be91386efd67
+TABLE	SI	103	Coca-Cola — Year Ended December 31, 2021	2abc0face5f115be
+TABLE	SI	104	Coca-Cola — Year Ended December 31, 2020	7cd395e4590109c0
+TABLE	SI	105	Merck — 2023	251ee390ba67cd32
+TABLE	SI	106	Merck — 2022	12cdce0f5f3dd894
+TABLE	SI	107	Merck — 2021	df97cdb24a6c39ef
+TABLE	SI	108	Logitech — 2023	3eb305609c3891e9
+TABLE	SI	109	Logitech — 2022	69829f509d3cf138
+TABLE	SI	110	Logitech — 2021	38fd80b7a28442b2
+TABLE	SI	111	Baxter International — 2023	f43115b3524f2c88
+TABLE	SI	112	Baxter International — 2022	cbd916f2fcef53dd
+TABLE	SI	113	Baxter International — 2021	ea9c07d9325d62df
+TABLE	SI	114	Boston Scientific — Year Ended December 31, 2023	718cdfe321d0c7e6
+TABLE	SI	115	Boston Scientific — Year Ended December 31, 2022	15631efbc5c71141
+TABLE	SI	116	Boston Scientific — Year Ended December 31, 2021	cae74b72975d35f0
+TABLE	SI	117	Home Depot — Fiscal 2023	ccea3a8083abf414
+TABLE	SI	118	Home Depot — Fiscal 2022	302cbd2b964c04b8
+TABLE	SI	119	Home Depot — Fiscal 2021	9b43cb10dfe17fde
+TABLE	SI	120	Visa — 2023	6950448db2980350
+TABLE	SI	121	Visa — 2022	07f9ff70b9efc214
+TABLE	SI	122	Visa — 2021	5b3712edc92d3040
+TABLE	SI	123	Alphabet (Google) — 2021	1fd973becd4107df
+TABLE	SI	124	Alphabet (Google) — 2022	4f5bf06057c84a32
+TABLE	SI	125	Alphabet (Google) — 2023	8e4ac1aaac1d72ef
+TABLE	SI	126	Microchip Technology — Fiscal Year Ended March 31, 2023	7c6a7f8614b60705
+TABLE	SI	127	Microchip Technology — Fiscal Year Ended March 31, 2022	ab55a5560f5bf5ab
+TABLE	SI	128	Microchip Technology — Fiscal Year Ended March 31, 2021	f2101d113d9df9a6
+TABLE	SI	129	Netflix — 2023	5dca057548acae35
+TABLE	SI	130	Netflix — 2022	62c0459ac634a599
+TABLE	SI	131	Netflix — 2021	30242f3ea8f69d20
+TABLE	SI	132	Robinhood — Year Ended December 31, 2021	79d587be85a213e3
+TABLE	SI	133	Robinhood — Year Ended December 31, 2022	19f9c01801721913
+TABLE	SI	134	Robinhood — Year Ended December 31, 2023	aedae54dd8fad12b
+TABLE	SI	135	DuPont — 2023	b960ed5f8717dee8
+TABLE	SI	136	DuPont — 2022	532d40244edadf0c
+TABLE	SI	137	DuPont — 2021	519503bfa868ae57
+TABLE	SI	138	Walgreens Boots Alliance — 2023	f79e6ed59ed6003d
+TABLE	SI	139	Walgreens Boots Alliance — 2022	556266fd8d566ba3
+TABLE	SI	140	Walgreens Boots Alliance — 2021	e663e1ec25795749
+TABLE	SI	141	Peloton — Fiscal Year Ended June 30, 2024	89fbada9293cd60e
+TABLE	SI	142	Peloton — Fiscal Year Ended June 30, 2023	25c9b747be97e653
+TABLE	SI	143	Peloton — Fiscal Year Ended June 30, 2022	1374aa76fe8ecd65
+TABLE	SI	144	Palantir — 2023	88a14ed577b64e4d
+TABLE	SI	145	Palantir — 2022	4fb893f2c77e6415
+TABLE	SI	146	Palantir — 2021	0eaa8d2eb707faf6
+TABLE	SI	147	ExxonMobil — 2023	78d18a718e114e1e
+TABLE	SI	148	ExxonMobil — 2022	f7713ce5c079195c
+TABLE	SI	149	ExxonMobil — 2021	87e00672ebc895f3
+TABLE	SI	150	Honeywell International — Years Ended December 31, 2023	82c8b9b7cf38be9b
+TABLE	SI	151	Honeywell International — Years Ended December 31, 2022	0f679d6742c889d0
+TABLE	SI	152	Honeywell International — Years Ended December 31, 2021	562dacc34a5aeaf2
+TABLE	SI	153	Boeing — 2023	768d19e457c17714
+TABLE	SI	154	Boeing — 2022	cda5a7d3d6a6ff17
+TABLE	SI	155	Boeing — 2021	a84a42ceff5ed18c
+TABLE	SI	156	IBM — 2023	c14e8f0ab7a8d7f3
+TABLE	SI	157	IBM — 2022	ad31a5bff66a8233
+TABLE	SI	158	IBM — 2021	a87af384d368ffec
+TABLE	SI	159	Ford Motor — 2021	e14681f555b04e86
+TABLE	SI	160	Ford Motor — 2022	1ad83245cb06f934
+TABLE	SI	161	Ford Motor — 2023	4b43d8082c1597e7
+TABLE	SI	162	Toyota — For the year ended March 31, 2021	6f1c5c0bc902a0af
+TABLE	SI	163	Toyota — For the year ended March 31, 2022	79a5d0cc55fcdecb
+TABLE	SI	164	Toyota — For the year ended March 31, 2023	a2eebb960c0effdc
+TABLE	SI	165	Walmart — Fiscal Year Ended January 31, 2023	9bb260cf606440aa
+TABLE	SI	166	Walmart — Fiscal Year Ended January 31, 2022	a9db5b4b60154d21
+TABLE	SI	167	Walmart — Fiscal Year Ended January 31, 2021	aa707472490d002c
+TABLE	SI	168	Amazon — 2021	6a6d83fef57bc295
+TABLE	SI	169	Amazon — 2022	fe3af5c674f7c11b
+TABLE	SI	170	Amazon — 2023	4198e9f27928de36
+TABLE	SI	171	Lucid Motors — 2023	842565344b785057
+TABLE	SI	172	Lucid Motors — 2022	dcd01973a00e0cc4
+TABLE	SI	173	Lucid Motors — 2021	cd43cadee5b23d50
+TABLE	SI	174	Cisco Systems — July 29, 2023	9737be4593bb0f78
+TABLE	SI	175	Cisco Systems — July 30, 2022	ca2f76db1e9722b6
+TABLE	SI	176	Cisco Systems — July 31, 2021	31ef8e9165892e10
+TABLE	SI	177	Best Buy — February 3, 2024	c33a6f620c0bbc6b
+TABLE	SI	178	Best Buy — January 28, 2023	68ce83fd3eaf9599
+TABLE	SI	179	Best Buy — January 29, 2022	094db4f4ab9a7397
+TABLE	SI	180	Honda — Years ended March 31, 2023	8cda69445610da5f
+TABLE	SI	181	Honda — Years ended March 31, 2022	1e5b16c450f0e2c7
+TABLE	SI	182	Honda — Years ended March 31, 2021	68ef2b5ef9a1a4d1
+TABLE	SI	183	Virgin Galactic — Year Ended December 31, 2023	43c27649e0cdc537
+TABLE	SI	184	Virgin Galactic — Year Ended December 31, 2022	7faca45e00e8666a
+TABLE	SI	185	Virgin Galactic — Year Ended December 31, 2021	206d5774c3527148
+TABLE	SI	186	Dell Technologies — February 3, 2023	0e56ccb73e0b0bf3
+TABLE	SI	187	Dell Technologies — January 28, 2022	7df86eac8a6f3fb0
+TABLE	SI	188	Dell Technologies — January 29, 2021	d31d2f4c5aa9fcdb
+TABLE	SI	189	Roku — 2023	d368bf1bc8d84593
+TABLE	SI	190	Roku — 2022	b3659d324ca2aed6
+TABLE	SI	191	Roku — 2021	b814b8db0fa0299c
+TABLE	SI	192	Abbott Laboratories — 2023	bf92c88791a0c1df
+TABLE	SI	193	Abbott Laboratories — 2022	422f6893ea686f19
+TABLE	SI	194	Abbott Laboratories — 2021	9f636d8250b1c740
+TABLE	SI	195	UnitedHealth Group — 2023	b071c4e00c83c70f
+TABLE	SI	196	UnitedHealth Group — 2022	9eeb873f4f3d9bcc
+TABLE	SI	197	UnitedHealth Group — 2021	f7abb786fd0ff5c5
+TABLE	SI	198	Snap — 2023	d7fd3efd1d1f698d
+TABLE	SI	199	Snap — 2022	a83f808a1c78bcfb
+TABLE	SI	200	Snap — 2021	bb2b9023c3e6d4f1
+TABLE	SI	201	Uber — Year Ended December 31, 2021	43fe6382a6b526c8
+TABLE	SI	202	Uber — Year Ended December 31, 2022	1be8909d207b4e92
+TABLE	SI	203	Uber — Year Ended December 31, 2023	02d0db3ff68137a4
+TABLE	SI	204	ON Semiconductor — 2023	47ba0b9ca05e78ad
+TABLE	SI	205	ON Semiconductor — 2022	9e99fe319811be6f
+TABLE	SI	206	ON Semiconductor — 2021	be563542e948d43f
+TABLE	SI	207	Morgan Stanley — 2023	dcd6c90bb4d741ea
+TABLE	SI	208	Morgan Stanley — 2022	8a82639ddb824666
+TABLE	SI	209	Morgan Stanley — 2021	fa02c55adaadaf16
+TABLE	SI	210	Pfizer — Year Ended December 31, 2023	d2de31c21f3b428c
+TABLE	SI	211	Pfizer — Year Ended December 31, 2022	691a10888fdcaf1f
+TABLE	SI	212	Pfizer — Year Ended December 31, 2021	3b83c33fe4053568
+TABLE	SI	213	JPMorgan Chase — 2023	42cc7928b2bf7a17
+TABLE	SI	214	JPMorgan Chase — 2022	f7351f124a428c15
+TABLE	SI	215	JPMorgan Chase — 2021	ab7b482843a8ec9f
+TABLE	SI	216	Oracle — 2023	25d54dac65ec4ef4
+TABLE	SI	217	Oracle — 2022	437e22a219c706b8
+TABLE	SI	218	Oracle — 2021	c353913fe27e148c
+TABLE	SI	219	Marriott — 2023	260ed0a24c14f49c
+TABLE	SI	220	Marriott — 2022	0d52b5531a94059c
+TABLE	SI	221	Marriott — 2021	9a220f5b820bc0d7
+TABLE	SI	222	Dell — February 2, 2024	a54e54e2788ffd73
+TABLE	SI	223	Dell — February 3, 2023	309b7240ce9dd461
+TABLE	SI	224	Dell — January 28, 2022	ac187ce6c6a612b6
+TABLE	SI	225	Philip Morris — 2023	ea7a6a1da5dc290a
+TABLE	SI	226	Philip Morris — 2022	fedd093fa255c6ea
+TABLE	SI	227	Philip Morris — 2021	37d27e365d2fba43
+TABLE	SI	228	Lockheed Martin — 2023	2a5c1256d5f6484a
+TABLE	SI	229	Lockheed Martin — 2022	1b6e08e840c37dda
+TABLE	SI	230	Lockheed Martin — 2021	6b9cb5c7efab611e
+TABLE	SI	231	Apple — Years ended September 30, 2023	205a1749975ea0a9
+TABLE	SI	232	Apple — Years ended September 24, 2022	ba67a06b0c867715
+TABLE	SI	233	Apple — Years ended September 25, 2021	699a6b17bc2a8671
+TABLE	SI	234	Starbucks — Oct 1, 2023	e30e9f4d4cb39001
+TABLE	SI	235	Starbucks — Oct 2, 2022	e87a99160318f0ad
+TABLE	SI	236	Starbucks — Oct 3, 2021	3f033b28fd9f3b19
+TABLE	SI	237	PepsiCo — 2023	573e4be7c71b82c0
+TABLE	SI	238	PepsiCo — 2022	f6f22be5628717f6
+TABLE	SI	239	PepsiCo — 2021	01628a03c5812b61
+TABLE	SI	240	Adobe — December 1, 2023	0c37744a15d6a992
+TABLE	SI	241	Adobe — December 2, 2022	b68488682cc6e6f7
+TABLE	SI	242	Adobe — December 3, 2021	09afcd74c94d65bc
+TABLE	SI	243	McDonald_s — Years ended December 31, 2022	64bdc06896465472
+TABLE	SI	244	McDonald_s — 2021	115c421b0a355eeb
+TABLE	SI	245	McDonald_s — 2020	9710eb282f88b374
+TABLE	SI	246	Pinduoduo — 2021 RMB	5307cd90f6fbcc2f
+TABLE	SI	247	Pinduoduo — 2022 RMB	32385e8ebae59941
+TABLE	SI	248	Pinduoduo — 2023 RMB	023a68c899fefe17
+TABLE	SI	249	Pinduoduo — 2023 US$	f08fa30b81c03c88
+TABLE	SI	250	Applied Materials — 2023	36db363841018ee2
+TABLE	SI	251	Applied Materials — 2022	724605d872fd0532
+TABLE	SI	252	Applied Materials — 2021	164c1abbcca8f6d5
+TABLE	SI	253	Meta Platforms — 2023	25bcd5a7b1279d53
+TABLE	SI	254	Meta Platforms — 2022	e7dd6cfea96e85e1
+TABLE	SI	255	Meta Platforms — 2021	810c22ad6b932ecf
+TABLE	SI	256	American Express — Year Ended December 31, 2023	a5024c608519be38
+TABLE	SI	257	American Express — Year Ended December 31, 2022	9d63331cf4f0375e
+TABLE	SI	258	American Express — Year Ended December 31, 2021	54c84965ef8110e7
+TABLE	SI	259	Take-Two Interactive — Fiscal Year Ended March 31, 2023	951dd4e83a69d60f
+TABLE	SI	260	Take-Two Interactive — Fiscal Year Ended March 31, 2022	4f660180d88e9995
+TABLE	SI	261	Take-Two Interactive — Fiscal Year Ended March 31, 2021	60539606151ba8de
+TABLE	SI	262	Target — 2023	f269b0e317b14e8f
+TABLE	SI	263	Bank of America — 2023	771aecb7b2b4443c
+TABLE	SI	264	Bank of America — 2022	98458e07a472d08a
+TABLE	SI	265	Bank of America — 2021	192d4ccb7324a2ee
+TABLE	SI	266	Eli Lilly — 2023	9b659fa01047a072
+TABLE	SI	267	Eli Lilly — 2022	35514d96db3a0e13
+TABLE	SI	268	Eli Lilly — 2021	83b24e3c8b6ecc4a
+TABLE	SI	269	Disney — 2023	31c2d324760d761a
+TABLE	SI	270	Disney — 2022	22f97cb286a675bb
+TABLE	SI	271	Disney — 2021	c1d71d2907a970b8
+TABLE	SI	272	General Electric — 2023	e7f7ecf60d841029
+TABLE	SI	273	General Electric — 2022	66905af3a2a27c22
+TABLE	SI	274	General Electric — 2021	a8c781f0fa6e8fc0
+TABLE	SI	275	Lyft — Year Ended December 31, 2023	109e14890bce944f
+TABLE	SI	276	Lyft — Year Ended December 31, 2022	548c56d18fb24b98
+TABLE	SI	277	Lyft — Year Ended December 31, 2021	726e1e697988c776
+TABLE	SI	278	Electronic Arts — Year Ended March 31, 2023	d0edda2eefaa2da7
+TABLE	SI	279	Electronic Arts — Year Ended March 31, 2022	461c5e2447661a49
+TABLE	SI	280	Electronic Arts — Year Ended March 31, 2021	76945c9eb9b41ae3
+TABLE	SI	281	Nike — 2023	e7b03bec41a21ef8
+TABLE	SI	282	Nike — 2022	4fd17d1f1da45d16
+TABLE	SI	283	Nike — 2021	f47d4b8f5d17ef0a
+TABLE	SI	284	Asana — Year Ended January 31, 2023	99448ff160f4ea79
+TABLE	SI	285	Asana — Year Ended January 31, 2022	3fcf97ba43ddb593
+TABLE	SI	286	Asana — Year Ended January 31, 2021	0c9f6f5288689ca1
+TABLE	SI	287	Salesforce — Fiscal Year Ended January 31, 2022	aaecff962116d530
+TABLE	SI	288	Salesforce — Fiscal Year Ended January 31, 2021	5cd909d4829261e5
+TABLE	SI	289	Target — 2022	a8ab90be32144d86
+TABLE	SI	290	Target — 2021	b2db790b36cfc881
